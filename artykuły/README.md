@@ -6,7 +6,7 @@ Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowa
 
 ## Incydent Autopay w listopadzie 2026 r.
 
-[Nieuprawniony dostęp w Autopay. W laboratorium kontrola zatrzymała 25 000 podmian odbiorcy przed zatwierdzeniem przelewu](./autopay-2026-11/README.md). W 25 000 próbach podmiany dokonanej przez wykonawcę po zatwierdzeniu przelew trafił do niewłaściwego odbiorcy. W osobnym badaniu na urządzeniu nieaktualna replika mandatu dopuściła zapis w 6 z 6 prób. [Raport i komplet wierszy](https://github.com/DonkeyJJLove/meta-bom-ai/blob/c7b42c5098c32abd8dc605ef74a8354c043cac6d/badanie/proby-100000-2026-11-28/README.md) · [Wyniki pozostałych doświadczeń](./autopay-2026-11/materialy/weryfikacja-meta-bom.json) · [Rejestr źródeł o incydencie](./autopay-2026-11/materialy/README.md#rejestr-zrodel).
+[Nieuprawniony dostęp w Autopay. W laboratorium kontrola zatrzymała 25 000 podmian odbiorcy przed zatwierdzeniem przelewu](./autopay-2026-11/README.md). W odrębnym teście weryfikator wykrył wszystkie 25 000 podmian, które wykonawca celowo wprowadził przy księgowaniu przelewu. W osobnym badaniu na urządzeniu nieaktualna replika mandatu dopuściła zapis w 6 z 6 prób. [Raport i komplet wierszy](https://github.com/DonkeyJJLove/meta-bom-ai/blob/ebf852980746e3339529d9f5712c19a9e807d8b6/badanie/proby-100000-2026-11-28/README.md) · [Wyniki pozostałych doświadczeń](./autopay-2026-11/materialy/weryfikacja-meta-bom.json) · [Rejestr źródeł o incydencie](./autopay-2026-11/materialy/README.md#rejestr-zrodel).
 
 ## Eksplozja semantyczna i cyklometr
 
