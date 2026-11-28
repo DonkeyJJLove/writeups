@@ -1,6 +1,6 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
-**Mapa repozytorium · aktualizacja: 4 października 2026**
+**Mapa repozytorium · aktualizacja: 28 listopada 2026**
 
 `writeups` jest korpusem badawczym i publikacyjnym łączącym cyberbezpieczeństwo, sterowanie agentami AI, semantykę kontekstu, obserwowalność, probabilistyczne modele ryzyka oraz organizację systemów Human–AI. Przechowuje nie tylko artykuły, lecz także protokoły, kod instrumentów, konfiguracje, raporty PDF, dane, surowe przebiegi, wyniki negatywne i materiały wizualne. Wspólnym pytaniem jest to, jak przejść od informacji i interpretacji do działania, którego podstawę, uprawnienia oraz skutki można odtworzyć i sprawdzić.
 
@@ -12,6 +12,7 @@ W federacji **LION** `writeups` pełni role `ResearchCorpus`, `EvidenceSource` i
 
 | Cel | Punkt wejścia | Co znajduje się dalej |
 |---|---|---|
+| Prześledzić incydent Autopay z listopada 2026 | [Artykuł](./artykuły/autopay-2026-11/README.md) | [Rejestr źródeł](./artykuły/autopay-2026-11/materialy/README.md#rejestr-zrodel) · [Badania i dane LAB](./artykuły/autopay-2026-11/materialy/README.md) |
 | Zrozumieć zmierzony wpływ scaffolding semantycznego | [Nowy writeup HCL 4.3.3](./badania/heuristic-causal-lab-final-4.3/SEMANTIC_SCAFFOLDING_WRITEUP.md) | Wyniki, działanie warstwy kontekstu, granice sterowania i dowody |
 | Sprawdzić protokół, kod i przebieg eksperymentu | [Heuristic Causal Lab](./badania/heuristic-causal-lab-final-4.3/README.md) | Konfiguracja finalnego runu, 10 240 epizodów, grader i surowy transport |
 | Zobaczyć plan falsyfikacji następnej generacji HCL | [Prospektywny protokół HCL 4.4](./badania/heuristic-causal-lab-final-4.3/HCL_4_4_PROSPECTIVE_PROTOCOL.md) | Unicode/NFC/NFD, token-matched controls, ablacje relacji, mediacja budżetu, cross-model i mechanistic interpretability |

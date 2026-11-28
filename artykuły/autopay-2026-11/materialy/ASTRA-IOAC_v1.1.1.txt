@@ -1,0 +1,590 @@
+ASTRA-IOAC — Attested Systems Telemetry and Runtime Architecture with Independent Observability and Attestation Coprocessor
+
+Architektura fizycznie obserwowalnego i atestowanego wykonania
+
+Klasyczny komputer jest projektowany przede wszystkim jako maszyna wykonawcza. Procesor pobiera instrukcje, przetwarza dane i zapisuje rezultat, natomiast informacja o przebiegu operacji jest generowana przez system operacyjny, sterownik lub proces uczestniczący w tym samym wykonaniu. W konsekwencji wykonawca, obserwator oraz autor raportu mogą należeć do jednej domeny zaufania.
+
+Taka konstrukcja tworzy strukturalny problem wiarygodności. Jeżeli proces, kernel, sterownik albo agent zostanie przejęty, może jednocześnie wykonać niedozwolone działanie i wygenerować fałszywy opis jego przebiegu. Log systemowy pozostaje wówczas reprezentacją stworzoną przez badaną domenę, a nie niezależnym dowodem stanu fizycznego systemu.
+
+Architektura ASTRA zmienia ten model przez wprowadzenie dwóch równoległych rezultatów każdego istotnego zadania. Pierwszym jest wynik obliczenia, drugim zaś niezależny rekord wykonania. Rekord ten nie stanowi matematycznego dowodu zgodności oprogramowania z intencją operatora. Jest kryptograficznie chronioną rekonstrukcją przebiegu operacji, utworzoną na podstawie zgodności śladów programowych, sprzętowych, czasowych, energetycznych i autoryzacyjnych.
+
+Obliczenie przestaje być zatem utożsamiane wyłącznie z wytworzeniem wyniku. Pełne wykonanie obejmuje również ustalenie, jaki komponent przeprowadził operację, na podstawie jakiego uprawnienia, przy użyciu jakich zasobów, w jakim przedziale czasu oraz czy obserwowane zachowanie sprzętu było zgodne z zadeklarowanym przebiegiem.
+
+Nazwa i przeznaczenie architektury
+
+ASTRA jest skrótem od Attested Systems Telemetry and Runtime Architecture. Polskim rozwinięciem nazwy jest architektura atestowanego wykonania i telemetrii systemowej.
+
+Nazwa została dobrana tak, aby odzwierciedlała pochodzenie koncepcji z architektur pokładowych, systemów telemetrycznych, autonomii orbitalnej oraz mechanizmów kontroli stanu stosowanych w środowiskach o ograniczonym dostępie serwisowym. Akronim ASTRA jest jednak szeroko wykorzystywany w sektorze kosmicznym, astronomii, oprogramowaniu autonomicznym i projektach badawczych. Z tego powodu w publikacji naukowej nazwa powinna występować wyłącznie w pełnym brzmieniu ASTRA-IOAC — Attested Systems Telemetry and Runtime Architecture with Independent Observability and Attestation Coprocessor — albo zostać zastąpiona po przeprowadzeniu analizy znaków towarowych i kolizji bibliograficznych. Sam skrót ASTRA nie powinien być traktowany jako jednoznaczny identyfikator architektury.
+
+ASTRA-IOAC nie jest produktem NASA, ESA, JAXA ani istniejącym standardem procesorowym. Stanowi nową koncepcję projektową wykorzystującą elementy flight software, trusted computing, system health management, capability computing oraz fizycznej obserwowalności wykonania.
+
+Komputer zrealizowany zgodnie z tą koncepcją można określać jako komputer dowodowy, komputer fizycznie atestowany albo komputer obserwowalnego wykonania.
+
+Architektura jest przeznaczona dla systemów agentowych AI, komputerów pokładowych, robotów autonomicznych, przemysłowych systemów sterowania, infrastruktury energetycznej, urządzeń medycznych i laboratoryjnych, platform obronnych oraz systemów przetwarzających operacje o wysokim poziomie autorytetu. Jej zastosowanie jest szczególnie uzasadnione tam, gdzie błędne albo nieautoryzowane działanie oprogramowania może wywołać skutek fizyczny, ekonomiczny, środowiskowy lub bezpieczeństwa.
+
+ASTRA może być rozwijana jako rodzina architektur. ASTRA Core oznaczałaby podstawowy model wykonawczy. ASTRA Flight obejmowałaby wariant przeznaczony dla komputerów pokładowych i systemów orbitalnych. ASTRA Industrial odnosiłaby się do infrastruktury przemysłowej, natomiast ASTRA Edge do autonomicznych urządzeń brzegowych. Warianty te zachowywałyby wspólny model kontraktów wykonawczych, niezależnej obserwacji, sprzętowego autorytetu i stopniowej degradacji.
+
+Rozszerzenie klasycznego modelu komputera
+
+Architektura von Neumanna organizuje komputer wokół procesora, pamięci oraz urządzeń wejścia-wyjścia. ASTRA zachowuje ten model jako podstawę przetwarzania, lecz uzupełnia go o autorytet wykonania, obserwację wykonania oraz kryptograficzny rekord wykonania.
+
+Autorytet wykonania oznacza sprzętowo egzekwowane prawo do przeprowadzenia określonej operacji. Obserwacja wykonania oznacza niezależny pomiar jej skutków fizycznych i sprzętowych. Rekord wykonania łączy natomiast tożsamość zadania, przyznane uprawnienie, wykorzystane zasoby, obserwowany przebieg oraz końcowy rezultat.
+
+Podstawową jednostką pracy nie jest w tym modelu sam proces, wątek ani kontener. Jednostką taką staje się kontrakt wykonawczy:
+
+C={I,A,B,S,R}
+
+Symbol (I) oznacza tożsamość zadania, kodu, modelu oraz danych wejściowych. Symbol (A) opisuje przyznany autorytet. Symbol (B) reprezentuje budżet zasobów. Symbol (S) określa oczekiwany przedział zachowania systemu, natomiast symbol (R) definiuje procedurę odzyskiwania, zatrzymania albo degradacji.
+
+Proces pozbawiony ważnego kontraktu nie może otrzymać dostępu do urządzenia, akceleratora, chronionego systemu plików, sieci o podwyższonym poziomie zaufania ani funkcji wywołującej skutek fizyczny. Samo posiadanie identyfikatora użytkownika, tokenu sesji albo uprawnienia administracyjnego nie jest wystarczającą podstawą wykonania.
+
+Kontrakt wiąże operację z konkretnym kodem, wersją środowiska, zakresem danych, limitem czasu, energii i pamięci oraz z procedurą postępowania w razie niespójności. Pozwala to przejść od ogólnego prawa procesu do korzystania z systemu do prawa do wykonania konkretnej, ograniczonej operacji.
+
+Podział na cztery płaszczyzny systemowe
+
+ASTRA składa się z czterech sprzętowo rozdzielonych płaszczyzn: płaszczyzny wykonania, płaszczyzny dowodowej, płaszczyzny bezpieczeństwa oraz płaszczyzny zaufania.
+
+Płaszczyzna wykonania realizuje obliczenia ogólnego przeznaczenia. Obejmuje główne procesory, pamięć operacyjną, akceleratory AI, pamięć masową, interfejsy sieciowe, system Linux, aplikacje oraz środowiska agentowe.
+
+Płaszczyzna dowodowa obserwuje fizyczne i sprzętowe skutki działania domeny wykonawczej. Zbiera dane dotyczące napięć, prądów, mocy, temperatury, zegarów, przerwań, transferów DMA, aktywności magistral, zdarzeń kernela oraz stanu przyznanego autorytetu. Jej zadaniem nie jest ponowne wykonywanie obliczenia, lecz niezależne ustalenie, czy jego obserwowany przebieg odpowiada zadeklarowanemu kontraktowi.
+
+Płaszczyzna bezpieczeństwa realizuje deterministyczne mechanizmy Failure Detection, Isolation and Recovery. Może ograniczyć działanie procesu, zablokować magistralę, przerwać transfer DMA, zresetować domenę, odłączyć akcelerator, przełączyć komputer na kontroler zapasowy albo wprowadzić system w safe mode.
+
+Płaszczyzna zaufania zarządza tożsamością urządzenia, kluczami kryptograficznymi, secure boot, measured boot, podpisami firmware, licznikami monotonicznymi, atestacją, kontrolą cyklu życia oraz zatwierdzaniem polityk wiarygodności kanałów obserwacyjnych. Przechowuje podpisaną politykę określającą dopuszczalne stany wag, warunki ich zmiany, granice degradacji oraz wersję mechanizmu zarządzania wiarygodnością.
+
+Rozdzielenie tych płaszczyzn nie może być wyłącznie logiczne. Płaszczyzna dowodowa i płaszczyzna bezpieczeństwa muszą dysponować własnym zegarem, pamięcią, firmware i ścieżką raportowania. Dla operacji krytycznych powinny również posiadać odrębny tor zasilania albo buforowane źródło podtrzymujące, niezależne punkty pomiarowe oraz możliwość wykrywania awarii wspólnej przyczyny. Główny procesor nie może wyłączyć obserwacji, zmienić jej czasu, usunąć zgromadzonych rekordów ani samodzielnie zatwierdzić własnej atestacji.
+
+Niezależność IOAC nie jest własnością binarną, lecz zbiorem jawnie ocenianych wymiarów: niezależności logicznej, zegarowej, energetycznej, pomiarowej, komunikacyjnej, pamięciowej i administracyjnej. Każda implementacja musi publikować profil niezależności IOAC oraz wskazywać wspólne zasoby, które nadal tworzą domenę awarii wspólnej przyczyny. Rekord wykonania powinien zawierać poziom niezależności dostępny podczas konkretnego pomiaru.
+
+Profil niezależności jest podstawą klasy zgodności, a nie wyłącznie opisem deklaratywnym. ASTRA-IOAC wyróżnia cztery klasy:
+
+Klasa I0 oznacza obserwację wspomagającą. Dopuszcza współdzielenie zasilania, zegara albo magistrali z domeną wykonawczą i może być stosowana wyłącznie do badań, diagnostyki, laboratoriów oraz systemów niewywołujących skutków krytycznych.
+
+Klasa I1 oznacza niezależność logiczną i pamięciową, własny firmware, chroniony dziennik oraz osobny kanał raportowania, lecz może nadal wykorzystywać częściowo wspólne zasilanie lub zegar. Jest dopuszczalna dla systemów brzegowych i przemysłowych o ograniczonym skutku awarii, pod warunkiem istnienia zewnętrznych zabezpieczeń.
+
+Klasa I2 wymaga niezależnego zegara, własnej pamięci, odrębnego kanału raportowania, niezależnych punktów pomiarowych, buforowanego zasilania oraz wykrywania awarii wspólnej przyczyny. Jest minimalną klasą dla infrastruktury energetycznej, robotyki autonomicznej, sterowania przemysłowego i systemów agentowych zdolnych do wywołania istotnego skutku fizycznego.
+
+W klasie I2 status indeterminate nie może zostać rozstrzygnięty przez pierwotnego Verifiera ani zignorowany operacyjnie. Minimalnym wymaganiem jest niezależny arbitraż proceduralny realizowany przez uprawnionego operatora, odrębny system nadzorczy albo drugi proces weryfikacyjny działający w innej domenie zaufania niż pierwotny Verifier. Konsola operatora musi zapewniać uwierzytelnienie, integralność decyzji i niezmienny zapis wyniku arbitrażu, choć nie musi stanowić odrębnego sprzętowego IOAC. Do chwili rozstrzygnięcia kontrakt pozostaje ograniczony. Po przekroczeniu czasu arbitrażu system automatycznie przechodzi do zdefiniowanego stanu bezpiecznego i nie może samoczynnie przywrócić pełnego autorytetu.
+
+Klasa I3 wymaga dodatkowo co najmniej dwóch zróżnicowanych torów obserwacji dla kanałów krytycznych, odrębnej domeny resetu, sprzętowo lub fizycznie niezależnego arbitrażu statusu indeterminate oraz odporności na pojedynczą awarię wspólnej przyczyny. W tej klasie zwykły operator korzystający wyłącznie z domeny wykonawczej nie spełnia wymogu arbitrażu. Jest ona przeznaczona dla komputerów pokładowych, systemów obronnych, urządzeń medycznych o wysokiej krytyczności oraz infrastruktury, której awaria może prowadzić do skutków katastroficznych.
+
+Implementacja nie może deklarować zgodności z ASTRA-IOAC bez wskazania klasy I0–I3. Nazwa ASTRA-IOAC bez klasy oznacza jedynie zgodność koncepcyjną, a nie przydatność do zastosowania krytycznego. Zastosowanie w danej domenie jest dopuszczalne tylko wtedy, gdy osiągnięta klasa jest nie niższa niż klasa wymagana przez analizę ryzyka systemu.
+
+Topologia i kolejność działania architektury
+
+Początek łańcucha zaufania znajduje się w płaszczyźnie zaufania. Sprzętowy root of trust ustala tożsamość urządzenia, weryfikuje pierwszy etap uruchamiania i inicjuje pomiar kolejnych komponentów. Dopiero po sprawdzeniu firmware, bootloadera, kernela, konfiguracji bezpieczeństwa oraz obrazu systemu możliwe jest aktywowanie płaszczyzny wykonania.
+
+Płaszczyzna wykonania uruchamia utwardzony Linux, warstwę flight executive, usługi systemowe oraz komponenty agentowe. Każde zadanie o znaczeniu krytycznym jest poprzedzone utworzeniem kontraktu wykonawczego. Manifest jest przekazywany do Authority Gate działającej w płaszczyźnie bezpieczeństwa. Gate niezależnie weryfikuje politykę, role, stan atestacji, budżety, capabilities i łańcuch delegacji. Dopiero uwierzytelniona decyzja Gate jest zakotwiczana w płaszczyźnie zaufania i może zostać użyta przez scheduler do uruchomienia zadania.
+
+Po przyjęciu kontraktu jego identyfikator oraz parametry obserwacyjne są przekazywane do płaszczyzny dowodowej. Płaszczyzna dowodowa rozpoczyna pomiar jeszcze przed właściwym uruchomieniem zadania, aby uwzględnić stan początkowy, warunki termiczne, poziom zasilania, konfigurację zegarów oraz aktywność współbieżnych procesów.
+
+W czasie wykonania kernel i warstwa flight executive publikują ślady semantyczne. Są to między innymi identyfikatory procesów, przełączenia kontekstu, operacje wejścia-wyjścia, przerwania, błędy sterowników, aktywność akceleratorów i wyniki kontroli integralności. Równocześnie niezależne układy pomiarowe rejestrują zachowanie napięć, prądów, mocy, temperatury, magistral i zegarów.
+
+Jeżeli zadanie wymaga użycia urządzenia fizycznego, żądanie nie jest przekazywane bezpośrednio z agenta do sterownika urządzenia. Trafia najpierw do sprzętowej bramy działania, która weryfikuje identyfikator kontraktu, capability token, dopuszczalny zakres parametrów, termin ważności oraz limit liczby wykonań. Dopiero pozytywna weryfikacja pozwala wygenerować sygnał wykonawczy.
+
+Po zakończeniu operacji płaszczyzna dowodowa koreluje ślady semantyczne, fizyczne, czasowe, magistralowe i autoryzacyjne. Wynik korelacji jest podpisywany przy użyciu klucza niedostępnego dla głównego procesora. W przypadku istotnej niespójności płaszczyzna bezpieczeństwa uruchamia odpowiedni poziom degradacji.
+
+W tym modelu informacja przepływa od urządzeń i kernela do płaszczyzny dowodowej, natomiast decyzja wykonawcza przepływa od komponentu planującego przez bramę autorytetu do kontrolowanego wykonawcy. Zaufanie przepływa w przeciwnym kierunku: od sprzętowego root of trust przez zmierzony system operacyjny i podpisane komponenty do kontraktu konkretnego zadania.
+
+Płaszczyzna wykonania
+
+Płaszczyzna wykonania jest wydajną domeną obliczeniową. Może wykorzystywać procesory RISC-V, Arm albo inne architektury, pamięć ECC, akceleratory AI, FPGA, GPU i kontrolery urządzeń.
+
+Systemem głównym jest minimalny Linux z mechanizmem PREEMPT_RT. Mechanizm ten zwiększa wywłaszczalność jądra i pozwala przenosić część obsługi przerwań do kontrolowanych wątków. Nie oznacza to jednak, że cały komputer automatycznie uzyskuje własności hard real-time. Najostrzejsze ograniczenia czasowe nadal powinny być egzekwowane przez osobny, deterministyczny kontroler płaszczyzny bezpieczeństwa.
+
+Warstwa wykonawcza wykorzystuje konstrukcję inspirowaną NASA core Flight System. Jej podstawę tworzą Platform Support Package, Operating System Abstraction Layer, core Flight Executive oraz aplikacje i usługi misji. Podział ten oddziela oprogramowanie zależne od platformy sprzętowej od usług systemowych oraz właściwej logiki operacyjnej.
+
+ASTRA adaptuje ten model jako środowisko zarządzania komponentami. Nie utożsamia jednak core Flight System z systemem operacyjnym ani z samodzielnym mechanizmem bezpieczeństwa. Linux pozostaje platformą wykonawczą, natomiast flight executive odpowiada za zarządzanie cyklem życia aplikacji, dystrybucję komunikatów, czas, zdarzenia, konfigurację, telemetrię i harmonogramowanie.
+
+Aplikacje oraz agenci są konstruowani jako komponenty komunikujące się przez jawne porty i kontrolowaną magistralę. Zasada znana z F Prime, zgodnie z którą komponenty powinny komunikować się przez zdefiniowane porty, zostaje rozszerzona na interakcję agentów AI z systemem operacyjnym, urządzeniami i narzędziami.
+
+Agent nie otrzymuje ogólnego dostępu do powłoki systemowej ani wszystkich interfejsów kernela. Jego środowisko wykonawcze udostępnia wyłącznie funkcje przewidziane przez manifest i aktywny kontrakt.
+
+Płaszczyzna dowodowa i koprocesor IOAC
+
+Centralnym elementem płaszczyzny dowodowej jest Independent Observability and Attestation Coprocessor, określany skrótem IOAC.
+
+IOAC nie oblicza ponownie wyniku zadania i nie pełni funkcji zapasowego procesora aplikacyjnego. Jest niezależnym obserwatorem głównej domeny wykonawczej. Powinien być zrealizowany jako osobny mikrokontroler, FPGA albo dedykowany ASIC.
+
+Koprocesor obejmuje analogowy front-end do pomiaru napięć i prądów, monitory zegarów, czujniki temperatury, pasywne obserwatory magistral, wejścia heartbeat i watchdog, liczniki zdarzeń, sprzętowy generator znaczników czasu, silnik skrótów kryptograficznych, pamięć dziennika odporną na nadpisanie oraz interfejs do płaszczyzny bezpieczeństwa.
+
+Określenie „interferencyjny” oznacza w tej architekturze nakładanie, porównywanie i korelację niezależnych śladów tego samego procesu. Nie odnosi się do interferencji kwantowej. Przedmiotem analizy jest stopień zgodności pomiędzy tym, co system zadeklarował, a tym, co zostało zaobserwowane przez niezależne kanały.
+
+Zbiór podstawowych kanałów obserwacyjnych ma postać:
+
+T={T_K,T_B,T_P,T_C,T_A}
+
+Symbol (T_K) oznacza ślad kernela. Symbol (T_B) oznacza aktywność magistral, transferów DMA i urządzeń. Symbol (T_P) reprezentuje napięcie, prąd, moc i inne wielkości energetyczne. Symbol (T_C) opisuje czas, zegary oraz przerwania, natomiast symbol (T_A) reprezentuje ślad autorytetu i kontraktu wykonawczego.
+
+IOAC nie powinien uruchamiać generatywnego modelu AI. Krytyczna detekcja powinna opierać się na automatach, modelach stanów, przedziałach tolerancji oraz algorytmach o ograniczonej złożoności i przewidywalnym czasie wykonania. Bardziej złożona analiza może odbywać się w domenie wykonawczej, lecz nie może zastępować deterministycznego mechanizmu ochronnego.
+
+Deterministyczność nie gwarantuje jednak praktycznej analizowalności. Liczba stanów i przejść może gwałtownie rosnąć wraz z liczbą kanałów, urządzeń, faz zadania i zależności czasowych. Z tego powodu IOAC powinien wykorzystywać hierarchiczną kompozycję automatów, lokalne monitory właściwości oraz ograniczone okna korelacji zamiast jednego globalnego FSM obejmującego cały system. Każdy moduł detekcyjny musi mieć określony limit stanów, maksymalny czas wykonania, zużycie pamięci, liczbę obserwowanych zależności i zakres formalnej weryfikacji. Przekroczenie tych limitów powinno uniemożliwiać włączenie modułu do zaufanej bazy obliczeniowej IOAC.
+
+Komponenty zaufanej bazy obliczeniowej powinny być weryfikowane metodami zapewniającymi formalne gwarancje właściwe dla przyjętego safety case, w szczególności przez analizę właściwości temporalnych automatów oraz dowodzenie poprawności arytmetyki, kryptografii i reguł przejścia.
+
+Rozdzielenie magistrali danych i magistrali dowodowej
+
+ASTRA wykorzystuje dwa odrębne mechanizmy transportu informacji.
+
+Data Fabric przenosi dane robocze pomiędzy CPU, pamięcią, akceleratorami, pamięcią masową i urządzeniami. Jest zoptymalizowana pod kątem wydajności, przepustowości oraz opóźnień.
+
+Evidence Fabric przenosi zdarzenia pomiarowe, skróty zdarzeń, identyfikatory kontraktów, monotoniczne znaczniki czasu, wyniki kontroli integralności, klasy anomalii oraz rekordy atestacyjne. Jej celem nie jest transport danych aplikacyjnych, lecz zachowanie kolejności i wiarygodności śladów wykonania.
+
+Evidence Fabric powinna mieć charakter zasadniczo jednokierunkowy. Główny procesor może publikować zdarzenia, ale nie może usuwać rekordów przyjętych przez IOAC, cofać licznika ani modyfikować czasu już zarejestrowanego zdarzenia.
+
+Evidence Fabric musi posiadać zatwierdzoną politykę przeciążeniową określającą budżety przepustowości, priorytety zdarzeń, dopuszczalne okna agregacji czasowej oraz sposób zachowania informacji o kolejności i liczności zdarzeń. Agregacja może łączyć powtarzalne rekordy pomiarowe w ograniczonym oknie czasu, lecz musi zachować pierwszy i ostatni znacznik czasu, liczbę zdarzeń, wartość skrajną oraz informację o utraconej rozdzielczości.
+
+Zdarzenia autoryzacyjne pochodzące z Authority Gate i HAAG, zmiany poziomu L, operacje unieważnienia capabilities, wyniki izolacji I_iso, zmiany polityki RWM oraz rekordy atestacyjne stanowią klasę niedegradowalną. Nie mogą zostać odrzucone, zastąpione próbką ani połączone w sposób usuwający ich indywidualną kolejność. Dla tej klasy Evidence Fabric musi posiadać zarezerwowany budżet przepustowości i pamięci.
+
+Przekroczenie budżetu przepustowości, zapełnienie bufora, aktywacja agregacji awaryjnej albo utrata zdarzeń jest samo w sobie zdarzeniem dowodowym. Musi zostać zapisane przez niezależny licznik, uwzględnione w rekordzie wykonania i przekazane do funkcji F na takich samych zasadach jak inne anomalie. Brak możliwości zachowania minimalnego zbioru zdarzeń niedegradowalnych prowadzi do statusu indeterminate albo completed-unverified oraz do odpowiedniego poziomu eskalacji.
+
+Polityka przeciążeniowa musi zapobiegać dodatniemu sprzężeniu zwrotnemu. Zwiększenie obserwacji na poziomie L₁ nie może bez ograniczeń zwiększać strumienia zdarzeń. Dla każdego poziomu obserwacji określa się maksymalny budżet emisji, priorytety kanałów i warunek powrotu do niższej intensywności. Mechanizm potwierdzania I_iso musi korzystać z wydzielonej klasy zdarzeń i nie może utracić zdolności rozstrzygnięcia izolacji wyłącznie wskutek event storm wywołanego przez samą eskalację.
+
+Do pozyskiwania danych z kernela można wykorzystać kontrolowane tracepointy, ftrace oraz ograniczone programy eBPF. BPF ring buffer może przenosić rekordy zdarzeń o zmiennej długości bez konieczności blokowania producenta. W konfiguracji produkcyjnej zestaw punktów pomiarowych powinien być statycznie zatwierdzony, podpisany i powiązany z wersją obrazu systemu.
+
+Agentom nie należy udostępniać możliwości dynamicznego instalowania dowolnych kprobe ani nieograniczonego modyfikowania programów eBPF. Narzędzie przeznaczone do obserwacji systemu mogłoby w przeciwnym razie stać się mechanizmem ingerencji w kernel albo źródłem niekontrolowanego obciążenia.
+
+Model pomiaru fizycznego
+
+Podstawowa zależność energetyczna ma postać:
+
+P(t) = U(t) · I(t)
+
+Energia zużyta w przedziale od t₀ do t₁ jest wyrażona zależnością:
+
+E[t₀,t₁] = ∫ₜ₀ᵗ¹ P(t) dt
+
+Pełny wektor obserwacyjny może zostać zapisany jako:
+
+X(t) = [U, I, P, T, f, CPU, RAM, I/O, IRQ, DMA, BUS, MODE, TASK, AUTH]
+
+Symbole U, I, P i T oznaczają odpowiednio napięcie, prąd, moc i temperaturę. Symbol f określa częstotliwość zegara. Pozostałe elementy wektora reprezentują wykorzystanie CPU i pamięci, operacje wejścia–wyjścia, przerwania, transfery DMA, aktywność magistrali, tryb systemu, identyfikator zadania oraz kontekst autoryzacyjny.
+
+Dla każdego kontraktu wykonawczego może zostać utworzony oczekiwany przedział zachowania:
+
+X̂_C(t | z_C) ± ε_C(t | z_C)
+
+Wektor warunkujący z_C opisuje co najmniej wersję sprzętu, stan termiczny, klasę danych wejściowych, współbieżność procesów, taktowanie, użyty akcelerator, wersję kernela i sterownika, stan źródła zasilania oraz fazę wykonywania zadania. Dla obciążeń AI obejmuje również wersję modelu, klasę długości kontekstu, wielkość batcha, precyzję obliczeń, stan cache, strategię dekodowania i dopuszczalny limit generacji.
+
+Nie jest to pojedynczy wzorzec poboru mocy ani niezmienny profil procesu. W przypadku obciążeń silnie zależnych od danych, takich jak inferencja LLM, przedział fizyczny nie może pełnić funkcji wyroczni określającej poprawny przebieg. Powinien być traktowany jako warunkowy envelope bezpieczeństwa: ograniczenie mocy, energii, czasu, temperatury, pamięci i aktywności magistralowej, a nie próba przewidzenia dokładnego śladu wykonania.
+
+Kontrakty dla takich obciążeń muszą dodatkowo definiować deterministyczny kontrakt zdarzeniowy w postaci automatu:
+
+A_C = (Q_C, Σ_C, δ_C, q₀, F_C)
+
+Zbiór Q_C opisuje dozwolone stany wykonania, Σ_C klasy obserwowalnych zdarzeń, δ_C dozwolone przejścia, q₀ stan początkowy, a F_C dopuszczalne stany końcowe. Ślad zdarzeniowy τ_C może obejmować załadowanie określonej wersji modelu, przydział pamięci, utworzenie kontekstu akceleratora, klasy uruchomień kerneli, przejścia stanu cache, operacje I/O, wywołania narzędzi, żądania sieciowe i operacje kierowane do HAAG.
+
+Automat A_C dziedziczy wszystkie limity złożoności obowiązujące moduły detekcyjne IOAC. Kontrakt musi określać maksymalną liczbę stanów i przejść, limit pamięci, maksymalny czas obsługi pojedynczego zdarzenia, długość okna korelacji oraz maksymalną liczbę aktywnych instancji automatu. A_C nie może dynamicznie rozszerzać alfabetu, tworzyć nowych klas stanów ani przechowywać nieograniczonej historii podczas wykonywania.
+
+Dopuszczalna jest dekompozycja A_C na kilka niezależnych automatów równoległych, na przykład automat cyklu życia modelu, automat wywołań narzędzi, automat zasobów akceleratora i automat operacji HAAG. Każdy automat cząstkowy podlega osobnej weryfikacji i własnym limitom, a ich wyniki są korelowane przez ograniczoną, deterministyczną regułę przy tworzeniu rekordu wykonania. Dekompozycja nie może umożliwiać zaakceptowania śladu, który narusza zależność między automatami cząstkowymi wymaganą przez kontrakt.
+
+Kontrakt zdarzeniowy nie ocenia semantycznej poprawności odpowiedzi modelu. Sprawdza, czy wykonanie przebiegało przez dozwolone stany, używało zatwierdzonych zasobów i nie przekraczało granic autorytetu. Jeżeli dla danego zadania AI nie istnieje zwalidowany model X̂_C, kanał fizyczny musi zostać oznaczony jako constraint-only albo unavailable. Nie wolno zastępować brakującego modelu arbitralnie szerokim ε_C, ponieważ czyniłoby to kryterium niefalsyfikowalnym.
+
+Kontrakt określa obowiązujący tryb kompozycji dowodów:
+
+E_mode ∈ {physical-only, event-only, hybrid}
+
+Dla każdego modelu wyznaczany jest wynik trójwartościowy:
+
+v_P, v_A ∈ {pass, indeterminate, fail}
+
+Symbol v_P oznacza wynik profilu fizycznego albo envelope zasobowego, natomiast v_A wynik kontraktu zdarzeniowego A_C. W trybie hybrid obowiązuje konserwatywna koniunkcja bezpieczeństwa:
+
+v_C = v_P ⊓ v_A
+
+przy porządku:
+
+fail < indeterminate < pass
+
+Oznacza to, że końcowy wynik może mieć wartość pass wyłącznie wtedy, gdy wszystkie obowiązkowe modele mają wartość pass. Naruszenie któregokolwiek obowiązkowego modelu ma pierwszeństwo przed pozytywnym wynikiem pozostałych modeli. Wyniki nie są uśredniane i nie mogą się wzajemnie kompensować.
+
+Jeżeli A_C ma wartość pass, ale profil fizyczny wykazuje przekroczenie envelope, wynik końcowy ma wartość fail i jest klasyfikowany jako physically-inconsistent, resource-violation albo inny status odpowiadający wykrytemu naruszeniu. Jeżeli profil fizyczny ma wartość pass, ale A_C wykazuje niedozwolone przejście, wynik ma wartość fail i jest klasyfikowany jako event-inconsistent albo authority-violation. Pozytywny wynik jednego kanału nie unieważnia negatywnego wyniku drugiego.
+
+Jeżeli jeden z obowiązkowych modeli ma wartość indeterminate, a drugi pass, wynik końcowy pozostaje indeterminate. Jeżeli jeden z modeli jest unavailable, kontrakt może zostać uznany za verified-consistent tylko wtedy, gdy tryb event-only albo physical-only został jawnie zatwierdzony przed rozpoczęciem wykonania i spełnia minimalne wymagania klasy I0–I3. Utrata modelu podczas wykonywania nie może automatycznie zmienić trybu kompozycji; prowadzi do completed-unverified albo indeterminate.
+
+Kanał oznaczony jako constraint-only działa jako veto. Nie może samodzielnie ustanowić statusu verified-consistent, lecz jego przekroczenie zawsze blokuje taki status. W typowym kontrakcie AI kontrakt zdarzeniowy stanowi podstawowy mechanizm pozytywnego potwierdzenia, a profil fizyczny lub envelope zasobowy pełni funkcję obowiązkowego ograniczenia bezpieczeństwa.
+
+Rekord wykonania musi zawierać E_mode, wyniki v_P i v_A, końcowy wynik v_C, identyfikatory zastosowanych polityk oraz przyczynę rozstrzygającą w przypadku konfliktu.
+
+Odchylenia kanałowe muszą zostać sprowadzone do wspólnej, ograniczonej dziedziny:
+
+0 ≤ d_i ≤ 1
+
+Każde d_i jest wynikiem zatwierdzonej funkcji normalizującej właściwej dla danego kanału. Funkcja niespójności ma postać znormalizowanej sumy ważonej:
+
+D_C(t) = Σ_i w_i(t)·d_i(t)
+
+Wagi efektywne są wyprowadzane z maski dostępności a_i oraz surowej wiarygodności r_i:
+
+w_i = a_i·r_i / Σ_j a_j·r_j
+
+przy warunku:
+
+Σ_j a_j·r_j ≥ R_min
+
+oraz przy spełnieniu minimalnej liczby niezależnych grup dowodowych N_ind ≥ N_min. Dla poprawnie wyznaczonych wag obowiązuje:
+
+Σ_i w_i = 1
+
+Jeżeli suma surowych wiarygodności jest mniejsza niż R_min albo liczba niezależnych grup spada poniżej N_min, D_C nie jest przyjmowane jako zero ani jako wynik o małej niespójności. Wynik staje się niezdefiniowany operacyjnie, rekord otrzymuje status indeterminate, a płaszczyzna bezpieczeństwa uruchamia co najmniej L₂ lub wyższy poziom wynikający z funkcji F. Kanały należące do tej samej domeny awarii nie mogą być liczone jako niezależne tylko dlatego, że dostarczają dwa różne sygnały.
+
+Wielkości d_K, d_B, d_P, d_C i d_A opisują znormalizowane odchylenia w poszczególnych kanałach. Wielkości w_K, w_B, w_P, w_C i w_A określają ich aktualny udział w wyniku po uwzględnieniu dostępności, wiarygodności i zależności wspólnej przyczyny.
+
+Wagi nie są stałe, ale nie mogą być swobodnie modyfikowane na podstawie pojedynczej obserwacji. Każda waga jest wyprowadzana z osobnego stanu wiarygodności kanału, obejmującego wynik autotestu, ciągłość kalibracji, świeżość danych, spójność z kanałami referencyjnymi, jakość synchronizacji i historię błędów.
+
+Zmiana wagi jest operacją bezpieczeństwa. Odpowiada za nią Reliability Weight Manager, określany skrótem RWM. RWM jest małym, deterministycznym komponentem płaszczyzny dowodowej, wykonywanym wewnątrz IOAC, lecz nie posiada prawa samodzielnego zmieniania polityki wag. Jego kod, konfiguracja, tablice przejść i wersja polityki są mierzone i atestowane przez płaszczyznę zaufania. Płaszczyzna bezpieczeństwa może jedynie zablokować dalszą adaptację albo wymusić przejście do konserwatywnego zestawu wag, ale nie może dowolnie ustalać nowych wartości.
+
+RWM działa według podpisanej polityki przechowywanej i zatwierdzanej przez płaszczyznę zaufania. Polityka nie jest odczytywana z płaszczyzny zaufania przy każdej decyzji w czasie wykonywania. Jest ładowana do chronionej pamięci IOAC podczas measured boot albo kontrolowanej zmiany konfiguracji, po czym jej skrót, wersja, licznik monotoniczny i status zatwierdzenia są lokalnie blokowane na czas aktywnej epoki wykonawczej. W krytycznej ścieżce runtime RWM korzysta wyłącznie z lokalnej, wcześniej atestowanej kopii polityki.
+
+Zmiana polityki wymaga zakończenia bieżącej epoki, przejścia IOAC do kontrolowanego stanu rekonfiguracji, ponownej weryfikacji podpisu i wersji oraz utworzenia nowego pomiaru atestacyjnego. Utrata dostępności płaszczyzny zaufania podczas normalnego wykonania nie może zatrzymać działania RWM ani wymusić zmiany wag. Jeżeli integralność lokalnej kopii polityki nie może zostać potwierdzona, RWM przechodzi do zdefiniowanego profilu konserwatywnego i blokuje adaptację.
+
+Każda zmiana wagi musi być ograniczona zakresem i szybkością, zapisana w dzienniku dowodowym oraz uwzględniona w rekordzie wykonania. Pojedyncza awaria albo anomalia nie może automatycznie zwiększać zaufania do innego kanału; może jedynie obniżyć maksymalny osiągalny poziom pewności całej oceny.
+
+RWM jest częścią zaufanej bazy obliczeniowej IOAC i podlega własnym limitom złożoności. Implementacja musi określać maksymalną liczbę kanałów, dyskretnych stanów wiarygodności na kanał, dopuszczalnych przejść, długość okna historii błędów i kalibracji, maksymalną liczbę aktywnych reguł oraz górną granicę czasu wykonania pojedynczej aktualizacji. RWM nie może przechowywać nieograniczonej historii ani tworzyć nowych stanów dynamicznie. Historia jest utrzymywana w stałym oknie albo w postaci ograniczonych liczników i statystyk zatwierdzonych formalnie. Przekroczenie któregokolwiek limitu powoduje zamrożenie wag i przejście do profilu konserwatywnego, a nie rozszerzenie modelu w czasie działania.
+
+Obliczenia RWM i D_C muszą być wykonywane w arytmetyce stałoprzecinkowej albo równoważnej ograniczonej reprezentacji całkowitoliczbowej. Format liczbowy, skala, kierunek zaokrąglania, zasady saturacji, maksymalne wartości pośrednie i obsługa dzielenia są częścią atestowanej polityki. W zaufanej ścieżce IOAC nie dopuszcza się nieokreślonych wartości zmiennoprzecinkowych, NaN, nieskończoności ani zależnego od platformy zachowania zaokrągleń.
+
+Normalizacja wag musi być odporna na przepełnienie i niedomiar. Przed dzieleniem sprawdzany jest warunek Σ_j a_j·r_j ≥ R_min. Jeżeli warunek nie jest spełniony, dzielenie nie jest wykonywane. Zaokrąglenia powinny być konserwatywne, tak aby błąd kwantyzacji nie obniżał ocenionego poziomu niespójności ani nie zwiększał deklarowanej pewności. Rekord wykonania powinien zawierać identyfikator formatu arytmetycznego i wersję polityki normalizacji.
+
+Awaria czujnika prądu obniża znaczenie d_P, ale nie powoduje automatycznego uznania danych magistralowych za równoważny substytut. Utrata synchronizacji zegara zmniejsza wiarygodność korelacji czasowej. Podejrzenie manipulacji śladem kernela obniża zaufanie do d_K, lecz nie uprawnia systemu do bezwarunkowego zwiększenia wag pozostałych kanałów. Próby celowego wywoływania degradacji kanałów w celu zmiany wag należy traktować jako odrębną klasę ataku na mechanizm fuzji dowodów.
+
+Mechanizm rekalibracji wag pozostaje otwartym problemem badawczym do czasu zdefiniowania i zwalidowania odpornej procedury estymacji wiarygodności. Pierwszy prototyp powinien stosować konserwatywne, przedziałowe wagi zatwierdzane poza czasem wykonania, a adaptację ograniczyć do wcześniej zdefiniowanych stanów degradacji.
+
+Profil energetyczny nie identyfikuje jednoznacznie procesu. Może służyć do potwierdzania albo podważania zgodności wielu kanałów, ale nie pozwala samodzielnie dowieść, jaki kod został wykonany ani jaka była intencja operacji.
+
+Płaszczyzna bezpieczeństwa
+
+Płaszczyzna bezpieczeństwa działa na osobnym mikrokontrolerze albo małym rdzeniu czasu rzeczywistego. Nie uruchamia aplikacji użytkowych, modeli językowych ani rozbudowanych narzędzi analitycznych.
+
+W płaszczyźnie bezpieczeństwa rezyduje Authority Gate, czyli deterministyczny kontroler dopuszczenia kontraktu do wykonania. Authority Gate nie działa w domenie Linux ani w procesie agentowym. Płaszczyzna zaufania przechowuje kotwice zaufania, podpisaną politykę autoryzacji, liczniki monotoniczne i pomiary kodu oraz konfiguracji Authority Gate, ale nie wykonuje każdej decyzji autoryzacyjnej w krytycznej ścieżce runtime.
+
+Polityka Authority Gate jest ładowana do chronionej pamięci płaszczyzny bezpieczeństwa podczas measured boot albo kontrolowanej zmiany epoki konfiguracji. Jej skrót, wersja i licznik epoki są następnie blokowane na czas aktywnego wykonania. Każda decyzja Gate jest wiązana z identyfikatorem kontraktu, skrótem manifestu, tożsamością Planner, zakresem capabilities, stanem atestacji platformy, okresem ważności i niepowtarzalnym numerem decyzji. Scheduler, HAAG i inne punkty egzekwowania akceptują wyłącznie decyzję uwierzytelnioną przez Authority Gate. Komunikat wygenerowany wyłącznie przez Linux, kernel albo agenta nie może zastąpić takiej decyzji.
+
+Płaszczyzna zaufania zakotwicza skrót kontraktu i wynik decyzji Authority Gate w chronionym dzienniku oraz umożliwia ich późniejszą atestację. Zakotwiczenie nie oznacza, że logika Gate rezyduje w płaszczyźnie zaufania; oznacza niezależne związanie decyzji z mierzoną wersją Gate, polityką i stanem platformy.
+
+Jej podstawowym zadaniem jest realizacja mechanizmu Failure Detection, Isolation and Recovery. Wykrywanie awarii obejmuje analizę heartbeat, watchdog, limitów czasowych, przekroczeń budżetów, utraty integralności, błędów magistral oraz niespójności pomiędzy śladami.
+
+Izolacja może polegać na zatrzymaniu procesu, odebraniu capability, zablokowaniu dostępu do urządzenia, przerwaniu DMA, odłączeniu akceleratora, wyłączeniu domeny zasilania lub przełączeniu magistrali na komponent zapasowy.
+
+Odzyskiwanie może obejmować restart procesu, ponowne uruchomienie sterownika, reset urządzenia, odtworzenie konfiguracji, uruchomienie zapasowego kontrolera albo przejście do ograniczonego trybu deterministycznego.
+
+W architekturze ASTRA FDIR obejmuje nie tylko klasyczne awarie sprzętowe i programowe, lecz również przekroczenie autorytetu, konflikt agentów, tool abuse, delegated authority abuse, rozbieżność pomiędzy deklarowanym i obserwowanym wykonaniem oraz nieprawidłową reakcję modelu AI.
+
+Płaszczyzna bezpieczeństwa ma wyższy autorytet niż Linux, ale mniejszą funkcjonalność. Może przerwać działanie systemu albo ograniczyć jego możliwości, lecz nie powinna samodzielnie realizować złożonej misji operacyjnej.
+
+Sprzętowa brama działania
+
+Urządzenia fizyczne nie są bezpośrednio podłączone do domeny agentowej. Pomiędzy głównym procesorem a urządzeniami działa Hardware Authority and Actuation Gateway, określana skrótem HAAG.
+
+Brama otrzymuje identyfikator kontraktu, capability token, typ działania, dopuszczalny zakres parametrów, termin ważności, limit liczby wykonań oraz informację o wymaganych potwierdzeniach.
+
+Agent nie wydaje bezpośredniego polecenia otwarcia zaworu. Tworzy ustrukturyzowane żądanie związane z konkretnym kontraktem. Żądanie określa operację otwarcia zaworu, dopuszczalny zakres od zera do osiemnastu procent, maksymalny czas trzech sekund oraz wymagany poziom autorytetu sterowania procesem.
+
+HAAG sprawdza zgodność żądania z kontraktem i dopiero wtedy generuje sygnał do urządzenia. Po upływie dopuszczalnego czasu, wykorzystaniu maksymalnej liczby operacji albo przekroczeniu parametrów uprawnienie wygasa sprzętowo.
+
+Naturalne wygaśnięcie capability oraz izolacja na poziomie L₅ są dwoma wejściami do tego samego punktu egzekwowania. Wygaśnięcie kontraktowe działa niezależnie od wystąpienia anomalii, natomiast L₅ jest natychmiastową reakcją ochronną, która może unieważnić capability przed końcem jego normalnego okresu ważności. HAAG zawsze stosuje bardziej restrykcyjny wynik. Efektywne uprawnienie ma postać:
+
+CAP_effective = CAP_contract ∩ CAP_HAAG ∩ CAP_safety
+
+Jeżeli płaszczyzna bezpieczeństwa ustawi dla danego zasobu stan L₅ albo wyższy, składnik CAP_safety przyjmuje zbiór pusty dla objętej operacji lub domeny. Nie może zatem wystąpić konflikt, w którym ważny token HAAG omija aktywną izolację. L₅ obejmuje także ścieżki nieobsługiwane przez HAAG, takie jak pamięć współdzielona, DMA, sieć, scheduler lub lokalne magistrale.
+
+Dzięki temu naruszenie procesu agentowego nie zapewnia automatycznie trwałego prawa do kontrolowania urządzenia. Każda operacja pozostaje ograniczona zakresem, czasem, skutkiem i liczbą wykonań.
+
+Płaszczyzna zaufania
+
+Płaszczyzna zaufania odpowiada za secure boot, measured boot, tożsamość urządzenia, zarządzanie kluczami, podpisy firmware, liczniki monotoniczne, atestację, kontrolę cyklu życia, blokowanie nieautoryzowanego debugowania oraz unieważnianie sekretów.
+
+Może być oparta na oddzielnym root of trust podobnym funkcjonalnie do OpenTitan. Mechanizmy takie jak sprzętowy kontroler cyklu życia, key manager i alert handler mogą stanowić podstawę systemu zdolnego do eskalacji zdarzenia również wtedy, gdy główny procesor nie reaguje.
+
+ASTRA adaptuje te wzorce, ale nie zakłada zgodności implementacji z konkretnym układem. Istotna jest własność systemowa: klucze atestacyjne, stan cyklu życia oraz mechanizm zatwierdzania firmware nie mogą znajdować się pod pełną kontrolą domeny wykonawczej.
+
+Linux powinien uruchamiać się z systemu plików chronionego przez dm-verity albo równoważny mechanizm kontroli integralności bloków. Stan wykonywalnych komponentów może być mierzony przez Integrity Measurement Architecture albo inny mechanizm tworzący chroniony dziennik pomiarów.
+
+Wynik measured boot jest włączany do kontekstu kontraktu wykonawczego. Oznacza to, że prawo do przeprowadzenia operacji może zależeć od określonej wersji kernela, sterownika, modelu AI, konfiguracji polityki bezpieczeństwa i firmware urządzenia.
+
+Capability computing
+
+Pierwsza implementacja ASTRA może wykorzystywać RISC-V z Physical Memory Protection, rozszerzonym PMP, IOMMU i klasycznym MMU. Mechanizmy te pozwalają wzmacniać separację domen, ograniczać dostęp do pamięci i kontrolować urządzenia wykonujące DMA.
+
+Wariant badawczy może wykorzystywać CHERI-RISC-V. CHERI wprowadza sprzętowe capabilities opisujące uprawnienia do kodu, danych i obiektów oraz umożliwia drobnoziarnistą compartmentalization. Nie powinno to jednak stanowić warunku realizacji pierwszego prototypu ASTRA.
+
+Capability procesu określa nie tylko adres pamięci albo nazwę zasobu. Jego model ma postać:
+
+
+CAP={resource,operation,range,time,energy,count,delegation}\
+
+Pole resource określa zasób. Pole operation wskazuje dopuszczalną operację. Pole range ogranicza jej parametry. Pole time definiuje czas ważności. Pole energy określa maksymalny budżet energetyczny. Pole count ogranicza liczbę wykonań, natomiast pole delegation określa prawo do wystąpienia o utworzenie uprawnienia pochodnego. Nie oznacza bezpośredniego przekazania tokenu rodzica innemu agentowi.
+
+Proces może zatem posiadać prawo do odczytu czujnika, ale nie do jego rekonfiguracji. Może korzystać z akceleratora przez dwieście milisekund, lecz nie przez czas nieograniczony. Może wykonać pojedynczą operację bez prawa do wystąpienia o kontrakt potomny dla kolejnego agenta.
+
+Każdy subagent, który uzyskuje odrębną tożsamość wykonawczą, własny zestaw narzędzi, niezależny budżet zasobów albo jakiekolwiek capability, musi otrzymać nowy kontrakt potomny. Kontrakt potomny nie powstaje przez skopiowanie tokenu rodzica, lecz przez ponowne zatwierdzenie w Authority Gate:
+
+C_child = Derive(C_parent, D)
+
+Operacja Derive musi spełniać co najmniej następujące warunki:
+
+A_child ⊆ A_parent ∩ A_delegable
+
+B_child ≤ B_parent,remaining
+
+t_child ≤ t_parent
+
+depth_child = depth_parent + 1 ≤ depth_max
+
+Kontrakt potomny nie może zwiększać zakresu zasobów, autorytetu, czasu, energii, liczby wykonań ani prawa inicjowania dalszych operacji Derive względem kontraktu rodzica. Authority Gate sprawdza cały łańcuch pochodzenia, aktualny budżet rodzica, maksymalną głębokość delegacji i brak cyklu.
+
+IOAC otrzymuje osobny identyfikator C_child oraz parametry obserwacyjne subagenta. Każdy subagent otrzymuje własny Execution Receipt, powiązany z identyfikatorem kontraktu rodzica i skrótem łańcucha delegacji. Rekord rodzica zawiera odwołania do rekordów potomnych, dzięki czemu można ustalić, który byt wykonał konkretną operację i z jakiego autorytetu pochodnego korzystał.
+
+Komponent wywołany wyłącznie jako wewnętrzna funkcja tego samego procesu, bez odrębnej tożsamości, budżetu i capabilities, nie jest traktowany jako subagent. Jego działania pozostają działaniami wykonawcy kontraktu rodzica.
+
+Kontrakt wykonawczy
+
+Przed uruchomieniem zadania tworzony jest manifest kontraktu wykonawczego. Zawiera on identyfikator zadania, skrót kodu albo modelu, skrót danych wejściowych, wersję systemu, listę dopuszczalnych urządzeń, przydzielone capabilities, limit CPU, limit pamięci, limit energii, termin zakończenia, oczekiwane zdarzenia, oczekiwany przedział zachowania fizycznego, wymagany poziom atestacji, procedurę przerwania oraz procedurę odzyskania.
+
+Kontrakt jest zatwierdzany przez Authority Gate działającą w płaszczyźnie bezpieczeństwa. Gate weryfikuje manifest niezależnie od domeny wykonawczej i wydaje uwierzytelnioną decyzję dopuszczenia związaną kryptograficznie z identyfikatorem kontraktu, skrótem manifestu, wersją polityki, epoką konfiguracji, capabilities, terminem ważności i tożsamością ról. Płaszczyzna zaufania zakotwicza skrót kontraktu oraz decyzję Gate i udostępnia ich atestowalny zapis.
+
+IOAC otrzymuje identyfikator kontraktu, decyzję Gate oraz parametry obserwacyjne. Scheduler może uruchomić zadanie wyłącznie po lokalnej weryfikacji autentyczności i świeżości decyzji. Przejęty Linux albo kernel może odmówić uruchomienia zadania, lecz nie może samodzielnie utworzyć ważnej decyzji Authority Gate ani rozszerzyć zawartych w niej capabilities.
+
+Kontrakt może definiować więcej niż jeden dopuszczalny przebieg. Operacja może zostać wykonana przez CPU, GPU albo FPGA, o ile każdy wariant ma własny model czasowy, energetyczny, magistralowy i zdarzeniowy.
+
+W przypadku dynamicznych systemów AI kontrakt nie musi przewidywać dokładnego rezultatu semantycznego. Musi jednak ograniczać zakres narzędzi, zasobów, autorytetu, fizycznych skutków i sposobów delegowania decyzji. Dla obciążeń, dla których nie da się zbudować stabilnego profilu X̂_C, podstawowym modelem zgodności jest kontrakt zdarzeniowy A_C połączony z twardymi envelope zasobów. Profil energetyczny pełni wówczas rolę kanału potwierdzającego albo wykrywającego przekroczenie granic, a nie samodzielnej wyroczni wykonania.
+
+Rekord wykonania
+
+Po zakończeniu operacji powstaje Execution Receipt, czyli rekord wykonania.
+
+Jego formalny model ma postać:
+
+RC​=SignIOAC​(H[C∥TK​∥TB​∥TP​∥TC​∥O∥S])
+
+Symbol (C) oznacza kontrakt. Symbol (T_K) reprezentuje ślad kernela, (T_B) aktywność magistral, (T_P) ślad energetyczny, a (T_C) czas i przerwania. Symbol (O) oznacza wynik operacji, natomiast (S) jej końcowy status.
+
+Status verified-consistent oznacza, że wszystkie modele obowiązkowe w zadeklarowanym E_mode zakończyły się wynikiem pass. Status completed-unverified wskazuje, że wynik powstał, lecz obserwacja była niepełna albo zabrakło modelu wymaganego przez kontrakt. Status physically-inconsistent oznacza, że deklaracja wykonania nie odpowiadała śladowi sprzętowemu albo przekroczono obowiązkowy envelope fizyczny. Status event-inconsistent oznacza naruszenie dozwolonej sekwencji stanów lub zdarzeń kontraktu A_C.
+
+Status authority-violation wskazuje przekroczenie przyznanych uprawnień, a resource-violation przekroczenie budżetu. Status aborted-by-safety oznacza przerwanie wykonania przez płaszczyznę bezpieczeństwa. Status indeterminate jest stosowany wtedy, gdy materiał obserwacyjny nie pozwala na wiarygodne rozstrzygnięcie.
+
+System nie może automatycznie zamieniać statusu indeterminate w stwierdzenie ataku. Brak możliwości potwierdzenia nie jest równoważny wykryciu działania wrogiego. Status ten uruchamia jednak obowiązkową procedurę operacyjną. Kontrakt przechodzi do stanu ograniczonego, w którym nie może uzyskać nowego autorytetu, inicjować operacji Derive ani wywoływać kolejnych skutków fizycznych o poziomie ryzyka wyższym niż określony w polityce.
+
+Rozstrzygnięcie może nastąpić przez zebranie dodatkowych danych, ponowne wykonanie w odizolowanej domenie, porównanie z drugim niezależnym obserwatorem albo decyzję uprawnionego operatora. Podmiot wykonujący arbitraż nie może być tym samym komponentem, który planował, autoryzował, wykonywał ani weryfikował pierwotną operację. Verifier, który wygenerował status indeterminate, może dostarczyć materiał dowodowy i uzasadnienie, lecz nie może samodzielnie zmienić własnego rozstrzygnięcia na verified-consistent.
+
+Arbitraż wykonuje odrębna rola Evidence Arbiter. W klasie I2 może ją realizować uprawniony operator, odrębny system nadzorczy albo drugi proces weryfikacyjny, pod warunkiem że działa poza domeną zaufania pierwotnego Verifiera, a jego decyzja jest uwierzytelniona i zapisana w niezmiennym dzienniku. W klasie I3 rolę tę musi realizować drugi niezależny IOAC, odrębny kontroler arbitrażowy albo operator działający przez sprzętowo atestowaną konsolę.
+
+Decyzja arbitra musi być podpisana, powiązana z pierwotnym rekordem wykonania i zachowana jako osobny rekord, bez nadpisywania pierwotnego statusu. Kontrakt określa maksymalny czas pozostawania w stanie indeterminate, dopuszczalne działania podtrzymujące oraz stan bezpieczny uruchamiany po przekroczeniu tego czasu. Nierozstrzygnięty przypadek nie może samoczynnie powrócić do statusu verified-consistent.
+
+Agentowy model wykonania
+
+Model AI może analizować stan, tworzyć hipotezy, planować, proponować działania, wybierać narzędzia i interpretować wyniki. Nie może jednak pełnić funkcji root of trust, podpisywać własnej atestacji, samodzielnie przydzielać sobie capabilities, modyfikować IOAC, wyłączać FDIR, bezpośrednio sterować urządzeniami, usuwać rekordów wykonania ani zmieniać procedur safe mode.
+
+W ASTRA funkcje planowania, autoryzacji, wykonania i weryfikacji są rozdzielone. Dla tej samej operacji obowiązuje minimalny inwariant separacji:
+
+(Planner ≠ Authorizer) ∧ (Authorizer ≠ Executor) ∧ (Verifier ∉ {Planner, Authorizer, Executor})
+
+Planner i Authorizer nie mogą być tym samym bytem ani działać w tej samej domenie zaufania. Authorizer i Executor nie mogą być tym samym bytem. Verifier nie może być tym samym bytem co Planner, Authorizer ani Executor i musi działać poza domeną wykonawczą objętą weryfikacją.
+
+Planner tworzy propozycję działania. Authorizer ocenia jej zgodność z polityką, stanem systemu i dostępnym autorytetem. Executor przeprowadza zatwierdzoną operację, natomiast Verifier analizuje ślady i tworzy rekord wykonania.
+
+Samo uruchomienie ról w różnych procesach nie spełnia wymogu separacji, jeżeli współdzielą one zapisywalny stan decyzyjny, klucze autoryzacyjne albo wspólną kontrolę administracyjną pozwalającą jednej roli zmienić wynik drugiej. Separacja musi być egzekwowana przez granice zaufania, niezależne tożsamości i odrębne punkty zatwierdzania.
+
+W klasach I0–I1 Planner może być jednocześnie Executorem tylko wtedy, gdy polityka kontraktu jawnie to dopuszcza, a Authorizer i Verifier pozostają niezależni. W klasach I2–I3 wszystkie cztery role muszą być realizowane przez odrębne podmioty zaufania dla tej samej operacji:
+
+|{Planner, Authorizer, Executor, Verifier}| = 4
+
+Zakazane jest w szczególności samodzielne zatwierdzanie własnego planu, wykonywanie operacji przez komponent, który sam ustanowił jej autorytet, oraz weryfikowanie własnego wykonania. Rozdzielenie to stanowi podstawowe zabezpieczenie przed delegated authority abuse, manipulacją wynikiem oraz samopotwierdzaniem wykonania.
+
+Agent bezpieczeństwa może analizować anomalie, ale nie powinien zastępować deterministycznego mechanizmu płaszczyzny bezpieczeństwa. Jego rekomendacja jest wejściem do procesu decyzyjnego, a nie samodzielnym poleceniem sprzętowego odłączenia systemu.
+
+17. Hierarchia reakcji
+
+Niespójność nie powoduje automatycznie wyłączenia całego komputera. ASTRA-IOAC wykorzystuje poziomy reakcji od L₀ do L₉ jako uporządkowaną skalę surowości skutku ochronnego:
+
+L₀ < L₁ < … < L₉
+
+Relacja ta oznacza porządek surowości, a nie obowiązkową sekwencję przejść. System może przejść bezpośrednio z L₀ do dowolnego wyższego poziomu, jeżeli bieżący stan ryzyka tego wymaga. Pomijanie poziomów pośrednich jest prawidłowym zachowaniem, a nie wyjątkiem.
+
+Poziom reakcji jest wyznaczany przez deterministyczną funkcję polityki:
+
+L_target = F(H, A, P, M, O, C)
+
+Symbol H oznacza klasę potencjalnego skutku, A poziom autorytetu operacji, P trwałość lub powtarzalność anomalii, M stopień zgodności niezależnych kanałów, O aktualny tryb operacyjny, natomiast C klasę krytyczności komponentu albo kontraktu. Funkcja F nie może być implementowana jako swobodna heurystyka. Musi mieć postać podpisanej tabeli decyzyjnej albo równoważnego, deterministycznego zbioru reguł, mierzonego i atestowanego razem z polityką bezpieczeństwa.
+
+Minimalne znaczenie poziomów jest następujące:
+
+L₀ oznacza normalne wykonanie bez aktywnej degradacji.
+
+L₁ oznacza zwiększenie intensywności obserwacji, częstotliwości próbkowania albo liczby aktywnych kanałów, bez ograniczenia autorytetu wykonawczego.
+
+L₂ oznacza obniżenie poziomu pewności wyniku. Rekord otrzymuje status completed-unverified albo indeterminate, a kontrakt nie może rozszerzać autorytetu do czasu rozstrzygnięcia.
+
+L₃ ogranicza zestaw narzędzi, zasobów albo operacji dostępnych dla kontraktu, lecz może pozostawić jego podstawową funkcję aktywną.
+
+L₄ odbiera możliwość inicjowania operacji Derive, tworzenia nowych kontraktów potomnych albo zwiększania zakresu działania.
+
+L₅ izoluje proces, kontrakt lub komponent od pozostałych domen, zatrzymując jego dalszy wpływ na system. Dla zasobów kontrolowanych przez HAAG poziom L₅ powoduje natychmiastowe unieważnienie albo zablokowanie aktywnych capabilities, niezależnie od ich pierwotnego czasu ważności, limitu wykonań lub zakresu. Dla pozostałych zasobów L₅ uruchamia odpowiednie mechanizmy izolacji pamięci, DMA, magistrali, sieci, harmonogramowania i zasilania.
+
+L₆ resetuje albo odtwarza określoną domenę wykonawczą, sterownik, proces lub kontroler.
+
+L₇ fizycznie lub logicznie odłącza urządzenie, akcelerator, interfejs albo domenę zasilania.
+
+L₈ przełącza sterowanie na deterministyczny kontroler zastępczy, kanał rezerwowy albo wcześniej zatwierdzony tryb ograniczony.
+
+L₉ uruchamia safe mode, zatrzymanie awaryjne albo fizyczne wyłączenie zagrożonej domeny.
+
+Tabela decyzyjna F musi co najmniej definiować warunki wejścia do każdego poziomu, reguły bezpośredniego przeskoku, poziomy niedopuszczalne dla określonych trybów oraz reakcję na brak danych. Dla pierwszego prototypu obowiązuje konserwatywna zasada minimalna:
+
+– anomalia jednego kanału bez istotnego skutku i bez naruszenia autorytetu prowadzi co najwyżej do L₁ lub L₂;
+– potwierdzona rozbieżność wielu niezależnych kanałów prowadzi co najmniej do L₃;
+– naruszenie autorytetu albo delegacji prowadzi co najmniej do L₄;
+– aktywna możliwość wywołania nieodwracalnego skutku fizycznego przy potwierdzonej niespójności prowadzi co najmniej do L₅;
+– utrata kontroli nad komponentem wykonawczym prowadzi co najmniej do L₆;
+– zagrożenie związane z urządzeniem fizycznym lub DMA może wymagać bezpośredniego przejścia do L₇;
+– brak bezpiecznej kontroli w systemie krytycznym prowadzi do L₈ albo L₉.
+
+Wartości progowe, liczba wymaganych kanałów, czasy utrzymywania anomalii i klasy skutków muszą być określone osobno dla konkretnego profilu systemu. Do czasu ich walidacji tabela F pozostaje elementem polityki implementacyjnej i nie może być przedstawiana jako uniwersalnie rozwiązana część architektury.
+
+Poziom reakcji nie jest wyłącznie globalny. ASTRA-IOAC rozróżnia trzy zakresy:
+
+L_contract określa poziom reakcji dla konkretnego kontraktu wykonawczego.
+
+L_component określa poziom reakcji dla procesu, urządzenia, akceleratora albo domeny sprzętowej.
+
+L_system określa poziom reakcji całej platformy.
+
+Poziom systemowy jest wyznaczany przez regułę kompozycji:
+
+L_system = max(G(L_contract, L_component, D))
+
+Funkcja G uwzględnia zależności pomiędzy komponentami i domenami awarii. Najwyższy poziom lokalny pozostaje ograniczony do zakresu lokalnego tylko wtedy, gdy I_iso = confirmed. W każdym innym przypadku propaguje się do L_system.
+
+Dla każdej operacji izolacji tworzony jest stan potwierdzenia I_iso. Przyjmuje on wartość confirmed dopiero po spełnieniu wszystkich warunków zdefiniowanych dla danej domeny. Minimalny zestaw obejmuje:
+
+– potwierdzenie unieważnienia capabilities w Authority Gate i HAAG;
+– zatrzymanie procesu albo domeny przez scheduler lub kontroler bezpieczeństwa;
+– zamknięcie dostępu do pamięci i DMA przez MMU, IOMMU, PMP albo równoważny mechanizm;
+– brak dalszych transferów na obserwowanych magistralach przez określone okno T_iso;
+– brak nowych żądań wykonawczych, przerwań albo sygnałów sterujących pochodzących z izolowanej domeny;
+– potwierdzenie stanu przez IOAC na podstawie co najmniej dwóch odpowiednich kanałów, jeżeli są dostępne;
+– zachowanie integralności płaszczyzny bezpieczeństwa i toru egzekwowania izolacji.
+
+Dopóki I_iso ≠ confirmed, funkcja G traktuje izolację jako nieudaną albo nierozstrzygniętą i propaguje poziom reakcji do domen zależnych lub do L_system. Samo wydanie polecenia L₅ nie jest dowodem jego wykonania. Jeżeli komponent nadal wykazuje aktywność na wspólnej magistrali, generuje przerwania, wykonuje DMA albo wpływa na wspólne zasilanie, izolacja nie może zostać uznana za skuteczną.
+
+Jeżeli zdarzenie dotyczy wspólnego zasilania, zegara, magistrali, root of trust, kontrolera bezpieczeństwa, IOAC albo innego elementu wspólnej domeny awarii, poziom lokalny propaguje się na cały system niezależnie od deklarowanego stanu komponentu. Stan indeterminate jest stanem epistemicznym rekordu i kontraktu, natomiast L₂ lub wyższy jest operacyjną reakcją na ten stan.
+
+Deeskalacja jest odrębnym, kontrolowanym procesem. System nie może automatycznie obniżać poziomu wyłącznie dlatego, że anomalia chwilowo przestała być obserwowana. Powrót do niższego poziomu wymaga:
+
+– ustania warunku, który spowodował eskalację;
+– zebrania minimalnego zestawu poprawnych obserwacji w określonym oknie czasu;
+– pozytywnego wyniku testu integralności albo ponownej atestacji, jeżeli eskalacja dotyczyła kodu, konfiguracji, zegara, polityki lub root of trust;
+– zakończenia wymaganego arbitrażu, jeżeli wystąpił status indeterminate;
+– spełnienia minimalnego czasu stabilności, stanowiącego histerezę przeciw oscylacji poziomów.
+
+Decyzję o deeskalacji podejmuje płaszczyzna bezpieczeństwa zgodnie z podpisaną tabelą przejść. Poziomy L₅–L₉ wymagają dodatkowo jawnego potwierdzenia przez Evidence Arbiter albo uprawnionego operatora, zależnie od klasy I0–I3 i analizy ryzyka.
+
+Zakres reatestacji musi odpowiadać zakresowi naruszenia. ASTRA-IOAC rozróżnia:
+
+R_component — reatestację pojedynczego procesu, urządzenia, sterownika albo akceleratora;
+
+R_domain — reatestację całej domeny wykonawczej, magistralowej, zasilającej albo kontrolnej;
+
+R_platform — pełny measured boot i ponowne ustanowienie łańcucha zaufania całej platformy.
+
+Powrót z lokalnego L₇ nie wymaga automatycznie pełnego measured boot. Jeżeli odłączone urządzenie ma własną granicę zaufania, a naruszenie nie objęło wspólnego kernela, IOMMU, magistrali, zegara, zasilania, IOAC ani root of trust, wystarczająca może być procedura R_component: reset urządzenia, weryfikacja firmware i konfiguracji, test izolacji magistrali, ponowne powiązanie z kontraktem oraz wydanie nowych capabilities.
+
+Procedura R_domain jest wymagana, gdy zdarzenie objęło kilka komponentów, wspólny sterownik, domenę DMA, segment magistrali, kontroler zasilania albo kontroler czasu. Procedura R_platform jest obowiązkowa, gdy naruszenie dotyczy root of trust, polityki bezpieczeństwa, kodu IOAC lub RWM, płaszczyzny bezpieczeństwa, wspólnego zegara zaufania, dziennika measured boot albo integralności całego łańcucha uruchamiania.
+
+Powrót z L₈ wymaga co najmniej reatestacji domeny przełączonej na kontroler zastępczy oraz potwierdzenia integralności mechanizmu przełączenia. Powrót z L₉ zasadniczo wymaga R_platform, chyba że L₉ został zastosowany wyłącznie do fizycznie wydzielonej domeny posiadającej własny root of trust i własny łańcuch uruchamiania. Po każdej reatestacji kontrakty dotkniętego zakresu są odtwarzane, a capabilities wydawane ponownie; wcześniejsze uprawnienia nie odzyskują ważności automatycznie.
+
+Bez spełnienia warunków wyjścia system pozostaje w bieżącym poziomie albo przechodzi do stanu bezpieczniejszego.
+
+Każdy poziom musi zatem posiadać zdefiniowane warunki wejścia, działania ochronne, warunki utrzymania, maksymalny czas pozostawania, warunki wyjścia oraz dopuszczalne poziomy docelowe. Brak takiej tabeli oznacza zgodność jedynie z modelem koncepcyjnym ASTRA-IOAC, a nie zgodność operacyjną.
+
+Właściwości odróżniające ASTRA
+
+ASTRA nie jest wyłącznie Linuksem wyposażonym w dodatkową telemetrię. Nie jest również komputerem z TPM, systemem SIEM wbudowanym w sprzęt, rozwiązaniem side-channel analysis, kopią architektury satelitarnej ani zwykłym systemem wieloagentowym.
+
+Pierwszą właściwością odróżniającą jest traktowanie dowodu jako wyniku pierwszej klasy. Komputer zwraca zarówno rezultat, jak i rekord jego wykonania.
+
+Drugą właściwością jest fizyczna obserwowalność jako część architektury. Napięcia, prądy, zegary, magistrale i przerwania należą do modelu obliczenia, a nie jedynie do diagnostyki serwisowej.
+
+Trzecią właściwością jest autorytet traktowany jako zasób sprzętowy. Prawo do działania jest ograniczone czasem, zakresem, energią, liczbą wykonań, prawem delegacji oraz dopuszczalnym skutkiem.
+
+Czwartą właściwością jest niezależne FDIR obejmujące oprogramowanie agentowe. System może ograniczyć albo zatrzymać model bez oczekiwania na reakcję tego samego kernela i procesu, który może być źródłem anomalii.
+
+Piątą właściwością jest wieloźródłowa rekonstrukcja stanu. Żaden log, czujnik, proces ani agent nie stanowi samodzielnego źródła prawdy.
+
+Prototyp architektury
+
+Pierwszy prototyp ASTRA-IOAC nie wymaga projektowania własnego ASIC. Może zostać zbudowany jako system wielopłytkowy, ale taki prototyp nie realizuje automatycznie pełnej niezależności obserwatora. Jest platformą walidacyjną służącą do pomiaru skutków współdzielenia zasobów i wyznaczenia granic zaufania. Typowy prototyp z częściowo wspólnym zasilaniem należy klasyfikować jako I0 albo I1; nie może być przedstawiany jako implementacja I2 lub I3 bez spełnienia odpowiednich wymagań energetycznych, zegarowych, pomiarowych i arbitrażowych.
+
+Domena wykonawcza może wykorzystywać płytę RISC-V albo Arm z pamięcią ECC, system Linux PREEMPT_RT oraz cFS albo F Prime jako warstwę zarządzania komponentami. Osobny mikrokontroler realizuje płaszczyznę bezpieczeństwa, natomiast FPGA pełni funkcję IOAC.
+
+System pomiarowy powinien zawierać wielokanałowe przetworniki analogowo-cyfrowe, pomiar prądu na głównych szynach zasilania, dostęp do danych PMBus oraz pasywne monitory SPI, I²C, UART i PCIe. Kanały krytyczne powinny posiadać co najmniej dwa punkty obserwacji o różnych zależnościach awaryjnych. IOAC i kontroler bezpieczeństwa powinny mieć własne oscylatory, nieulotną pamięć zdarzeń oraz buforowane zasilanie umożliwiające dokończenie i podpisanie rekordu po zaniku zasilania domeny wykonawczej. Wspólne elementy zasilania, masy, zegara, magistral i czujników muszą zostać ujęte w analizie common-cause failure. Funkcję sprzętowego root of trust może pełnić TPM, układ zgodny funkcjonalnie z OpenTitan albo dedykowany moduł kryptograficzny.
+
+Płaszczyzna bezpieczeństwa powinna mieć fizyczną możliwość resetowania domen, odłączania urządzeń, blokowania magistral oraz sterowania zasilaniem wybranych modułów.
+
+Prototyp powinien przeprowadzać eksperymenty obejmujące obliczenia kryptograficzne, inferencję AI, kompresję danych, zapis do pamięci masowej, transmisję sieciową i operacje DMA. Należy również kontrolowanie wprowadzać awarie sterowników, fałszowanie logów, przekroczenia budżetu energetycznego, utratę synchronizacji czasu i przejęcie procesu agentowego.
+
+Miarą sukcesu nie jest samo wykrycie anomalii. Walidacja powinna mierzyć odsetek fałszywych alarmów, czas detekcji, czas izolacji, koszt energetyczny obserwacji, narzut CPU, ilość generowanych danych telemetrycznych, odporność na utratę jednego kanału, zdolność rekonstrukcji przebiegu oraz skuteczność ograniczenia konsekwencji awarii.
+
+Architektura wymaga jawnego modelu kosztów. Przyrost kosztu całkowitego powinien być liczony jako:
+
+C_inc = C_BOM + C_energy + C_compute + C_storage + C_latency + C_assurance + C_operations
+
+Składniki obejmują dodatkowy sprzęt, energię płaszczyzn pomocniczych, narzut obliczeniowy, retencję dowodów, opóźnienia krytycznej ścieżki, koszt formalnej weryfikacji i atestacji oraz utrzymanie polityk i kalibracji. Dla każdej implementacji należy publikować co najmniej:
+
+η_CPU = (CPU_ASTRA − CPU_base) / CPU_base
+
+η_E = (E_ASTRA − E_base) / E_base
+
+η_L = (L_ASTRA − L_base) / L_base
+
+η_BOM = (BOM_ASTRA − BOM_base) / BOM_base
+
+Pierwszy prototyp powinien przyjąć falsyfikowalne cele inżynierskie, a nie traktować ich jako dowiedzionych własności architektury. Wartości początkowe dla profilu referencyjnego są następujące:
+
+– średni narzut CPU domeny wykonawczej nie większy niż 5%, a wartość wysokiego percentyla nie większa niż 10%;
+– narzut energetyczny nie większy niż 10% dla I0–I1, 15% dla I2 i 25% dla I3;
+– dodatkowe opóźnienie HAAG i ścieżki autoryzacyjnej nie większe niż 5% terminu sterowania określonego przez kontrakt, z osobnym bezwzględnym limitem dla profilu czasu rzeczywistego;
+– trwała przepustowość Evidence Fabric nie większa niż 2% przepustowości Data Fabric, chyba że jest zapewniona fizycznie oddzielna przepustowość;
+– wzrost produkcyjnego kosztu BOM nie większy niż 20% dla I1, 35% dla I2 i 60% dla I3; prototyp laboratoryjny może przekraczać te wartości, ale musi publikować drogę redukcji kosztu.
+
+Cele te są hipotezami projektowymi i podlegają korekcie po pomiarach. Jeżeli zostaną przekroczone, implementacja musi wykazać, że redukcja oczekiwanego ryzyka albo wymóg bezpieczeństwa uzasadnia koszt. Dla zastosowań ekonomicznych kryterium wdrożenia ma postać:
+
+ΔR_expected > C_inc
+
+gdzie ΔR_expected oznacza oszacowaną redukcję oczekiwanej straty w przyjętym horyzoncie. Dla zastosowań regulowanych lub katastroficznie krytycznych kryterium ekonomiczne nie zastępuje wymaganego safety case, lecz pozostaje obowiązkowym elementem oceny wykonalności.
+
+Pierwsza faza rozwoju powinna wykorzystywać oddzielne moduły i jawnie klasyfikować prototyp jako częściowo niezależny. Walidacja musi obejmować celowe awarie wspólnego zasilania, zakłócenia masy, dryft i utratę zegara, uszkodzenie wspólnej magistrali, manipulację kanałem kalibracyjnym oraz wymuszony event storm w Evidence Fabric.
+
+Scenariusz event storm musi sprawdzać co najmniej zachowanie zdarzeń niedegradowalnych, poprawność agregacji czasowej, reakcję na przekroczenie budżetu, zachowanie liczników utraty, dostępność danych wymaganych do potwierdzenia I_iso oraz odporność na samopodtrzymującą się eskalację. W szczególności należy wykazać, że przejście do L₁ nie powoduje takiego wzrostu telemetrii, który uniemożliwia potwierdzenie izolacji, generuje kolejne zdarzenia przeciążeniowe i prowadzi do nieograniczonego wzrostu poziomu L.
+
+Druga faza może integrować płaszczyznę dowodową, bezpieczeństwa i zaufania w układzie chipletowym dla klas I0–I2, pod warunkiem zachowania oddzielnych domen zasilania, czasu, resetu i kontroli dostępu. Sama separacja chipletów nie spełnia wymagań I3.
+
+Implementacja I3 w jednym pakiecie jest dopuszczalna wyłącznie po wykazaniu, że pojedyncza awaria wspólnej przyczyny nie może jednocześnie naruszyć płaszczyzny dowodowej, bezpieczeństwa i zaufania. Wymaga to co najmniej niezależnych wejść zasilania i regulatorów, rozdzielonych domen zegara i resetu, monitorowania termicznego każdej domeny, kontrolowanych granic komunikacyjnych, braku pojedynczego wspólnego kontrolera pakietu oraz analizy skutków wspólnego podłoża, ground plane, interposera i rozpraszania ciepła. Jeżeli wspólny PDN, masa, interposer, heat spreader albo kontroler pakietu może pojedynczą awarią pozbawić system obserwacji i reakcji, maksymalną dopuszczalną klasą jest I2.
+
+Preferowaną realizacją I3 pozostaje fizycznie rozdzielona konstrukcja wielopakietowa albo wielomodułowa z niezależnymi torami zasilania, czasu i arbitrażu. Dopiero po potwierdzeniu modeli korelacji, procedur FDIR, odporności mechanizmu wag, modelu kosztów i granic common-cause failure uzasadnione jest opracowanie zintegrowanego SoC.
+
+Ograniczenia architektury
+
+ASTRA nie rozwiązuje problemu zaufania w sposób absolutny.
+
+Jeżeli wszystkie czujniki fizyczne, magistrale i zegary są współdzielone z obserwowanym systemem, deklarowana niezależność pozostaje pozorna. Płaszczyzna dowodowa musi posiadać własne źródła czasu, zasilania i pamięci oraz niezależny kanał komunikacji z płaszczyzną bezpieczeństwa.
+
+Jeżeli model oczekiwanego zachowania zostanie zbudowany nieprawidłowo, poprawne wykonanie może zostać sklasyfikowane jako anomalia. System musi zatem przechowywać przedziały tolerancji, historię kalibracji i informację o wiarygodności poszczególnych kanałów. Dla obciążeń AI zależnych od danych brak stabilnego profilu fizycznego nie może być ukrywany przez poszerzanie tolerancji. Należy wówczas stosować kontrakt zdarzeniowy i jawnie ograniczyć rolę kanału fizycznego do envelope bezpieczeństwa albo dowodu pomocniczego.
+
+Jeżeli profil energetyczny jest udostępniany bez ograniczeń, może powstać kanał boczny ujawniający informacje o danych, kluczach lub wykonywanych operacjach. Surowe próbki wysokiej częstotliwości powinny pozostać w wydzielonej domenie. Agentom należy przekazywać zagregowane cechy, klasy anomalii, stopień pewności i podpisane rekordy.
+
+Jeżeli IOAC stanie się nadmiernie złożony, sam utworzy dużą powierzchnię ataku. Najbardziej zaufane komponenty ASTRA muszą pozostać małe, deterministyczne, formalnie analizowalne i pozbawione funkcji generatywnych.
+
+Kryptografia potwierdza integralność i pochodzenie rekordu, ale nie dowodzi fizycznego wykonania zadania. Pomiar fizyczny wskazuje zachowanie sprzętu, ale nie dowodzi intencji. Korelacja zwiększa wiarygodność rekonstrukcji, lecz nie zapewnia pełnej pewności przyczynowej.
+
+Linux nie staje się automatycznie systemem hard real-time po zastosowaniu PREEMPT_RT. cFS nie jest systemem operacyjnym. Profil energetyczny nie identyfikuje jednoznacznie procesu, a pojedynczy log nie jest tożsamy ze stanem rzeczywistości.
+
+Wniosek
+
+Klasyczna architektura odpowiada przede wszystkim na pytanie o wynik obliczenia.
+
+ASTRA rozszerza to pytanie o tożsamość wykonawcy, zakres jego autorytetu, wykorzystane zasoby, obserwowany ślad fizyczny, stan zaufania platformy oraz ocenę niezależnego systemu bezpieczeństwa.
+
+W architekturze ASTRA obserwowalność, autorytet, bezpieczeństwo i fizyczne wykonanie nie są dodatkami do systemu operacyjnego. Stają się częścią definicji obliczenia.
+
+Rezultat nie jest uznawany za w pełni opisany, dopóki nie zostanie powiązany z kontraktem wykonawczym, chronionym śladem, statusem atestacji i procedurą reakcji na niespójność. Dzięki temu komputer przestaje być wyłącznie maszyną wykonującą instrukcje i raportującą własne działanie. Staje się systemem, który wykonuje, obserwuje, ogranicza oraz dokumentuje własne operacje przy wykorzystaniu częściowo niezależnych domen sprzętowych.

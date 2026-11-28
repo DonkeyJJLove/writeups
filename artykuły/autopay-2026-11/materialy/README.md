@@ -1,0 +1,43 @@
+# Źródła i dane do artykułu o Autopay
+
+[Artykuł](../README.md) · [Bibliografia](../README.md#bibliografia)
+
+<a name="rejestr-zrodel"></a>
+## Rejestr źródeł
+
+Stan na 28 listopada 2026 r. W lewej kolumnie datę doprecyzowano przez wskazanie czynności, której dotyczy. Wpisy 1–13 prowadzą do źródeł o incydencie i standardzie kartowym. Wpisy 14–22 wskazują prace autora oraz miejsca, w których można sprawdzić opisane pomiary.
+
+| Lp. | Data i zakres ustalenia | Gdzie je sprawdzić |
+|---|---|---|
+| 1 | 11.11, wykrycie nieuprawnionego dostępu. 13.11, komunikat był już publiczny. | [Pierwotny komunikat, reprodukcja](https://cyberkatalog.pl/aktualnosci/artykuly/wyciek-danych-autopay-listopad-2026/komunikat-autopay-13-11-2026.png) · [Komunikat operatora](https://autopay.pl/baza-wiedzy/aktualnosci/informacja-autopay-s-a-dotyczaca-zdarzenia-zwiazanego-z-bezpieczenstwem-danych) |
+| 2 | 13.11, spółka poinformowała o zawiadomieniu instytucji. 20.11, CSIRT KNF potwierdził odbiór. | [Publiczne stanowisko CSIRT KNF, wprowadzenie](https://pl.linkedin.com/pulse/komunikat-csirt-knf-dotycz%C4%85cy-incydentu-cyberbezpiecze%C5%84stwa-ohjzf) |
+| 3 | 13.11, godz. 21.01, przedstawiciel spółki opisał wygląd pojedynczych operacji i ich łączny przebieg. | [Wypowiedź opublikowana przez Sekurak](https://sekurak.pl/autopay-zhackowane-mozliwy-wyciek-danych-finansowych/) |
+| 4 | 13 i 23.11, ocena operatora dotycząca automatyzacji i AI. 25.11, informacja branżowa o wymianie wskaźników. | [Autopay, część o przebiegu ataku](https://autopay.pl/baza-wiedzy/aktualnosci/informacja-autopay-s-a-dotyczaca-zdarzenia-zwiazanego-z-bezpieczenstwem-danych) · [CSIRT KNF, 25.11](https://pl.linkedin.com/pulse/wykorzystanie-ai-do-automatyzacji-i-zwi%C4%99kszania-skali-cyberatak%C3%B3w-ca4nf) |
+| 5 | 13 i 23.11, operator opisał unieważnienie poświadczeń, izolację i odbudowę serwerów. | [Relacja zespołu bezpieczeństwa](https://sekurak.pl/autopay-zhackowane-mozliwy-wyciek-danych-finansowych/) |
+| 6 | 16.11, publikacja zawiadomienia o kategoriach danych. 19.11, odpowiedź dotycząca płatników i akceptantów. | [Aktualizacja Sekuraka z 16.11](https://sekurak.pl/autopay-zhackowane-mozliwy-wyciek-danych-finansowych/) · [Odpowiedzi spółki dla Niebezpiecznika](https://niebezpiecznik.pl/post/autopay-zhackowany-wykradziono-dane-kart-platniczych-polakow/) |
+| 7 | Regulamin aplikacji obowiązujący od 7.05 do 30.11. Dokumentacja bramki wygenerowana 19.11. | [Regulamin, § I i § II](https://api.autopay.pl/profile/www/regulation-file/get/e8ca492b-d12a-406b-b7fd-c7c9837a5b8a) · [Schemat obsługi płatności, s. 10–15](https://developers.autopay.pl/pdf?documentId=384) |
+| 8 | 17.11, spotkanie sektora. Operator opisał spotkanie w aktualizacji z 23.11, a CSIRT w publikacji z 25.11. | [Autopay](https://autopay.pl/baza-wiedzy/aktualnosci/informacja-autopay-s-a-dotyczaca-zdarzenia-zwiazanego-z-bezpieczenstwem-danych) · [CSIRT KNF](https://pl.linkedin.com/pulse/wykorzystanie-ai-do-automatyzacji-i-zwi%C4%99kszania-skali-cyberatak%C3%B3w-ca4nf) |
+| 9 | 18–20.11, decyzje wydawców i stanowisko sektora dotyczące zasięgu incydentu. | [Polski Bank Spółdzielczy w Wyszkowie](https://www.bankpbs.pl/aktualnosci/wazny-komunikat-zastrzezenie-kart-platniczych) · [BGK](https://www.bgk.pl/wazna-informacja-dla-klientow/zastrzegamy-karty-po-incydencie-w-autopay/) · [BNP Paribas](https://www.bnpparibas.pl/repozytorium/komunikaty-bezpieczenstwa/komunikat-zalecenia-bezpieczenstwa-po-incydencie-w-autopay) · [BCC ZBP](https://www.zbp.pl/aktualnosci/wydarzenia/komunikat-bcc-ws-ataku-hakerskiego) |
+| 10 | 23.11, publikacja odpowiedzi KNF i UODO. | [Odpowiedzi udzielone Interii Biznes](https://biznes.interia.pl/finanse/news-cyberatak-na-autopay-odslonil-wazny-problem-chodzi-o-dane-tw,nId,23577867) |
+| 11 | 26 i 27.11, kolejne publikacje dotyczące kodu CVV2 jednej wskazanej karty. Data odpowiedzi do klienta nie jest widoczna. | [Odpowiedź spółki](https://niebezpiecznik.pl/wp-content/uploads/2026/11/autopay-odo-scaled.jpeg) · [Niebezpiecznik](https://niebezpiecznik.pl/post/autopay-potwierdza-ze-wlamywacz-mial-dostep-do-kodow-cvv2/) · [Interia Geekweek](https://geekweek.interia.pl/technologia/news-cyberatak-na-autopay-hakerzy-przejeli-kluczowe-dane-kart-pla,nId,23579927) |
+| 12 | 22.11, odrzucona próba płatności według klienta. 25.11, publikacja jego relacji o obciążeniu i zwrocie oraz odpowiedzi banku. | [Wywiad i odpowiedź mBanku w Onecie](https://wiadomosci.onet.pl/tylko-w-onecie/dane-lukasza-wyciekly-z-autopay-wkrotce-na-koncie-pojawily-sie-dziwne-transakcje/fe3t3qe) |
+| 13 | Czerwiec 2025, reguła dotycząca użycia kodu przy autoryzacji i zakazu jego późniejszej retencji. | [PCI SSC, FAQ 1319, wymóg 3.3.1.2](https://www.pcisecuritystandards.org/faqs/1319/) |
+| 14 | 17.07, definicja rekonstrukcji stanu z obserwacji. | [Kryptologika zdarzeń, w. 3–9](./Kryptologika_zdarzen_pelny_tekst_UTF8_BOM.txt) |
+| 15 | 18.07, rozdzielenie planowania, autoryzacji, wykonania i weryfikacji. | [ASTRA-IOAC v1.1.1, w. 257–265 i 375–385](./ASTRA-IOAC_v1.1.1.txt) |
+| 16 | 18.08, porównanie bezpieczeństwa czynności i całej sekwencji w symulacji. | [Bezpieczeństwo na granicy modelu](https://github.com/DonkeyJJLove/writeups/blob/cc9ec1377168ea8e8d2b635f95b2e0b135afc658/ai_security_model_boundary_strategy_writeup.md) · [Pakiet źródłowy symulacji](https://github.com/DonkeyJJLove/writeups/blob/44a5815c5dc4c0a120e2d76b6b133d561a6a6c10/AI_Driven_Security_Research_Package_2026-08-18.zip) |
+| 17 | 27.11, pominięcia kontroli, nadmierne blokady i równoważne warianty w benchmarku LION. | [Raport](./spectra_tiger_lion_blind_benchmark_2026-11-27.md) · [Oryginalne wyniki JSON](./spectra_tiger_lion_blind_benchmark_2026-11-27.json) · [Migawka ai_platform](https://github.com/DonkeyJJLove/ai_platform/tree/743cb77bdcc798dcb2d57e7dd389bd763ba81f41) |
+| 18 | 27.11, pochodzenie operatorów mutacji semantycznych i próby adaptera. | [Pakiet MSC](../../../badania/cyklometr/MSC_RESEARCH_2026-11-27.zip), plik `msc_research/LAB_MUTATORS.md` |
+| 19 | 27.11, kontrprzykład z dodatkowym transferem 7 umownych złotych w SQLite. | [Pakiet MSC](../../../badania/cyklometr/MSC_RESEARCH_2026-11-27.zip), § 6 pliku `msc_research/FALSIFICATION_REPORT.md` |
+| 20 | 28.11, prawdziwe pokwitowanie rezerwacji oraz mandat cofnięty przed jej wykonaniem. | [Raport Meta-BOM, § 3](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/raporty/03-meta-bom.md) · [Pakiet z historią `historical-revoked`](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/03-meta-bom.zip) |
+| 21 | 28.11, 288 wykonań na urządzeniu. Sześć naruszeń ostatniego wariantu przypada na scenariusz `stale_mirror`. | [Raport Meta-BOM, § 1](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/raporty/03-meta-bom.md) · [Pakiet z oryginalnymi wierszami CSV](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/03-meta-bom.zip) |
+| 22 | 28.11, przypadki dopuszczenia, odmowy i wstrzymania w prototypie oraz osobne próby obserwatora. | [Raport odbioru prototypu v1.0](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/raporty/05-prototyp.md) · [Pakiet odbiorowy](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/05-prototyp.zip) |
+
+<a name="pliki-w-pakietach"></a>
+## Pliki w pakietach
+
+W [badaniu cyklometru z 27 listopada](../../../badania/cyklometr/MSC_RESEARCH_2026-11-27.zip) oba przebiegi księgowania są w `msc_research/experiments/process_balance_probe_results.json`, a dziesięć sprawdzeń adaptera w `msc_research/experiments/lab_mutator_adapter/transfer_results.json`. W tym samym archiwum znajduje się pełna specyfikacja `msc_research/ARCHITECTURE.md`.
+
+W [pakiecie Meta-BOM](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/03-meta-bom.zip) pojedyncze wykonania zapisano w `metabom/gpulab/hardware_rows.csv`. Historia cofnięcia zgody znajduje się w `metabom/manifest/examples/historical-revoked.json`, a wynik oceny mandatu i skutku w `metabom/manifest/results.json`.
+
+W [pakiecie prototypu](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/05-prototyp.zip) plik `pilot_v1/results/acceptance_cases.csv` zawiera decyzje dla chronionej ścieżki. W `pilot_v1/results/acceptance_observer.csv` zapisano oddzielne wyniki odczytu rzeczywistych skutków.
+

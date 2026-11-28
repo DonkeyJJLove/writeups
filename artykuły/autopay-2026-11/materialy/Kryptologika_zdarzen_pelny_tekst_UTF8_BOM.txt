@@ -1,0 +1,191 @@
+﻿# Kryptologika zdarzeń
+
+## Jak z rozproszonych śladów odtwarzać niewidoczny stan procesu
+
+Większości ważnych stanów świata nie obserwujemy bezpośrednio. Geofizyk nie zagląda do wnętrza Ziemi, astronom zazwyczaj nie widzi planety krążącej wokół odległej gwiazdy, lekarz nie obserwuje choroby jako osobnego przedmiotu, a operator systemu komputerowego nie widzi bezpośrednio wszystkich operacji wykonywanych przez procesor, sterownik i urządzenie. Dostępne są przede wszystkim skutki: czas nadejścia fali, zmiana jasności gwiazdy, wynik badania, wpis w dzienniku, pakiet sieciowy, wzrost temperatury, odpowiedź modułu albo zmiana poboru prądu.
+
+Na podstawie tych śladów trzeba odtworzyć stan, który je wytworzył. Kierunek fizyczny można zapisać jako `stan ukryty -> skutki obserwowalne`. Analityk pracuje w kierunku przeciwnym: `skutki obserwowalne + model -> oszacowanie stanu ukrytego`. Ten drugi kierunek jest podstawą kryptologiki zdarzeń.
+
+Kryptologika zdarzeń nie jest nową nazwą kryptografii ani nazwą ugruntowanej dziedziny akademickiej. Jest propozycją połączenia kryptografii, analizy czasu, zagadnień odwrotnych, estymacji stanu, wnioskowania bayesowskiego, analizy przyczynowej i obserwacji fizycznych w celu ustalania, co rzeczywiście wydarzyło się w systemie. Jej przedmiotem nie jest wyłącznie ochrona wiadomości. Jest nim wiarygodność twierdzeń o zdarzeniach.
+
+System może twierdzić, że klucz został utworzony, operacja zatwierdzona, polecenie wykonane, plik podpisany, urządzenie uruchomione albo proces zakończony powodzeniem. Każde takie twierdzenie jest hipotezą dotyczącą stanu, którego często nie można odczytać bezpośrednio. Można natomiast sprawdzić, jakie ślady powinien pozostawić ten stan i czy ślady te rzeczywiście występują.
+
+## Zagadnienia odwrotne
+
+Formalną nazwą najważniejszej klasy takich problemów są zagadnienia odwrotne. W zagadnieniu prostym znamy stan lub przyczynę i na podstawie modelu przewidujemy skutek. Można to zapisać jako `H -> E`, gdzie `H` oznacza stan ukryty, a `E` obserwowalny efekt.
+
+Znając położenie satelity, stan jego zegara i warunki propagacji, można przewidzieć czas nadejścia sygnału. Znając budowę wnętrza Ziemi, można przewidzieć przebieg fal sejsmicznych. Znając ustawienie maszyny szyfrującej, można obliczyć szyfrogram. Znając komendę, konfigurację i stan urządzenia, można przewidzieć odpowiedź, pobór energii i zmianę temperatury.
+
+W zagadnieniu odwrotnym widzimy efekt i próbujemy odtworzyć stan, który go spowodował. Zapis ma wtedy postać `E + M -> H_hat`, gdzie `M` oznacza model, a `H_hat` oszacowanie stanu ukrytego. Z czasów nadejścia sygnałów wyznacza się pozycję odbiornika. Z przebiegu fal sejsmicznych rekonstruuje się strukturę geologiczną. Z szyfrogramu, wiedzy o maszynie i dodatkowych ograniczeń zawęża się możliwe ustawienia klucza.
+
+Jacques Hadamard zauważył, że dobrze postawiony problem powinien mieć rozwiązanie, rozwiązanie powinno być jednoznaczne, a niewielka zmiana danych nie powinna powodować ogromnej zmiany wyniku. Wiele zagadnień odwrotnych nie spełnia tych warunków. Rozwiązanie może nie istnieć, może istnieć wiele równie dopuszczalnych rozwiązań albo wynik może być skrajnie wrażliwy na drobny błąd pomiaru.
+
+To dlatego pojedynczy pomiar prądu nie wystarcza do jednoznacznego określenia, jaka operacja została wykonana. Ten sam ślad energetyczny może mieć kilka przyczyn. Jeden sygnał satelitarny nie pozwala wyznaczyć pełnej pozycji odbiornika. Jeden objaw nie rozstrzyga diagnozy. Jeden wpis w logu nie dowodzi, że deklarowana operacja została wykonana fizycznie.
+
+Andriej Tichonow rozwinął metody regularyzacji, które stabilizują takie rekonstrukcje. Do obserwacji dodaje się wiedzę o tym, jakie rozwiązania są fizycznie możliwe, zgodne z wcześniejszym stanem, dopuszczalne przez konstrukcję systemu albo wystarczająco regularne. Regularyzacja nie tworzy wiedzy z niczego. Ogranicza przestrzeń możliwych odpowiedzi i zmniejsza podatność wyniku na szum.
+
+W kryptologice zdarzeń funkcję regularyzacji mogą pełnić zasady działania urządzenia, topologia systemu, polityka uprawnień, dopuszczalne przejścia stanów, granice czasowe, prawa fizyki i ograniczenia kryptograficzne. Klucz nie może zostać użyty przed utworzeniem. Odpowiedź urządzenia nie może fizycznie poprzedzać polecenia, które ją wywołało. Podpis nie może zostać poprawnie zweryfikowany przy użyciu klucza, który nie należał do deklarowanego podmiotu. Zmiana temperatury nie może pojawić się natychmiast, jeżeli znana bezwładność cieplna urządzenia wymaga czasu.
+
+## Wnioskowanie pośrednie i abdukcja
+
+Wnioskowanie pośrednie jest szerszą zasadą poznawczą. Polega na ustalaniu niedostępnego stanu na podstawie jego obserwowalnych następstw. Zagadnienie odwrotne opisuje matematyczny problem rekonstrukcji, natomiast abdukcja opisuje tworzenie hipotezy wyjaśniającej obserwacje.
+
+Abdukcja jest wnioskowaniem do najlepszego dostępnego wyjaśnienia. Jeżeli pojawia się określony skutek, analityk proponuje stan, który mógł go spowodować. Hipoteza nie staje się przez to faktem. Musi jeszcze wytworzyć poprawne przewidywania i przetrwać porównanie z kolejnymi dowodami.
+
+Schemat wygląda następująco: `obserwacja -> hipoteza -> przewidywane skutki -> test -> aktualizacja pewności`. Jeżeli system zgłasza uruchomienie nadajnika i jednocześnie wzrasta pobór prądu, pojawia się hipoteza, że nadajnik rzeczywiście rozpoczął pracę. Jeżeli dodatkowo rejestrowana jest transmisja radiowa, zmiana temperatury stopnia mocy i prawidłowa odpowiedź urządzenia, hipoteza staje się znacznie silniejsza. Jeżeli prąd wzrósł, lecz transmisji nie było, należy rozważyć inne wyjaśnienia: awarię, uruchomienie innego obciążenia albo błędne przypisanie kanału telemetrycznego.
+
+Abdukcja nie jest dowolnym zgadywaniem. Jest kontrolowanym tworzeniem hipotez, których przewidywane skutki można sprawdzić. Dedukcja wyprowadza z hipotezy oczekiwane następstwa, natomiast obserwacje, statystyka i testy sprzeczności oceniają, czy następstwa te rzeczywiście wystąpiły.
+
+Wnioskowanie bayesowskie nadaje temu procesowi postać probabilistyczną. Zapis `P(H | E) = P(E | H) * P(H) / P(E)` opisuje, jak dowód zmienia ocenę hipotezy. `P(H | E)` oznacza prawdopodobieństwo hipotezy po uwzględnieniu obserwacji. `P(E | H)` określa, jak prawdopodobna byłaby obserwacja, gdyby hipoteza była prawdziwa. `P(H)` reprezentuje wcześniejszą wiedzę, a `P(E)` uwzględnia częstość samego efektu.
+
+W praktyce nie chodzi o mechaniczne wpisywanie wzoru Bayesa do każdego systemu. Chodzi o uczciwą zasadę: nowe dowody powinny zmieniać poziom zaufania do hipotezy, a siła tej zmiany zależy od jakości dowodu, niezależności źródła, dokładności czasu i liczby alternatywnych wyjaśnień.
+
+Zagadnienia odwrotne, abdukcja, wnioskowanie bayesowskie i modele przestrzeni stanów nie tworzą ścisłej hierarchii taksonomicznej. Są różnymi warstwami tego samego procesu poznawczego. Zagadnienie odwrotne określa problem rekonstrukcji, abdukcja tworzy możliwe wyjaśnienie, statystyka ocenia jego wiarygodność, a model dynamiczny opisuje, jak stan zmienia się w czasie.
+
+## Jeden mechanizm w wielu naukach
+
+W sejsmologii stanem ukrytym jest struktura wnętrza Ziemi, a obserwacjami są czasy nadejścia i kształt fal sejsmicznych rejestrowanych przez stacje pomiarowe. Nikt nie obserwuje bezpośrednio granicy płaszcza i jądra. Jej właściwości rekonstruuje się na podstawie wpływu, jaki wywiera na propagację fal.
+
+W astronomii planeta może pozostawać niewidoczna, lecz podczas przejścia przed tarczą gwiazdy powoduje okresowe zmniejszenie jej jasności. Może też grawitacyjnie poruszać gwiazdą, co ujawnia się jako przesunięcie dopplerowskie linii widmowych. Z tych skutków wnioskuje się o istnieniu, orbicie, rozmiarze albo masie planety.
+
+W fizyce wysokich energii cząstki często nie obserwuje się jako trwałego obiektu. Wnioskuje się o niej na podstawie produktów rozpadu, rozkładu energii, pędu i brakujących wielkości. Stan ukryty ujawnia się przez zestaw skutków zgodnych z przewidywanym modelem.
+
+Paleoklimatologia rekonstruuje temperaturę i opady z czasów, w których nie prowadzono pomiarów instrumentalnych. Śladami są proporcje izotopów w rdzeniach lodowych, słoje drzew, osady, pyłki i korale. Dawna temperatura pozostaje stanem ukrytym, a materia przechowuje jej pośredni zapis.
+
+Diagnostyka medyczna działa w podobnym schemacie. Stan chorobowy jest hipotezą wyjaśniającą objawy, wyniki badań, obrazowanie i dynamikę zmian. Dodatni wynik testu nie oznacza automatycznie pewnej choroby. Jego znaczenie zależy od czułości badania, swoistości, częstości choroby i pozostałych dowodów.
+
+Wspólny mechanizm można zapisać jako `niedostępny stan -> mierzalny ślad -> model -> rekonstrukcja`. Kryptologika zdarzeń przenosi ten mechanizm do systemów cyfrowych, kryptograficznych i cyberfizycznych.
+
+## Bomba kryptologiczna jako przykład wnioskowania pośredniego
+
+Mechanizm bomby kryptologicznej i mechanizm opisywany w kryptologice zdarzeń są przykładami tej samej ogólnej zasady wnioskowania pośredniego: stan ukryty jest potwierdzany przez obserwację skutków, a nie przez bezpośredni odczyt.
+
+Polska bomba kryptologiczna i późniejsza brytyjska Bombe nie były tą samą maszyną i nie wykonywały identycznego algorytmu. Łączył je jednak ten sam typ problemu. Ustawienia maszyny szyfrującej były stanem ukrytym, natomiast szyfrogram był skutkiem działania tego stanu.
+
+Maszyna nie „widziała” poprawnego klucza. Sprawdzała, czy określona hipoteza dotycząca ustawień jest zgodna z obserwowanymi zależnościami. Schemat miał postać `hipoteza ustawień -> przewidywane zależności -> porównanie z szyfrogramem`. Gdy pojawiała się sprzeczność, hipoteza była odrzucana. Gdy sprzeczności nie wykryto, ustawienie pozostawało kandydatem do dalszej weryfikacji.
+
+Bomba nie musiała od razu udowodnić, że dane ustawienie jest prawdziwe. Jej siła polegała na eliminowaniu ogromnej liczby stanów niemożliwych. Zagadnienie odwrotne było stabilizowane przez dodatkową wiedzę: konstrukcję maszyny, procedury jej użycia, przewidywane fragmenty tekstu i logiczne zależności między znakami.
+
+To ten sam ogólny ruch poznawczy, który pojawia się w kryptologice zdarzeń. Nie obserwuje się bezpośrednio użycia klucza, wykonania operacji ani rzeczywistego przejścia urządzenia do określonego stanu. Obserwuje się ślady i eliminuje hipotezy niezgodne z czasem, kryptografią, fizyką i pozostałymi dowodami.
+
+## GPS jako dynamiczne zagadnienie odwrotne
+
+GPS również nie przekazuje odbiornikowi gotowej pozycji. Satelity nadają sygnały czasu, dane orbitalne i informacje potrzebne do obliczeń. Odbiornik mierzy pseudoodległości i poszukuje takiego położenia oraz błędu własnego zegara, które najlepiej wyjaśniają obserwowane czasy nadejścia sygnałów.
+
+Pojedynczy pomiar można zapisać jako `rho_i = R_i + c(dt_r - dt_i) + I_i + T_i + M_i + epsilon_i`. `rho_i` oznacza pseudoodległość do satelity `i`, `R_i` odległość geometryczną, `c` prędkość światła, `dt_r` błąd zegara odbiornika, `dt_i` błąd zegara satelity, `I_i` i `T_i` wpływ jonosfery oraz troposfery, `M_i` wielodrogowość, a `epsilon_i` pozostały błąd pomiaru.
+
+Odbiornik nie odczytuje pozycji. Rozwiązuje zagadnienie odwrotne. Hipotezą jest określone położenie i przesunięcie zegara, a testem zgodność przewidywanych pseudoodległości z pomiarami wielu satelitów. Wynik powinien być rozumiany jako `X = (pozycja, prędkość, czas, niepewność)`, a nie jako samotny punkt.
+
+Mechanizm bomby kryptologicznej i mechanizm GPS nie są tym samym algorytmem. Bomba przede wszystkim sprawdzała ograniczenia i eliminowała ustawienia prowadzące do sprzeczności. GPS rozwiązuje numeryczne zadanie estymacji oparte na modelu fizycznym. Wspólna pozostaje jednak zasada: `stan ukryty -> obserwowalne skutki -> model odwrotny -> oszacowanie stanu`.
+
+## Stan zmieniający się w czasie
+
+W wielu systemach nie wystarczy ustalić jednego stanu. Trzeba śledzić, jak zmienia się on w czasie. Do tego służą modele przestrzeni stanów. Ich ogólna postać może wyglądać tak: `H_t = f(H_{t-1}) + w_t` oraz `E_t = g(H_t) + v_t`.
+
+`H_t` oznacza stan ukryty w chwili `t`. Funkcja `f` opisuje jego ewolucję, a `w_t` nieprzewidywalność procesu. `E_t` jest obserwowalnym skutkiem, funkcja `g` wiąże stan z pomiarem, a `v_t` oznacza szum pomiarowy.
+
+Filtr Kalmana jest klasyczną metodą rekursywnego szacowania takiego stanu. Każdy nowy pomiar koryguje wcześniejsze przewidywanie, a siła korekty zależy od niepewności modelu i pomiaru. W odbiorniku nawigacyjnym stanem może być pozycja, prędkość i błąd zegara. W telemetrii satelitarnej stanem może być tryb pracy, zapas energii i kondycja podsystemów. W systemie kryptograficznym może nim być cykl życia klucza: utworzenie, aktywacja, użycie, rotacja, wycofanie i unieważnienie.
+
+Ukryte modele Markowa realizują podobną ideę w systemach, w których stan należy do określonego zbioru klas, a obserwacje mają rozkład zależny od tego stanu. W obu przypadkach pojedyncze zdarzenie nie jest samodzielną prawdą. Jest obserwacją, która może potwierdzić albo podważyć dotychczasową rekonstrukcję procesu.
+
+## Od obserwacji do rekordu
+
+W kryptologice zdarzeń trzeba rozróżnić ogólny efekt `E` od konkretnego rekordu obserwacji. Litera `E` pozostaje oznaczeniem obserwowalnego skutku w schemacie `H -> E`. Konkretny rekord należy oznaczyć innym symbolem, na przykład `R_k`.
+
+Strukturalny szablon rekordu może mieć postać `R_k = (źródło, czas zdarzenia, czas odbioru, wartość, niepewność, przyczyna, skrót, podpis)`. Zrekonstruowany fakt można zapisać jako `F_k = (twierdzenie, przedział czasu, poziom pewności, dowody, pochodzenie, sprzeczności)`.
+
+Zapisy `R_k` i `F_k` nie są pełnym formalizmem matematycznym. Są szablonami strukturalnymi pokazującymi, jakie informacje powinny zostać zachowane w rekordzie obserwacji i w wyniku rekonstrukcji. Pełna formalizacja wymagałaby jeszcze określenia typów danych, dziedzin wartości, relacji czasowych, reguł przyczynowych, modelu zaufania, sposobu obliczania niepewności i warunków uznania hipotezy za potwierdzoną albo odrzuconą.
+
+Sama lista pól nie rozwiązuje zagadnienia odwrotnego. Zapewnia jedynie uporządkowaną reprezentację materiału dowodowego. Wnioskowanie rozpoczyna się dopiero wtedy, gdy rekordy zostają powiązane modelem procesu, ograniczeniami fizycznymi, relacjami czasowymi i regułami oceny sprzeczności.
+
+## Podpis nie jest prawdą
+
+Kryptografia może potwierdzić, że komunikat pochodzi od posiadacza określonego klucza i nie został zmieniony po podpisaniu. Nie może sama potwierdzić, że treść komunikatu odpowiada rzeczywistości. Zasadę tę można zapisać jako `Autentyczność(R_k) != Prawdziwość(R_k)`.
+
+Uszkodzony czujnik może poprawnie podpisać błędny pomiar. Skompromitowane urządzenie może podpisać nieprawdziwe oświadczenie. Poprawnie działająca aplikacja może zgłosić wykonanie operacji, która została zatrzymana na poziomie sterownika, magistrali albo urządzenia.
+
+Kryptografia odpowiada więc na pytanie: „kto utworzył rekord i czy został on zmieniony?”. Zagadnienie odwrotne odpowiada na pytanie: „jaki stan najlepiej wyjaśnia wszystkie rekordy?”. Telemetria fizyczna pyta: „czy deklarowane działanie pozostawiło oczekiwany skutek?”. Analiza przyczynowa sprawdza: „czy zdarzenia mogły zajść w deklarowanej kolejności?”.
+
+Dopiero połączenie tych odpowiedzi tworzy podstawę faktu operacyjnego.
+
+## Prąd jako ślad wykonania
+
+Log programowy może stwierdzić, że polecenie zostało wykonane. Nie oznacza to jeszcze, że urządzenie fizycznie wykonało operację. Najprostszy łańcuch ma postać `polecenie -> wykonanie -> zmiana obciążenia -> pomiar`.
+
+Obserwator pracuje w przeciwną stronę: `pomiar -> hipoteza o wykonaniu`. Jeżeli po wydaniu komendy pojawia się oczekiwana zmiana poboru prądu, wzrasta wiarygodność hipotezy, że sprzęt rzeczywiście zareagował. Jeżeli nie pojawia się żaden ślad, deklaracja oprogramowania wymaga dodatkowej weryfikacji.
+
+Prąd nie jest jednak bezpośrednim zapisem funkcji. Ten sam poziom obciążenia może powstać w wyniku działania różnych urządzeń, a wiele procesów może korzystać ze wspólnej magistrali zasilającej. Dlatego obserwację energetyczną należy łączyć z czasem komendy, aktywnością magistrali, temperaturą, transmisją radiową, stanem urządzenia i wynikiem końcowym.
+
+Znaczenie ma również opóźnienie między deklaracją programową a reakcją fizyczną. Można je zapisać jako `delta_t = t_fizyczny - t_deklarowany`. Jeżeli różnica odpowiada znanej charakterystyce urządzenia, oba kanały wzajemnie się potwierdzają. Jeżeli reakcja występuje zbyt wcześnie, zbyt późno albo nie pojawia się wcale, model procesu traci spójność.
+
+Prąd jest więc jednym z dowodów pośrednich. Nie mówi samodzielnie, jaka operacja została wykonana, ale pomaga sprawdzić, czy cyfrowa deklaracja pozostawiła fizyczny skutek.
+
+## Jak kryptologika zdarzeń obserwuje klucz
+
+Operator systemu kryptograficznego nie powinien otrzymywać wartości klucza i zwykle nie ma możliwości bezpośredniego sprawdzenia jego fizycznego stanu w module. Dostaje wyłącznie obserwacje poboczne: komunikaty, liczniki, znaczniki czasu, odpowiedzi modułu, stan asocjacji bezpieczeństwa, wynik uwierzytelnienia, reakcję drugiej strony komunikacji oraz, jeżeli architektura na to pozwala, zsynchronizowaną telemetrię energetyczną. Jest to sytuacja analogiczna do odbiornika GPS, który nie otrzymuje gotowych współrzędnych, lecz obserwuje czasy nadejścia sygnałów.
+
+Dla każdego zdarzenia związanego z kluczem można utworzyć rekord `R_k`, ale sam rekord nie jest jeszcze faktem. Stan ukryty można opisać schematem `H_t = (stan klucza, aktywna asocjacja, licznik rzeczywisty, moment rzeczywistej zmiany)`. Stan klucza określa, czy klucz został utworzony, aktywowany, użyty, wycofany albo zniszczony. Aktywna asocjacja wskazuje kanał, kierunek transmisji i kontekst, w którym klucz rzeczywiście obowiązuje. Licznik rzeczywisty oznacza stan mechanizmu antyreplay w module, który nie musi być równy wartości zgłoszonej przez aplikację. Moment rzeczywistej zmiany określa chwilę, w której przejście stanu nastąpiło w sprzęcie, a nie chwilę, w której oprogramowanie zapisało komunikat.
+
+Ostatnia niewiadoma jest szczególnie ważna. W systemie rozproszonym czas zgłoszenia i czas wykonania nie są tym samym. Różnica między nimi wpływa na interpretację pozostałych obserwacji podobnie jak błąd zegara odbiornika wpływa na rozwiązanie GPS. Nie oznacza to, że oba zjawiska są fizycznie identyczne. Oznacza jedynie, że w obu problemach nieznane przesunięcie czasowe trzeba oszacować razem z pozostałymi składnikami stanu.
+
+## Model pomiaru dla zdarzenia kryptograficznego
+
+Aby uniknąć przeciążenia symbolu `R`, konkretną wartość obserwowaną w kanale `i` oznaczmy jako `Y_i`. Uproszczony model pomiaru może mieć postać:
+
+`Y_i = D_i(H) + κ_i(t_deklarowany_i - t_rzeczywisty_i) + Φ_i + Λ_i + ε_i`
+
+Równoważny zapis bez symboli greckich, przydatny w środowiskach obsługujących wyłącznie ASCII, brzmi:
+
+`Y_i = D_i(H) + kappa_i*(t_deklarowany_i - t_rzeczywisty_i) + Phi_i + Lambda_i + epsilon_i`
+
+`D_i(H)` oznacza wartość przewidywaną w kanale `i`, gdyby hipoteza o stanie `H` była prawdziwa. Dla odpowiedzi modułu może to być oczekiwany kod wyniku, dla licznika antyreplay oczekiwana zmiana wartości, dla kanału energetycznego oczekiwany kształt sygnatury, a dla drugiej strony łącza oczekiwany wynik uwierzytelnienia ramki.
+
+Składnik `κ_i(t_deklarowany_i - t_rzeczywisty_i)` opisuje wpływ rozbieżności czasowej na obserwację. Współczynnik `κ_i` przelicza błąd czasu na błąd właściwy dla danego kanału. `Φ_i` reprezentuje zniekształcenia protokołowe, takie jak kolejki, retransmisje, buforowanie i opóźnienia planisty. `Λ_i` opisuje niejednoznaczność kanału fizycznego, analogiczną funkcjonalnie do wielodrogowości: ten sam wzrost poboru prądu albo podobna aktywność magistrali mogły zostać wywołane przez inny proces. `ε_i` jest szumem pomiarowym wynikającym między innymi z rozdzielczości zegara, częstotliwości próbkowania, kwantyzacji i zakłóceń czujnika.
+
+Jest to model schematyczny, a nie uniwersalne równanie obowiązujące dla każdego modułu kryptograficznego. Poszczególne kanały mogą być skalarne, wektorowe, dyskretne albo binarne, dlatego pełny system powinien posiadać osobne funkcje obserwacji `h_i(H)` i osobne modele błędu. Sens zapisu pozostaje jednak ścisły: obserwacja składa się z przewidywanego skutku stanu ukrytego oraz zniekształceń czasowych, protokołowych, fizycznych i pomiarowych.
+
+## Dlaczego jedno zdarzenie nie wystarcza
+
+W klasycznym rozwiązaniu GPS trzeba wyznaczyć trzy współrzędne i przesunięcie zegara odbiornika, dlatego potrzebne są co najmniej cztery niezależne obserwacje. W kryptologice zdarzeń liczba i rodzaj niewiadomych zależą od architektury, lecz zasada identyfikowalności pozostaje taka sama: liczba niezależnych ograniczeń musi wystarczyć do rozróżnienia dopuszczalnych hipotez.
+
+Sam log aplikacji dostarcza twierdzenia o działaniu, ale pozostaje zależny od stanu aplikacji i jej modelu świata. Odpowiedź modułu kryptograficznego tworzy drugi kanał. Zmiana licznika antyreplay dostarcza kolejnego ograniczenia. Sygnatura energetyczna potwierdza, że w określonym czasie zmieniło się fizyczne obciążenie, lecz sama nie przesądza, jaka funkcja je wywołała. Przyjęcie i poprawne uwierzytelnienie kolejnej ramki przez drugą stronę komunikacji stanowi następny dowód, częściowo niezależny od lokalnych logów.
+
+Nadmiar obserwacji pozwala nie tylko oszacować stan, lecz także wykrywać pomiary odstające. Jeżeli log twierdzi, że klucz został aktywowany, ale moduł nie potwierdza operacji, licznik pozostaje bez zmian, druga strona odrzuca ramki, a w przewidywanym przedziale czasu nie pojawia się odpowiednia aktywność fizyczna, hipoteza o skutecznej aktywacji staje się mało wiarygodna. Pojedynczy kanał nie jest wtedy uznawany za prawdę tylko dlatego, że jego rekord został poprawnie podpisany.
+
+## Rozwiązanie iteracyjne
+
+Rekonstrukcja może zaczynać się od hipotezy początkowej `H_0`, zbudowanej na podstawie ostatniego potwierdzonego stanu i nowych deklaracji systemu. Dla każdego kanału oblicza się następnie obserwację przewidywaną przez `H_0` i porównuje ją z wartością rzeczywiście zmierzoną. Różnica jest resztą pomiarową, którą można zapisać jako `r_i(H) = Y_i - h_i(H)`.
+
+System poszukuje takiego stanu, który minimalizuje łączną niezgodność, uwzględniając różną jakość kanałów. Schematycznie można zapisać `H_hat = argmin_H sum_i w_i * r_i(H)^2`, gdzie `w_i` zależy od niepewności i wiarygodności obserwacji. Dla danych dyskretnych, logicznych albo silnie nieliniowych funkcja kosztu może mieć inną postać niż suma kwadratów.
+
+Proces jest analogiczny do iteracyjnego rozwiązania najmniejszych kwadratów lub metody Gaussa-Newtona stosowanej w wielu odbiornikach GNSS, ale nie jest dosłownie tym samym algorytmem. Jeżeli jedna z obserwacji przekracza fizycznie lub protokołowo dopuszczalny zakres, trzeba sprawdzić zarówno hipotezę o stanie, jak i jakość samego kanału. Ślad energetyczny pojawiający się przed rzeczywistym wydaniem komendy może oznaczać błędną korelację czasu, inną przyczynę aktywności albo niepełny model. Dopiero gdy alternatywne wyjaśnienia zostaną odrzucone, obserwacja staje się podstawą do zmiany rekonstrukcji.
+
+## Wymiar czasowy i filtr stanu
+
+Klucz nie jest pojedynczym zdarzeniem, lecz obiektem posiadającym cykl życia: utworzenie, przygotowanie, aktywacja, użycie, rotacja, wycofanie, unieważnienie i zniszczenie. Przejścia te zachodzą w czasie i podlegają ograniczeniom. Klucz nie powinien zostać użyty przed aktywacją ani po potwierdzonym zniszczeniu, chyba że któryś z wcześniejszych faktów był błędnie zrekonstruowany.
+
+Model dynamiczny można zapisać jako `H_t = f(H_{t-1}) + w_t` oraz `Y_t = g(H_t) + v_t`. Pierwsze równanie opisuje ewolucję stanu klucza, a drugie sposób, w jaki stan wytwarza obserwacje. Każda nowa ramka, odpowiedź modułu, zmiana licznika, pomiar prądu albo reakcja drugiej strony koryguje wcześniejsze oszacowanie.
+
+Filtr Kalmana jest właściwy dla określonej klasy modeli, przede wszystkim liniowych lub lokalnie linearyzowanych i opisanych rozkładami zbliżonymi do gaussowskich. Cykl życia klucza ma w dużej części charakter dyskretny, dlatego praktyczny system może wymagać rozszerzonego filtru Kalmana, filtru cząsteczkowego, ukrytego modelu Markowa, automatu stanów albo rozwiązania hybrydowego. Najważniejsza pozostaje zasada rekursywna: nowa obserwacja nie zastępuje automatycznie całej historii, lecz aktualizuje ocenę stanu z siłą zależną od swojej niepewności.
+
+Jeżeli moduł zgłasza użycie klucza, który według dotychczasowej rekonstrukcji powinien być już wycofany, system nie powinien ślepo przyjmować ani nowego komunikatu, ani starego modelu. Powinien zarejestrować innowację, ocenić możliwość błędu czasu, odczytać licznik, sprawdzić asocjację, zweryfikować reakcję drugiej strony i poszukać fizycznych śladów operacji. Sprzeczność jest informacją, a nie powodem do automatycznego wyboru wygodniejszej wersji zdarzeń.
+
+## Od listy logów do grafu procesu
+
+Zwykły log jest liniową listą. Rzeczywisty proces jest zwykle grafem. Dwa zdarzenia mogą zajść równolegle, jedno może być opóźnionym raportem, a inne skutkiem operacji wykonanej wcześniej w innym urządzeniu.
+
+Plik może przedstawiać `R1 -> R2 -> R3 -> R4`, podczas gdy rzeczywisty proces miał strukturę `R1 -> R2`, `R1 -> R3`, `R2 || R3`, `R2 + R3 -> R4`. Symbol `||` oznacza równoległość albo brak wystarczającego dowodu, aby ustalić jednoznaczną kolejność.
+
+Kolejność linii jest właściwością zapisu. Kolejność zdarzeń jest właściwością procesu. Uznanie pozycji rekordu w pliku za dowód przyczynowości może prowadzić do zbudowania spójnej, lecz fałszywej historii.
+
+Kryptologika zdarzeń nie pyta wyłącznie, co zapisano. Pyta, jaki ukryty przebieg procesu mógł wytworzyć dostępny zbiór śladów, które hipotezy są niemożliwe, które pozostają dopuszczalne i jak zmieni się ocena po nadejściu kolejnej obserwacji. Proces rekonstrukcji można zapisać jako `rekordy R_k -> hipotezy -> przewidywane skutki -> testy -> eliminacja sprzeczności -> fakt F_k`.
+
+## Fakt jako wynik rekonstrukcji
+
+Fakt operacyjny nie jest pojedynczym wpisem. Jest wynikiem rekonstrukcji stanu ukrytego z wielu częściowo niezależnych obserwacji. Bomba kryptologiczna zawężała możliwe ustawienia maszyny na podstawie zależności pozostawionych w szyfrogramie. GPS rekonstruuje położenie na podstawie czasów nadejścia sygnałów. Kryptologika zdarzeń odtwarza stan klucza na podstawie logów, odpowiedzi modułu, liczników, reakcji drugiej strony, czasu oraz śladów fizycznych.
+
+Najkrótszy zapis tej zasady brzmi: `Fakt = obserwacje + model + czas + pochodzenie + niepewność + test sprzeczności + potwierdzenie`.
+
+Operator nigdy nie „widzi” bezpośrednio, że klucz został prawidłowo użyty. Widzi rozproszone i częściowo niezależne ślady, a następnie wnioskuje o stanie klucza jako o hipotezie, która najlepiej wyjaśnia cały materiał dowodowy i pozostaje zgodna z regułami protokołu, czasu, kryptografii oraz fizyki. Jest to ten sam ogólny typ zagadnienia odwrotnego co w GPS, lecz przestrzeń stanu nie opisuje współrzędnych w przestrzeni fizycznej. Opisuje stan obiektu kryptograficznego rozciągnięty w czasie.
+
+Fakt nie znajduje się w pierwszej linii logu. Jest hipotezą o stanie ukrytym, która przetrwała konfrontację z wieloma niezależnymi śladami rzeczywistości.

@@ -4,7 +4,11 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
-## Najnowsze materiały — eksplozja semantyczna i cyklometr
+## Incydent Autopay w listopadzie 2026 r.
+
+[Nieuprawniony dostęp w Autopay i prewencyjne zastrzeżenia kart](./autopay-2026-11/README.md) zestawia komunikaty operatora i decyzje wydawców kart z pomiarami kontroli wykonania. [Rejestr dowodów](./autopay-2026-11/materialy/README.md#rejestr-zrodel) prowadzi do dokumentów operatora i wydawców kart. [Materiały LAB](./autopay-2026-11/materialy/README.md) zawierają raporty i wyniki użyte w porównaniu.
+
+## Eksplozja semantyczna i cyklometr
 
 **Raport → walidacja empiryczna → materiały do reprodukcji**
 

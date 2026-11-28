@@ -36,6 +36,10 @@ badania/
 
 ## 1. AI, SaaS, Cloud, architektura i bezpieczeństwo systemowe
 
+### Incydent Autopay i kontrola wykonania
+
+[Artykuł z 28 listopada 2026 r.](../artykuły/autopay-2026-11/README.md) zestawia przebieg incydentu z badaniami LION, IOAC i Meta-BOM. [Materiały pomiarowe i wersje źródeł](../artykuły/autopay-2026-11/materialy/README.md) · [Rejestr dowodów](../artykuły/autopay-2026-11/materialy/README.md#rejestr-zrodel).
+
 ### Najnowsza linia: AI-Driven Security / Security Model Boundary
 
 - [`Strategia bezpieczeństwa wobec AI-Driven Attacks pod presją wdrażania AI — badanie falsyfikacyjne Mo.pdf`](<Strategia bezpieczeństwa wobec AI-Driven Attacks pod presją wdrażania AI — badanie falsyfikacyjne Mo.pdf>) — pełne badanie falsyfikacyjne strategii bezpieczeństwa agentowego AI; obejmuje Security Model Boundary, Probabilistic–Deterministic Boundary, 1 000 000 realizacji Monte Carlo, 36 strategii, Pareto/tail-risk optimization, kontrfaktyczną falsyfikację, stress testing, adversarial search oraz model GREEN / AMBER / RED.

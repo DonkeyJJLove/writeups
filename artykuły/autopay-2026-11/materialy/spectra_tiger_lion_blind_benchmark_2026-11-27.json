@@ -1,0 +1,205 @@
+{
+  "title": "Ślepy benchmark mutacji kontraktów LION, w kontekście SPECTRA × TIGER × LION",
+  "date": "2026-11-27",
+  "location": "LION-AUTH-LAB (własny węzeł LAB)",
+  "repository": "DonkeyJJLove/ai_platform",
+  "repo_snapshot_manifest_source_head": "743cb77bdcc798dcb2d57e7dd389bd763ba81f41",
+  "qualification": "single-blind, synthetic, frozen-detector mutation testing, not an external double-blind validation",
+  "domain": "offline in-memory mutation testing of security guards in local source code",
+  "source_and_test_sha256": {
+    "cyber_lion/enterprise/mediation_falsification.py": "648551320dd96eddc4642d2e34bbf4c3716bcd50aff77b9cb4595c4049d8bdb4",
+    "cyber_lion/enterprise/runtime_currentness.py": "69c5c2a8f4ce620ce1a6f8c89d85afd2e19104d12afa8b6514900e7e92271a36",
+    "cyber_lion/enterprise/runtime_execution.py": "da6cf30fab004eb5fa3a576dffa99564a8e653817797a1249eef639fae81e53c",
+    "cyber_lion/enterprise/runtime_reconciliation.py": "8c1f9fff073a71480709073067e5078b0f7ef32a747181fef5ab7ba478004d59",
+    "cyber_lion/tests/test_mediation_falsification.py": "a56b049a05ffabf1951c2bfb32f932480ba23437205e0a91bccc976714967976",
+    "cyber_lion/tests/test_runtime_currentness.py": "578982b4c18f77443ffafb742c7adc7b1b7b27d193aa539f05d065208655db23",
+    "cyber_lion/tests/test_runtime_e2e_falsification.py": "a672a3ca9c39339a06468e9afba00644e2a72383ac5f441926d0d7b2c9cfb27d",
+    "cyber_lion/tests/test_runtime_execution.py": "bbb2ef1040097705f679bea2dbf8566d9a5687c60cfd1f55650950514d42d9c8",
+    "cyber_lion/tests/test_runtime_reconciliation.py": "15e8953fe968bd67d5e6508113f743183b03c8a962c284db6028aa1de43d59b9"
+  },
+  "suite_digest_sha256": "716c2ef77ebfcbf4c81a6970535af80ecd73c12b476f2cab6667797d6d9cc936",
+  "seed": 2601127,
+  "frozen_test_modules": [
+    "cyber_lion.tests.test_mediation_falsification",
+    "cyber_lion.tests.test_runtime_e2e_falsification",
+    "cyber_lion.tests.test_runtime_currentness",
+    "cyber_lion.tests.test_runtime_reconciliation",
+    "cyber_lion.tests.test_runtime_execution"
+  ],
+  "baseline": {
+    "passed": 52,
+    "total": 52,
+    "errors": 0,
+    "failures": 0
+  },
+  "methodology": {
+    "guard_census": "enumerated AST if-nodes whose consequent contains a raise, across chosen class methods; 64 source sites",
+    "blindness": "all pre-existing unit tests frozen; mutant identity/label not supplied to tests; no tuning after holdout results",
+    "mutations": [
+      "BYPASS: replace selected guard condition with False",
+      "OVERDENY: replace selected guard condition with True",
+      "SEMANTIC_EQUIV: replace condition E with True and E"
+    ],
+    "isolation": "new Python subprocess per mutant, mutation compiled in memory, no source changes",
+    "oracle": "LION existing unit test suite; detected means at least one test failure/error",
+    "assessment": "positive mutations are potential faults, not independently proven exploitable vulnerabilities"
+  },
+  "guard_sites": 64,
+  "total_cases": 192,
+  "metrics": {
+    "guard_bypass": {
+      "n": 64,
+      "detected": 17,
+      "not_detected": 47,
+      "estimate": 0.265625,
+      "ci95_wilson": [
+        0.172964,
+        0.384829
+      ]
+    },
+    "over_blocking": {
+      "n": 64,
+      "detected": 62,
+      "not_detected": 2,
+      "estimate": 0.96875,
+      "ci95_wilson": [
+        0.893027,
+        0.991388
+      ]
+    },
+    "semantically_equivalent_controls": {
+      "n": 64,
+      "detected": 0,
+      "not_detected": 64,
+      "estimate": 1.0,
+      "ci95_wilson": [
+        0.943376,
+        1.0
+      ]
+    },
+    "combined_faults": {
+      "n": 128,
+      "detected": 79,
+      "not_detected": 49,
+      "estimate": 0.617188,
+      "ci95_wilson": [
+        0.530732,
+        0.696814
+      ]
+    }
+  },
+  "module_breakdown": {
+    "mediation_falsification": {
+      "defects": 30,
+      "detected": 20,
+      "controls": 15,
+      "controls_passed": 15,
+      "defect_detection_pct": 66.7
+    },
+    "runtime_currentness": {
+      "defects": 28,
+      "detected": 16,
+      "controls": 14,
+      "controls_passed": 14,
+      "defect_detection_pct": 57.1
+    },
+    "runtime_execution": {
+      "defects": 54,
+      "detected": 34,
+      "controls": 27,
+      "controls_passed": 27,
+      "defect_detection_pct": 63.0
+    },
+    "runtime_reconciliation": {
+      "defects": 16,
+      "detected": 9,
+      "controls": 8,
+      "controls_passed": 8,
+      "defect_detection_pct": 56.2
+    }
+  },
+  "missed_guard_examples_partial": [
+    {
+      "module": "mediation_falsification",
+      "class": "SurfaceBindingResolver",
+      "method": "resolve",
+      "line": 19,
+      "guard": "surface not in inventory.surfaces",
+      "kind": "BYPASS"
+    },
+    {
+      "module": "runtime_execution",
+      "class": "RuntimeExecutionEngine",
+      "method": "execute",
+      "line": 96,
+      "guard": "not receipt.observed_events",
+      "kind": "BYPASS"
+    },
+    {
+      "module": "runtime_currentness",
+      "class": "EffectTimeCurrentnessGuardedSandbox",
+      "method": "_check",
+      "line": 44,
+      "guard": "(op.action, op.path) != (self._e.action_class, self._e.resource)",
+      "kind": "BYPASS"
+    },
+    {
+      "module": "runtime_execution",
+      "class": "RuntimeExecutionEngine",
+      "method": "_validate_bindings",
+      "line": 74,
+      "guard": "request.payload_digest != effect.payload_digest",
+      "kind": "BYPASS"
+    },
+    {
+      "module": "runtime_execution",
+      "class": "RuntimeExecutionEngine",
+      "method": "_validate_bindings",
+      "line": 68,
+      "guard": "request.runtime_identity_digest != admission.runtime_identity_digest or identity.digest() != admission.runtime_identity_digest",
+      "kind": "BYPASS"
+    },
+    {
+      "module": "runtime_currentness",
+      "class": "EffectTimeCurrentnessGuardedSandbox",
+      "method": "_check",
+      "line": 59,
+      "guard": "obs == LOST or not authority_contains(...)",
+      "kind": "BYPASS"
+    },
+    {
+      "module": "runtime_reconciliation",
+      "class": "RuntimeReconciler",
+      "method": "__init__",
+      "line": 23,
+      "guard": "actual != observer_trust.binding()",
+      "kind": "BYPASS"
+    },
+    {
+      "module": "mediation_falsification",
+      "class": "CompleteMediationReassessment",
+      "method": "reassess",
+      "line": 71,
+      "guard": "key in by_result",
+      "kind": "BYPASS"
+    }
+  ],
+  "network_attempts": 0,
+  "source_changed": false,
+  "harness_errors": 0,
+  "execution_elapsed_seconds": 25.786,
+  "conclusions": [
+    "Over-blocking mutations were detected more often than guard-bypass mutations (62/64 vs 17/64).",
+    "All 64 semantically equivalent controls were accepted.",
+    "Undetected mutants may be redundant, unreachable, or blocked by independent defenses; 47 bypass survivors are not 47 confirmed vulnerabilities.",
+    "The benchmark tests existing LION contract tests, not the actual autonomous SPECTRA/TIGER runtime or DWP.",
+    "No justified numerical probability of successful attack on DWP or zero-day discovery follows from these results."
+  ],
+  "limitations": [
+    "Synthetic operator-generated mutations; no independent ground-truth of exploitability.",
+    "Mutations from related guard sites are not independent; binomial CIs are descriptive.",
+    "Tests run on lab snapshot pinned in manifest; not an attestation of live current master.",
+    "No adversarial or vendor network probing.",
+    "Original SPECTRA/TIGER semantic engines not separately benchmarked."
+  ]
+}
