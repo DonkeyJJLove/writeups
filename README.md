@@ -12,7 +12,7 @@ W federacji **LION** `writeups` pełni role `ResearchCorpus`, `EvidenceSource` i
 
 | Cel | Punkt wejścia | Co znajduje się dalej |
 |---|---|---|
-| Prześledzić incydent Autopay z listopada 2026 i sprawdzić wyniki Meta-BOM | [Artykuł i wyniki prób ochrony](./artykuły/autopay-2026-11/README.md) | [Rejestr źródeł](./artykuły/autopay-2026-11/materialy/README.md#rejestr-zrodel) · [Wyniki testów ochrony odczytu i zapisu w Meta-BOM](./artykuły/autopay-2026-11/materialy/README.md#ponowna-weryfikacja-meta-bom) |
+| Prześledzić incydent Autopay z listopada 2026 i sprawdzić wyniki Meta-BOM | [Artykuł i wyniki prób ochrony](./artykuły/autopay-2026-11/README.md) | [Rejestr źródeł](./artykuły/autopay-2026-11/materialy/README.md#rejestr-zrodel) · [Wyniki testów ochrony odczytu i zapisu w Meta-BOM](./artykuły/autopay-2026-11/materialy/README.md#ponowna-weryfikacja-meta-bom) · [100 000 prób kontroli przelewu](https://github.com/DonkeyJJLove/meta-bom-ai/blob/c7b42c5098c32abd8dc605ef74a8354c043cac6d/badanie/proby-100000-2026-11-28/README.md) |
 | Zrozumieć zmierzony wpływ scaffolding semantycznego | [Nowy writeup HCL 4.3.3](./badania/heuristic-causal-lab-final-4.3/SEMANTIC_SCAFFOLDING_WRITEUP.md) | Wyniki, działanie warstwy kontekstu, granice sterowania i dowody |
 | Sprawdzić protokół, kod i przebieg eksperymentu | [Heuristic Causal Lab](./badania/heuristic-causal-lab-final-4.3/README.md) | Konfiguracja finalnego runu, 10 240 epizodów, grader i surowy transport |
 | Zobaczyć plan falsyfikacji następnej generacji HCL | [Prospektywny protokół HCL 4.4](./badania/heuristic-causal-lab-final-4.3/HCL_4_4_PROSPECTIVE_PROTOCOL.md) | Unicode/NFC/NFD, token-matched controls, ablacje relacji, mediacja budżetu, cross-model i mechanistic interpretability |
