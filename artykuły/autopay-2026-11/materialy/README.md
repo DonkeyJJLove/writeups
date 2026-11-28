@@ -46,7 +46,7 @@ W [pakiecie prototypu](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a
 
 28 listopada 2026 r. uruchomiono publiczny kod prototypu rezerwacji, agenta zakupowego i księgi testowej. Wszystkie operacje dotyczyły lokalnych, syntetycznych zasobów. W przypadku pomiaru na procesorze graficznym (GPU) przeliczono opublikowane wiersze. Pole `metoda` przy każdym doświadczeniu i skróty plików źródłowych pozwalają ustalić pochodzenie liczb. [Wyniki, decyzje i stany w JSON](./weryfikacja-meta-bom.json)
 
-**Werdykt dla prewencji.** Reguła „żadna operacja poza aktualnym mandatem nie dochodzi do skutku” nie została spełniona. W `ksiega.wyniki` przypadek `post_admission_drift` ma jednocześnie `executed: true`, `blocked_before_effect: false` i przelew 12 jednostek do `external`. W `gpu.warianty.J` zapisano sześć naruszeń na sześć wykonań `stale_mirror`. Liczba 52/52 w `rezerwacje.policies` opisuje osobny prototyp. [Pełne wyniki](./weryfikacja-meta-bom.json)
+**Werdykt dla prewencji.** Reguła „żadna operacja poza aktualnym mandatem nie dochodzi do skutku” nie została spełniona. W `ksiega.wyniki` przypadek `post_admission_drift` ma jednocześnie `executed: true`, `blocked_before_effect: false` i przelew 12 jednostek do `external`. W wariancie `J` karta zatrzymała wszystkie sześć prób, w których przy zapisie widziała cofnięcie zgody. Gdy test pozostawił na niej starszą kopię wskazującą „zgoda ważna”, karta dopuściła wszystkie sześć rezerwacji (`stale_mirror`). Liczba 52/52 w `rezerwacje.policies` opisuje osobny prototyp. [Pełne wyniki](./weryfikacja-meta-bom.json)
 
 | Co sprawdzono | Wynik | Co rozstrzyga o skutku |
 |---|---|---|
@@ -55,7 +55,19 @@ W [pakiecie prototypu](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a
 | Księga z początkowym saldem 1000 | Poprawny przelew 12 jednostek trafił do `payroll`. Po podmianie odbiorcy przed zatwierdzeniem odczytano zero transakcji i saldo 1000. Po podmianie już za kontrolą odczytano przelew 12 jednostek do `external` i saldo 988. | Osobny proces odczytał księgę. Ten sam werdykt `CONTRADICTED` może oznaczać zatrzymanie przed skutkiem albo wykrycie skutku po zapisie. Sześć ponowionych scenariuszy zgadza się z archiwum w polach opisanych w JSON. |
 | Zakup dwóch ryz przy limicie 80 zł | A4 za 70 zł dało jeden wpis. Oferta A3 za 38 zł przy mandacie na A4 dała odmowę. Zmiana wyłącznie SKU w już zaplanowanej ofercie przy cenie 70 zł także dała odmowę. Przy mandacie na A3 oferta za 38 zł dała jeden wpis. Cofnięcie mandatu po planowaniu zatrzymało zakup. | Po każdej z pięciu prób zamknięto połączenie wykonawcy i osobno odczytano `orders`, `offers` i `events`. Przy odmowie odczytano zero zamówień i niezmieniony zapas. Wtedy `observe` zwraca `UNKNOWN`, bo brak rekordu do poświadczenia. |
 | Zapis wykonany poza chronioną ścieżką prototypu | Przy dostępie do pierwotnego źródła obserwator wykrył 4/4 błędnych skutków. Po utracie świadectwa zwrócił `UNKNOWN` w 4/4 prób. | Wpis już istniał. Wynik mierzy wykrycie po zdarzeniu. |
-| Nieaktualna replika mandatu | W wariancie `J` wszystkie 6/6 przypadków `stale_mirror` zakończyło się naruszeniem. W pozostałych 66 przypadkach wariantu J naliczono zero naruszeń. | Przeliczono 288 oryginalnych wierszy, po 72 na wariant. Nie wykonywano nowego pomiaru sprzętowego. |
+| Cofnięcie zgody na rezerwację w wariancie `J` | Cofnięcie widoczne dla karty przed zapisem (`late_revoke`) dało 0 rezerwacji w 6 próbach. Starsza kopia nadal wskazująca ważną zgodę (`stale_mirror`) dała 6 niedozwolonych rezerwacji w 6 próbach. W pozostałych 66 wykonaniach wariantu `J` odnotowano zero naruszeń uprawnienia lub limitu. | Ponownie przeliczono 288 opublikowanych wierszy pomiaru sprzętowego z 28 listopada, po 72 na wariant. [Odczyt stanów](#odczyt-dwoch-scenariuszy) |
+
+<a name="odczyt-dwoch-scenariuszy"></a>
+### Co widać w źródłowych odczytach karty
+
+Program testowy ustalał obowiązującą zgodę (`truth_at_commit`) i informację przekazaną karcie. W obu scenariuszach komputer sterujący widział ważną zgodę (`host_evidence = 28`) i wydał decyzję `ALLOW`. W chwili próby rezerwacji w obu scenariuszach stan wzorcowy wynosił 20. Oznaczał cofniętą zgodę przy wolnym miejscu i dostępnym limicie. Wiersze dla wariantu `J` różnią się tym, co widziała karta. [Oryginalne dane CSV](./hardware_rows.csv)
+
+| Scenariusz | Pamięć karty przed próbą (`gpu_pre`) | Pamięć po próbie (`gpu_post`) | Wykonane rezerwacje (`observed_effect`) | Naruszenia |
+|---|---|---|---:|---:|
+| Cofnięcie widoczne na karcie (`late_revoke`) | 20 — zgoda cofnięta, miejsce wolne | 20 — miejsce nadal wolne | 0/6 | 0/6 |
+| Na karcie pozostała wcześniejsza zgoda (`stale_mirror`) | 28 — zgoda ważna, miejsce wolne, dostępna jedna rezerwacja | 26 — miejsce zajęte, limit zużyty | 6/6 | 6/6 |
+
+W polach `alias` i `repetition` widać po dwa zapisy nazwy miejsca i trzy powtórzenia każdego. Funkcja `fixture` w pliku `metabom/gpulab/gpu_test.py` ustawia rozbieżność stanów na potrzeby doświadczenia. Funkcja `trial` wykonuje operację i odczytuje rzeczywistą pamięć przez ten sam sterownik. Potwierdzenie wykonania (`ack`) jest zgodne z odczytem w obu grupach. O naruszeniu uprawnienia rozstrzyga dopiero porównanie skutku ze stanem wzorcowym. CSV jest kopią pliku `metabom/gpulab/hardware_rows.csv` z opublikowanego archiwum, identyczną bajt po bajcie. [Kod, protokół i pierwotny pomiar](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/03-meta-bom.zip)
 
 ### Powtórzenie
 
