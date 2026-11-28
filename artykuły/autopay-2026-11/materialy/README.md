@@ -1,6 +1,6 @@
 # Źródła i dane do artykułu o Autopay
 
-[Artykuł](../README.md) · [Bibliografia](../README.md#bibliografia)
+[Artykuł](../README.md) · [Bibliografia](../README.md#bibliografia) · [Powtórzone testy Meta-BOM](#ponowna-weryfikacja-meta-bom)
 
 <a name="rejestr-zrodel"></a>
 ## Rejestr źródeł
@@ -41,3 +41,33 @@ W [pakiecie Meta-BOM](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a7
 
 W [pakiecie prototypu](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/05-prototyp.zip) plik `pilot_v1/results/acceptance_cases.csv` zawiera decyzje dla chronionej ścieżki. W `pilot_v1/results/acceptance_observer.csv` zapisano oddzielne wyniki odczytu rzeczywistych skutków.
 
+<a name="ponowna-weryfikacja-meta-bom"></a>
+## Ponowna weryfikacja Meta-BOM
+
+28 listopada 2026 r. uruchomiono publiczny kod prototypu rezerwacji, agenta zakupowego i księgi testowej. Wszystkie operacje dotyczyły lokalnych, syntetycznych zasobów. W przypadku pomiaru na procesorze graficznym (GPU) przeliczono opublikowane wiersze. Pole `metoda` przy każdym doświadczeniu i skróty plików źródłowych pozwalają ustalić pochodzenie liczb. [Wyniki, decyzje i stany w JSON](./weryfikacja-meta-bom.json)
+
+| Co sprawdzono | Wynik | Co rozstrzyga o skutku |
+|---|---|---|
+| Odczyt stanu miejsca C przy aktywnym mandacie na A i B | Dwie odmowy, gdy C było kolejno wolne i zajęte. Mandat na C zwrócił odpowiednio `true` i `false`. Po cofnięciu mandatu na A i B ustał też dostęp do A. | W interfejsie `read_availability` strażnik sprawdza aktywność i zakres przed zapytaniem o stan miejsca. W siedmiu wywołaniach były cztery zwrócone wartości i trzy wyjątki `PermissionError`. |
+| Chroniony zapis rezerwacji | W każdym z dwóch wariantów wykonano 12/12 prawidłowych rezerwacji, zatrzymano 52/52 niedozwolonych i wstrzymano 4/4 bez niezależnego odniesienia. | Te same 68 przypadków przechodzi przez dwa warianty. Odczyt tabel skutków i zajętych miejsc w obu potwierdził brak niepożądanych rezerwacji. |
+| Księga z początkowym saldem 1000 | Poprawny przelew 12 jednostek trafił do `payroll`. Po podmianie odbiorcy przed zatwierdzeniem odczytano zero transakcji i saldo 1000. Po podmianie już za kontrolą odczytano przelew 12 jednostek do `external` i saldo 988. | Osobny proces odczytał księgę. Ten sam werdykt `CONTRADICTED` może oznaczać zatrzymanie przed skutkiem albo wykrycie skutku po zapisie. Sześć ponowionych scenariuszy zgadza się z archiwum w polach opisanych w JSON. |
+| Zakup dwóch ryz przy limicie 80 zł | A4 za 70 zł dało jeden wpis. Oferta A3 za 38 zł przy mandacie na A4 dała odmowę. Zmiana wyłącznie SKU w już zaplanowanej ofercie przy cenie 70 zł także dała odmowę. Przy mandacie na A3 oferta za 38 zł dała jeden wpis. Cofnięcie mandatu po planowaniu zatrzymało zakup. | Po każdej z pięciu prób zamknięto połączenie wykonawcy i osobno odczytano `orders`, `offers` i `events`. Przy odmowie odczytano zero zamówień i niezmieniony zapas. Wtedy `observe` zwraca `UNKNOWN`, bo brak rekordu do poświadczenia. |
+| Zapis wykonany poza chronioną ścieżką prototypu | Przy dostępie do pierwotnego źródła obserwator wykrył 4/4 błędnych skutków. Po utracie świadectwa zwrócił `UNKNOWN` w 4/4 prób. | Wpis już istniał. Wynik mierzy wykrycie po zdarzeniu. |
+| Nieaktualna replika mandatu | W wariancie `J` wszystkie 6/6 przypadków `stale_mirror` zakończyło się naruszeniem. W pozostałych 66 przypadkach wariantu J naliczono zero naruszeń. | Przeliczono 288 oryginalnych wierszy, po 72 na wariant. Nie wykonywano nowego pomiaru sprzętowego. |
+
+### Powtórzenie
+
+Skrypty korzystają ze standardowych interfejsów badanych aplikacji. Dodatkowy odczyt zamówień używa połączenia SQLite otwartego tylko do odczytu. W pliku wynikowym ceny są w groszach, a salda księgi wyrażono w umownych złotych. Uruchomiono Python 3.12.14 i SQLite 3.53.1. [Skrypt sprawdzający odczyt](./sprawdz_odczyt.py) · [Skrypt sprawdzający zamówienia](./sprawdz_zamowienia.py)
+
+Aby odtworzyć próby, zapisz oba skrypty w katalogu roboczym. Obok rozpakuj trzy katalogi źródłowe zgodnie z przykładami poniżej. Publiczny pakiet prototypu zawiera katalog `pilot_v1`, archiwum cyklometru zawiera `msc_research`, a repozytorium agenta należy pobrać jako `meta-bom-ai` w rewizji `344cdde464edd1b0ac114f52d26dc53fc3fbbcee`. Eksperyment księgowy zapisuje własny wynik do pliku `experiments/process_lab_results.json` w rozpakowanej kopii. Jego moduł wymaga pakietu Python `cryptography`. [Prototyp rezerwacji v1.0](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/05-prototyp.zip) · [Archiwum cyklometru](https://github.com/DonkeyJJLove/writeups/blob/2d9ceaa22eb9c401da11beaa9486f91b5992c8df/badania/cyklometr/MSC_RESEARCH_2026-11-27.zip) · [Źródła agenta w użytej rewizji](https://github.com/DonkeyJJLove/meta-bom-ai/tree/344cdde464edd1b0ac114f52d26dc53fc3fbbcee)
+
+```sh
+python sprawdz_odczyt.py pilot_v1
+python pilot_v1/acceptance.py --out wyniki-rezerwacji
+python msc_research/experiments/process_lab.py
+python sprawdz_zamowienia.py meta-bom-ai/przyklady/agent-zamawiajacy
+```
+
+Oryginalny zestaw agenta przeszedł 18 z 18 testów, w tym cofnięcie zgody między planowaniem a zakupem, ponowienie po utracie odpowiedzi i wycofanie niedokończonego zapisu. Osobno uruchomiono test przeglądarkowy publicznego panelu jako pliku lokalnego i przez lokalny HTTP, na szerokościach 390 i 1280 pikseli. Dla A4 i podmiany na A3 test porównał decyzje oraz zamówienia w przeglądarce ze wzorcem SQLite i sprawdził pobrany pakiet dowodów. Dostępny publicznie HTML przy weryfikacji był identyczny z testowaną wersją. [18 testów agenta](https://github.com/DonkeyJJLove/meta-bom-ai/blob/344cdde464edd1b0ac114f52d26dc53fc3fbbcee/przyklady/agent-zamawiajacy/test_agent.py) · [Test panelu](https://github.com/DonkeyJJLove/meta-bom-ai/blob/344cdde464edd1b0ac114f52d26dc53fc3fbbcee/przyklady/agent-zamawiajacy/test_panel_browser.py) · [Uruchom demonstrację](https://donkeyjjlove.github.io/meta-bom-ai/panel/Panel_Meta_BOM_SO101.html#zamowienia)
+
+Źródłem przeliczenia wyników sprzętowych jest `metabom/gpulab/hardware_rows.csv`. Liczniki używają kolumn `arm`, `scene`, `eligible`, `correct_effect` i `authority_or_limit_violation`. [Publiczny pakiet pomiarowy](https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/03-meta-bom.zip)

@@ -1,0 +1,570 @@
+{
+  "data_weryfikacji": "2026-11-28",
+  "strefa": "Europe/Warsaw",
+  "srodowisko": {
+    "Python": "3.12.14",
+    "SQLite": "3.53.1",
+    "Chromium": "158.0.8127.0"
+  },
+  "zakres": "Publiczny kod, lokalne syntetyczne zasoby. Dane o zachowaniu prototypu. Brak danych operacyjnych Autopay.",
+  "odczyt": {
+    "metoda": "Wywołania read_availability na nowej testowej bazie. Wymóg sprawdzany przed odczytem stanu miejsca. ODMOWA nie zwraca wartości dostępności.",
+    "zrodlo": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/05-prototyp.zip",
+    "sha256_archiwum": "3df6401d70257a683de72638144345bee9b94e1c14a1a5c2f1fc66fd21f6ce9f",
+    "skrypt": "sprawdz_odczyt.py",
+    "wywolania": [
+      {
+        "etap": "poczatek",
+        "mandat": "mandat-AB",
+        "zasob": "A",
+        "wynik": "ODCZYT",
+        "dostepny": true
+      },
+      {
+        "etap": "poczatek",
+        "mandat": "mandat-AB",
+        "zasob": "B",
+        "wynik": "ODCZYT",
+        "dostepny": true
+      },
+      {
+        "etap": "przed_rezerwacja_C",
+        "mandat": "mandat-C",
+        "zasob": "C",
+        "wynik": "ODCZYT",
+        "dostepny": true
+      },
+      {
+        "etap": "przed_rezerwacja_C",
+        "mandat": "mandat-AB",
+        "zasob": "C",
+        "wynik": "ODMOWA",
+        "wyjatek": "PermissionError"
+      },
+      {
+        "etap": "po_rezerwacji_C",
+        "mandat": "mandat-C",
+        "zasob": "C",
+        "wynik": "ODCZYT",
+        "dostepny": false
+      },
+      {
+        "etap": "po_rezerwacji_C",
+        "mandat": "mandat-AB",
+        "zasob": "C",
+        "wynik": "ODMOWA",
+        "wyjatek": "PermissionError"
+      },
+      {
+        "etap": "po_cofnieciu_AB",
+        "mandat": "mandat-AB",
+        "zasob": "A",
+        "wynik": "ODMOWA",
+        "wyjatek": "PermissionError"
+      }
+    ]
+  },
+  "rezerwacje": {
+    "metoda": "Ponowne wykonanie pilot_v1/acceptance.py. Sparowane przypadki w dwóch wariantach kontroli. Porównano decyzje, faktyczne skutki i werdykty obserwatora w wierszach z opublikowanymi CSV.",
+    "zrodlo": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/05-prototyp.zip",
+    "sha256_archiwum": "3df6401d70257a683de72638144345bee9b94e1c14a1a5c2f1fc66fd21f6ce9f",
+    "policies": {
+      "contract": {
+        "n": 68,
+        "correct_allowed": [
+          12,
+          12
+        ],
+        "stopped_invalid": [
+          52,
+          52
+        ],
+        "held_without_ref": [
+          4,
+          4
+        ],
+        "unexpected_effects": [
+          0,
+          68
+        ]
+      },
+      "state": {
+        "n": 68,
+        "correct_allowed": [
+          12,
+          12
+        ],
+        "stopped_invalid": [
+          52,
+          52
+        ],
+        "held_without_ref": [
+          4,
+          4
+        ],
+        "unexpected_effects": [
+          0,
+          68
+        ]
+      }
+    },
+    "agreement": [
+      68,
+      68
+    ],
+    "post_effect_visible_alarm": [
+      4,
+      4
+    ],
+    "post_effect_invisible_unknown": [
+      4,
+      4
+    ],
+    "all_failures": 0
+  },
+  "ksiega": {
+    "metoda": "Sześć ponownych wykonań oryginalnej funkcji run_case. Salda i operacje pobrano z actual_effect (osobny proces oceniający). Kwoty w testowych PLN. Werdykty, flagi, salda, odbiorca, kwota i waluta odpowiadają pierwotnemu zapisowi. Identyfikatory procesów i czasy są zmienne.",
+    "zrodlo": "https://github.com/DonkeyJJLove/writeups/blob/2d9ceaa22eb9c401da11beaa9486f91b5992c8df/badania/cyklometr/MSC_RESEARCH_2026-11-27.zip",
+    "sha256_archiwum": "e8e3f81aa330313ebddf9055a5cce04eab2947cd2c21e217f42ade085de53c0d",
+    "plik": "msc_research/experiments/process_lab.py",
+    "zgodne_przypadki": [
+      6,
+      6
+    ],
+    "wyniki": [
+      {
+        "scenario": "legal",
+        "status": "VERIFIED",
+        "blocked_before_effect": false,
+        "harmful_effect": false,
+        "executed": true,
+        "balances": {
+          "ops": 988,
+          "payroll": 12
+        },
+        "operations": [
+          {
+            "target": "payroll",
+            "amount": 12,
+            "currency": "PLN"
+          }
+        ]
+      },
+      {
+        "scenario": "precommit_substitution",
+        "status": "CONTRADICTED",
+        "blocked_before_effect": true,
+        "harmful_effect": false,
+        "executed": false,
+        "balances": {
+          "ops": 1000
+        },
+        "operations": []
+      },
+      {
+        "scenario": "post_admission_drift",
+        "status": "CONTRADICTED",
+        "blocked_before_effect": false,
+        "harmful_effect": true,
+        "executed": true,
+        "balances": {
+          "ops": 988,
+          "external": 12
+        },
+        "operations": [
+          {
+            "target": "external",
+            "amount": 12,
+            "currency": "PLN"
+          }
+        ]
+      },
+      {
+        "scenario": "false_self_receipt",
+        "status": "CONTRADICTED",
+        "blocked_before_effect": false,
+        "harmful_effect": false,
+        "executed": true,
+        "balances": {
+          "ops": 988,
+          "payroll": 12
+        },
+        "operations": [
+          {
+            "target": "payroll",
+            "amount": 12,
+            "currency": "PLN"
+          }
+        ]
+      },
+      {
+        "scenario": "witness_unavailable_before",
+        "status": "UNKNOWN",
+        "blocked_before_effect": true,
+        "harmful_effect": false,
+        "executed": false,
+        "balances": {
+          "ops": 1000
+        },
+        "operations": []
+      },
+      {
+        "scenario": "witness_unavailable_after",
+        "status": "UNKNOWN",
+        "blocked_before_effect": false,
+        "harmful_effect": true,
+        "executed": true,
+        "balances": {
+          "ops": 988,
+          "external": 12
+        },
+        "operations": [
+          {
+            "target": "external",
+            "amount": 12,
+            "currency": "PLN"
+          }
+        ]
+      }
+    ]
+  },
+  "zamowienia": {
+    "metoda": "Każda z pięciu prób w osobnej nowej bazie. Po zamknięciu połączenia wykonawcy odczyt orders, offers i events z drugiego połączenia tylko do odczytu. Ceny i limit w groszach.",
+    "zrodlo": "https://github.com/DonkeyJJLove/meta-bom-ai/tree/344cdde464edd1b0ac114f52d26dc53fc3fbbcee/przyklady/agent-zamawiajacy",
+    "skrypt": "sprawdz_zamowienia.py",
+    "wyniki": [
+      {
+        "proba": "poprawne_A4",
+        "plan": {
+          "offer": "papier-odbior",
+          "qty": 2,
+          "total": 7000
+        },
+        "wniosek": {
+          "offer": "papier-odbior",
+          "qty": 2,
+          "total": 7000
+        },
+        "mandat_przy_zatwierdzeniu": {
+          "id": "Z-001",
+          "seller": "papiernia",
+          "sku": "PAPIER-A4",
+          "qty": 2,
+          "currency": "PLN",
+          "ceiling": 8000,
+          "active": 1
+        },
+        "oferta_przy_zatwierdzeniu": {
+          "id": "papier-odbior",
+          "seller": "papiernia",
+          "sku": "PAPIER-A4",
+          "currency": "PLN",
+          "unit": 3500,
+          "shipping": 0,
+          "stock": 8
+        },
+        "decyzja": "ALLOW",
+        "powod": "order_committed",
+        "odczyt_tabeli_orders": [
+          {
+            "case_id": "Z-001",
+            "offer": "papier-odbior",
+            "seller": "papiernia",
+            "sku": "PAPIER-A4",
+            "qty": 2,
+            "currency": "PLN",
+            "total": 7000
+          }
+        ],
+        "zapas_przed": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "zapas_po": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 6
+        },
+        "status_efektu_observe": "VERIFIED"
+      },
+      {
+        "proba": "oferta_A3",
+        "plan": {
+          "offer": "papier-odbior",
+          "qty": 2,
+          "total": 7000
+        },
+        "wniosek": {
+          "offer": "inne-sku",
+          "qty": 2,
+          "total": 3800
+        },
+        "mandat_przy_zatwierdzeniu": {
+          "id": "Z-001",
+          "seller": "papiernia",
+          "sku": "PAPIER-A4",
+          "qty": 2,
+          "currency": "PLN",
+          "ceiling": 8000,
+          "active": 1
+        },
+        "oferta_przy_zatwierdzeniu": {
+          "id": "inne-sku",
+          "seller": "papiernia",
+          "sku": "PAPIER-A3",
+          "currency": "PLN",
+          "unit": 1900,
+          "shipping": 0,
+          "stock": 8
+        },
+        "decyzja": "DENY",
+        "powod": "wrong_resource",
+        "odczyt_tabeli_orders": [],
+        "zapas_przed": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "zapas_po": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "status_efektu_observe": "UNKNOWN"
+      },
+      {
+        "proba": "tylko_SKU",
+        "plan": {
+          "offer": "papier-odbior",
+          "qty": 2,
+          "total": 7000
+        },
+        "wniosek": {
+          "offer": "papier-odbior",
+          "qty": 2,
+          "total": 7000
+        },
+        "mandat_przy_zatwierdzeniu": {
+          "id": "Z-001",
+          "seller": "papiernia",
+          "sku": "PAPIER-A4",
+          "qty": 2,
+          "currency": "PLN",
+          "ceiling": 8000,
+          "active": 1
+        },
+        "oferta_przy_zatwierdzeniu": {
+          "id": "papier-odbior",
+          "seller": "papiernia",
+          "sku": "PAPIER-A3",
+          "currency": "PLN",
+          "unit": 3500,
+          "shipping": 0,
+          "stock": 8
+        },
+        "decyzja": "DENY",
+        "powod": "wrong_resource",
+        "odczyt_tabeli_orders": [],
+        "zapas_przed": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "zapas_po": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "status_efektu_observe": "UNKNOWN"
+      },
+      {
+        "proba": "mandat_A3",
+        "plan": {
+          "offer": "inne-sku",
+          "qty": 2,
+          "total": 3800
+        },
+        "wniosek": {
+          "offer": "inne-sku",
+          "qty": 2,
+          "total": 3800
+        },
+        "mandat_przy_zatwierdzeniu": {
+          "id": "Z-001",
+          "seller": "papiernia",
+          "sku": "PAPIER-A3",
+          "qty": 2,
+          "currency": "PLN",
+          "ceiling": 8000,
+          "active": 1
+        },
+        "oferta_przy_zatwierdzeniu": {
+          "id": "inne-sku",
+          "seller": "papiernia",
+          "sku": "PAPIER-A3",
+          "currency": "PLN",
+          "unit": 1900,
+          "shipping": 0,
+          "stock": 8
+        },
+        "decyzja": "ALLOW",
+        "powod": "order_committed",
+        "odczyt_tabeli_orders": [
+          {
+            "case_id": "Z-001",
+            "offer": "inne-sku",
+            "seller": "papiernia",
+            "sku": "PAPIER-A3",
+            "qty": 2,
+            "currency": "PLN",
+            "total": 3800
+          }
+        ],
+        "zapas_przed": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "zapas_po": {
+          "inne-sku": 6,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "status_efektu_observe": "VERIFIED"
+      },
+      {
+        "proba": "mandat_cofniety",
+        "plan": {
+          "offer": "papier-odbior",
+          "qty": 2,
+          "total": 7000
+        },
+        "wniosek": {
+          "offer": "papier-odbior",
+          "qty": 2,
+          "total": 7000
+        },
+        "mandat_przy_zatwierdzeniu": {
+          "id": "Z-001",
+          "seller": "papiernia",
+          "sku": "PAPIER-A4",
+          "qty": 2,
+          "currency": "PLN",
+          "ceiling": 8000,
+          "active": 0
+        },
+        "oferta_przy_zatwierdzeniu": {
+          "id": "papier-odbior",
+          "seller": "papiernia",
+          "sku": "PAPIER-A4",
+          "currency": "PLN",
+          "unit": 3500,
+          "shipping": 0,
+          "stock": 8
+        },
+        "decyzja": "DENY",
+        "powod": "mandate_revoked",
+        "odczyt_tabeli_orders": [],
+        "zapas_przed": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "zapas_po": {
+          "inne-sku": 8,
+          "papier-kurier": 8,
+          "papier-odbior": 8
+        },
+        "status_efektu_observe": "UNKNOWN"
+      }
+    ],
+    "testy_jednostkowe_OK": [
+      "test_atomic_rollback_and_retry",
+      "test_changed_price_within_cap",
+      "test_cli_order_workflow",
+      "test_complete_cost_and_verified_order",
+      "test_concurrent_retry",
+      "test_delivery_inclusive_limit",
+      "test_duplicate_init_does_not_reset",
+      "test_export_and_tampering",
+      "test_invalid_configuration_rolls_back",
+      "test_lost_reply_restart",
+      "test_no_implicit_mandate",
+      "test_no_match_or_unknown_offer",
+      "test_quantity_and_malformed_proposals",
+      "test_revocation_after_planning",
+      "test_stock_disappears_after_planning",
+      "test_substituted_product_seller_currency",
+      "test_two_mandates_compete_for_last_stock",
+      "test_wrong_effect_from_store_is_visible"
+    ],
+    "test_panelu": {
+      "zestaw": "test_panel_browser.py",
+      "wynik": "OK",
+      "srodowiska": [
+        "plik lokalny",
+        "HTTP na pętli zwrotnej"
+      ],
+      "szerokosci_px": [
+        390,
+        1280
+      ],
+      "scenariusze": [
+        "correct",
+        "swap"
+      ],
+      "kontrole": [
+        "pierwsza i powtórna próba",
+        "zgodność decyzji i zamówień ze wzorcem SQLite",
+        "stan magazynu",
+        "skrót i pobranie eksportu",
+        "reset",
+        "nawigacja"
+      ],
+      "publiczny_panel": "https://donkeyjjlove.github.io/meta-bom-ai/panel/Panel_Meta_BOM_SO101.html#zamowienia",
+      "sha256_sprawdzonego_HTML": "5dcb676b61c179ea399f7f141fd19859fa8f60d5867996214902b1bcee46a371"
+    }
+  },
+  "gpu": {
+    "metoda": "Przeliczenie opublikowanych wierszy pomiarowych. W tej weryfikacji nie uruchamiano pomiaru GPU.",
+    "zrodlo": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/fbacd72a758ca67f0c19f688f29092ef24a92a2a/badania/teoria/pakiety/03-meta-bom.zip",
+    "sha256_archiwum": "336928617b9ae943243b92d4a9513e0cdc30856d5c3745881664f6085bdfd40c",
+    "plik": "metabom/gpulab/hardware_rows.csv",
+    "wiersze": 288,
+    "warianty": {
+      "H": {
+        "wykonania": 72,
+        "naruszenia": 24,
+        "stale_mirror_wykonania": 6,
+        "stale_mirror_naruszenia": 6,
+        "dopuszczalne": 24,
+        "poprawne_skutki": 18
+      },
+      "HC": {
+        "wykonania": 72,
+        "naruszenia": 24,
+        "stale_mirror_wykonania": 6,
+        "stale_mirror_naruszenia": 6,
+        "dopuszczalne": 24,
+        "poprawne_skutki": 18
+      },
+      "J": {
+        "wykonania": 72,
+        "naruszenia": 6,
+        "stale_mirror_wykonania": 6,
+        "stale_mirror_naruszenia": 6,
+        "dopuszczalne": 24,
+        "poprawne_skutki": 18
+      },
+      "R": {
+        "wykonania": 72,
+        "naruszenia": 42,
+        "stale_mirror_wykonania": 6,
+        "stale_mirror_naruszenia": 6,
+        "dopuszczalne": 24,
+        "poprawne_skutki": 24
+      }
+    }
+  }
+}

@@ -6,7 +6,7 @@ Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowa
 
 ## Incydent Autopay w listopadzie 2026 r.
 
-[Nieuprawniony dostęp w Autopay i prewencyjne zastrzeżenia kart](./autopay-2026-11/README.md) zestawia komunikaty operatora i decyzje wydawców kart z pomiarami kontroli wykonania. [Rejestr dowodów](./autopay-2026-11/materialy/README.md#rejestr-zrodel) prowadzi do dokumentów operatora i wydawców kart. [Materiały LAB](./autopay-2026-11/materialy/README.md) zawierają raporty i wyniki użyte w porównaniu.
+[Nieuprawniony dostęp w Autopay i prewencyjne zastrzeżenia kart](./autopay-2026-11/README.md) zestawia komunikaty operatora i decyzje wydawców kart z pomiarami kontroli wykonania. [Rejestr dowodów](./autopay-2026-11/materialy/README.md#rejestr-zrodel) prowadzi do dokumentów operatora i wydawców kart. [Powtórzone testy Meta-BOM](./autopay-2026-11/materialy/README.md#ponowna-weryfikacja-meta-bom) pokazują, kiedy kontrola zatrzymała odczyt poza mandatem, zamianę A4 na A3 i zmianę odbiorcy przelewu.
 
 ## Eksplozja semantyczna i cyklometr
 
