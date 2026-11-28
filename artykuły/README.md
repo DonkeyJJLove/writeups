@@ -6,7 +6,7 @@ Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowa
 
 ## Incydent Autopay w listopadzie 2026 r.
 
-[Nieuprawniony dostęp w Autopay. W laboratorium Meta-BOM zatrzymał 52 z 52 niedozwolonych rezerwacji](./autopay-2026-11/README.md). Dwanaście prawidłowych rezerwacji wykonano. Osobne próby pokazują wynik podmiany odbiorcy przelewu oraz produktu w zamówieniu. [Dane z testów Meta-BOM](./autopay-2026-11/materialy/weryfikacja-meta-bom.json) · [Rejestr źródeł o incydencie](./autopay-2026-11/materialy/README.md#rejestr-zrodel).
+[Nieuprawniony dostęp w Autopay. W testach Meta-BOM zablokowano 52 niedozwolone rezerwacje i wykonano przelew poza mandatem](./autopay-2026-11/README.md). W księdze testowej podmiana odbiorcy po kontroli doprowadziła do błędnego przelewu. Na urządzeniu po cofnięciu mandatu nieaktualna replika dopuściła zapis w 6 z 6 prób. [Wyniki poszczególnych doświadczeń](./autopay-2026-11/materialy/weryfikacja-meta-bom.json) · [Rejestr źródeł o incydencie](./autopay-2026-11/materialy/README.md#rejestr-zrodel).
 
 ## Eksplozja semantyczna i cyklometr
 

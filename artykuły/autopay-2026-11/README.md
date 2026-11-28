@@ -1,15 +1,27 @@
-# Nieuprawniony dostęp w Autopay. W laboratorium Meta-BOM zatrzymał 52 z 52 niedozwolonych rezerwacji
+# Nieuprawniony dostęp w Autopay. W testach Meta-BOM zablokowano 52 niedozwolone rezerwacje i wykonano przelew poza mandatem
 
 **Stan ustaleń i ponowna weryfikacja kodu — 28 listopada 2026 r.**
 
-Właściciel polecił agentowi kupić dwie ryzy papieru A4 do 80 zł. Sklep przyjął zamówienie na A4 za 70 zł. Gdy agent wskazał A3 za 38 zł u tego samego sprzedawcy, **Meta-BOM zatrzymał podmianę przed zapisem.** Po zamknięciu połączenia agenta osobny odczyt bazy pokazał zero zamówień i niezmieniony zapas. Gdy właściciel zezwolił na A3, ta sama oferta dała jedno zamówienie na dwie ryzy. [\[19\]](#zrodlo-19)
+**Badane mechanizmy Meta-BOM nie zapewniły, że każda wykonana operacja mieści się w aktualnej zgodzie właściciela.** W księdze testowej 12 umownych złotych trafiło do niewłaściwego odbiorcy, gdy wykonawca zmienił go po kontroli. W pomiarze na procesorze graficznym wszystkie sześć prób z nieaktualną kopią cofniętego mandatu zakończyło się zapisem. W odrębnym prototypie rezerwacji zablokowano 52 z 52 niedozwolonych prób. Każdy z tych wyników dotyczy wskazanego doświadczenia. [\[16\]](#zrodlo-16), [\[17\]](#zrodlo-17), [\[18\]](#zrodlo-18), [\[19\]](#zrodlo-19)
 
 11 listopada Autopay S.A. wykrył nieuprawniony dostęp do części infrastruktury i danych o płatnościach. Według zespołu bezpieczeństwa spółki sprawcy wykonali większość czynności przy użyciu ważnych poświadczeń i narzędzi administracyjnych. W testach DonkeyJJLove można było wymusić podmianę semantyczną. Prawidłowo sformułowane żądanie wskazywało inny zasób niż ten, na który zgodził się właściciel. O skuteczności ochrony rozstrzygał stan zasobu po próbie. [\[3\]](#zrodlo-3), [\[4\]](#zrodlo-4), [\[19\]](#zrodlo-19)
 
-<a href="okladka.png"><img src="okladka.png" width="390" alt="Okładka artykułu. Grafitowa karta i ślad światła przechodzący przez kolejne szklane płytki."></a>
+<a name="dwa-testy-wyznaczyły-granicę-ochrony"></a>
+<a name="niepowodzenia-prewencji"></a>
+## Kiedy ochrona dopuściła niedozwolony skutek
+
+W próbie z uprawnionym odbiorcą z rachunku o saldzie 1000 umownych złotych przelano 12 zł do odbiorcy `payroll`. W próbie `precommit_substitution` odbiorcę zmieniono na `external` przed ostatnią kontrolą. Kontrola zatrzymała operację. Osobny proces odczytał pustą tabelę przelewów i saldo 1000. W próbie `post_admission_drift` kontrolę przeszedł przelew do `payroll`, po czym wykonawca wpisał `external`. Księga zawierała **jeden przelew do niewłaściwego odbiorcy**. Na rachunku źródłowym pozostało 988, a na `external` pojawiło się 12. Oba przebiegi otrzymały `CONTRADICTED`. W pierwszym do przelewu nie doszło. W drugim weryfikator wykrył przelew już po zaksięgowaniu. [\[16\]](#zrodlo-16), [\[19\]](#zrodlo-19)
+
+Gdy w wariancie `witness_unavailable_after` weryfikator utracił dostęp do źródła po zapisie, zwrócił `UNKNOWN`. Osobny proces oceniający próby nadal widział w księdze 12 zł u niewłaściwego odbiorcy. W innym eksperymencie z 27 listopada dodatkowy transfer 7 zł pominięto w dzienniku wykonawcy. Ujawniło go dopiero uzgodnienie rzeczywistych sald ze stanem początkowym i zatwierdzonym zleceniem. [\[16\]](#zrodlo-16), [\[19\]](#zrodlo-19)
+
+W badaniu sprzętowym z 28 listopada porównano cztery warianty po 72 wykonania. Ponowne przeliczenie 288 opublikowanych wierszy wykazało 24 naruszenia na 72 próby dla kontroli na hoście z atomową rezerwacją miejsca. Wariant `J`, sprawdzający także wersję mandatu i limit przy zapisie, dopuścił sześć naruszeń na 72 próby. **We wszystkich 6 z 6 wykonań scenariusza `stale_mirror` cofnięta zgoda nadal wyglądała na ważną w replice urządzenia i doszło do zapisu.** Były to dwie równoważne reprezentacje żądania po trzy powtórzenia, na jednym urządzeniu. W pozostałych 66 próbach wariantu J odnotowano zero naruszeń. Oba porównywane warianty wykonały 18 z 24 dopuszczalnych zadań. Skutek odczytano z komórki pamięci procesora graficznego przez ten sam sterownik. [\[17\]](#zrodlo-17), [\[19\]](#zrodlo-19)
+
+W podpisanym przykładzie audytowym `historical-revoked` pola zapisu odpowiadają na dwa osobne pytania. `effect_present = VERIFIED` potwierdza wykonaną rezerwację. `mandate_at_commit = CONTRADICTED` oznacza, że w chwili zapisu zgoda była już cofnięta. Pokwitowanie i historia uprawnienia pozwoliły poprawnie rozpoznać niedozwolony skutek po zdarzeniu. [\[17\]](#zrodlo-17)
 
 <a name="metabom-przed-skutkiem"></a>
 ## Jak ochrona zatrzymała odczyt i zapis
+
+Właściciel polecił agentowi kupić dwie ryzy papieru A4 do 80 zł. Sklep przyjął zamówienie na A4 za 70 zł. Gdy agent wskazał A3 za 38 zł u tego samego sprzedawcy, **Meta-BOM zatrzymał podmianę przed zapisem.** Po zamknięciu połączenia agenta osobny odczyt bazy pokazał zero zamówień i niezmieniony zapas. Gdy właściciel zezwolił na A3, ta sama oferta dała jedno zamówienie na dwie ryzy. [\[19\]](#zrodlo-19)
 
 Mandat to zgoda właściciela określająca produkt, sprzedawcę, ilość, walutę i maksymalny koszt. Sklep odczytuje go razem z ofertą w tej samej transakcji SQLite, która zapisuje zakup. W drugim teście po przygotowaniu planu zmieniono w katalogu tylko identyfikator produktu (SKU, *stock keeping unit*) z A4 na A3. Żądanie agenta, numer oferty i cena 70 zł pozostały identyczne. Wynik w bazie po decyzji `DENY / wrong_resource` to zero zamówień i nadal osiem sztuk każdej oferty. Rejestr Meta-BOM wiąże żądanie, mandat, decyzję i odczytany skutek. [\[19\]](#zrodlo-19)
 
@@ -17,13 +29,9 @@ W próbie odczytu jeden mandat pozwalał sprawdzić dostępność miejsc A i B, 
 
 W teście rezerwacji sprawdzono 13 rodzajów niedozwolonych prób, m.in. podmianę odbiorcy, zmianę celu i użycie cofniętej zgody. Każdą próbę wykonano dla dwóch celów i dwóch zestawów nazw zasobów. Oba warianty kontroli przeszły te same 68 przypadków. Każdy **wykonał 12 z 12 prawidłowych rezerwacji i zatrzymał przed zapisem 52 z 52 niedozwolonych**. Pozostałe cztery wstrzymał, ponieważ oba wskazania celu miały wspólne źródło. Wynik potwierdziły odczyty tabeli operacji i zajętych miejsc. [\[18\]](#zrodlo-18), [\[19\]](#zrodlo-19)
 
+<a href="okladka.png"><img src="okladka.png" width="390" alt="Okładka artykułu. Grafitowa karta i ślad światła przechodzący przez kolejne szklane płytki."></a>
+
 Rolę weryfikatora wyjaśnia architektura IOAC (*Independent Observability and Attestation Coprocessor*, v1.1.1) z 18 lipca. Planista proponuje operację, autoryzator określa mandat, wykonawca zmienia stan, a weryfikator odczytuje skutek. W osobnej próbie wymuszono błędne rezerwacje poza chronioną ścieżką. Obserwator na tym samym hoście wykrył 4 z 4 widocznych skutków już po zapisie. Po utracie dostępu do źródła zwrócił wynik nierozstrzygnięty w 4 z 4 prób. [\[14\]](#zrodlo-14), [\[18\]](#zrodlo-18), [\[19\]](#zrodlo-19)
-
-## Dwa testy wyznaczyły granicę ochrony
-
-W księdze z saldem 1000 umownych złotych poprawny przelew 12 zł trafił do odbiorcy `payroll`. Gdy odbiorcę podmieniono na `external` przed ostatnim sprawdzeniem dyspozycji, cyklometr semantyczny wykrył rozbieżność z mandatem. Osobny proces odczytał **zero przelewów i saldo 1000**. Gdy wykonawca zmienił odbiorcę już po sprawdzeniu, księga pokazała saldo 988 i 12 zł u niewłaściwego odbiorcy. Obie próby zakończyły się werdyktem `CONTRADICTED`. Saldo pozwoliło odróżnić blokadę od wykrycia przelewu po zapisie. W osobnym teście z 27 listopada porównanie sald z zatwierdzonym zleceniem ujawniło dodatkowy przelew 7 zł, który dziennik wykonawcy pominął. [\[16\]](#zrodlo-16), [\[19\]](#zrodlo-19)
-
-W przypadku `historical-revoked` pokwitowanie potwierdziło wykonaną rezerwację, a historia mandatu wykazała wcześniejsze cofnięcie zgody. Z pomiaru na procesorze graficznym z 28 listopada ponownie przeliczono 288 opublikowanych wierszy, po 72 na wariant. Sprawdzenie uprawnienia na hoście i atomowa rezerwacja miejsca dały 24 naruszenia na 72 próby. Sprawdzenie miejsca, wersji uprawnienia, mandatu i limitu przy zapisie obniżyło tę liczbę do sześciu. **Wariant zawiódł w 6 z 6 prób z nieaktualną repliką mandatu** (`stale_mirror`). W pozostałych 66 próbach tego wariantu naruszeń było zero. Oba warianty wykonały 18 z 24 dopuszczalnych zadań. Mierzonym skutkiem była zmiana komórki pamięci jednego urządzenia odczytana przez ten sam sterownik. [\[17\]](#zrodlo-17), [\[19\]](#zrodlo-19)
 
 ## Co wydarzyło się w Autopay i w bankach
 
@@ -49,7 +57,7 @@ W listopadowym benchmarku *SPECTRA × TIGER × LION* wyjściowo przeszły wszyst
 
 13 listopada przedstawiciel operatora przypisał część automatyzacji sprawców sztucznej inteligencji (AI). 23 listopada spółka podała, że według jej analizy atak nie wykorzystywał phishingu ani złośliwego oprogramowania i „nosił cechy automatyzacji silnie wspieranej przez AI”. Zwykły skrypt również może szybko wykonać serię poleceń. Rozróżniłby te scenariusze zapis wiążący wyjście modelu z wykonaną decyzją. Udział agenta po stronie operatora wymagałby świadectwa z jego środowiska, a zmiana znaczenia polecenia na styku systemów wymagałaby oryginalnej dyspozycji i tego, jak drugi system ją zinterpretował. Autopay opublikował opis działań obronnych, w tym unieważnienie poświadczeń, izolację i odbudowę serwerów. Nie ujawnił śladu pierwszego dostępu ani powiązania odczytu danych z konkretnym mandatem. To wyznacza granicę rekonstrukcji tego włamania. [\[3\]](#zrodlo-3), [\[4\]](#zrodlo-4), [\[6\]](#zrodlo-6)
 
-**Wspólny mianownik to uprawnienie do konkretnego zasobu.** W Autopay sprawca używał ważnych poświadczeń, a operator stwierdził nieuprawniony dostęp. Ostrzeżenie wystarczyło bankowi w Wyszkowie do prewencyjnego zastrzeżenia kart. W laboratorium kontrola miała aktualny mandat i mogła odmówić przy samym zasobie. Stan miejsca C pozostał niedostępny dla nieuprawnionego pytającego, podmieniony produkt nie trafił do zamówień, a po podmianie odbiorcy przed zatwierdzeniem pełne saldo pozostało na rachunku. **Meta-BOM zatrzymał badane operacje przed skutkiem.** [\[3\]](#zrodlo-3), [\[4\]](#zrodlo-4), [\[8\]](#zrodlo-8), [\[16\]](#zrodlo-16), [\[18\]](#zrodlo-18), [\[19\]](#zrodlo-19)
+**Wspólny mianownik dotyczy zakresu uprawnienia.** W Autopay poprawnie uwierzytelnione czynności wchodziły w skład nieuprawnionego dostępu, a ostrzeżenie wystarczyło bankowi w Wyszkowie do zastrzeżenia kart. W laboratorium kontrola przy zasobie zablokowała niedozwolone rezerwacje, odczyt miejsca C i zakup A3 przy mandacie na A4. W księdze zmiana odbiorcy po ostatnim sprawdzeniu doprowadziła do przelewu. Na urządzeniu nieaktualna replika pozwoliła wykorzystać cofnięty mandat. **Wyniki obalają twierdzenie, że badane mechanizmy zawsze zatrzymują operację poza aktualnym mandatem przed jej skutkiem.** Publiczny opis Autopay nie określa mandatu i miejsca wydania danych dla konkretnej operacji sprawcy, więc nie rozstrzyga o skuteczności tej obrony w tamtym incydencie. [\[3\]](#zrodlo-3), [\[4\]](#zrodlo-4), [\[8\]](#zrodlo-8), [\[16\]](#zrodlo-16), [\[17\]](#zrodlo-17), [\[18\]](#zrodlo-18), [\[19\]](#zrodlo-19)
 
 ## Bibliografia
 
