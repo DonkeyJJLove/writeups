@@ -4,13 +4,25 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Najnowsze materiały — eksplozja semantyczna i cyklometr
+
+**Raport → walidacja empiryczna → materiały do reprodukcji**
+
+| Publikacja / artefakt | Zakres | Format |
+| --- | --- | --- |
+| [Eksplozja semantyczna — raport z badania](./Eksplozja_semantyczna_raport.pdf) | Główny raport dotyczący eksplozji semantycznej i problemu rekonstrukcji stanów ukrytych. | PDF |
+| [Walidacja cyklometru — GPU i robot](./Walidacja_cyklometru_GPU_i_robot.pdf) | Raport walidacyjny obejmujący GPU i pomiary robota; uzupełnienie badań nad cyklometrem semantycznym. | PDF |
+| [Walidacja cyklometru — dane i kod](./Walidacja_cyklometru_dane_i_kod.zip) | Pakiet materiałów badawczych związanych z walidacją: dane i kod do analizy oraz reprodukcji. | ZIP |
+
+Powyższe materiały należy czytać łącznie: raport opisuje problem badawczy, raport walidacyjny dokumentuje zakres walidacji, a archiwum stanowi zaplecze techniczne. Zakres wniosków, warunki eksperymentów i ograniczenia należy ustalać na podstawie samych raportów; indeks nie stanowi niezależnego potwierdzenia ich wyników.
+
 ## Scaffolding semantyczny: wynik i model architektoniczny
 
 [Scaffolding semantyczny jako warstwa sterowania agentem](../badania/heuristic-causal-lab-final-4.3/SEMANTIC_SCAFFOLDING_WRITEUP.md) jest writeupem wynikowym HCL 4.3.3, przechowywanym przy kodzie i danych badania. Łączy pomiar wpływu kontekstu z opisem mechanizmu sesji oraz ograniczeniami identyfikacji i użyteczności.
 
 [Między znakiem a decyzją: semantyczna kompresja jako metaarchitektura AGI](./AGI_SEMANTIC_COMPLEXITY_CONTROL_MODEL.md) przedstawia odrębny model koncepcyjny. Nie jest drugim raportem z HCL ani dowodem potwierdzenia AGI. Ścieżka do źródeł eksperymentu: [HCL](../badania/heuristic-causal-lab-final-4.3/README.md).
 
-## Zawartość
+## Pozostałe publikacje
 
 - [`RESEARCH_WRITEUP_OCZY_SZEROKO_ZAMKNIETE.md`](RESEARCH_WRITEUP_OCZY_SZEROKO_ZAMKNIETE.md) — rozbudowany write-up badania teorii decyzji warunkowej, ekspozycji, closure, adaptacji i falsyfikacji modelu.
 - [`enterprise-ai-governance-proxy.md`](enterprise-ai-governance-proxy.md) — architektura governance/proxy dla wdrożeń enterprise AI, mediacji decyzji i kontroli wykonania.
@@ -27,3 +39,5 @@ Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowa
 ---
 
 **Zasada nawigacji:** `README.md → artykuły/README.md → publikacja → badanie źródłowe / artefakt`.
+
+**Ostatnia aktualizacja indeksu:** 28.11.2026.
