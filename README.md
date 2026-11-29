@@ -1,6 +1,6 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
-**Mapa repozytorium · aktualizacja: 28 listopada 2026**
+**Mapa repozytorium · aktualizacja: 29 listopada 2026**
 
 `writeups` jest korpusem badawczym i publikacyjnym łączącym cyberbezpieczeństwo, sterowanie agentami AI, semantykę kontekstu, obserwowalność, probabilistyczne modele ryzyka oraz organizację systemów Human–AI. Przechowuje nie tylko artykuły, lecz także protokoły, kod instrumentów, konfiguracje, raporty PDF, dane, surowe przebiegi, wyniki negatywne i materiały wizualne. Wspólnym pytaniem jest to, jak przejść od informacji i interpretacji do działania, którego podstawę, uprawnienia oraz skutki można odtworzyć i sprawdzić.
 
@@ -12,6 +12,7 @@ W federacji **LION** `writeups` pełni role `ResearchCorpus`, `EvidenceSource` i
 
 | Cel | Punkt wejścia | Co znajduje się dalej |
 |---|---|---|
+| Zrozumieć poszlaki semantyczne w cyberataku na czeski Portal Obywatela i ograniczać kaskady obronne | [Analiza incydentu i zabezpieczenie Meta-BOM](./artykuły/czechy-portal-obywatela-2026-11/README.md) | Aktualna bramka wykonawcza, niezależny cyklometr, 2 000 000 porównań mandatu i 256 prób pełnej ścieżki M7; zakres incydentu pozostaje przedmiotem dochodzenia |
 | Odtworzyć incydent Autopay z listopada 2026 r. i działania banków | [Artykuł o incydencie](./artykuły/autopay-2026-11/README.md) | 11 listopada operator wykrył nieuprawniony dostęp do infrastruktury i części danych o płatnościach. [Rejestr źródeł i chronologia](./artykuły/autopay-2026-11/materialy/README.md#rejestr-zrodel) |
 | Sprawdzić, co Meta-BOM zatrzymał przed wykonaniem, a co wykrył po zapisie | [Wyniki Meta-BOM](#wyniki-meta-bom) | [Rezerwacje i zakup A4/A3](./artykuły/autopay-2026-11/README.md#metabom-przed-skutkiem) · [Metody weryfikacji](./artykuły/autopay-2026-11/materialy/README.md#ponowna-weryfikacja-meta-bom) |
 | Zrozumieć zmierzony wpływ scaffolding semantycznego | [Nowy writeup HCL 4.3.3](./badania/heuristic-causal-lab-final-4.3/SEMANTIC_SCAFFOLDING_WRITEUP.md) | Wyniki, działanie warstwy kontekstu, granice sterowania i dowody |
@@ -96,6 +97,8 @@ Osobną ścieżkę tworzą [eksperyment kontekstowy AISEC / ASCII_MC_9D](./AISec
 Scaffolding semantyczny i formalne zabezpieczenia pełnią tu różne funkcje: pierwszy wpływa na generowanie propozycji, drugie rozstrzygają dopuszczalność skutku. Repozytorium dokumentuje obie warstwy, lecz nie utożsamia skuteczniejszego kontekstu z kompletnym systemem egzekwowania polityki.
 
 ### Wyniki Meta-BOM
+
+[**Czechy: cyberatak na Portal Obywatela — poszlaki semantyczne, mitygacja oraz Meta-BOM AI i cyklometr**](./artykuły/czechy-portal-obywatela-2026-11/README.md) (29 listopada 2026 r.) opisuje aktualny mechanizm zabezpieczenia styków między mandatem, wykonaniem i rzeczywistym skutkiem. W zakończonym pomiarze komparatora M7 na Moon prawidłowo rozpoznano **1 500 000/1 500 000 zmienionych dyspozycji** i przekazano **500 000/500 000 zgodnych dyspozycji** do dalszych kontroli. W podpróbie pełnej ścieżki księgowej zatrzymano przed zapisem **192/192 niezgodne operacje**, a **64/64 zgodne** zaksięgowano poprawnie. Aktualny cyklometr uzyskał **1 050/1 050 werdyktów zgodnych z referencją** na syntetycznych obserwacjach z odrębną polityką opłat, w tym 700 naruszeń i 150 prawidłowo nierozstrzygniętych stanów. [Walidacja komparatora i księgi](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/cad048551181b345df854b4d60b91990c489f0a7/walidacja/miliony/README.md) · [Wyniki cyklometru](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/cad048551181b345df854b4d60b91990c489f0a7/walidacja/naprawa-cyklometru/wyniki.json). Są to wyniki kontrolowanego laboratorium; adaptacja do usług czeskiej administracji jest propozycją architektoniczną, nie dowodem wdrożenia ani potwierdzeniem nowej techniki penetracji.
 
 W testowej księdze SQLite kontrola zatrzymała **25 000 z 25 000** podmian odbiorcy przed zatwierdzeniem przelewu. W osobnym wariancie wykonawca celowo księgował przelew na rachunek inny niż zatwierdzony. Weryfikator odczytał księgę i **wykrył po zapisie 25 000 z 25 000** takich zmian. Po odcięciu dostępu do księgi zwrócił wynik nierozstrzygnięty (`UNKNOWN`). W grupie kontrolnej wszystkie 25 000 prawidłowych przelewów trafiło do wskazanego odbiorcy. [Raport z czterech wariantów](https://github.com/DonkeyJJLove/meta-bom-ai/blob/ebf852980746e3339529d9f5712c19a9e807d8b6/badanie/proby-100000-2026-11-28/README.md#co-zatrzymała-kontrola-przelewu) · [100 000 operacji w księdze, CSV gzip](https://github.com/DonkeyJJLove/meta-bom-ai/blob/ebf852980746e3339529d9f5712c19a9e807d8b6/badanie/proby-100000-2026-11-28/ksiega.csv.gz)
 
