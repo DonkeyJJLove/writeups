@@ -4,6 +4,10 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Czechy: Portal Obywatela — 29 listopada 2026 r.
+
+[Cyberatak na Portal Obywatela — poszlaki semantyczne, mitygacja oraz Meta-BOM AI i cyklometr](./czechy-portal-obywatela-2026-11/README.md). Analiza rozróżnia obserwowane skutki incydentu od hipotezy kaskady semantycznej. Przedstawia aktualną architekturę kontroli przed skutkiem i niezależnej weryfikacji, wyniki 2 000 000 porównań mandatu, pełnej podpróby M7 oraz cyklometru. Adaptacja administracyjna ma charakter koncepcyjny, a pierwotny wektor penetracji pozostaje nieustalony.
+
 ## Incydent Autopay w listopadzie 2026 r.
 
 [Nieuprawniony dostęp w Autopay. W laboratorium kontrola zatrzymała 25 000 podmian odbiorcy przed zatwierdzeniem przelewu](./autopay-2026-11/README.md). W odrębnym teście weryfikator wykrył wszystkie 25 000 podmian, które wykonawca celowo wprowadził przy księgowaniu przelewu. W teście karty graficznej cofnięcie zgody widoczne przy zapisie zatrzymało 6 z 6 rezerwacji. Gdy program pozostawił na karcie starą zgodę, agent zajął miejsce w 6 z 6 prób. [Raport i komplet wierszy](https://github.com/DonkeyJJLove/meta-bom-ai/blob/ebf852980746e3339529d9f5712c19a9e807d8b6/badanie/proby-100000-2026-11-28/README.md) · [Wyniki pozostałych doświadczeń](./autopay-2026-11/materialy/weryfikacja-meta-bom.json) · [Rejestr źródeł o incydencie](./autopay-2026-11/materialy/README.md#rejestr-zrodel).
@@ -44,4 +48,4 @@ Powyższe materiały należy czytać łącznie: raport opisuje problem badawczy,
 
 **Zasada nawigacji:** `README.md → artykuły/README.md → publikacja → badanie źródłowe / artefakt`.
 
-**Ostatnia aktualizacja indeksu:** 28.11.2026.
+**Ostatnia aktualizacja indeksu:** 29.11.2026.
