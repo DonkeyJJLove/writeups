@@ -4,6 +4,10 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## FIFA i uprawnienie do odczytu dokumentu
+
+Rzecznik FIFA potwierdził dostęp osób nieuprawnionych do części danych osobowych i biznesowych. W modelu zmiana odbiorcy, dokumentu lub zakresu wpływa na to, jakie dane otrzyma klient. W 15 próbach odczytano zarówno wpisy zezwoleń, jak i treść odpowiedzi HTTP. [FIFA. Kto ma prawo odczytać dokument?](./fifa-2026-11/README.md)
+
 ## Czechy: Portal Obywatela — 29 listopada 2026 r.
 
 [Cyberatak na Portal Obywatela — poszlaki semantyczne, mitygacja oraz Meta-BOM AI i cyklometr](./czechy-portal-obywatela-2026-11/README.md). Analiza rozróżnia obserwowane skutki incydentu od hipotezy kaskady semantycznej. Przedstawia aktualną architekturę kontroli przed skutkiem i niezależnej weryfikacji, wyniki 2 000 000 porównań mandatu, pełnej podpróby M7 oraz cyklometru. Adaptacja administracyjna ma charakter koncepcyjny, a pierwotny wektor penetracji pozostaje nieustalony.
@@ -48,4 +52,4 @@ Powyższe materiały należy czytać łącznie: raport opisuje problem badawczy,
 
 **Zasada nawigacji:** `README.md → artykuły/README.md → publikacja → badanie źródłowe / artefakt`.
 
-**Ostatnia aktualizacja indeksu:** 29.11.2026.
+**Ostatnia aktualizacja indeksu:** 30.11.2026.

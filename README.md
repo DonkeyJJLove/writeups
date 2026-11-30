@@ -1,6 +1,6 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
-**Mapa repozytorium · aktualizacja: 29 listopada 2026**
+**Mapa repozytorium · aktualizacja: 30 listopada 2026**
 
 `writeups` jest korpusem badawczym i publikacyjnym łączącym cyberbezpieczeństwo, sterowanie agentami AI, semantykę kontekstu, obserwowalność, probabilistyczne modele ryzyka oraz organizację systemów Human–AI. Przechowuje nie tylko artykuły, lecz także protokoły, kod instrumentów, konfiguracje, raporty PDF, dane, surowe przebiegi, wyniki negatywne i materiały wizualne. Wspólnym pytaniem jest to, jak przejść od informacji i interpretacji do działania, którego podstawę, uprawnienia oraz skutki można odtworzyć i sprawdzić.
 
@@ -12,6 +12,7 @@ W federacji **LION** `writeups` pełni role `ResearchCorpus`, `EvidenceSource` i
 
 | Cel | Punkt wejścia | Co znajduje się dalej |
 |---|---|---|
+| Sprawdzić, kto może odczytać dokument i co rzeczywiście otrzymuje klient | [FIFA i kontrola dostępu przed ujawnieniem](./artykuły/fifa-2026-11/README.md) | Potwierdzony nieuprawniony dostęp w FIFA oraz 15 prób z fikcyjnym dokumentem i pomiarem treści odpowiedzi HTTP |
 | Zrozumieć poszlaki semantyczne w cyberataku na czeski Portal Obywatela i ograniczać kaskady obronne | [Analiza incydentu i zabezpieczenie Meta-BOM](./artykuły/czechy-portal-obywatela-2026-11/README.md) | Aktualna bramka wykonawcza, niezależny cyklometr, 2 000 000 porównań mandatu i 256 prób pełnej ścieżki M7; zakres incydentu pozostaje przedmiotem dochodzenia |
 | Odtworzyć incydent Autopay z listopada 2026 r. i działania banków | [Artykuł o incydencie](./artykuły/autopay-2026-11/README.md) | 11 listopada operator wykrył nieuprawniony dostęp do infrastruktury i części danych o płatnościach. [Rejestr źródeł i chronologia](./artykuły/autopay-2026-11/materialy/README.md#rejestr-zrodel) |
 | Sprawdzić, co Meta-BOM zatrzymał przed wykonaniem, a co wykrył po zapisie | [Wyniki Meta-BOM](#wyniki-meta-bom) | [Rezerwacje i zakup A4/A3](./artykuły/autopay-2026-11/README.md#metabom-przed-skutkiem) · [Metody weryfikacji](./artykuły/autopay-2026-11/materialy/README.md#ponowna-weryfikacja-meta-bom) |
