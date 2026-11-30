@@ -4,6 +4,14 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## College Board — inicjowanie resetu hasła
+
+36 prób lokalnej kolejki, w tym 5/7 zatrzymanych niedozwolonych operacji i dwa kontrprzykłady. Identyczny wynik komparatora klasycznego. [Artykuł i artefakty](./college-board-2026-11/README.md)
+
+## QHMS / eHealth — odwołanie mandatu instytucji
+
+25 wcześniejszych prób modelu relacji i ograniczenia dowodu. Test propagacji odwołania i wydania bajtów pozostaje otwarty. [Artykuł i materiały](./qhms-ehealth-2026-11/README.md)
+
 ## Meta-BOM w ARTEX. Kontrola odbiorcy przelewu
 
 Próba na MOON pokazała, jak zmiana odbiorcy i późniejsza kwarantanna wykonawcy wpływają na zapis w księdze. Cztery odpowiedzi z Chrome zestawiono z podpisanymi mandatami, pokwitowaniami i odczytami sald. [Artykuł i pakiet dowodowy](./artex-chrome-moon-2026-11-30/README.md)

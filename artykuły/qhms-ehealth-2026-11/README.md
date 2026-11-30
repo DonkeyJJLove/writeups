@@ -1,0 +1,16 @@
+# Hongkong — QHMS, eHealth i granica odwołania mandatu instytucji
+
+**Stan źródłowy: 30 listopada 2026 r.** Health Bureau i Electronic Health Record Office otrzymały informację o nieuprawnionym dostępie do danych osobowych w bazie Quality HealthCare Medical Services. Według komunikatu baza nie miała bezpośredniego połączenia z eHealth. Regulator natychmiast zawiesił połączenie placówki z eHealth; podczas zawieszenia QHMS nie może pobierać ani przekazywać dokumentacji przez ten system. Nie przedstawiono dowodu naruszenia centralnego eHealth. Władze zażądały zapewnienia ciągłości opieki, a Department of Health wyznaczył cztery tygodnie na raport. Dokładny termin pierwotnego naruszenia, jego wektor i udział AI pozostają nieustalone.
+
+Z punktu widzenia semantyki procesu oddzielamy lokalne naruszenie od reakcji federacyjnej. Zawieszenie instytucji oznacza zmianę znaczenia dopuszczenia wszystkich zależnych operacji. Model obrony wiąże mandat regulatora, stan placówki, generację uprawnienia, instytucję, zasób i zakres z konkretną dyspozycją oraz odczytem rzeczywistego skutku. Nie wiadomo, czy u poszkodowanego istniała stara sesja, kolejka lub nieaktualny rejestr ani czy wykonano operację po zawieszeniu. Są to hipotezy do testowania, nie ustalone przyczyny incydentu.
+
+W poprzednim cyklu odczytano z MOON przez HTTPS 25 odpowiedzi syntetycznego modelu relacji: pięć pól razy pięć wariantów. Pięć decyzji ALLOW zapisało po jednym wpisie, dziesięć DENY i dziesięć HOLD nie zapisało żadnego. Oddzielne połączenie SQLite odczytało wpisy. Jest to rzeczywisty niepodpisany odczyt syntetycznego rejestru, nie dowód wydania dokumentacji ani działania ochrony w eHealth. Wynik został utrwalony o 22:18:02 UTC 30 listopada; 25 unikatowych run_id znajduje się w publicznym raporcie.
+
+Zabezpieczenie tego rodzaju procesów wymaga potwierdzenia aktualności generacji mandatu przy ostatnim możliwym punkcie wydania danych. Brak niezależnego pomiaru powinien wstrzymać operację. Jednocześnie izolacja jednej placówki nie powinna bez podstawy blokować innych, a wyjątek niezbędny dla ciągłości opieki wymaga odrębnego mandatu. Falsyfikator hipotezy: wydanie syntetycznych bajtów po odwołaniu na mediowanej ścieżce z aktualnym mandatem albo nieuzasadnione zatrzymanie poprawnie upoważnionej placówki. Dynamiczny test propagacji odwołania i pomiar faktycznych bajtów pozostają NOT_RUN. Nie utożsamiamy istniejącego modelu 25 prób z tym doświadczeniem.
+
+## Źródła i materiały
+
+- [Health Bureau/eHRO, 30 listopada 2026, 21:31 HKT](https://www.info.gov.hk/gia/general/202611/30/P2026113000679.htm)
+- [Department of Health, 30 listopada 2026, 21:46 HKT](https://www.info.gov.hk/gia/general/202611/30/P2026113000703.htm)
+- [Publiczna karta](https://preview-dcfc7772539816cf.up.railway.app/incydenty.html?case=hk-qhms-ehealth) · [Model 3D](https://preview-dcfc7772539816cf.up.railway.app/relacje.html?case=hk-qhms-ehealth)
+- [Publiczny rejestr 25 prób i run_id](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/225f4188c128df40accdf53c97faeadc8942ae77/portal/walidacja-incydenty/qhms-20261130-public-summary.json) · [Źródło poprzedniego wydania](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/commit/015ff0571377cb7b51d736eec55d67a48064d08c)
