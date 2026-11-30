@@ -4,6 +4,10 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Meta-BOM w ARTEX. Kontrola odbiorcy przelewu
+
+Próba na MOON pokazała, jak zmiana odbiorcy i późniejsza kwarantanna wykonawcy wpływają na zapis w księdze. Cztery odpowiedzi z Chrome zestawiono z podpisanymi mandatami, pokwitowaniami i odczytami sald. [Artykuł i pakiet dowodowy](./artex-chrome-moon-2026-11-30/README.md)
+
 ## FIFA i uprawnienie do odczytu dokumentu
 
 Rzecznik FIFA potwierdził dostęp osób nieuprawnionych do części danych osobowych i biznesowych. W modelu zmiana odbiorcy, dokumentu lub zakresu wpływa na to, jakie dane otrzyma klient. W 15 próbach odczytano zarówno wpisy zezwoleń, jak i treść odpowiedzi HTTP. [FIFA. Kto ma prawo odczytać dokument?](./fifa-2026-11/README.md)
