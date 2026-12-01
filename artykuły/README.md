@@ -4,13 +4,17 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Medicare — rozliczenie świadczenia bez zlecenia lub wykonania
+
+Historyczny przypadek oszustwa rozliczeniowego, ponownie przywołany w komunikacie DOJ z 30 listopada 2026 r. 52 próby syntetycznej księgi: 9/11 niedozwolonych rozliczeń zatrzymanych, dwa kontrprzykłady; komparator klasyczny identyczny. [Artykuł i artefakty](./medicare-rpp-2026-12/README.md)
+
 ## College Board — inicjowanie resetu hasła
 
 36 prób lokalnej kolejki, w tym 5/7 zatrzymanych niedozwolonych operacji i dwa kontrprzykłady. Identyczny wynik komparatora klasycznego. [Artykuł i artefakty](./college-board-2026-11/README.md)
 
 ## QHMS / eHealth — odwołanie mandatu instytucji
 
-25 wcześniejszych prób modelu relacji i ograniczenia dowodu. Test propagacji odwołania i wydania bajtów pozostaje otwarty. [Artykuł i materiały](./qhms-ehealth-2026-11/README.md)
+25 wcześniejszych prób modelu relacji i 48 prób sekwencyjnego wydania bajtów HTTP (7/9 niedozwolonych zatrzymanych, dwa kontrprzykłady). Rzeczywista rozproszona propagacja odwołania pozostaje otwarta. [Artykuł i materiały](./qhms-ehealth-2026-11/README.md)
 
 ## Meta-BOM w ARTEX. Kontrola odbiorcy przelewu
 

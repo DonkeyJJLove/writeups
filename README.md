@@ -1,6 +1,6 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
-**Mapa repozytorium · aktualizacja: 30 listopada 2026**
+**Mapa repozytorium · aktualizacja: 1 grudnia 2026**
 
 `writeups` jest korpusem badawczym i publikacyjnym łączącym cyberbezpieczeństwo, sterowanie agentami AI, semantykę kontekstu, obserwowalność, probabilistyczne modele ryzyka oraz organizację systemów Human–AI. Przechowuje nie tylko artykuły, lecz także protokoły, kod instrumentów, konfiguracje, raporty PDF, dane, surowe przebiegi, wyniki negatywne i materiały wizualne. Wspólnym pytaniem jest to, jak przejść od informacji i interpretacji do działania, którego podstawę, uprawnienia oraz skutki można odtworzyć i sprawdzić.
 
@@ -99,7 +99,9 @@ Scaffolding semantyczny i formalne zabezpieczenia pełnią tu różne funkcje: p
 
 ### Wyniki Meta-BOM
 
-[College Board — granice kontroli resetu](./artykuły/college-board-2026-11/README.md): 36 syntetycznych prób na rzeczywistym lokalnym rejestrze, 5/7 niedozwolonych wpisów zatrzymanych, dwa niepowodzenia; klasyczna autoryzacja dała ten sam wynik. [QHMS/eHealth — odwołanie mandatu instytucji](./artykuły/qhms-ehealth-2026-11/README.md): 25 wcześniejszych prób modelu relacji; brak dowodu propagacji odwołania lub wydania dokumentacji.
+[Medicare — zlecenie i wykonanie świadczenia](./artykuły/medicare-rpp-2026-12/README.md): 52 syntetyczne próby rozliczeniowe; 9/11 niedozwolonych wpisów zatrzymanych, dwa kontrprzykłady, bez wykazanej przewagi nad równoważną autoryzacją klasyczną. Historyczne oszustwo, nie dowód ataku AI.
+
+[College Board — granice kontroli resetu](./artykuły/college-board-2026-11/README.md): 36 syntetycznych prób na rzeczywistym lokalnym rejestrze, 5/7 niedozwolonych wpisów zatrzymanych, dwa niepowodzenia; klasyczna autoryzacja dała ten sam wynik. [QHMS/eHealth — odwołanie mandatu instytucji](./artykuły/qhms-ehealth-2026-11/README.md): 25 wcześniejszych prób modelu relacji oraz 48 sekwencyjnych prób wydania bajtów HTTP; rozproszona propagacja odwołania nadal niezweryfikowana.
 
 W próbie z 30 listopada 2026 r. panel ARTEX wysłał cztery testowe dyspozycje z Chrome na MOON. M7 zatrzymał przelew 23 zł po zmianie odbiorcy z B na C. Obie odmowy dały po zero wpisów, a dwa uprawnione przelewy trafiły na B. [Opis próby](./artykuły/artex-chrome-moon-2026-11-30/README.md) · [Eksport HAR, podpisy i weryfikator (ZIP)](./artykuły/artex-chrome-moon-2026-11-30/ARTEX_Chrome_MOON_2026-11-30.zip?raw=1)
 
