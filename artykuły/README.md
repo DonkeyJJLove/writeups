@@ -4,6 +4,10 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Zera zer Młoty na Czarownice — szara strefa długu technologicznego
+
+[Artykuł, grafy i atlas regionów złożoności](./zera-zer-mloty-na-czarownice/README.md). Formalizacja zbiorów osiągalności, weryfikacji i naruszeń, dziesięć regionów potencjalnego długu, mapa luki pokrycia i krzywe kosztowe; pełna enumeracja abstrakcyjnego modelu 4096 trajektorii (128 naruszeń w modelu). Model syntetyczny, nie pomiar podatności infrastruktury ani benchmark AI. [Skrypt reprodukcyjny](./zera-zer-mloty-na-czarownice/model.py).
+
 ## Teoria luster i cyklometr semantyczny
 
 [Teoria luster — synchronizacja percepcji agentów AI](./teoria-luster-cyklometr/README.md). Formalny dowód niezmienniczości struktury cyklicznej względem sprzężenia, siedem grafów Mermaid, reprodukowalny model 1296 przypadków i granice niezależnej weryfikacji. Model ilustracyjny nie jest benchmarkiem LLM ani pomiarem produkcyjnym.
