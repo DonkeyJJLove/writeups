@@ -1,4 +1,4 @@
-# Zera zer Młoty na Czarownice - szara strefa długu technologicznego, poza modelami bezpieczeństwa
+# Zera zer - Młoty na Czarownice - szara strefa długu technologicznego, poza modelami bezpieczeństwa
 
 **Data:** 2 grudnia 2026 r.  
 **Status:** hipoteza badawcza, analiza źródłowa, formalizacja i model syntetyczny; nie audyt infrastruktury ani prognoza liczby rzeczywistych podatności.
