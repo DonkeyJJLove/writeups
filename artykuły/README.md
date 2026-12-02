@@ -4,6 +4,10 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Teoria luster i cyklometr semantyczny
+
+[Teoria luster — synchronizacja percepcji agentów AI](./teoria-luster-cyklometr/README.md). Formalny dowód niezmienniczości struktury cyklicznej względem sprzężenia, siedem grafów Mermaid, reprodukowalny model 1296 przypadków i granice niezależnej weryfikacji. Model ilustracyjny nie jest benchmarkiem LLM ani pomiarem produkcyjnym.
+
 ## Medicare — rozliczenie świadczenia bez zlecenia lub wykonania
 
 Historyczny przypadek oszustwa rozliczeniowego, ponownie przywołany w komunikacie DOJ z 30 listopada 2026 r. 52 próby syntetycznej księgi: 9/11 niedozwolonych rozliczeń zatrzymanych, dwa kontrprzykłady; komparator klasyczny identyczny. [Artykuł i artefakty](./medicare-rpp-2026-12/README.md)
@@ -68,4 +72,4 @@ Powyższe materiały należy czytać łącznie: raport opisuje problem badawczy,
 
 **Zasada nawigacji:** `README.md → artykuły/README.md → publikacja → badanie źródłowe / artefakt`.
 
-**Ostatnia aktualizacja indeksu:** 30.11.2026.
+**Ostatnia aktualizacja indeksu:** 02.12.2026.

@@ -1,6 +1,6 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
-**Mapa repozytorium · aktualizacja: 1 grudnia 2026**
+**Mapa repozytorium · aktualizacja: 2 grudnia 2026**
 
 `writeups` jest korpusem badawczym i publikacyjnym łączącym cyberbezpieczeństwo, sterowanie agentami AI, semantykę kontekstu, obserwowalność, probabilistyczne modele ryzyka oraz organizację systemów Human–AI. Przechowuje nie tylko artykuły, lecz także protokoły, kod instrumentów, konfiguracje, raporty PDF, dane, surowe przebiegi, wyniki negatywne i materiały wizualne. Wspólnym pytaniem jest to, jak przejść od informacji i interpretacji do działania, którego podstawę, uprawnienia oraz skutki można odtworzyć i sprawdzić.
 
@@ -12,6 +12,7 @@ W federacji **LION** `writeups` pełni role `ResearchCorpus`, `EvidenceSource` i
 
 | Cel | Punkt wejścia | Co znajduje się dalej |
 |---|---|---|
+| Zrozumieć synchronizację percepcji agentów i niezmienniki relacji | [Teoria luster i cyklometr semantyczny](./artykuły/teoria-luster-cyklometr/README.md) | Dowód niezmienniczości typów cyklicznych, siedem grafów, model 1296 przypadków, M7 i niezależna weryfikacja skutku |
 | Sprawdzić, kto może odczytać dokument i co rzeczywiście otrzymuje klient | [FIFA i kontrola dostępu przed ujawnieniem](./artykuły/fifa-2026-11/README.md) | Potwierdzony nieuprawniony dostęp w FIFA oraz 15 prób z fikcyjnym dokumentem i pomiarem treści odpowiedzi HTTP |
 | Zrozumieć poszlaki semantyczne w cyberataku na czeski Portal Obywatela i ograniczać kaskady obronne | [Analiza incydentu i zabezpieczenie Meta-BOM](./artykuły/czechy-portal-obywatela-2026-11/README.md) | Aktualna bramka wykonawcza, niezależny cyklometr, 2 000 000 porównań mandatu i 256 prób pełnej ścieżki M7; zakres incydentu pozostaje przedmiotem dochodzenia |
 | Odtworzyć incydent Autopay z listopada 2026 r. i działania banków | [Artykuł o incydencie](./artykuły/autopay-2026-11/README.md) | 11 listopada operator wykrył nieuprawniony dostęp do infrastruktury i części danych o płatnościach. [Rejestr źródeł i chronologia](./artykuły/autopay-2026-11/materialy/README.md#rejestr-zrodel) |
@@ -96,6 +97,10 @@ Osobną ścieżkę tworzą [eksperyment kontekstowy AISEC / ASCII_MC_9D](./AISec
 [Deterministyczna obserwowalność warstwy wykonawczej](./deterministyczna_obserwowalnosc_warstwy_wykonawczej_ai.md) opisuje kontrolowany szkielet działania; [enterprise AI governance proxy](./artykuły/enterprise-ai-governance-proxy.md) — mediację w organizacji; [LLM Trust Boundary Collapse](./artykuły/llm-trust-boundary-collapse-publication.md) — problem zacierania granic zaufania. [SBOM jako Sigillum Relationis](./sbom-as-sigillum-relationis_systemic-risk-control.md) przenosi uwagę na zależności i pochodzenie, a [raport konwergencji architektur](./global_architecture_convergence_baseline_report.md) porównuje wzorce, odróżniając podobieństwo od dowodu wpływu przyczynowego.
 
 Scaffolding semantyczny i formalne zabezpieczenia pełnią tu różne funkcje: pierwszy wpływa na generowanie propozycji, drugie rozstrzygają dopuszczalność skutku. Repozytorium dokumentuje obie warstwy, lecz nie utożsamia skuteczniejszego kontekstu z kompletnym systemem egzekwowania polityki.
+
+### Teoria luster i cyklometr
+
+[Teoria luster i cyklometr semantyczny — synchronizacja percepcji agentów AI](./artykuły/teoria-luster-cyklometr/README.md) łączy formalny dowód niezmienniczości struktury cyklicznej permutacji względem sprzężenia, grafy relacyjne, 1296 przypadków modelu ilustracyjnego i wyniki wcześniejszych badań Meta-BOM. Rozróżnia spójność reprezentacji od prawdziwości obserwacji, bramkę prewencyjną od cyklometru oraz kontrprzykłady fałszywej aktualności.
 
 ### Wyniki Meta-BOM
 
