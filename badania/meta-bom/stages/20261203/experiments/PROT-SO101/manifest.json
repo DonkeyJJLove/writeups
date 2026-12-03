@@ -1,0 +1,22 @@
+{
+  "experiment_id": "PROT-SO101",
+  "title": "Pierwotne protokoły i polecenia · SO101",
+  "thread_id": "PROTOKOLY",
+  "source_date": "2026-11-28",
+  "kind": "supporting_material",
+  "original_run_id": "RUN-PROT-SO101-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Metaprompt_Meta_BOM_SO101.md",
+      "id": "A-8e1fc0ebae20df00407cf0eb03957c88a8339c43fa62b9490f521fb236a0a5be",
+      "sha256": "8e1fc0ebae20df00407cf0eb03957c88a8339c43fa62b9490f521fb236a0a5be",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+}

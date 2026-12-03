@@ -1,0 +1,28 @@
+{
+  "experiment_id": "PROT-MSC",
+  "title": "Pierwotne protokoły i polecenia · MSC",
+  "thread_id": "PROTOKOLY",
+  "source_date": "2026-11-28",
+  "kind": "supporting_material",
+  "original_run_id": "RUN-PROT-MSC-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Metaprompt_Meta_BOM_MSC_IOAC(1).md",
+      "id": "A-21a6a68fbeae6d757e8f263539738369dc15b346bf792d826e9e2052e933078c",
+      "sha256": "21a6a68fbeae6d757e8f263539738369dc15b346bf792d826e9e2052e933078c",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Metaprompt_Meta_BOM_MSC_IOAC.md",
+      "id": "A-21a6a68fbeae6d757e8f263539738369dc15b346bf792d826e9e2052e933078c",
+      "sha256": "21a6a68fbeae6d757e8f263539738369dc15b346bf792d826e9e2052e933078c",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+}

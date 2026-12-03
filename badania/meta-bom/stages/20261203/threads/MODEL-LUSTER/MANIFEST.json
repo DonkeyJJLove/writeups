@@ -1,0 +1,37 @@
+{
+  "stage_id": "20261203",
+  "version": "v1",
+  "thread_id": "MODEL-LUSTER",
+  "scope": "Synchronizacja percepcji",
+  "artifacts": [
+    {
+      "name": "model_luster.py",
+      "sha256": "3914d834a38139062b5d20046932b9435d3612fc4eedf2bc6581ed013161f971",
+      "artifact_id": "A-3914d834a38139062b5d20046932b9435d3612fc4eedf2bc6581ed013161f971",
+      "bytes": 3897,
+      "experiment_id": "MIR-CYC",
+      "thread_id": "MODEL-LUSTER",
+      "source": "writeups",
+      "source_date": "2026-12-02",
+      "status": "INTEGRITY_VERIFIED",
+      "source_url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/0eb1d0dfddc7fd0f825b1afd45a09fccc1426a0e/artyku%C5%82y/teoria-luster-cyklometr/model_luster.py",
+      "publication": "RELEASE",
+      "storage_path": "files/MIR-CYC/model_luster.py"
+    },
+    {
+      "name": "wyniki-modelu.json",
+      "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+      "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+      "bytes": 1920,
+      "experiment_id": "MIR-CYC",
+      "thread_id": "MODEL-LUSTER",
+      "source": "writeups",
+      "source_date": "2026-12-02",
+      "status": "INTEGRITY_VERIFIED",
+      "source_url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/0eb1d0dfddc7fd0f825b1afd45a09fccc1426a0e/artyku%C5%82y/teoria-luster-cyklometr/wyniki-modelu.json",
+      "publication": "RELEASE",
+      "storage_path": "files/MIR-CYC/wyniki-modelu.json"
+    }
+  ],
+  "origins_note": "THREAD_ID to identyfikator grupy badawczej; poszczególne rozmowy mają odrębne pochodzenie w prywatnym rejestrze."
+}

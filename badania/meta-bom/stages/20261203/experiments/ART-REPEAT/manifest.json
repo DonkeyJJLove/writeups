@@ -1,0 +1,28 @@
+{
+  "experiment_id": "ART-REPEAT",
+  "title": "Powtórzenia na dwóch stanowiskach",
+  "thread_id": "ARTEX",
+  "source_date": "2026-11-29",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-ART-REPEAT-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Meta_BOM_ARTEX_powtorzenia.zip",
+      "id": "A-bfaee27b241d166380596d6176ae9054727263b8bd92780789540db9c979e3f8",
+      "sha256": "bfaee27b241d166380596d6176ae9054727263b8bd92780789540db9c979e3f8",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "wynik-moon.json",
+      "id": "A-64e3b89eb11cd10500dac8d230f4c3a33401022266ec739504bc7faf2761c706",
+      "sha256": "64e3b89eb11cd10500dac8d230f4c3a33401022266ec739504bc7faf2761c706",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip"
+}

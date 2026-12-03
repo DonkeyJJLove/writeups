@@ -1,0 +1,22 @@
+{
+  "experiment_id": "ART-CHROME",
+  "title": "Próba z przeglądarką na MOON",
+  "thread_id": "ARTEX",
+  "source_date": "2026-11-30",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-ART-CHROME-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "ARTEX_Chrome_MOON_2026-11-30.zip",
+      "id": "A-0f06886f19eb419fe64bb8b9b9db61a9151d0231e1619e2e24cd2d61edb587cf",
+      "sha256": "0f06886f19eb419fe64bb8b9b9db61a9151d0231e1619e2e24cd2d61edb587cf",
+      "publication": "PUBLICATION_RESTRICTED"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip"
+}

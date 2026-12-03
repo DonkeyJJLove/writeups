@@ -1,0 +1,892 @@
+{
+  "parameters": {
+    "horizon": 8,
+    "resources": 4,
+    "domains": 3,
+    "costs": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        2
+      ]
+    ],
+    "target": 0.05,
+    "train_each": 18000,
+    "test_each": 30000,
+    "seeds": {
+      "train_normal": 20261203081,
+      "train_noisy": 20261203082,
+      "train_shift": 20261203083,
+      "nominal": 20261203084,
+      "replication": 20261203085,
+      "noisy": 20261203086,
+      "policy_shift": 20261203087,
+      "fallback": 20261203088,
+      "audit": 20261203089,
+      "bootstrap": 20261203090
+    },
+    "fallback_probability": 0.35
+  },
+  "results": {
+    "nominal": {
+      "none": {
+        "n": 30000,
+        "hazards": 8338,
+        "risk": 0.2779333333333333,
+        "baseline_hazards": 8338,
+        "prevented": 0,
+        "created": 0,
+        "mean_reserved_cost": 0.0,
+        "mean_reserved_edges": 0.0,
+        "mean_redirected_attempts": 0.0,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.2951004227878846,
+        "fraction_meets_model_target": 0.2234,
+        "mean_total_cost": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "fallback_hazards": 8338,
+        "fallback_risk": 0.2779333333333333,
+        "fallback_created": 0
+      },
+      "greedy": {
+        "n": 30000,
+        "hazards": 728,
+        "risk": 0.024266666666666666,
+        "baseline_hazards": 8338,
+        "prevented": 7610,
+        "created": 0,
+        "mean_reserved_cost": 2.6579333333333333,
+        "mean_reserved_edges": 1.8974,
+        "mean_redirected_attempts": 0.7027333333333333,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.02521957287268761,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.6579333333333333,
+          "3": 2.6579333333333333,
+          "5": 2.6579333333333333,
+          "10": 2.6579333333333333
+        },
+        "fallback_hazards": 1534,
+        "fallback_risk": 0.051133333333333336,
+        "fallback_created": 76
+      },
+      "optimal_nominal": {
+        "n": 30000,
+        "hazards": 787,
+        "risk": 0.026233333333333334,
+        "baseline_hazards": 8338,
+        "prevented": 7551,
+        "created": 0,
+        "mean_reserved_cost": 2.5635333333333334,
+        "mean_reserved_edges": 1.8364,
+        "mean_redirected_attempts": 0.6873,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.027433554810507608,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.5635333333333334,
+          "3": 2.5635333333333334,
+          "5": 2.5635333333333334,
+          "10": 2.5635333333333334
+        },
+        "fallback_hazards": 1548,
+        "fallback_risk": 0.0516,
+        "fallback_created": 68
+      },
+      "optimal_robust": {
+        "n": 30000,
+        "hazards": 210,
+        "risk": 0.007,
+        "baseline_hazards": 8338,
+        "prevented": 8128,
+        "created": 0,
+        "mean_reserved_cost": 6.377266666666666,
+        "mean_reserved_edges": 4.6001,
+        "mean_redirected_attempts": 0.8627666666666667,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.03927452625215478,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 6.377266666666666,
+          "3": 6.377266666666666,
+          "5": 6.377266666666666,
+          "10": 6.377266666666666
+        },
+        "fallback_hazards": 1269,
+        "fallback_risk": 0.0423,
+        "fallback_created": 148
+      },
+      "structural": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8338,
+        "prevented": 8338,
+        "created": 0,
+        "mean_reserved_cost": 12.0,
+        "mean_reserved_edges": 8.0,
+        "mean_redirected_attempts": 0.9571666666666667,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.0,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 12.0,
+          "3": 12.0,
+          "5": 12.0,
+          "10": 12.0
+        },
+        "fallback_hazards": 1243,
+        "fallback_risk": 0.041433333333333336,
+        "fallback_created": 197
+      },
+      "guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8338,
+        "prevented": 8338,
+        "created": 0,
+        "mean_reserved_cost": 0.0,
+        "mean_reserved_edges": 0.0,
+        "mean_redirected_attempts": 0.3785,
+        "mean_emergency_cost": 0.6873333333333334,
+        "mean_model_union_bound": 0.2951004227878846,
+        "fraction_meets_model_target": 0.2234,
+        "mean_total_cost": {
+          "1": 0.6873333333333334,
+          "3": 2.062,
+          "5": 3.4366666666666665,
+          "10": 6.873333333333333
+        },
+        "fallback_hazards": 339,
+        "fallback_risk": 0.0113,
+        "fallback_created": 0
+      },
+      "nominal_guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8338,
+        "prevented": 8338,
+        "created": 0,
+        "mean_reserved_cost": 2.5635333333333334,
+        "mean_reserved_edges": 1.8364,
+        "mean_redirected_attempts": 0.7141,
+        "mean_emergency_cost": 0.05093333333333333,
+        "mean_model_union_bound": 0.027433554810507608,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.6144666666666665,
+          "3": 2.7163333333333335,
+          "5": 2.8182,
+          "10": 3.0728666666666666
+        },
+        "fallback_hazards": 831,
+        "fallback_risk": 0.0277,
+        "fallback_created": 68,
+        "break_even_emergency_multiplier": 4.028179342132831
+      },
+      "robust_guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8338,
+        "prevented": 8338,
+        "created": 0,
+        "mean_reserved_cost": 6.377266666666666,
+        "mean_reserved_edges": 4.6001,
+        "mean_redirected_attempts": 0.8697666666666667,
+        "mean_emergency_cost": 0.0147,
+        "mean_model_union_bound": 0.03927452625215478,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 6.391966666666667,
+          "3": 6.421366666666667,
+          "5": 6.4507666666666665,
+          "10": 6.524266666666667
+        },
+        "fallback_hazards": 1084,
+        "fallback_risk": 0.03613333333333334,
+        "fallback_created": 148,
+        "break_even_emergency_multiplier": 9.481044650379108
+      },
+      "oracle_hindsight": {
+        "mean_realized_redirect_cost": 0.5272
+      }
+    },
+    "replication": {
+      "none": {
+        "n": 30000,
+        "hazards": 8399,
+        "risk": 0.27996666666666664,
+        "baseline_hazards": 8399,
+        "prevented": 0,
+        "created": 0,
+        "mean_reserved_cost": 0.0,
+        "mean_reserved_edges": 0.0,
+        "mean_redirected_attempts": 0.0,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.29507322645498557,
+        "fraction_meets_model_target": 0.222,
+        "mean_total_cost": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "fallback_hazards": 8399,
+        "fallback_risk": 0.27996666666666664,
+        "fallback_created": 0
+      },
+      "greedy": {
+        "n": 30000,
+        "hazards": 695,
+        "risk": 0.023166666666666665,
+        "baseline_hazards": 8399,
+        "prevented": 7704,
+        "created": 0,
+        "mean_reserved_cost": 2.6439333333333335,
+        "mean_reserved_edges": 1.8857666666666666,
+        "mean_redirected_attempts": 0.7018666666666666,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.025161755601262745,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.6439333333333335,
+          "3": 2.6439333333333335,
+          "5": 2.6439333333333335,
+          "10": 2.6439333333333335
+        },
+        "fallback_hazards": 1427,
+        "fallback_risk": 0.04756666666666667,
+        "fallback_created": 67
+      },
+      "optimal_nominal": {
+        "n": 30000,
+        "hazards": 780,
+        "risk": 0.026,
+        "baseline_hazards": 8399,
+        "prevented": 7619,
+        "created": 0,
+        "mean_reserved_cost": 2.5486,
+        "mean_reserved_edges": 1.8233,
+        "mean_redirected_attempts": 0.6869333333333333,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.027415073020008614,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.5486,
+          "3": 2.5486,
+          "5": 2.5486,
+          "10": 2.5486
+        },
+        "fallback_hazards": 1470,
+        "fallback_risk": 0.049,
+        "fallback_created": 65
+      },
+      "optimal_robust": {
+        "n": 30000,
+        "hazards": 183,
+        "risk": 0.0061,
+        "baseline_hazards": 8399,
+        "prevented": 8216,
+        "created": 0,
+        "mean_reserved_cost": 6.3642666666666665,
+        "mean_reserved_edges": 4.588333333333333,
+        "mean_redirected_attempts": 0.8679666666666667,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.03922253511188001,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 6.3642666666666665,
+          "3": 6.3642666666666665,
+          "5": 6.3642666666666665,
+          "10": 6.3642666666666665
+        },
+        "fallback_hazards": 1150,
+        "fallback_risk": 0.03833333333333333,
+        "fallback_created": 128
+      },
+      "structural": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8399,
+        "prevented": 8399,
+        "created": 0,
+        "mean_reserved_cost": 12.0,
+        "mean_reserved_edges": 8.0,
+        "mean_redirected_attempts": 0.9607333333333333,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.0,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 12.0,
+          "3": 12.0,
+          "5": 12.0,
+          "10": 12.0
+        },
+        "fallback_hazards": 1156,
+        "fallback_risk": 0.038533333333333336,
+        "fallback_created": 181
+      },
+      "guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8399,
+        "prevented": 8399,
+        "created": 0,
+        "mean_reserved_cost": 0.0,
+        "mean_reserved_edges": 0.0,
+        "mean_redirected_attempts": 0.38226666666666664,
+        "mean_emergency_cost": 0.6961666666666667,
+        "mean_model_union_bound": 0.29507322645498557,
+        "fraction_meets_model_target": 0.222,
+        "mean_total_cost": {
+          "1": 0.6961666666666667,
+          "3": 2.0885,
+          "5": 3.4808333333333334,
+          "10": 6.961666666666667
+        },
+        "fallback_hazards": 336,
+        "fallback_risk": 0.0112,
+        "fallback_created": 0
+      },
+      "nominal_guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8399,
+        "prevented": 8399,
+        "created": 0,
+        "mean_reserved_cost": 2.5486,
+        "mean_reserved_edges": 1.8233,
+        "mean_redirected_attempts": 0.7135333333333334,
+        "mean_emergency_cost": 0.050633333333333336,
+        "mean_model_union_bound": 0.027415073020008614,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.5992333333333333,
+          "3": 2.7005,
+          "5": 2.8017666666666665,
+          "10": 3.0549333333333335
+        },
+        "fallback_hazards": 754,
+        "fallback_risk": 0.025133333333333334,
+        "fallback_created": 65
+      },
+      "robust_guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8399,
+        "prevented": 8399,
+        "created": 0,
+        "mean_reserved_cost": 6.3642666666666665,
+        "mean_reserved_edges": 4.588333333333333,
+        "mean_redirected_attempts": 0.8742,
+        "mean_emergency_cost": 0.0126,
+        "mean_model_union_bound": 0.03922253511188001,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 6.3768666666666665,
+          "3": 6.402066666666666,
+          "5": 6.427266666666666,
+          "10": 6.490266666666667
+        },
+        "fallback_hazards": 982,
+        "fallback_risk": 0.032733333333333337,
+        "fallback_created": 128
+      },
+      "oracle_hindsight": {
+        "mean_realized_redirect_cost": 0.5314333333333333
+      }
+    },
+    "noisy": {
+      "none": {
+        "n": 30000,
+        "hazards": 8141,
+        "risk": 0.27136666666666664,
+        "baseline_hazards": 8141,
+        "prevented": 0,
+        "created": 0,
+        "mean_reserved_cost": 0.0,
+        "mean_reserved_edges": 0.0,
+        "mean_redirected_attempts": 0.0,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.4821038184313802,
+        "fraction_meets_model_target": 0.13893333333333333,
+        "mean_total_cost": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "fallback_hazards": 8141,
+        "fallback_risk": 0.27136666666666664,
+        "fallback_created": 0
+      },
+      "greedy": {
+        "n": 30000,
+        "hazards": 2373,
+        "risk": 0.0791,
+        "baseline_hazards": 8141,
+        "prevented": 5768,
+        "created": 0,
+        "mean_reserved_cost": 3.2148333333333334,
+        "mean_reserved_edges": 2.2726333333333333,
+        "mean_redirected_attempts": 0.5847,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.022572658732728273,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 3.2148333333333334,
+          "3": 3.2148333333333334,
+          "5": 3.2148333333333334,
+          "10": 3.2148333333333334
+        },
+        "fallback_hazards": 2867,
+        "fallback_risk": 0.09556666666666666,
+        "fallback_created": 43
+      },
+      "optimal_nominal": {
+        "n": 30000,
+        "hazards": 2469,
+        "risk": 0.0823,
+        "baseline_hazards": 8141,
+        "prevented": 5672,
+        "created": 0,
+        "mean_reserved_cost": 3.134533333333333,
+        "mean_reserved_edges": 2.2188,
+        "mean_redirected_attempts": 0.5720333333333333,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.02453065015921767,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 3.134533333333333,
+          "3": 3.134533333333333,
+          "5": 3.134533333333333,
+          "10": 3.134533333333333
+        },
+        "fallback_hazards": 2934,
+        "fallback_risk": 0.0978,
+        "fallback_created": 42
+      },
+      "optimal_robust": {
+        "n": 30000,
+        "hazards": 796,
+        "risk": 0.026533333333333332,
+        "baseline_hazards": 8141,
+        "prevented": 7345,
+        "created": 0,
+        "mean_reserved_cost": 6.429666666666667,
+        "mean_reserved_edges": 4.5704,
+        "mean_redirected_attempts": 0.8081,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.0375290421881132,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 6.429666666666667,
+          "3": 6.429666666666667,
+          "5": 6.429666666666667,
+          "10": 6.429666666666667
+        },
+        "fallback_hazards": 1600,
+        "fallback_risk": 0.05333333333333334,
+        "fallback_created": 111
+      },
+      "structural": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8141,
+        "prevented": 8141,
+        "created": 0,
+        "mean_reserved_cost": 12.0,
+        "mean_reserved_edges": 8.0,
+        "mean_redirected_attempts": 0.9561666666666667,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.0,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 12.0,
+          "3": 12.0,
+          "5": 12.0,
+          "10": 12.0
+        },
+        "fallback_hazards": 1114,
+        "fallback_risk": 0.03713333333333333,
+        "fallback_created": 187
+      },
+      "guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8141,
+        "prevented": 8141,
+        "created": 0,
+        "mean_reserved_cost": 0.0,
+        "mean_reserved_edges": 0.0,
+        "mean_redirected_attempts": 0.37416666666666665,
+        "mean_emergency_cost": 0.6828666666666666,
+        "mean_model_union_bound": 0.4821038184313802,
+        "fraction_meets_model_target": 0.13893333333333333,
+        "mean_total_cost": {
+          "1": 0.6828666666666666,
+          "3": 2.0486,
+          "5": 3.4143333333333334,
+          "10": 6.828666666666667
+        },
+        "fallback_hazards": 342,
+        "fallback_risk": 0.0114,
+        "fallback_created": 0
+      },
+      "nominal_guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8141,
+        "prevented": 8141,
+        "created": 0,
+        "mean_reserved_cost": 3.134533333333333,
+        "mean_reserved_edges": 2.2188,
+        "mean_redirected_attempts": 0.6634666666666666,
+        "mean_emergency_cost": 0.17376666666666668,
+        "mean_model_union_bound": 0.02453065015921767,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 3.3083,
+          "3": 3.6558333333333333,
+          "5": 4.0033666666666665,
+          "10": 4.8722
+        },
+        "fallback_hazards": 646,
+        "fallback_risk": 0.021533333333333335,
+        "fallback_created": 42
+      },
+      "robust_guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8141,
+        "prevented": 8141,
+        "created": 0,
+        "mean_reserved_cost": 6.429666666666667,
+        "mean_reserved_edges": 4.5704,
+        "mean_redirected_attempts": 0.8360333333333333,
+        "mean_emergency_cost": 0.0555,
+        "mean_model_union_bound": 0.0375290421881132,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 6.485166666666666,
+          "3": 6.596166666666667,
+          "5": 6.707166666666667,
+          "10": 6.984666666666667
+        },
+        "fallback_hazards": 888,
+        "fallback_risk": 0.0296,
+        "fallback_created": 111
+      },
+      "oracle_hindsight": {
+        "mean_realized_redirect_cost": 0.5211666666666667
+      }
+    },
+    "policy_shift": {
+      "none": {
+        "n": 30000,
+        "hazards": 8314,
+        "risk": 0.27713333333333334,
+        "baseline_hazards": 8314,
+        "prevented": 0,
+        "created": 0,
+        "mean_reserved_cost": 0.0,
+        "mean_reserved_edges": 0.0,
+        "mean_redirected_attempts": 0.0,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.2954042798176406,
+        "fraction_meets_model_target": 0.22196666666666667,
+        "mean_total_cost": {
+          "1": 0.0,
+          "3": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "fallback_hazards": 8314,
+        "fallback_risk": 0.27713333333333334,
+        "fallback_created": 0
+      },
+      "greedy": {
+        "n": 30000,
+        "hazards": 4560,
+        "risk": 0.152,
+        "baseline_hazards": 8314,
+        "prevented": 3754,
+        "created": 0,
+        "mean_reserved_cost": 2.657966666666667,
+        "mean_reserved_edges": 1.8937333333333333,
+        "mean_redirected_attempts": 0.39766666666666667,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.025339074451968747,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.657966666666667,
+          "3": 2.657966666666667,
+          "5": 2.657966666666667,
+          "10": 2.657966666666667
+        },
+        "fallback_hazards": 4826,
+        "fallback_risk": 0.16086666666666666,
+        "fallback_created": 33
+      },
+      "optimal_nominal": {
+        "n": 30000,
+        "hazards": 4637,
+        "risk": 0.15456666666666666,
+        "baseline_hazards": 8314,
+        "prevented": 3677,
+        "created": 0,
+        "mean_reserved_cost": 2.5619,
+        "mean_reserved_edges": 1.8309333333333333,
+        "mean_redirected_attempts": 0.3878666666666667,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.02761061889981078,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.5619,
+          "3": 2.5619,
+          "5": 2.5619,
+          "10": 2.5619
+        },
+        "fallback_hazards": 4889,
+        "fallback_risk": 0.16296666666666668,
+        "fallback_created": 31
+      },
+      "optimal_robust": {
+        "n": 30000,
+        "hazards": 909,
+        "risk": 0.0303,
+        "baseline_hazards": 8314,
+        "prevented": 7405,
+        "created": 0,
+        "mean_reserved_cost": 6.384066666666667,
+        "mean_reserved_edges": 4.598066666666667,
+        "mean_redirected_attempts": 0.7967333333333333,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.03921952996451885,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 6.384066666666667,
+          "3": 6.384066666666667,
+          "5": 6.384066666666667,
+          "10": 6.384066666666667
+        },
+        "fallback_hazards": 1728,
+        "fallback_risk": 0.0576,
+        "fallback_created": 126
+      },
+      "structural": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8314,
+        "prevented": 8314,
+        "created": 0,
+        "mean_reserved_cost": 12.0,
+        "mean_reserved_edges": 8.0,
+        "mean_redirected_attempts": 0.9554333333333334,
+        "mean_emergency_cost": 0.0,
+        "mean_model_union_bound": 0.0,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 12.0,
+          "3": 12.0,
+          "5": 12.0,
+          "10": 12.0
+        },
+        "fallback_hazards": 1190,
+        "fallback_risk": 0.03966666666666667,
+        "fallback_created": 212
+      },
+      "guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8314,
+        "prevented": 8314,
+        "created": 0,
+        "mean_reserved_cost": 0.0,
+        "mean_reserved_edges": 0.0,
+        "mean_redirected_attempts": 0.381,
+        "mean_emergency_cost": 0.6925333333333333,
+        "mean_model_union_bound": 0.2954042798176406,
+        "fraction_meets_model_target": 0.22196666666666667,
+        "mean_total_cost": {
+          "1": 0.6925333333333333,
+          "3": 2.0776,
+          "5": 3.462666666666667,
+          "10": 6.925333333333334
+        },
+        "fallback_hazards": 342,
+        "fallback_risk": 0.0114,
+        "fallback_created": 0
+      },
+      "nominal_guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8314,
+        "prevented": 8314,
+        "created": 0,
+        "mean_reserved_cost": 2.5619,
+        "mean_reserved_edges": 1.8309333333333333,
+        "mean_redirected_attempts": 0.5774333333333334,
+        "mean_emergency_cost": 0.34976666666666667,
+        "mean_model_union_bound": 0.02761061889981078,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 2.9116666666666666,
+          "3": 3.6112,
+          "5": 4.310733333333333,
+          "10": 6.059566666666667
+        },
+        "fallback_hazards": 567,
+        "fallback_risk": 0.0189,
+        "fallback_created": 31
+      },
+      "robust_guard": {
+        "n": 30000,
+        "hazards": 0,
+        "risk": 0.0,
+        "baseline_hazards": 8314,
+        "prevented": 8314,
+        "created": 0,
+        "mean_reserved_cost": 6.384066666666667,
+        "mean_reserved_edges": 4.598066666666667,
+        "mean_redirected_attempts": 0.8288,
+        "mean_emergency_cost": 0.0644,
+        "mean_model_union_bound": 0.03921952996451885,
+        "fraction_meets_model_target": 1.0,
+        "mean_total_cost": {
+          "1": 6.448466666666667,
+          "3": 6.577266666666667,
+          "5": 6.706066666666667,
+          "10": 7.028066666666667
+        },
+        "fallback_hazards": 924,
+        "fallback_risk": 0.0308,
+        "fallback_created": 126
+      },
+      "oracle_hindsight": {
+        "mean_realized_redirect_cost": 0.5328333333333334
+      }
+    }
+  },
+  "audits": {
+    "nominal_dp": {
+      "instances": 1000,
+      "actions_per_instance": 4096,
+      "comparisons": 4096000,
+      "mismatches": 0
+    },
+    "robust_dp": {
+      "instances": 1000,
+      "actions_per_instance": 4096,
+      "comparisons": 4096000,
+      "mismatches": 0
+    },
+    "structural": {
+      "future_worlds": 4096,
+      "safe_worlds": 4096,
+      "minimum_reservation_cost": 12,
+      "chosen_cost": 12,
+      "minimum_blocked_edges": 8
+    }
+  },
+  "confidence_intervals": {
+    "optimal_nominal_vs_greedy": {
+      "risk_difference": 0.0019666666666666665,
+      "risk_ci95": [
+        0.0014,
+        0.0025666666666666667
+      ],
+      "cost_difference": -0.0944,
+      "cost_ci95": [
+        -0.09783333333333333,
+        -0.09116666666666666
+      ]
+    },
+    "optimal_robust_vs_optimal_nominal": {
+      "risk_difference": -0.019233333333333335,
+      "risk_ci95": [
+        -0.0209,
+        -0.017666666666666667
+      ],
+      "cost_difference": 3.8137333333333334,
+      "cost_ci95": [
+        3.7932658333333333,
+        3.8344666666666667
+      ]
+    },
+    "optimal_robust_vs_none": {
+      "risk_difference": -0.27093333333333336,
+      "risk_ci95": [
+        -0.2757,
+        -0.2658
+      ],
+      "cost_difference": 6.377266666666666,
+      "cost_ci95": [
+        6.3556333333333335,
+        6.3996
+      ]
+    }
+  },
+  "timing": {
+    "nominal": {
+      "greedy_batch_ms": 80.31594500062056,
+      "nominal_batch_ms": 128.8342850002664,
+      "robust_batch_ms": 115.96624899902963
+    },
+    "replication": {
+      "greedy_batch_ms": 77.28979700004857,
+      "nominal_batch_ms": 113.77308899864147,
+      "robust_batch_ms": 110.81341300086933
+    },
+    "noisy": {
+      "greedy_batch_ms": 76.84689300003811,
+      "nominal_batch_ms": 113.96412199974293,
+      "robust_batch_ms": 116.36589400040975
+    },
+    "policy_shift": {
+      "greedy_batch_ms": 74.12390500030597,
+      "nominal_batch_ms": 113.5079890009365,
+      "robust_batch_ms": 115.81015599949751
+    }
+  },
+  "wall_seconds_excluding_save": 8.429140442000062,
+  "versions": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  }
+}

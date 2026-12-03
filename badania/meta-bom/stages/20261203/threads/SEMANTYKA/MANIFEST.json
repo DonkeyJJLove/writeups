@@ -1,0 +1,87 @@
+{
+  "stage_id": "20261203",
+  "version": "v1",
+  "thread_id": "SEMANTYKA",
+  "scope": "Ochrona semantyki procesu",
+  "artifacts": [
+    {
+      "name": "Odbior_prototypu_Meta_BOM.md",
+      "sha256": "f0361899a425f956de457ddd17dbc0f78e2679cb247917dbe58cc7260aa303ca",
+      "artifact_id": "A-f0361899a425f956de457ddd17dbc0f78e2679cb247917dbe58cc7260aa303ca",
+      "bytes": 11810,
+      "experiment_id": "SEM-RES",
+      "thread_id": "SEMANTYKA",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/SEM-RES/Odbior_prototypu_Meta_BOM.md"
+    },
+    {
+      "name": "Prototyp_rezerwacji_Meta_BOM.zip",
+      "sha256": "10e782dadbf995714ec32726d6cae461404b3c897f77a63b0415a89490f6380b",
+      "artifact_id": "A-10e782dadbf995714ec32726d6cae461404b3c897f77a63b0415a89490f6380b",
+      "bytes": 66760,
+      "experiment_id": "SEM-RES",
+      "thread_id": "SEMANTYKA",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/SEM-RES/Prototyp_rezerwacji_Meta_BOM.zip"
+    },
+    {
+      "name": "Ochrona_semantyki_modele_i_wyniki.zip",
+      "sha256": "d3084c4b1bcc0d498b0ee62bd3891ec57c09036c62d342c00b247fd7e259151b",
+      "artifact_id": "A-d3084c4b1bcc0d498b0ee62bd3891ec57c09036c62d342c00b247fd7e259151b",
+      "bytes": 65091,
+      "experiment_id": "SEM-MODELE",
+      "thread_id": "SEMANTYKA",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/SEM-MODELE/Ochrona_semantyki_modele_i_wyniki.zip"
+    },
+    {
+      "name": "Badanie_teoretyczne_ochrony_semantyki.pdf",
+      "sha256": "213be11a6f12ba93cdc9ec8c3e1407c0a7c9e38560ce24d94ec279a0bb58ef76",
+      "artifact_id": "A-213be11a6f12ba93cdc9ec8c3e1407c0a7c9e38560ce24d94ec279a0bb58ef76",
+      "bytes": 142107,
+      "experiment_id": "SEM-MODELE",
+      "thread_id": "SEMANTYKA",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/SEM-MODELE/Badanie_teoretyczne_ochrony_semantyki.pdf"
+    },
+    {
+      "name": "Meta_BOM_wyniki_badania.pdf",
+      "sha256": "b34f3de22ee14ae9b7680864dd6ccede67daf31fb7ce4345c277cd42e6c134f7",
+      "artifact_id": "A-b34f3de22ee14ae9b7680864dd6ccede67daf31fb7ce4345c277cd42e6c134f7",
+      "bytes": 111085,
+      "experiment_id": "SEM-PROTO",
+      "thread_id": "SEMANTYKA",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/SEM-PROTO/Meta_BOM_wyniki_badania.pdf"
+    },
+    {
+      "name": "Meta_BOM_protokol_kod_i_dane.zip",
+      "sha256": "f237c20b600680ff12ee7752a72a1424d80139577e67039c7762bffe062259b9",
+      "artifact_id": "A-f237c20b600680ff12ee7752a72a1424d80139577e67039c7762bffe062259b9",
+      "bytes": 7651130,
+      "experiment_id": "SEM-PROTO",
+      "thread_id": "SEMANTYKA",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/SEM-PROTO/Meta_BOM_protokol_kod_i_dane.zip"
+    }
+  ],
+  "origins_note": "THREAD_ID to identyfikator grupy badawczej; poszczególne rozmowy mają odrębne pochodzenie w prywatnym rejestrze."
+}

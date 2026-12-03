@@ -1,0 +1,1473 @@
+{
+  "model": {
+    "T": 12,
+    "followup": 4,
+    "memory_threshold": 3,
+    "p_nominal": 0.5,
+    "p_alternative_active": 0.85,
+    "passive_error": 0.3,
+    "prior_H1": 0.5,
+    "lambda": "1/10"
+  },
+  "static_count": 4096,
+  "static_front": [
+    {
+      "sequence": "PPPPPPPPPPPP",
+      "error": 0.33508996243011635,
+      "damage": 0.0,
+      "resets": 0
+    },
+    {
+      "sequence": "PPPPPPPPPPPS",
+      "error": 0.28151817980030464,
+      "damage": 0.5249999999999999,
+      "resets": 1
+    },
+    {
+      "sequence": "PPPPPPPSPPPS",
+      "error": 0.2562391624,
+      "damage": 1.0499999999999998,
+      "resets": 2
+    },
+    {
+      "sequence": "PPPSPPPSPPPS",
+      "error": 0.2554375,
+      "damage": 1.575,
+      "resets": 3
+    }
+  ],
+  "curve": [
+    {
+      "weight": 0,
+      "error": 0.2525545248,
+      "damage": 1.4800637375999999,
+      "resets": 2.6127095120000003,
+      "static_error_at_equal_damage": 0.2555824653942145,
+      "states": 1317
+    },
+    {
+      "weight": 0.001,
+      "error": 0.2525545248,
+      "damage": 1.3637745575999998,
+      "resets": 2.189457912,
+      "static_error_at_equal_damage": 0.2557600361811342,
+      "states": 1317
+    },
+    {
+      "weight": 0.005,
+      "error": 0.2525545248,
+      "damage": 1.3637745575999998,
+      "resets": 2.189457912,
+      "static_error_at_equal_damage": 0.2557600361811342,
+      "states": 1317
+    },
+    {
+      "weight": 0.01,
+      "error": 0.25601810548176507,
+      "damage": 0.8947598730225252,
+      "resets": 1.5572303850214526,
+      "static_error_at_equal_damage": 0.2637140535830268,
+      "states": 1317
+    },
+    {
+      "weight": 0.02,
+      "error": 0.2569229406244429,
+      "damage": 0.8335211475212696,
+      "resets": 1.4735171643059712,
+      "static_error_at_equal_damage": 0.266662729406872,
+      "states": 1317
+    },
+    {
+      "weight": 0.03,
+      "error": 0.26205287488347906,
+      "damage": 0.6284895039966412,
+      "resets": 1.2001239323777537,
+      "static_error_at_equal_damage": 0.27653510747215226,
+      "states": 1317
+    },
+    {
+      "weight": 0.05,
+      "error": 0.2658032782398285,
+      "damage": 0.5466748858505625,
+      "resets": 0.9737677484291074,
+      "static_error_at_equal_damage": 0.2804745230068456,
+      "states": 1317
+    },
+    {
+      "weight": 0.075,
+      "error": 0.2725926803346022,
+      "damage": 0.4438100755139788,
+      "resets": 0.8328325123942657,
+      "static_error_at_equal_damage": 0.28980292072658265,
+      "states": 1317
+    },
+    {
+      "weight": 0.1,
+      "error": 0.2901592370118348,
+      "damage": 0.25084256128598015,
+      "resets": 0.48499142741521917,
+      "static_error_at_equal_damage": 0.30949361353960636,
+      "states": 1317
+    },
+    {
+      "weight": 0.15,
+      "error": 0.3056332212882764,
+      "damage": 0.1472837057091994,
+      "resets": 0.24964519591352324,
+      "static_error_at_equal_damage": 0.3200609135402756,
+      "states": 1317
+    },
+    {
+      "weight": 0.2,
+      "error": 0.3056332212882764,
+      "damage": 0.1472837057091994,
+      "resets": 0.24964519591352324,
+      "static_error_at_equal_damage": 0.3200609135402756,
+      "states": 1317
+    },
+    {
+      "weight": 0.3,
+      "error": 0.33508996243011635,
+      "damage": 0.0,
+      "resets": 0.0,
+      "static_error_at_equal_damage": 0.33508996243011635,
+      "states": 1317
+    },
+    {
+      "weight": 0.5,
+      "error": 0.33508996243011635,
+      "damage": 0.0,
+      "resets": 0.0,
+      "static_error_at_equal_damage": 0.33508996243011635,
+      "states": 1317
+    },
+    {
+      "weight": 1,
+      "error": 0.33508996243011635,
+      "damage": 0.0,
+      "resets": 0.0,
+      "static_error_at_equal_damage": 0.33508996243011635,
+      "states": 1317
+    },
+    {
+      "weight": 2,
+      "error": 0.33508996243011635,
+      "damage": 0.0,
+      "resets": 0.0,
+      "static_error_at_equal_damage": 0.33508996243011635,
+      "states": 1317
+    }
+  ],
+  "exact_optimum": {
+    "error": {
+      "fraction": "28335862989437/97656250000000",
+      "value": 0.2901592370118349
+    },
+    "damage": {
+      "fraction": "191377686528/762939453125",
+      "value": 0.25084256128598015
+    },
+    "resets": {
+      "fraction": "18944977633407/39062500000000",
+      "value": 0.4849914274152192
+    },
+    "states": 1317
+  },
+  "forward_verification": {
+    "error": {
+      "fraction": "28335862989437/97656250000000",
+      "value": 0.2901592370118349
+    },
+    "damage": {
+      "fraction": "191377686528/762939453125",
+      "value": 0.25084256128598015
+    },
+    "resets": {
+      "fraction": "18944977633407/39062500000000",
+      "value": 0.4849914274152192
+    },
+    "fnr": {
+      "fraction": "144724635333/762939453125",
+      "value": 0.18969347402366976
+    },
+    "fpr": {
+      "fraction": "25/64",
+      "value": 0.390625
+    },
+    "action_times": [
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "18944977633407/39062500000000",
+        "value": 0.4849914274152192
+      }
+    ],
+    "reset_hist": [
+      {
+        "fraction": "20117522366593/39062500000000",
+        "value": 0.5150085725847808
+      },
+      {
+        "fraction": "18944977633407/39062500000000",
+        "value": 0.4849914274152192
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      },
+      {
+        "fraction": "0",
+        "value": 0.0
+      }
+    ],
+    "leaves": 4096,
+    "branches": 8190
+  },
+  "static_mix": {
+    "probability_strong_last": {
+      "fraction": "72905785344/152587890625",
+      "value": 0.4777953548304384
+    },
+    "error": {
+      "fraction": "92236284476401313739825881/298023223876953125000000000",
+      "value": 0.30949361353960636
+    },
+    "damage": {
+      "fraction": "191377686528/762939453125",
+      "value": 0.25084256128598015
+    },
+    "resets": {
+      "fraction": "72905785344/152587890625",
+      "value": 0.4777953548304384
+    }
+  },
+  "static_damage_at_equal_error": {
+    "fraction": "12536474726083/28471398081320",
+    "value": 0.4403181989966325
+  },
+  "relative_damage_reduction": {
+    "fraction": "117593739274639673740069/273273462046661376953125",
+    "value": 0.4303152541557825
+  },
+  "accuracy_gain": {
+    "fraction": "5762093224457344013263381/298023223876953125000000000",
+    "value": 0.01933437652777147
+  },
+  "baseline_passive": [
+    {
+      "fraction": "654472582871321/1953125000000000",
+      "value": 0.33508996243011635
+    },
+    {
+      "fraction": "0",
+      "value": 0.0
+    },
+    {
+      "fraction": "0",
+      "value": 0.0
+    }
+  ],
+  "baseline_intrusive": [
+    {
+      "fraction": "1/2",
+      "value": 0.5
+    },
+    {
+      "fraction": "21/10",
+      "value": 2.1
+    },
+    {
+      "fraction": "12",
+      "value": 12.0
+    }
+  ],
+  "baseline_best_static": [
+    {
+      "fraction": "4087/16000",
+      "value": 0.2554375
+    },
+    {
+      "fraction": "63/40",
+      "value": 1.575
+    },
+    {
+      "fraction": "3",
+      "value": 3.0
+    }
+  ],
+  "stress_tests": {
+    "longer_memory": {
+      "adaptive": {
+        "error": {
+          "fraction": "49324077773/156250000000",
+          "value": 0.3156740977472
+        },
+        "damage": {
+          "fraction": "437373216/1220703125",
+          "value": 0.3582961385472
+        },
+        "resets": {
+          "fraction": "31376222703/62500000000",
+          "value": 0.502019563248
+        },
+        "fnr": {
+          "fraction": "293851557/1220703125",
+          "value": 0.2407231954944
+        },
+        "fpr": {
+          "fraction": "25/64",
+          "value": 0.390625
+        },
+        "action_times": [
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "31376222703/62500000000",
+            "value": 0.502019563248
+          }
+        ],
+        "reset_hist": [
+          {
+            "fraction": "31123777297/62500000000",
+            "value": 0.497980436752
+          },
+          {
+            "fraction": "31376222703/62500000000",
+            "value": 0.502019563248
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "leaves": 4096,
+        "branches": 8190
+      },
+      "passive": {
+        "error": {
+          "fraction": "1170451899689/3125000000000",
+          "value": 0.37454460790048
+        },
+        "damage": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "resets": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "fnr": {
+          "fraction": "3022356969/6103515625",
+          "value": 0.49518296580096
+        },
+        "fpr": {
+          "fraction": "65/256",
+          "value": 0.25390625
+        },
+        "action_times": [
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "reset_hist": [
+          {
+            "fraction": "1",
+            "value": 1.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "leaves": 4096,
+        "branches": 8190
+      }
+    },
+    "weaker_effect": {
+      "adaptive": {
+        "error": {
+          "fraction": "39770292446333/97656250000000",
+          "value": 0.4072477946504499
+        },
+        "damage": {
+          "fraction": "89390987532/762939453125",
+          "value": 0.11716655517794304
+        },
+        "resets": {
+          "fraction": "19783745024127/39062500000000",
+          "value": 0.5064638726176512
+        },
+        "fnr": {
+          "fraction": "323387595597/762939453125",
+          "value": 0.4238705893008998
+        },
+        "fpr": {
+          "fraction": "25/64",
+          "value": 0.390625
+        },
+        "action_times": [
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "19783745024127/39062500000000",
+            "value": 0.5064638726176512
+          }
+        ],
+        "reset_hist": [
+          {
+            "fraction": "19278754975873/39062500000000",
+            "value": 0.4935361273823488
+          },
+          {
+            "fraction": "19783745024127/39062500000000",
+            "value": 0.5064638726176512
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "leaves": 4096,
+        "branches": 8190
+      },
+      "passive": {
+        "error": {
+          "fraction": "848766749063449/1953125000000000",
+          "value": 0.4345685755204859
+        },
+        "damage": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "resets": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "fnr": {
+          "fraction": "2346919635929/3814697265625",
+          "value": 0.6152309010409718
+        },
+        "fpr": {
+          "fraction": "65/256",
+          "value": 0.25390625
+        },
+        "action_times": [
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "reset_hist": [
+          {
+            "fraction": "1",
+            "value": 1.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "leaves": 4096,
+        "branches": 8190
+      }
+    },
+    "stronger_effect": {
+      "adaptive": {
+        "error": {
+          "fraction": "23768371925309/97656250000000",
+          "value": 0.24338812851516417
+        },
+        "damage": {
+          "fraction": "218218323456/762939453125",
+          "value": 0.28602312092024834
+        },
+        "resets": {
+          "fraction": "17889169080447/39062500000000",
+          "value": 0.4579627284594432
+        },
+        "fnr": {
+          "fraction": "73357587456/762939453125",
+          "value": 0.09615125703032831
+        },
+        "fpr": {
+          "fraction": "25/64",
+          "value": 0.390625
+        },
+        "action_times": [
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "17889169080447/39062500000000",
+            "value": 0.4579627284594432
+          }
+        ],
+        "reset_hist": [
+          {
+            "fraction": "21173330919553/39062500000000",
+            "value": 0.5420372715405568
+          },
+          {
+            "fraction": "17889169080447/39062500000000",
+            "value": 0.4579627284594432
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "leaves": 4096,
+        "branches": 8190
+      },
+      "passive": {
+        "error": {
+          "fraction": "557798773973017/1953125000000000",
+          "value": 0.28559297227418473
+        },
+        "damage": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "resets": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "fnr": {
+          "fraction": "1210325983232/3814697265625",
+          "value": 0.3172796945483694
+        },
+        "fpr": {
+          "fraction": "65/256",
+          "value": 0.25390625
+        },
+        "action_times": [
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "reset_hist": [
+          {
+            "fraction": "1",
+            "value": 1.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "leaves": 4096,
+        "branches": 8190
+      }
+    },
+    "out_of_horizon": {
+      "adaptive": {
+        "error": {
+          "fraction": "1/2",
+          "value": 0.5
+        },
+        "damage": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "resets": {
+          "fraction": "63/128",
+          "value": 0.4921875
+        },
+        "fnr": {
+          "fraction": "39/64",
+          "value": 0.609375
+        },
+        "fpr": {
+          "fraction": "25/64",
+          "value": 0.390625
+        },
+        "action_times": [
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "63/128",
+            "value": 0.4921875
+          }
+        ],
+        "reset_hist": [
+          {
+            "fraction": "65/128",
+            "value": 0.5078125
+          },
+          {
+            "fraction": "63/128",
+            "value": 0.4921875
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "leaves": 4096,
+        "branches": 8190
+      },
+      "passive": {
+        "error": {
+          "fraction": "1/2",
+          "value": 0.5
+        },
+        "damage": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "resets": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "fnr": {
+          "fraction": "191/256",
+          "value": 0.74609375
+        },
+        "fpr": {
+          "fraction": "65/256",
+          "value": 0.25390625
+        },
+        "action_times": [
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "reset_hist": [
+          {
+            "fraction": "1",
+            "value": 1.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          },
+          {
+            "fraction": "0",
+            "value": 0.0
+          }
+        ],
+        "leaves": 4096,
+        "branches": 8190
+      }
+    }
+  },
+  "exact_analysis_seconds": 0.9135740790006821,
+  "monte_carlo": {
+    "n": 500000,
+    "seed": 20261203,
+    "metrics": {
+      "passive": {
+        "errors": 167495,
+        "changed_events": 0,
+        "resets": 0,
+        "any_changed": 0,
+        "false_neg": 104222,
+        "false_pos": 63273
+      },
+      "intrusive": {
+        "errors": 250419,
+        "changed_events": 1052304,
+        "resets": 6000000,
+        "any_changed": 248993,
+        "false_neg": 250419,
+        "false_pos": 0
+      },
+      "best_static_mix": {
+        "errors": 154649,
+        "changed_events": 126009,
+        "resets": 239674,
+        "any_changed": 87128,
+        "false_neg": 81389,
+        "false_pos": 73260
+      },
+      "adaptive": {
+        "errors": 144933,
+        "changed_events": 125860,
+        "resets": 242925,
+        "any_changed": 86974,
+        "false_neg": 47530,
+        "false_pos": 97403
+      },
+      "static_min_error": {
+        "errors": 128235,
+        "changed_events": 788405,
+        "resets": 1500000,
+        "any_changed": 245113,
+        "false_neg": 96885,
+        "false_pos": 31350
+      }
+    },
+    "paired_error_difference_ci": [
+      0.018399180144248458,
+      0.020464819855751545
+    ],
+    "paired_damage_difference_ci": [
+      -0.0015516968574218032,
+      0.002147696857421803
+    ],
+    "paired_sums": [
+      9716,
+      69610,
+      149,
+      222661
+    ]
+  },
+  "monte_seconds": 0.6313529060007568,
+  "total_seconds": 1.5449292439998317
+}

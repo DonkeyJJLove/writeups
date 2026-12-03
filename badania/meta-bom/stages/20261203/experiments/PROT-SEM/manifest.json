@@ -1,0 +1,40 @@
+{
+  "experiment_id": "PROT-SEM",
+  "title": "Pierwotne protokoły i polecenia · SEM",
+  "thread_id": "PROTOKOLY",
+  "source_date": "2026-11-28",
+  "kind": "supporting_material",
+  "original_run_id": "RUN-PROT-SEM-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Prompt_interaktywny_ochrona_semantyki(1).md",
+      "id": "A-e70fa544d8bc02250810345ddd8eb6855b067432f680d50fb3b767683a3e545e",
+      "sha256": "e70fa544d8bc02250810345ddd8eb6855b067432f680d50fb3b767683a3e545e",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Prompt_interaktywny_ochrona_semantyki.md",
+      "id": "A-e70fa544d8bc02250810345ddd8eb6855b067432f680d50fb3b767683a3e545e",
+      "sha256": "e70fa544d8bc02250810345ddd8eb6855b067432f680d50fb3b767683a3e545e",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Metaprompt_badanie_i_projekt_ochrony_semantyki(1).md",
+      "id": "A-ced97824e72cb9b1e3292dfb48e77f49415debbce73f515beaf69adc6315d741",
+      "sha256": "ced97824e72cb9b1e3292dfb48e77f49415debbce73f515beaf69adc6315d741",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Metaprompt_badanie_i_projekt_ochrony_semantyki.md",
+      "id": "A-ced97824e72cb9b1e3292dfb48e77f49415debbce73f515beaf69adc6315d741",
+      "sha256": "ced97824e72cb9b1e3292dfb48e77f49415debbce73f515beaf69adc6315d741",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+}

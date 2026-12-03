@@ -1,0 +1,32 @@
+{
+  "experiment_id": "TX-PAIRS",
+  "title": "Niezależne dopasowanie wejść przed zmianą i po niej",
+  "thread_id": "TRANSAKCJE",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-TX-PAIRS-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "RECOUNTED",
+  "claims": [
+    "C08"
+  ],
+  "observational_scope": "Przeliczono zgodność wejść. Semantyka pola correct pochodzi z pierwotnego eksperymentu.",
+  "artifacts": [
+    {
+      "name": "paired_audit.json",
+      "id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+      "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "recount.py",
+      "id": "A-120f735472ac3825f251f021b1a9b13e62ef92f10151779c89054c9e91e92050",
+      "sha256": "120f735472ac3825f251f021b1a9b13e62ef92f10151779c89054c9e91e92050",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip",
+  "results_path": "results/paired_audit.json",
+  "source_path": "source/recount.py"
+}

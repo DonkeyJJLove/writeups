@@ -1,0 +1,66 @@
+{
+  "experiment_id": "MIR-XX",
+  "title": "Krytyczność stochastyczna",
+  "thread_id": "LUSTRA",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-MIR-XX-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "REPRODUCED",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "mirror_stochastic_critical_lab_XX.zip",
+      "id": "A-2039dc9fee26765d5b8be1f40d9d7e8b43ff099f859e5f5e7e713867d4b9246d",
+      "sha256": "2039dc9fee26765d5b8be1f40d9d7e8b43ff099f859e5f5e7e713867d4b9246d",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+  "rerun_id": "RECHECK-20261203-XX",
+  "clean_run": {
+    "experiment": "XX",
+    "started_utc": "2026-12-03T10:44:46Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 2.573
+      },
+      {
+        "command": [
+          "python",
+          "followup.py"
+        ],
+        "exit": 0,
+        "seconds": 5.185
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "3be966389342cff7721449f3f015404284dcd0e2af16a2025f9740b240ab691d",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "fe0f25730db5e163e2d7fea1d9bbb31d9c68e08d896ebafc40ec8c43af0b98ba"
+      },
+      "grid.npz": {
+        "expected_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde",
+        "status": "identical",
+        "actual_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde"
+      },
+      "grid.csv": {
+        "expected_sha256": "53c14fd770410b2e0c72d9e06e09cfe0ed056d9cd386b88af0a74fff2edc8363",
+        "status": "identical",
+        "actual_sha256": "53c14fd770410b2e0c72d9e06e09cfe0ed056d9cd386b88af0a74fff2edc8363"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:54Z",
+    "status": "REPRODUCED"
+  },
+  "source_path": "source/experiment.py",
+  "results_path": "results/summary.json"
+}

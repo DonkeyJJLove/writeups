@@ -1,0 +1,55 @@
+{
+  "operators": 168,
+  "initial_states": 8,
+  "total_pairs": 1344,
+  "observations": 5,
+  "transitions": 4,
+  "results": {
+    "full": {
+      "classes": 764,
+      "pair_multiplicity_histogram": {
+        "1": 672,
+        "4": 84,
+        "24": 7,
+        "168": 1
+      },
+      "uniquely_identifiable_A_pairs": 672,
+      "uniquely_identifiable_x0_pairs": 1344,
+      "uniquely_identifiable_both_pairs": 672,
+      "by_trajectory_input_rank": {
+        "rank_0_operators_168": 168,
+        "rank_1_operators_24": 168,
+        "rank_2_operators_4": 336,
+        "rank_3_operators_1": 672
+      }
+    },
+    "one_bit": {
+      "classes": 23,
+      "pair_multiplicity_histogram": {
+        "24": 11,
+        "48": 5,
+        "72": 5,
+        "192": 1,
+        "288": 1
+      },
+      "uniquely_identifiable_A_pairs": 0,
+      "uniquely_identifiable_x0_pairs": 0,
+      "uniquely_identifiable_both_pairs": 0,
+      "by_trajectory_input_rank": {}
+    },
+    "two_bits": {
+      "classes": 187,
+      "pair_multiplicity_histogram": {
+        "4": 156,
+        "8": 15,
+        "20": 12,
+        "56": 3,
+        "192": 1
+      },
+      "uniquely_identifiable_A_pairs": 0,
+      "uniquely_identifiable_x0_pairs": 144,
+      "uniquely_identifiable_both_pairs": 0,
+      "by_trajectory_input_rank": {}
+    }
+  }
+}

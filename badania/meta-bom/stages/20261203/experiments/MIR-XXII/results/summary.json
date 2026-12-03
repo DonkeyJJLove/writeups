@@ -1,0 +1,873 @@
+{
+  "pstar": 0.5615900485645235,
+  "target": 0.5595900485645235,
+  "thresholds": [
+    0.0595703125,
+    0.06640625,
+    0.076171875
+  ],
+  "alpha": 0.01,
+  "drift": 0.02,
+  "universal_r": 0.813781098235864,
+  "summary": [
+    {
+      "profile": "nominal",
+      "k": 3,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 1,
+      "alarm_any": 5,
+      "alarm_early": 4,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.06111969339387512
+    },
+    {
+      "profile": "nominal",
+      "k": 6,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 3,
+      "alarm_any": 5,
+      "alarm_early": 2,
+      "median_delay": 2.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.08039915957777964
+    },
+    {
+      "profile": "nominal",
+      "k": 10,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 1,
+      "alarm_any": 2,
+      "alarm_early": 1,
+      "median_delay": 3.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.17404817532783795
+    },
+    {
+      "profile": "nominal",
+      "k": 10,
+      "smax": 4,
+      "n": 400,
+      "alarm_after": 1,
+      "alarm_any": 2,
+      "alarm_early": 1,
+      "median_delay": 3.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.5587871595133659
+    },
+    {
+      "profile": "parameter",
+      "k": 3,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 396,
+      "alarm_any": 400,
+      "alarm_early": 4,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.27900714808774685
+    },
+    {
+      "profile": "parameter",
+      "k": 6,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 397,
+      "alarm_any": 400,
+      "alarm_early": 3,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.2862063833022015
+    },
+    {
+      "profile": "parameter",
+      "k": 10,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 400,
+      "alarm_any": 400,
+      "alarm_early": 0,
+      "median_delay": 0.0,
+      "support": 398,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.2933776519965585
+    },
+    {
+      "profile": "parameter",
+      "k": 10,
+      "smax": 4,
+      "n": 400,
+      "alarm_after": 400,
+      "alarm_any": 400,
+      "alarm_early": 0,
+      "median_delay": 0.0,
+      "support": 398,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.557745980408627
+    },
+    {
+      "profile": "structure3",
+      "k": 3,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 399,
+      "alarm_any": 400,
+      "alarm_early": 1,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.2787905256738521
+    },
+    {
+      "profile": "structure3",
+      "k": 6,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 400,
+      "alarm_any": 400,
+      "alarm_early": 0,
+      "median_delay": 0.0,
+      "support": 399,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.2860932925478636
+    },
+    {
+      "profile": "structure3",
+      "k": 10,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 398,
+      "alarm_any": 400,
+      "alarm_early": 2,
+      "median_delay": 0.0,
+      "support": 399,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.2933903114185329
+    },
+    {
+      "profile": "structure3",
+      "k": 10,
+      "smax": 4,
+      "n": 400,
+      "alarm_after": 398,
+      "alarm_any": 400,
+      "alarm_early": 2,
+      "median_delay": 0.0,
+      "support": 399,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.5584069791434738
+    },
+    {
+      "profile": "memory6",
+      "k": 3,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 126,
+      "alarm_any": 127,
+      "alarm_early": 1,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.033117154643632046
+    },
+    {
+      "profile": "memory6",
+      "k": 6,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 399,
+      "alarm_any": 400,
+      "alarm_early": 1,
+      "median_delay": 0.0,
+      "support": 399,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.2862346557060931
+    },
+    {
+      "profile": "memory6",
+      "k": 10,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 399,
+      "alarm_any": 400,
+      "alarm_early": 1,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.2934610385238964
+    },
+    {
+      "profile": "memory6",
+      "k": 10,
+      "smax": 4,
+      "n": 400,
+      "alarm_after": 399,
+      "alarm_any": 400,
+      "alarm_early": 1,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.5575250157761772
+    },
+    {
+      "profile": "memory10",
+      "k": 3,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 131,
+      "alarm_any": 131,
+      "alarm_early": 0,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.03365372268204359
+    },
+    {
+      "profile": "memory10",
+      "k": 6,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 65,
+      "alarm_any": 66,
+      "alarm_early": 1,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.18099659279369779
+    },
+    {
+      "profile": "memory10",
+      "k": 10,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 399,
+      "alarm_any": 400,
+      "alarm_early": 1,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.2938456167773254
+    },
+    {
+      "profile": "memory10",
+      "k": 10,
+      "smax": 4,
+      "n": 400,
+      "alarm_after": 399,
+      "alarm_any": 400,
+      "alarm_early": 1,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.558715416096545
+    },
+    {
+      "profile": "two_modes",
+      "k": 3,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 139,
+      "alarm_any": 139,
+      "alarm_early": 0,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.03719340979884578
+    },
+    {
+      "profile": "two_modes",
+      "k": 6,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 399,
+      "alarm_any": 400,
+      "alarm_early": 1,
+      "median_delay": 0.0,
+      "support": 399,
+      "issued": 399,
+      "envelope_ok": 399,
+      "mean_cost": 0.17307289314466706
+    },
+    {
+      "profile": "two_modes",
+      "k": 10,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 398,
+      "alarm_any": 400,
+      "alarm_early": 2,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.17714640854763317
+    },
+    {
+      "profile": "two_modes",
+      "k": 10,
+      "smax": 4,
+      "n": 400,
+      "alarm_after": 398,
+      "alarm_any": 400,
+      "alarm_early": 2,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.515531554635628
+    },
+    {
+      "profile": "four_modes",
+      "k": 3,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 125,
+      "alarm_any": 128,
+      "alarm_early": 3,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.035731554644991455
+    },
+    {
+      "profile": "four_modes",
+      "k": 6,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 398,
+      "alarm_any": 400,
+      "alarm_early": 2,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 0,
+      "envelope_ok": 0,
+      "mean_cost": null
+    },
+    {
+      "profile": "four_modes",
+      "k": 10,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 396,
+      "alarm_any": 400,
+      "alarm_early": 4,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 0,
+      "envelope_ok": 0,
+      "mean_cost": null
+    },
+    {
+      "profile": "four_modes",
+      "k": 10,
+      "smax": 4,
+      "n": 400,
+      "alarm_after": 396,
+      "alarm_any": 400,
+      "alarm_early": 4,
+      "median_delay": 0.0,
+      "support": 400,
+      "issued": 400,
+      "envelope_ok": 400,
+      "mean_cost": 0.38739504637361244
+    },
+    {
+      "profile": "outside13",
+      "k": 3,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 132,
+      "alarm_any": 133,
+      "alarm_early": 1,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.031574548642760276
+    },
+    {
+      "profile": "outside13",
+      "k": 6,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 59,
+      "alarm_any": 60,
+      "alarm_early": 1,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.17810433229486855
+    },
+    {
+      "profile": "outside13",
+      "k": 10,
+      "smax": 2,
+      "n": 400,
+      "alarm_after": 11,
+      "alarm_any": 11,
+      "alarm_early": 0,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.29233645741683917
+    },
+    {
+      "profile": "outside13",
+      "k": 10,
+      "smax": 4,
+      "n": 400,
+      "alarm_after": 11,
+      "alarm_any": 11,
+      "alarm_early": 0,
+      "median_delay": 1.0,
+      "support": 0,
+      "issued": 400,
+      "envelope_ok": 0,
+      "mean_cost": 0.591729459023467
+    }
+  ],
+  "examples": [
+    {
+      "profile": "nominal",
+      "k": 3,
+      "smax": 2,
+      "base": 0.02625116729674118,
+      "repaired": 0.016208391782390787,
+      "upper": 0.5266505453029968,
+      "cost": 0.05955259767375066,
+      "selected": [
+        7
+      ],
+      "mc": 338,
+      "mc_n": 20000
+    },
+    {
+      "profile": "nominal",
+      "k": 6,
+      "smax": 2,
+      "base": 0.02625116729674118,
+      "repaired": 0.014719236685622925,
+      "upper": 0.5203022924516217,
+      "cost": 0.07096201673732586,
+      "selected": [
+        7
+      ],
+      "mc": 279,
+      "mc_n": 20000
+    },
+    {
+      "profile": "nominal",
+      "k": 10,
+      "smax": 2,
+      "base": 0.02625116729674118,
+      "repaired": 0.014676901535750459,
+      "upper": 0.51816261995348,
+      "cost": 0.1688739657082572,
+      "selected": [
+        7
+      ],
+      "mc": 258,
+      "mc_n": 20000
+    },
+    {
+      "profile": "nominal",
+      "k": 10,
+      "smax": 4,
+      "base": 0.02625116729674118,
+      "repaired": 0.014510358929656008,
+      "upper": 0.5096948408907829,
+      "cost": 0.5563616546905807,
+      "selected": [
+        7
+      ],
+      "mc": 304,
+      "mc_n": 20000
+    },
+    {
+      "profile": "parameter",
+      "k": 3,
+      "smax": 2,
+      "base": 0.1998893441891764,
+      "repaired": 0.019843522063334354,
+      "upper": 0.5354866057158905,
+      "cost": 0.2763694517358063,
+      "selected": [
+        7
+      ],
+      "mc": 413,
+      "mc_n": 20000
+    },
+    {
+      "profile": "parameter",
+      "k": 6,
+      "smax": 2,
+      "base": 0.1998893441891764,
+      "repaired": 0.018536770384328084,
+      "upper": 0.5308774562967935,
+      "cost": 0.28259803203189304,
+      "selected": [
+        7
+      ],
+      "mc": 395,
+      "mc_n": 20000
+    },
+    {
+      "profile": "parameter",
+      "k": 10,
+      "smax": 2,
+      "base": 0.1998893441891764,
+      "repaired": 0.017092689111596972,
+      "upper": 0.5254582691719824,
+      "cost": 0.28992125787623857,
+      "selected": [
+        7
+      ],
+      "mc": 336,
+      "mc_n": 20000
+    },
+    {
+      "profile": "parameter",
+      "k": 10,
+      "smax": 4,
+      "base": 0.1998893441891764,
+      "repaired": 0.014662248141056666,
+      "upper": 0.5103620765400735,
+      "cost": 0.5557560654370914,
+      "selected": [
+        7
+      ],
+      "mc": 320,
+      "mc_n": 20000
+    },
+    {
+      "profile": "structure3",
+      "k": 3,
+      "smax": 2,
+      "base": 0.2000270917640028,
+      "repaired": 0.019647302064225883,
+      "upper": 0.5348112268466467,
+      "cost": 0.27728212588343415,
+      "selected": [
+        5
+      ],
+      "mc": 373,
+      "mc_n": 20000
+    },
+    {
+      "profile": "structure3",
+      "k": 6,
+      "smax": 2,
+      "base": 0.2000270917640028,
+      "repaired": 0.017896559436419837,
+      "upper": 0.5285201876602417,
+      "cost": 0.2857835301893994,
+      "selected": [
+        5
+      ],
+      "mc": 370,
+      "mc_n": 20000
+    },
+    {
+      "profile": "structure3",
+      "k": 10,
+      "smax": 2,
+      "base": 0.2000270917640028,
+      "repaired": 0.016617810635633563,
+      "upper": 0.5235928855566421,
+      "cost": 0.2924420465456073,
+      "selected": [
+        5
+      ],
+      "mc": 367,
+      "mc_n": 20000
+    },
+    {
+      "profile": "structure3",
+      "k": 10,
+      "smax": 4,
+      "base": 0.2000270917640028,
+      "repaired": 0.014418481976844144,
+      "upper": 0.509377146088986,
+      "cost": 0.5522929201481959,
+      "selected": [
+        5
+      ],
+      "mc": 268,
+      "mc_n": 20000
+    },
+    {
+      "profile": "memory6",
+      "k": 3,
+      "smax": 2,
+      "base": 0.07088219098830172,
+      "repaired": 0.07088219098830172,
+      "upper": 0.74,
+      "cost": 0.0,
+      "selected": [],
+      "mc": 1388,
+      "mc_n": 20000
+    },
+    {
+      "profile": "memory6",
+      "k": 6,
+      "smax": 2,
+      "base": 0.07088219098830172,
+      "repaired": 0.016315964854461424,
+      "upper": 0.5275749262644623,
+      "cost": 0.2870609104539576,
+      "selected": [
+        37
+      ],
+      "mc": 331,
+      "mc_n": 20000
+    },
+    {
+      "profile": "memory6",
+      "k": 10,
+      "smax": 2,
+      "base": 0.07088219098830172,
+      "repaired": 0.01565671101248953,
+      "upper": 0.5231891185780464,
+      "cost": 0.29298767759776984,
+      "selected": [
+        37
+      ],
+      "mc": 291,
+      "mc_n": 20000
+    },
+    {
+      "profile": "memory6",
+      "k": 10,
+      "smax": 4,
+      "base": 0.07088219098830172,
+      "repaired": 0.014411895911712935,
+      "upper": 0.5094271576845014,
+      "cost": 0.5601590400305485,
+      "selected": [
+        37
+      ],
+      "mc": 285,
+      "mc_n": 20000
+    },
+    {
+      "profile": "memory10",
+      "k": 3,
+      "smax": 2,
+      "base": 0.01683949154740115,
+      "repaired": 0.01683949154740115,
+      "upper": 0.74,
+      "cost": 0.0,
+      "selected": [],
+      "mc": 320,
+      "mc_n": 20000
+    },
+    {
+      "profile": "memory10",
+      "k": 6,
+      "smax": 2,
+      "base": 0.01683949154740115,
+      "repaired": 0.017102441922222354,
+      "upper": 0.6842268519708822,
+      "cost": 0.2323881167879946,
+      "selected": [],
+      "mc": 330,
+      "mc_n": 20000
+    },
+    {
+      "profile": "memory10",
+      "k": 10,
+      "smax": 2,
+      "base": 0.01683949154740115,
+      "repaired": 0.014461664376743193,
+      "upper": 0.5189074725187087,
+      "cost": 0.29877368578606783,
+      "selected": [
+        531
+      ],
+      "mc": 254,
+      "mc_n": 20000
+    },
+    {
+      "profile": "memory10",
+      "k": 10,
+      "smax": 4,
+      "base": 0.01683949154740115,
+      "repaired": 0.014248442422179236,
+      "upper": 0.5112380866006604,
+      "cost": 0.5638919685807198,
+      "selected": [
+        531
+      ],
+      "mc": 272,
+      "mc_n": 20000
+    },
+    {
+      "profile": "two_modes",
+      "k": 3,
+      "smax": 2,
+      "base": 0.0949129757928861,
+      "repaired": 0.0949129757928861,
+      "upper": 0.8200000000000001,
+      "cost": 0.0,
+      "selected": [],
+      "mc": 1866,
+      "mc_n": 20000
+    },
+    {
+      "profile": "two_modes",
+      "k": 6,
+      "smax": 2,
+      "base": 0.0949129757928861,
+      "repaired": 0.018960672624962937,
+      "upper": 0.5425475182476598,
+      "cost": 0.1717054342328763,
+      "selected": [
+        32,
+        63
+      ],
+      "mc": 358,
+      "mc_n": 20000
+    },
+    {
+      "profile": "two_modes",
+      "k": 10,
+      "smax": 2,
+      "base": 0.0949129757928861,
+      "repaired": 0.018457791604995912,
+      "upper": 0.5395570027524971,
+      "cost": 0.1776408803598692,
+      "selected": [
+        32,
+        63
+      ],
+      "mc": 329,
+      "mc_n": 20000
+    },
+    {
+      "profile": "two_modes",
+      "k": 10,
+      "smax": 4,
+      "base": 0.0949129757928861,
+      "repaired": 0.014887769470472751,
+      "upper": 0.5135873479704035,
+      "cost": 0.5229812523633112,
+      "selected": [
+        32,
+        63
+      ],
+      "mc": 313,
+      "mc_n": 20000
+    },
+    {
+      "profile": "four_modes",
+      "k": 3,
+      "smax": 2,
+      "base": 0.09537951927031714,
+      "repaired": 0.0866322256233783,
+      "upper": 0.786654548183769,
+      "cost": 0.10420453692572101,
+      "selected": [],
+      "mc": 1795,
+      "mc_n": 20000
+    },
+    {
+      "profile": "four_modes",
+      "k": 10,
+      "smax": 4,
+      "base": 0.09537951927031714,
+      "repaired": 0.014205501413982241,
+      "upper": 0.5209641395269065,
+      "cost": 0.38739305484619646,
+      "selected": [
+        32,
+        35,
+        45,
+        63
+      ],
+      "mc": 272,
+      "mc_n": 20000
+    },
+    {
+      "profile": "outside13",
+      "k": 3,
+      "smax": 2,
+      "base": 0.014314753953098558,
+      "repaired": 0.014314753953098558,
+      "upper": 0.76,
+      "cost": 0.0,
+      "selected": [],
+      "mc": 254,
+      "mc_n": 20000
+    },
+    {
+      "profile": "outside13",
+      "k": 6,
+      "smax": 2,
+      "base": 0.014314753953098558,
+      "repaired": 0.014314113939820641,
+      "upper": 0.711554861578198,
+      "cost": 0.1863274554684721,
+      "selected": [],
+      "mc": 269,
+      "mc_n": 20000
+    },
+    {
+      "profile": "outside13",
+      "k": 10,
+      "smax": 2,
+      "base": 0.014314753953098558,
+      "repaired": 0.014314376547163134,
+      "upper": 0.686554098289724,
+      "cost": 0.28248423734722394,
+      "selected": [],
+      "mc": 295,
+      "mc_n": 20000
+    },
+    {
+      "profile": "outside13",
+      "k": 10,
+      "smax": 4,
+      "base": 0.014314753953098558,
+      "repaired": 0.01431696747307231,
+      "upper": 0.6073463982952563,
+      "cost": 0.5871292373258499,
+      "selected": [],
+      "mc": 288,
+      "mc_n": 20000
+    }
+  ],
+  "seconds": 11.582275755999945
+}

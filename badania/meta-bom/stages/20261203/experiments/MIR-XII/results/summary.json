@@ -1,0 +1,488 @@
+{
+  "model": {
+    "old_states": 704,
+    "new_states": 1238,
+    "old_graphs": 1024,
+    "old_state_count_in_nominal_kernel": 273,
+    "collapsed_graphs": 981,
+    "events": 13,
+    "state_graph_pairs_exact": 267813,
+    "migration_patterns": [
+      [],
+      [
+        [
+          0,
+          9
+        ]
+      ],
+      [
+        [
+          1,
+          9
+        ]
+      ],
+      [
+        [
+          2,
+          9
+        ]
+      ],
+      [
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      [
+        [
+          0,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        [
+          1,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      [
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      [
+        [
+          2,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      [
+        [
+          2,
+          9
+        ],
+        [
+          1,
+          10
+        ]
+      ]
+    ],
+    "cost_isolate": 2,
+    "cost_provision": 5,
+    "cost_migrate": 1,
+    "cost_replace_R": 5
+  },
+  "kernel_counts": {
+    "old": {
+      "nonempty_graphs": 43,
+      "collapsed_graphs_recovered": 0,
+      "complete_graph_kernel_size": 0,
+      "total_states_across_graphs": 3153
+    },
+    "one_new": {
+      "nonempty_graphs": 664,
+      "collapsed_graphs_recovered": 621,
+      "complete_graph_kernel_size": 0,
+      "total_states_across_graphs": 73821
+    },
+    "two_new": {
+      "nonempty_graphs": 1024,
+      "collapsed_graphs_recovered": 981,
+      "complete_graph_kernel_size": 54,
+      "total_states_across_graphs": 259616
+    },
+    "two_shared": {
+      "nonempty_graphs": 664,
+      "collapsed_graphs_recovered": 621,
+      "complete_graph_kernel_size": 0,
+      "total_states_across_graphs": 120657
+    }
+  },
+  "exact": {
+    "clean": {
+      "cut_only": {
+        "planned": 267813,
+        "certified": 267813,
+        "mean_cost_planned": 6.930066875021003,
+        "cost_distribution": {
+          "2": 16065,
+          "4": 48768,
+          "6": 76200,
+          "8": 69603,
+          "10": 39534,
+          "12": 14160,
+          "14": 3126,
+          "16": 357
+        },
+        "number_new": {
+          "0": 267813,
+          "1": 0,
+          "2": 0
+        }
+      },
+      "one_new": {
+        "planned": 132297,
+        "certified": 132297,
+        "mean_cost_planned": 6.0,
+        "cost_distribution": {
+          "6": 132297,
+          "127": 135516
+        },
+        "number_new": {
+          "0": 0,
+          "1": 132297,
+          "2": 0
+        }
+      },
+      "two_new": {
+        "planned": 267813,
+        "certified": 267813,
+        "mean_cost_planned": 9.03605874248076,
+        "cost_distribution": {
+          "6": 132297,
+          "12": 135516
+        },
+        "number_new": {
+          "0": 0,
+          "1": 132297,
+          "2": 135516
+        }
+      },
+      "joint": {
+        "planned": 267813,
+        "certified": 267813,
+        "mean_cost_planned": 6.2267701717243,
+        "cost_distribution": {
+          "2": 16065,
+          "4": 48768,
+          "6": 105666,
+          "8": 83427,
+          "10": 13824,
+          "12": 63
+        },
+        "number_new": {
+          "0": 127429,
+          "1": 140321,
+          "2": 63
+        }
+      },
+      "replace_R": {
+        "planned": 20802,
+        "certified": 20802,
+        "mean_cost_planned": 5.0,
+        "cost_distribution": {
+          "5": 20802,
+          "127": 247011
+        },
+        "number_new": {
+          "0": 20802,
+          "1": 0,
+          "2": 0
+        }
+      },
+      "joint_unverified": {
+        "planned": 267813,
+        "certified": 267813,
+        "mean_cost_planned": 6.2267701717243,
+        "cost_distribution": {
+          "2": 16065,
+          "4": 48768,
+          "6": 105666,
+          "8": 83427,
+          "10": 13824,
+          "12": 63
+        },
+        "number_new": {
+          "0": 127429,
+          "1": 140321,
+          "2": 63
+        }
+      },
+      "two_new_unverified": {
+        "planned": 267813,
+        "certified": 267813,
+        "mean_cost_planned": 9.03605874248076,
+        "cost_distribution": {
+          "6": 132297,
+          "12": 135516
+        },
+        "number_new": {
+          "0": 0,
+          "1": 132297,
+          "2": 135516
+        }
+      }
+    },
+    "shared": {
+      "cut_only": {
+        "planned": 267813,
+        "certified": 267813,
+        "mean_cost_planned": 6.930066875021003,
+        "cost_distribution": {
+          "2": 16065,
+          "4": 48768,
+          "6": 76200,
+          "8": 69603,
+          "10": 39534,
+          "12": 14160,
+          "14": 3126,
+          "16": 357
+        },
+        "number_new": {
+          "0": 267813,
+          "1": 0,
+          "2": 0
+        }
+      },
+      "one_new": {
+        "planned": 132297,
+        "certified": 132297,
+        "mean_cost_planned": 6.0,
+        "cost_distribution": {
+          "6": 132297,
+          "127": 135516
+        },
+        "number_new": {
+          "0": 0,
+          "1": 132297,
+          "2": 0
+        }
+      },
+      "two_new": {
+        "planned": 132297,
+        "certified": 132297,
+        "mean_cost_planned": 6.0,
+        "cost_distribution": {
+          "6": 132297,
+          "127": 135516
+        },
+        "number_new": {
+          "0": 0,
+          "1": 132297,
+          "2": 0
+        }
+      },
+      "joint": {
+        "planned": 267813,
+        "certified": 267813,
+        "mean_cost_planned": 6.2267701717243,
+        "cost_distribution": {
+          "2": 16065,
+          "4": 48768,
+          "6": 105666,
+          "8": 83427,
+          "10": 13824,
+          "12": 63
+        },
+        "number_new": {
+          "0": 127433,
+          "1": 140380,
+          "2": 0
+        }
+      },
+      "replace_R": {
+        "planned": 20802,
+        "certified": 20802,
+        "mean_cost_planned": 5.0,
+        "cost_distribution": {
+          "5": 20802,
+          "127": 247011
+        },
+        "number_new": {
+          "0": 20802,
+          "1": 0,
+          "2": 0
+        }
+      },
+      "joint_unverified": {
+        "planned": 267813,
+        "certified": 267750,
+        "mean_cost_planned": 6.2267701717243,
+        "cost_distribution": {
+          "2": 16065,
+          "4": 48768,
+          "6": 105666,
+          "8": 83427,
+          "10": 13824,
+          "12": 63
+        },
+        "number_new": {
+          "0": 127429,
+          "1": 140321,
+          "2": 63
+        }
+      },
+      "two_new_unverified": {
+        "planned": 267813,
+        "certified": 132297,
+        "mean_cost_planned": 9.03605874248076,
+        "cost_distribution": {
+          "6": 132297,
+          "12": 135516
+        },
+        "number_new": {
+          "0": 0,
+          "1": 132297,
+          "2": 135516
+        }
+      }
+    }
+  },
+  "independent_bruteforce_checks": 4638040,
+  "policy_successor_checks": 5944211,
+  "simulations": {
+    "clean": {
+      "cut_only": {
+        "planned": 100000,
+        "certified": 100000,
+        "complete": 100000,
+        "no_plan": 0,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 6.92304
+      },
+      "one_new": {
+        "planned": 49419,
+        "certified": 49419,
+        "complete": 49419,
+        "no_plan": 50581,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 6.0
+      },
+      "two_new": {
+        "planned": 100000,
+        "certified": 100000,
+        "complete": 100000,
+        "no_plan": 0,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 9.03486
+      },
+      "joint": {
+        "planned": 100000,
+        "certified": 100000,
+        "complete": 100000,
+        "no_plan": 0,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 6.22416
+      },
+      "replace_R": {
+        "planned": 7866,
+        "certified": 7866,
+        "complete": 7866,
+        "no_plan": 92134,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 5.0
+      },
+      "joint_unverified": {
+        "planned": 100000,
+        "certified": 100000,
+        "complete": 100000,
+        "no_plan": 0,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 6.22416
+      },
+      "two_new_unverified": {
+        "planned": 100000,
+        "certified": 100000,
+        "complete": 100000,
+        "no_plan": 0,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 9.03486
+      }
+    },
+    "shared": {
+      "cut_only": {
+        "planned": 100000,
+        "certified": 100000,
+        "complete": 100000,
+        "no_plan": 0,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 6.93156
+      },
+      "one_new": {
+        "planned": 49427,
+        "certified": 49427,
+        "complete": 49427,
+        "no_plan": 50573,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 6.0
+      },
+      "two_new": {
+        "planned": 49427,
+        "certified": 49427,
+        "complete": 49427,
+        "no_plan": 50573,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 6.0
+      },
+      "joint": {
+        "planned": 100000,
+        "certified": 100000,
+        "complete": 100000,
+        "no_plan": 0,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 6.22166
+      },
+      "replace_R": {
+        "planned": 7791,
+        "certified": 7791,
+        "complete": 7791,
+        "no_plan": 92209,
+        "unsafe": 0,
+        "no_controller": 0,
+        "mean_cost_planned": 5.0
+      },
+      "joint_unverified": {
+        "planned": 100000,
+        "certified": 99978,
+        "complete": 99978,
+        "no_plan": 0,
+        "unsafe": 22,
+        "no_controller": 0,
+        "mean_cost_planned": 6.22166
+      },
+      "two_new_unverified": {
+        "planned": 100000,
+        "certified": 49427,
+        "complete": 49427,
+        "no_plan": 0,
+        "unsafe": 50573,
+        "no_controller": 0,
+        "mean_cost_planned": 9.03438
+      }
+    }
+  },
+  "runtime_seconds_including_numba_compile": 9.216965818000006,
+  "global_domain_negative_control": "An unavoidable fault domain covering all resources makes the safety predicate false for all three-observer states."
+}

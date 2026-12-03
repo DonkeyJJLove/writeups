@@ -1,0 +1,78 @@
+{
+  "experiment_id": "MIR-XXI-R",
+  "title": "Ponowne badanie XXI z dodatkowym audytem",
+  "thread_id": "LUSTRA",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-MIR-XXI-R-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "REPRODUCED",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "mirror_XXI_reprodukcja.zip",
+      "id": "A-498b19cd54f40251f862411735425ba81609cd23c4137b2eb0607c96703a8b14",
+      "sha256": "498b19cd54f40251f862411735425ba81609cd23c4137b2eb0607c96703a8b14",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+  "rerun_id": "RECHECK-20261203-XXI-R",
+  "clean_run": {
+    "experiment": "XXI-R",
+    "started_utc": "2026-12-03T10:44:54Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 7.205
+      },
+      {
+        "command": [
+          "python",
+          "audit.py"
+        ],
+        "exit": 0,
+        "seconds": 1.619
+      },
+      {
+        "command": [
+          "python",
+          "extra_audit.py"
+        ],
+        "exit": 0,
+        "seconds": 1.168
+      },
+      {
+        "command": [
+          "python",
+          "audit.py"
+        ],
+        "input": "XX/grid.npz",
+        "input_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde",
+        "exit": 0
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "6d8b874a8e4e7952861cbfdea62b494df1e6cdd9da71d87ebc2a56d9301f4d00",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "b9423b2ceb053c6c5ff9a6d289a0a8b95232aa3099938b038a340739b11cccff"
+      },
+      "results.npz": {
+        "expected_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169",
+        "status": "identical",
+        "actual_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169"
+      }
+    },
+    "finished_utc": "2026-12-03T10:45:04Z",
+    "status": "REPRODUCED"
+  },
+  "source_path": "source/experiment.py",
+  "results_path": "results/summary.json"
+}

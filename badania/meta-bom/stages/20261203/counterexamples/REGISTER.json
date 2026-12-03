@@ -1,0 +1,32 @@
+[
+  {
+    "claim_id": "C01",
+    "statement": "Przy pięciu obserwacjach pełnych 1344 pary operator–stan początkowy rozdzieliły się na 764 klasy obserwacyjne.",
+    "experiment_id": "MIR-I",
+    "run_id": "RUN-MIR-I-SOURCE",
+    "evidence_id": "E-C01",
+    "artifact_id": "A-ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+    "sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+    "evidence_class": "REPRODUCED"
+  },
+  {
+    "claim_id": "C03",
+    "statement": "Gdy fałszywa kotwica podawała aktualną epokę, bramka przepuściła wszystkie 216 przypadków.",
+    "experiment_id": "MIR-CYC",
+    "run_id": "RUN-MIR-CYC-SOURCE",
+    "evidence_id": "E-C03",
+    "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "evidence_class": "REPRODUCED"
+  },
+  {
+    "claim_id": "C07",
+    "statement": "Audyt wersji bazowej wykazał 78 500 nierozpoznanych skutków spośród 161 500 dokonanych niedozwolonych zapisów.",
+    "experiment_id": "TX-1M",
+    "run_id": "RUN-TX-1M-SOURCE",
+    "evidence_id": "E-C07",
+    "artifact_id": "A-0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+    "sha256": "0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+    "evidence_class": "ORIGINAL_RECORD"
+  }
+]

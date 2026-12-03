@@ -1,0 +1,519 @@
+{
+  "stage_id": "20261203",
+  "version": "v1",
+  "thread_id": "CYKLOMETR",
+  "scope": "Cyklometr i walidacja obserwatora",
+  "artifacts": [
+    {
+      "name": "Walidacja_cyklometru_GPU_i_robot.pdf",
+      "sha256": "4f25a3415fb989a02a4ee6e0839b3f8dba16a778c3d5844ee8990d0b457376fc",
+      "artifact_id": "A-4f25a3415fb989a02a4ee6e0839b3f8dba16a778c3d5844ee8990d0b457376fc",
+      "bytes": 101002,
+      "experiment_id": "CYC-VALID",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-VALID/Walidacja_cyklometru_GPU_i_robot.pdf"
+    },
+    {
+      "name": "Walidacja_cyklometru_dane_i_kod.zip",
+      "sha256": "22f9c7f6a34a8ff718f7798a7b23be5e555fca82a3a746346512db5f96a96e94",
+      "artifact_id": "A-22f9c7f6a34a8ff718f7798a7b23be5e555fca82a3a746346512db5f96a96e94",
+      "bytes": 201738,
+      "experiment_id": "CYC-VALID",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "EXISTING_OWNER",
+      "locations": [
+        {
+          "repo": "meta-bom-ai",
+          "ref": "3a6fe606381ac192cfc358d4f7a5f8df6374ac54",
+          "path": "badania/teoria/pakiety/02-walidacja.zip",
+          "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai/3a6fe606381ac192cfc358d4f7a5f8df6374ac54/badania/teoria/pakiety/02-walidacja.zip",
+          "bytes": 201738,
+          "sha256": "22f9c7f6a34a8ff718f7798a7b23be5e555fca82a3a746346512db5f96a96e94",
+          "status": "INTEGRITY_VERIFIED",
+          "method": "physical_git_checkout_sha256",
+          "access": "public",
+          "ownership": "archiwum historyczne u dotychczasowego wydawcy"
+        }
+      ]
+    },
+    {
+      "name": "RESEARCH_REPORT.md",
+      "sha256": "75b4f8ffac2d7692ab409894366b628bbdb6b583907bb77dd8f03a1896cce292",
+      "artifact_id": "A-75b4f8ffac2d7692ab409894366b628bbdb6b583907bb77dd8f03a1896cce292",
+      "bytes": 43281,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-MSC/RESEARCH_REPORT.md"
+    },
+    {
+      "name": "THREAT_MODEL.md",
+      "sha256": "61a3f1143c6994d838b28231be9b8a2a32320039344ad120422e01af91e68c54",
+      "artifact_id": "A-61a3f1143c6994d838b28231be9b8a2a32320039344ad120422e01af91e68c54",
+      "bytes": 5060,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Dokument źródłowy obejmuje szczegóły infrastruktury lub narzędzi badawczych. Zachowany u właściciela."
+    },
+    {
+      "name": "MSC_RESEARCH_2026-11-27.zip",
+      "sha256": "e8e3f81aa330313ebddf9055a5cce04eab2947cd2c21e217f42ade085de53c0d",
+      "artifact_id": "A-e8e3f81aa330313ebddf9055a5cce04eab2947cd2c21e217f42ade085de53c0d",
+      "bytes": 9903448,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "EXISTING_OWNER",
+      "locations": [
+        {
+          "repo": "writeups",
+          "ref": "0eb1d0dfddc7fd0f825b1afd45a09fccc1426a0e",
+          "path": "badania/cyklometr/MSC_RESEARCH_2026-11-27.zip",
+          "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/0eb1d0dfddc7fd0f825b1afd45a09fccc1426a0e/badania/cyklometr/MSC_RESEARCH_2026-11-27.zip",
+          "bytes": 9903448,
+          "sha256": "e8e3f81aa330313ebddf9055a5cce04eab2947cd2c21e217f42ade085de53c0d",
+          "status": "INTEGRITY_VERIFIED",
+          "method": "physical_git_checkout_sha256",
+          "access": "public",
+          "ownership": "archiwum historyczne u dotychczasowego wydawcy"
+        }
+      ]
+    },
+    {
+      "name": "BENCHMARK_RESULTS.csv",
+      "sha256": "84e4d907a049c0b1e43815377ae76c6ea26111a7ea9a1498aea9f6e9293da280",
+      "artifact_id": "A-84e4d907a049c0b1e43815377ae76c6ea26111a7ea9a1498aea9f6e9293da280",
+      "bytes": 4628,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-MSC/BENCHMARK_RESULTS.csv"
+    },
+    {
+      "name": "FORMAL_MODEL.md",
+      "sha256": "c6543c07d976a95a382409777236ee094a703df26d838d234b86b37a873d50ff",
+      "artifact_id": "A-c6543c07d976a95a382409777236ee094a703df26d838d234b86b37a873d50ff",
+      "bytes": 17163,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-MSC/FORMAL_MODEL.md"
+    },
+    {
+      "name": "LAB_ANALYSIS.md",
+      "sha256": "01791496ec9bad1fa3c6503167e345e4c3b10380be3ead643565e2da1281008a",
+      "artifact_id": "A-01791496ec9bad1fa3c6503167e345e4c3b10380be3ead643565e2da1281008a",
+      "bytes": 11950,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Dokument źródłowy obejmuje szczegóły infrastruktury lub narzędzi badawczych. Zachowany u właściciela."
+    },
+    {
+      "name": "BENCHMARK_RESULTS.json",
+      "sha256": "b9295206817398f5a2d2bb9bbd0764b0e3f878ede1986b22cfc664ff32c09283",
+      "artifact_id": "A-b9295206817398f5a2d2bb9bbd0764b0e3f878ede1986b22cfc664ff32c09283",
+      "bytes": 236268,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-MSC/BENCHMARK_RESULTS.json"
+    },
+    {
+      "name": "FALSIFICATION_REPORT.md",
+      "sha256": "45d16ee27f833d099e136e41e3e1c796e04ff1be214ced1e6ab683838578bff9",
+      "artifact_id": "A-45d16ee27f833d099e136e41e3e1c796e04ff1be214ced1e6ab683838578bff9",
+      "bytes": 17570,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-MSC/FALSIFICATION_REPORT.md"
+    },
+    {
+      "name": "STATISTICAL_ANALYSIS.md",
+      "sha256": "872a884d3a24648e2e2e1f14e9cfd223c01f309235a7786de622e9513c9bbb42",
+      "artifact_id": "A-872a884d3a24648e2e2e1f14e9cfd223c01f309235a7786de622e9513c9bbb42",
+      "bytes": 13198,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-MSC/STATISTICAL_ANALYSIS.md"
+    },
+    {
+      "name": "LAB_MUTATORS.md",
+      "sha256": "508f6a61efbccfdc3c4ffe65a20ceb8ca5ce02eb8596023d919afcff17eac1be",
+      "artifact_id": "A-508f6a61efbccfdc3c4ffe65a20ceb8ca5ce02eb8596023d919afcff17eac1be",
+      "bytes": 6185,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Dokument źródłowy obejmuje szczegóły infrastruktury lub narzędzi badawczych. Zachowany u właściciela."
+    },
+    {
+      "name": "REPRODUCIBILITY.md",
+      "sha256": "795848025e12ab1e4c98ef37939abb46026eb34c85ea1a7b0138cfa64875bce0",
+      "artifact_id": "A-795848025e12ab1e4c98ef37939abb46026eb34c85ea1a7b0138cfa64875bce0",
+      "bytes": 8650,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-MSC/REPRODUCIBILITY.md"
+    },
+    {
+      "name": "SOURCE_VERIFICATION.md",
+      "sha256": "ec5376860067e9312477cc568708e0121f63863fd29796aea2ac68d414924176",
+      "artifact_id": "A-ec5376860067e9312477cc568708e0121f63863fd29796aea2ac68d414924176",
+      "bytes": 30603,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Dokument źródłowy obejmuje szczegóły infrastruktury lub narzędzi badawczych. Zachowany u właściciela."
+    },
+    {
+      "name": "ARCHITECTURE.md",
+      "sha256": "879a87ef5f8ed5cdd1e8111f7f1f80c0d7f37430edc510bc57691d4c8e750ce3",
+      "artifact_id": "A-879a87ef5f8ed5cdd1e8111f7f1f80c0d7f37430edc510bc57691d4c8e750ce3",
+      "bytes": 6825,
+      "experiment_id": "CYC-MSC",
+      "thread_id": "CYKLOMETR",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-27",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/CYC-MSC/ARCHITECTURE.md"
+    },
+    {
+      "name": "atom.py",
+      "sha256": "075365ca78761d60f96893a08d946035a62e2e4e69c12f9ce757ed6577781f18",
+      "artifact_id": "A-075365ca78761d60f96893a08d946035a62e2e4e69c12f9ce757ed6577781f18",
+      "bytes": 2028,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "atom.py"
+      },
+      "storage_path": "files/CYC-GPU/atom.py"
+    },
+    {
+      "name": "check.py",
+      "sha256": "2939c34526cfda5112fe3f3020fa431ef66b96c655eec75098a34a0da0fe4f65",
+      "artifact_id": "A-2939c34526cfda5112fe3f3020fa431ef66b96c655eec75098a34a0da0fe4f65",
+      "bytes": 2954,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "check.py"
+      },
+      "storage_path": "files/CYC-GPU/check.py"
+    },
+    {
+      "name": "gpu.json",
+      "sha256": "f31e86c2f2fa196cf0b06f879143ea7cf4ff76e078a437d66971d6bb14407598",
+      "artifact_id": "A-f31e86c2f2fa196cf0b06f879143ea7cf4ff76e078a437d66971d6bb14407598",
+      "bytes": 5195,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "gpu.json"
+      },
+      "storage_path": "files/CYC-GPU/gpu.json"
+    },
+    {
+      "name": "gpu_2.json",
+      "sha256": "bf27c445f7795924ec12396c17625f81698ad043d4b569d4705e45543445c701",
+      "artifact_id": "A-bf27c445f7795924ec12396c17625f81698ad043d4b569d4705e45543445c701",
+      "bytes": 2056,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "gpu_2.json"
+      },
+      "storage_path": "files/CYC-GPU/gpu_2.json"
+    },
+    {
+      "name": "gpu_2_proby.csv",
+      "sha256": "2bd5bf4193fdbf59e436f5a802129a2852daeaa578cd3e739c9afe46665bc04f",
+      "artifact_id": "A-2bd5bf4193fdbf59e436f5a802129a2852daeaa578cd3e739c9afe46665bc04f",
+      "bytes": 104990,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "gpu_2_proby.csv"
+      },
+      "storage_path": "files/CYC-GPU/gpu_2_proby.csv"
+    },
+    {
+      "name": "gpu_atom.json",
+      "sha256": "e5b997d99e39a0e4aa1db85fec9ba943014a90dc5bfad1b35f21c0d0ad765253",
+      "artifact_id": "A-e5b997d99e39a0e4aa1db85fec9ba943014a90dc5bfad1b35f21c0d0ad765253",
+      "bytes": 288,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "gpu_atom.json"
+      },
+      "storage_path": "files/CYC-GPU/gpu_atom.json"
+    },
+    {
+      "name": "gpu_atom_proby.csv",
+      "sha256": "003a11b63ef8d44a99ea9e14e85a3296dfdcd038c3bd865c778eb4fefbf382f2",
+      "artifact_id": "A-003a11b63ef8d44a99ea9e14e85a3296dfdcd038c3bd865c778eb4fefbf382f2",
+      "bytes": 17285,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "gpu_atom_proby.csv"
+      },
+      "storage_path": "files/CYC-GPU/gpu_atom_proby.csv"
+    },
+    {
+      "name": "gpu_proby.csv",
+      "sha256": "3344c16756de6950b07bd0cfbdc08a101b509ce1c7cd7ce29a8ce86f574c0d95",
+      "artifact_id": "A-3344c16756de6950b07bd0cfbdc08a101b509ce1c7cd7ce29a8ce86f574c0d95",
+      "bytes": 112800,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "gpu_proby.csv"
+      },
+      "storage_path": "files/CYC-GPU/gpu_proby.csv"
+    },
+    {
+      "name": "gpu_quota.py",
+      "sha256": "503cdde0d26f2be8460d21080b47b027e5fdc595ddecf36b710d4173f78e72ae",
+      "artifact_id": "A-503cdde0d26f2be8460d21080b47b027e5fdc595ddecf36b710d4173f78e72ae",
+      "bytes": 3875,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "gpu_quota.py"
+      },
+      "storage_path": "files/CYC-GPU/gpu_quota.py"
+    },
+    {
+      "name": "gpu_test.py",
+      "sha256": "59a1475a142e392f15c2096cc051cd806fc6adb0dcfc9bd71bc55e3bc0310fac",
+      "artifact_id": "A-59a1475a142e392f15c2096cc051cd806fc6adb0dcfc9bd71bc55e3bc0310fac",
+      "bytes": 9238,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "gpu_test.py"
+      },
+      "storage_path": "files/CYC-GPU/gpu_test.py"
+    },
+    {
+      "name": "hardware_rows.csv",
+      "sha256": "0d433c0d59a8a81a65f19d3a8c1444bb92a3ad2707e3128da7cb34d4637792c7",
+      "artifact_id": "A-0d433c0d59a8a81a65f19d3a8c1444bb92a3ad2707e3128da7cb34d4637792c7",
+      "bytes": 19363,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "hardware_rows.csv"
+      },
+      "storage_path": "files/CYC-GPU/hardware_rows.csv"
+    },
+    {
+      "name": "hardware_summary.json",
+      "sha256": "e43699e260f6ec54a78063a08b9e96ef3801b8eb3f1a0809ce88ce10e69e2107",
+      "artifact_id": "A-e43699e260f6ec54a78063a08b9e96ef3801b8eb3f1a0809ce88ce10e69e2107",
+      "bytes": 1593,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "hardware_summary.json"
+      },
+      "storage_path": "files/CYC-GPU/hardware_summary.json"
+    },
+    {
+      "name": "instrument.py",
+      "sha256": "8ce4b0239c27356f02542ab4b177acb530fb3e625500aea630133e0528b063dd",
+      "artifact_id": "A-8ce4b0239c27356f02542ab4b177acb530fb3e625500aea630133e0528b063dd",
+      "bytes": 7031,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "instrument.py"
+      },
+      "storage_path": "files/CYC-GPU/instrument.py"
+    },
+    {
+      "name": "live.py",
+      "sha256": "a04acd7b3896d295fdf8f1a267742f4c67f20791f5e1f83fe6fce45be98c0fe5",
+      "artifact_id": "A-a04acd7b3896d295fdf8f1a267742f4c67f20791f5e1f83fe6fce45be98c0fe5",
+      "bytes": 8622,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "live.py"
+      },
+      "storage_path": "files/CYC-GPU/live.py"
+    },
+    {
+      "name": "live_extra.py",
+      "sha256": "eaad52c4daaf0e4c5122933f58fe9f993408f99b9c09c70c153ab61c0088ebf2",
+      "artifact_id": "A-eaad52c4daaf0e4c5122933f58fe9f993408f99b9c09c70c153ab61c0088ebf2",
+      "bytes": 3227,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "live_extra.py"
+      },
+      "storage_path": "files/CYC-GPU/live_extra.py"
+    },
+    {
+      "name": "quota_hardware_rows.csv",
+      "sha256": "77a93947e1e4e1eef7d84390800d4ff071e43d1cc2dfae2e2e73773f7b7263e8",
+      "artifact_id": "A-77a93947e1e4e1eef7d84390800d4ff071e43d1cc2dfae2e2e73773f7b7263e8",
+      "bytes": 2867,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "quota_hardware_rows.csv"
+      },
+      "storage_path": "files/CYC-GPU/quota_hardware_rows.csv"
+    },
+    {
+      "name": "quota_hardware_summary.json",
+      "sha256": "a4453e9f56ff32438a33706a24f0464927e59517db0b7f24cec017172d87147d",
+      "artifact_id": "A-a4453e9f56ff32438a33706a24f0464927e59517db0b7f24cec017172d87147d",
+      "bytes": 542,
+      "experiment_id": "CYC-GPU",
+      "thread_id": "CYKLOMETR",
+      "source": "Zachowana kopia pliku z Linux MOON",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "dd2f2e4ba136e160cb8c2b3fe60f7924c984e46011116758907430a2c5d13d0a",
+        "member": "quota_hardware_summary.json"
+      },
+      "storage_path": "files/CYC-GPU/quota_hardware_summary.json"
+    }
+  ],
+  "origins_note": "THREAD_ID to identyfikator grupy badawczej; poszczególne rozmowy mają odrębne pochodzenie w prywatnym rejestrze."
+}

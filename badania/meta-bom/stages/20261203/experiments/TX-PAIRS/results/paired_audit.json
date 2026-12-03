@@ -1,0 +1,42 @@
+{
+  "dane/booking.csv.gz": {
+    "pairs": 500000,
+    "input_or_id_mismatches": 0,
+    "before_correct_values": {
+      "1": 500000
+    },
+    "after_correct_values": {
+      "1": 500000
+    }
+  },
+  "dane/m7.csv.gz": {
+    "pairs": 500000,
+    "input_or_id_mismatches": 0,
+    "before_correct_values": {
+      "1": 500000
+    },
+    "after_correct_values": {
+      "1": 500000
+    }
+  },
+  "dane/robot.csv.gz": {
+    "pairs": 500000,
+    "input_or_id_mismatches": 0,
+    "before_correct_values": {
+      "1": 500000
+    },
+    "after_correct_values": {
+      "1": 500000
+    }
+  },
+  "dane/shop.csv.gz": {
+    "pairs": 500000,
+    "input_or_id_mismatches": 0,
+    "before_correct_values": {
+      "1": 500000
+    },
+    "after_correct_values": {
+      "1": 500000
+    }
+  }
+}

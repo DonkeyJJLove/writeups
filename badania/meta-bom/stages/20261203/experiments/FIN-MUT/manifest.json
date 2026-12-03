@@ -1,0 +1,40 @@
+{
+  "experiment_id": "FIN-MUT",
+  "title": "Mutacje semantyczne w próbach finansowych",
+  "thread_id": "FINANSE",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-FIN-MUT-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "wyniki_symulacji.json",
+      "id": "A-08e0f3125399f2d05fd37a78b0483e68e2f8ab55cbb0ee874694d5ec5ef4eabd",
+      "sha256": "08e0f3125399f2d05fd37a78b0483e68e2f8ab55cbb0ee874694d5ec5ef4eabd",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "RAPORT.txt",
+      "id": "A-06d9e365391efde10391302a17a439bd0d027aa4b8969158e24f6c9319d88dcb",
+      "sha256": "06d9e365391efde10391302a17a439bd0d027aa4b8969158e24f6c9319d88dcb",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "simulate.py",
+      "id": "A-b31988553b138148d1d4edf622fd2e8d270025266a28c7a3df676427da5c222c",
+      "sha256": "b31988553b138148d1d4edf622fd2e8d270025266a28c7a3df676427da5c222c",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "badanie_mutacji_semantycznych_finanse_2026-11-28.zip",
+      "id": "A-bdadaa87746161454f2c0394802b71c5a4379fcc5137f523960410534231e704",
+      "sha256": "bdadaa87746161454f2c0394802b71c5a4379fcc5137f523960410534231e704",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_FINANSE.zip"
+}

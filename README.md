@@ -12,6 +12,7 @@ W federacji **LION** `writeups` pełni role `ResearchCorpus`, `EvidenceSource` i
 
 | Cel | Punkt wejścia | Co znajduje się dalej |
 |---|---|---|
+| Prześledzić wyniki Meta-BOM, modele luster I–XXIV i próby odtworzenia | [Archiwum etapu](./badania/meta-bom/stages/20261203/) | [Writeup](./artykuły/meta-bom-archiwum-20261203/) · [Pakiety i sumy](./badania/meta-bom/stages/20261203/packages/PACKAGES_INDEX.json) |
 | Zrozumieć synchronizację percepcji agentów i niezmienniki relacji | [Teoria luster i cyklometr semantyczny](./artykuły/teoria-luster-cyklometr/README.md) | Dowód niezmienniczości typów cyklicznych, siedem grafów, model 1296 przypadków, M7 i niezależna weryfikacja skutku |
 | Sprawdzić, kto może odczytać dokument i co rzeczywiście otrzymuje klient | [FIFA i kontrola dostępu przed ujawnieniem](./artykuły/fifa-2026-11/README.md) | Potwierdzony nieuprawniony dostęp w FIFA oraz 15 prób z fikcyjnym dokumentem i pomiarem treści odpowiedzi HTTP |
 | Zrozumieć poszlaki semantyczne w cyberataku na czeski Portal Obywatela i ograniczać kaskady obronne | [Analiza incydentu i zabezpieczenie Meta-BOM](./artykuły/czechy-portal-obywatela-2026-11/README.md) | Aktualna bramka wykonawcza, niezależny cyklometr, 2 000 000 porównań mandatu i 256 prób pełnej ścieżki M7; zakres incydentu pozostaje przedmiotem dochodzenia |

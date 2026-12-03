@@ -1,0 +1,620 @@
+{
+  "seeds": [
+    2026120301,
+    2026120302
+  ],
+  "targets": 2000,
+  "hidden_targets": 400,
+  "solver_runs": 14000,
+  "degree_invariance_checks": 2000,
+  "example": {
+    "seed": 2026120301,
+    "degree": 2,
+    "anf_terms": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      12,
+      16,
+      18,
+      24,
+      32,
+      33,
+      34,
+      66,
+      68,
+      72,
+      192
+    ]
+  },
+  "timing_seconds": {
+    "exact/affine": 0.07822406099580803,
+    "exact/adaptive": 3.76688343699675,
+    "exact/wide_low": 4.447466300998485,
+    "exact/wide_high": 8.151549276997457,
+    "pool128/adaptive": 2.525084256007858,
+    "pool128/wide_low": 3.0933663219984737,
+    "exact/interpolation": 0.25367736499970306,
+    "extra_sensor": 0.2950091010002325
+  },
+  "elapsed_seconds": 28.3462905639999,
+  "by_group": {
+    "exact/adaptive": {
+      "1": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 7.7625,
+        "mean_calls": 8.7625,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "2": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 34.4775,
+        "mean_calls": 35.4775,
+        "mean_promotions": 1,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "3": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 90.71,
+        "mean_calls": 91.71,
+        "mean_promotions": 2,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "4": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 159.385,
+        "mean_calls": 160.385,
+        "mean_promotions": 3,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "5": {
+        "n": 400,
+        "fit": 0,
+        "cert": 0,
+        "unsat": 400,
+        "mean_labels": 161.255,
+        "mean_calls": 161.255,
+        "mean_promotions": 3,
+        "mean_errors_among_fit": null,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      }
+    },
+    "exact/affine": {
+      "1": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 7.7625,
+        "mean_calls": 8.7625,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "2": {
+        "n": 400,
+        "fit": 0,
+        "cert": 0,
+        "unsat": 400,
+        "mean_labels": 8.88,
+        "mean_calls": 8.88,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": null,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      },
+      "3": {
+        "n": 400,
+        "fit": 0,
+        "cert": 0,
+        "unsat": 400,
+        "mean_labels": 8.865,
+        "mean_calls": 8.865,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": null,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      },
+      "4": {
+        "n": 400,
+        "fit": 0,
+        "cert": 0,
+        "unsat": 400,
+        "mean_labels": 8.8975,
+        "mean_calls": 8.8975,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": null,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      },
+      "5": {
+        "n": 400,
+        "fit": 0,
+        "cert": 0,
+        "unsat": 400,
+        "mean_labels": 8.915,
+        "mean_calls": 8.915,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": null,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      }
+    },
+    "exact/interpolation": {
+      "1": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 163,
+        "mean_calls": 1,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "2": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 163,
+        "mean_calls": 1,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "3": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 163,
+        "mean_calls": 1,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "4": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 163,
+        "mean_calls": 1,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "5": {
+        "n": 400,
+        "fit": 400,
+        "cert": 0,
+        "unsat": 0,
+        "mean_labels": 163,
+        "mean_calls": 1,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 37.18,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      }
+    },
+    "exact/wide_high": {
+      "1": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 155.8075,
+        "mean_calls": 156.8075,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "2": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 159.0375,
+        "mean_calls": 160.0375,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "3": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 158.6525,
+        "mean_calls": 159.6525,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "4": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 157.59,
+        "mean_calls": 158.59,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "5": {
+        "n": 400,
+        "fit": 0,
+        "cert": 0,
+        "unsat": 400,
+        "mean_labels": 160.4075,
+        "mean_calls": 160.4075,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": null,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      }
+    },
+    "exact/wide_low": {
+      "1": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 7.66,
+        "mean_calls": 8.66,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "2": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 34.6375,
+        "mean_calls": 35.6375,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "3": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 89.5925,
+        "mean_calls": 90.5925,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "4": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 158.5625,
+        "mean_calls": 159.5625,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "5": {
+        "n": 400,
+        "fit": 0,
+        "cert": 0,
+        "unsat": 400,
+        "mean_labels": 162.09,
+        "mean_calls": 162.09,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": null,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      }
+    },
+    "pool128/adaptive": {
+      "1": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 7.7625,
+        "mean_calls": 8.7625,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "2": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 34.4775,
+        "mean_calls": 35.4775,
+        "mean_promotions": 1,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "3": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 90.71,
+        "mean_calls": 91.71,
+        "mean_promotions": 2,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "4": {
+        "n": 400,
+        "fit": 400,
+        "cert": 0,
+        "unsat": 0,
+        "mean_labels": 121.5775,
+        "mean_calls": 122.5775,
+        "mean_promotions": 3,
+        "mean_errors_among_fit": 61.64,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      },
+      "5": {
+        "n": 400,
+        "fit": 400,
+        "cert": 0,
+        "unsat": 0,
+        "mean_labels": 121.3425,
+        "mean_calls": 122.3425,
+        "mean_promotions": 2.9975,
+        "mean_errors_among_fit": 61.615,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      }
+    },
+    "pool128/wide_low": {
+      "1": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 7.66,
+        "mean_calls": 8.66,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "2": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 34.6375,
+        "mean_calls": 35.6375,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "3": {
+        "n": 400,
+        "fit": 400,
+        "cert": 400,
+        "unsat": 0,
+        "mean_labels": 89.5925,
+        "mean_calls": 90.5925,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 0,
+        "cert_seed_counts": {
+          "2026120301": 200,
+          "2026120302": 200
+        }
+      },
+      "4": {
+        "n": 400,
+        "fit": 400,
+        "cert": 4,
+        "unsat": 0,
+        "mean_labels": 125.3025,
+        "mean_calls": 126.3025,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 63.125,
+        "cert_seed_counts": {
+          "2026120301": 4,
+          "2026120302": 0
+        }
+      },
+      "5": {
+        "n": 400,
+        "fit": 400,
+        "cert": 0,
+        "unsat": 0,
+        "mean_labels": 125.2425,
+        "mean_calls": 126.2425,
+        "mean_promotions": 0,
+        "mean_errors_among_fit": 63.225,
+        "cert_seed_counts": {
+          "2026120301": 0,
+          "2026120302": 0
+        }
+      }
+    }
+  },
+  "hidden": {
+    "0": {
+      "n": 134,
+      "best_accuracy": 0.5,
+      "certified": 134,
+      "mean_labels": 43.08955223880597
+    },
+    "1": {
+      "n": 134,
+      "best_accuracy": 0.75,
+      "certified": 134,
+      "mean_labels": 38.37313432835821
+    },
+    "2": {
+      "n": 132,
+      "best_accuracy": 0.875,
+      "certified": 132,
+      "mean_labels": 103.8409090909091
+    }
+  },
+  "full_domain_checks_total": 3072000,
+  "scalar_final_checks": 2560000,
+  "interpolation_full_checks_bitset": 512000,
+  "pool_rank": {
+    "2026120301": {
+      "1": {
+        "dimension": 9,
+        "rank": 9,
+        "nullity": 0
+      },
+      "2": {
+        "dimension": 37,
+        "rank": 37,
+        "nullity": 0
+      },
+      "3": {
+        "dimension": 93,
+        "rank": 93,
+        "nullity": 0
+      },
+      "4": {
+        "dimension": 163,
+        "rank": 128,
+        "nullity": 35
+      }
+    },
+    "2026120302": {
+      "1": {
+        "dimension": 9,
+        "rank": 9,
+        "nullity": 0
+      },
+      "2": {
+        "dimension": 37,
+        "rank": 37,
+        "nullity": 0
+      },
+      "3": {
+        "dimension": 93,
+        "rank": 93,
+        "nullity": 0
+      },
+      "4": {
+        "dimension": 163,
+        "rank": 128,
+        "nullity": 35
+      }
+    }
+  },
+  "note": "Exact CEGIS oracle has the complete finite truth table; counterexample counts do not measure total measurement cost. Timing includes bitset solver/oracle, excludes independent scalar audit and generator; not a repeated timing benchmark."
+}

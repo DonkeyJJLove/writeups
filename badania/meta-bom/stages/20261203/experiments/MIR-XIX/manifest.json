@@ -1,0 +1,76 @@
+{
+  "experiment_id": "MIR-XIX",
+  "title": "Obserwacja stochastyczna",
+  "thread_id": "LUSTRA",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-MIR-XIX-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "REPRODUCED",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "mirror_stochastic_lab_XIX.zip",
+      "id": "A-8a5fe4f80c3cdf3dcbaa503734bdc1b3485a889a15df6f71c00a2bc36fe207fe",
+      "sha256": "8a5fe4f80c3cdf3dcbaa503734bdc1b3485a889a15df6f71c00a2bc36fe207fe",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+  "rerun_id": "RECHECK-20261203-XIX",
+  "clean_run": {
+    "experiment": "XIX",
+    "started_utc": "2026-12-03T10:44:45Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 5.284
+      },
+      {
+        "command": [
+          "python",
+          "verify_risk.py"
+        ],
+        "exit": 0,
+        "seconds": 0.666
+      }
+    ],
+    "comparisons": {
+      "risk_verification.json": {
+        "expected_sha256": "ce69a0f03030b2f3e5c43d5c39d3688ccab89c70020580f82d6571bd6c33fb33",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "c5875c6921618c85b7dbc565c703cd87d531497fea9c6f9ccae5f3f9a55bef1e"
+      },
+      "dictionary.json": {
+        "expected_sha256": "2aae29fa25ae63f64436b11e55b40fee9ea2ea58c76c72881b206e14050497a5",
+        "status": "identical",
+        "actual_sha256": "2aae29fa25ae63f64436b11e55b40fee9ea2ea58c76c72881b206e14050497a5"
+      },
+      "models.json": {
+        "expected_sha256": "42928d7ce32fecf4c813254cab869e765e1a04c8428f0f87271af2a951af2cd9",
+        "status": "identical",
+        "actual_sha256": "42928d7ce32fecf4c813254cab869e765e1a04c8428f0f87271af2a951af2cd9"
+      },
+      "summary.json": {
+        "expected_sha256": "6e64c98a3d4bd7de232ed8a04574d4f60de558046c20efbe809064bf1ec3cccf",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "61c1e1759a09e812d5f9f53cd771290c3836740494bd3bae7928aa0edb2f69f2"
+      },
+      "pairs.csv": {
+        "expected_sha256": "829c5f241b2e12211b8588196e519201614a59612815446d68a82b8469feb0e6",
+        "status": "identical",
+        "actual_sha256": "829c5f241b2e12211b8588196e519201614a59612815446d68a82b8469feb0e6"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:51Z",
+    "status": "REPRODUCED"
+  },
+  "source_path": "source/experiment.py",
+  "results_path": "results/summary.json"
+}

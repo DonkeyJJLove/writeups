@@ -1,0 +1,56 @@
+{
+  "experiment_id": "REL-OFFLINE",
+  "title": "Kontrola tuż przed skutkiem w modelu offline",
+  "thread_id": "REPLAY",
+  "source_date": "2026-12-02",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-REL-OFFLINE-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "REPRODUCED",
+  "claims": [
+    "C06"
+  ],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "historical_semantic_replay_results.json",
+      "id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+      "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "historical_semantic_replay.py",
+      "id": "A-114644630fa2249bd21f4e8443c07ea8b5eec1ce051778752a0b48ba4d425f2c",
+      "sha256": "114644630fa2249bd21f4e8443c07ea8b5eec1ce051778752a0b48ba4d425f2c",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_REPLAY.zip",
+  "rerun_id": "RECHECK-20261203-REPLAY",
+  "clean_run": {
+    "experiment": "REPLAY",
+    "started_utc": "2026-12-03T10:44:01Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "historical_semantic_replay.py"
+        ],
+        "exit": 0,
+        "seconds": 0.114
+      }
+    ],
+    "comparisons": {
+      "historical_semantic_replay_results.json": {
+        "expected_sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "3f9003e0691f2b4181954ba3475e3212134f5b22a84e1c32df0ea9371de1a58c"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:01Z",
+    "status": "REPRODUCED"
+  },
+  "results_path": "results/historical_semantic_replay_results.json",
+  "source_path": "source/historical_semantic_replay.py"
+}

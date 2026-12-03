@@ -4,6 +4,10 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Meta-BOM. Gdy obserwator zmienia wynik
+
+[Writeup etapu](./meta-bom-archiwum-20261203/) · [Doświadczenia, źródła i reprodukcje](../badania/meta-bom/stages/20261203/).
+
 ## Zera zer Młoty na Czarownice — szara strefa długu technologicznego
 
 [Artykuł, grafy i atlas regionów złożoności](./zera-zer-mloty-na-czarownice/README.md). Formalizacja zbiorów osiągalności, weryfikacji i naruszeń, dziesięć regionów potencjalnego długu, mapa luki pokrycia i krzywe kosztowe; pełna enumeracja abstrakcyjnego modelu 4096 trajektorii (128 naruszeń w modelu). Model syntetyczny, nie pomiar podatności infrastruktury ani benchmark AI. [Skrypt reprodukcyjny](./zera-zer-mloty-na-czarownice/model.py).

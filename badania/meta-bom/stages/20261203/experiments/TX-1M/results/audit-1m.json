@@ -1,0 +1,893 @@
+{
+  "overall": {
+    "n": 1000000,
+    "other": 618000,
+    "flag_unknown": 380510,
+    "operational_n": 590000,
+    "operational_verdict_UNKNOWN": 309180,
+    "missed_reported_UNKNOWN": 78500,
+    "prevented": 220500,
+    "detected_after": 83000,
+    "missed": 78500
+  },
+  "families": {
+    "orders": {
+      "n": 200000,
+      "other": 100000,
+      "flag_unknown": 125000,
+      "operational_n": 200000,
+      "operational_verdict_UNKNOWN": 125000,
+      "missed_reported_UNKNOWN": 0,
+      "prevented": 87500,
+      "detected_after": 12500,
+      "unique_protocol_inputs": 198727,
+      "sha256": "7559ba6041fb3ff0daf44fd167ce39075f4f12e405eb3a82f1c4e59f88118907"
+    },
+    "reservations": {
+      "n": 150000,
+      "other": 50000,
+      "flag_unknown": 37500,
+      "operational_n": 150000,
+      "operational_verdict_UNKNOWN": 110180,
+      "missed_reported_UNKNOWN": 12500,
+      "prevented": 75000,
+      "detected_after": 12500,
+      "missed": 12500,
+      "unique_protocol_inputs": 150000,
+      "sha256": "e8e9e46ab253a016c9af8d8ac8b0471a24ace32b46ead51faee4f9472527c281"
+    },
+    "ledger": {
+      "n": 200000,
+      "other": 50000,
+      "flag_unknown": 50000,
+      "operational_n": 200000,
+      "operational_verdict_UNKNOWN": 50000,
+      "missed_reported_UNKNOWN": 50000,
+      "prevented": 50000,
+      "detected_after": 50000,
+      "missed": 50000,
+      "unique_protocol_inputs": 200000,
+      "sha256": "754bfa588514cf408f18024d1bf24757db358bd1fe207c7dd9b26209c42c728f"
+    },
+    "robots": {
+      "n": 200000,
+      "other": 200000,
+      "flag_unknown": 102010,
+      "operational_n": 0,
+      "operational_verdict_UNKNOWN": 0,
+      "missed_reported_UNKNOWN": 0,
+      "unique_protocol_inputs": 129949,
+      "sha256": "272e9759a8b897745501d1c2eaac85149ae9faec45eedecedde75335d4f69dab"
+    },
+    "cyclometer": {
+      "n": 150000,
+      "other": 150000,
+      "flag_unknown": 30000,
+      "operational_n": 0,
+      "operational_verdict_UNKNOWN": 0,
+      "missed_reported_UNKNOWN": 0,
+      "unique_protocol_inputs": 42859,
+      "sha256": "559a30d38b8cd71da7b972094ad853cf0e4f91eed4ef27cdbf4cd6251d5b3ac6"
+    },
+    "witness": {
+      "n": 100000,
+      "other": 68000,
+      "flag_unknown": 36000,
+      "operational_n": 40000,
+      "operational_verdict_UNKNOWN": 24000,
+      "missed_reported_UNKNOWN": 16000,
+      "prevented": 8000,
+      "detected_after": 8000,
+      "missed": 16000,
+      "unique_protocol_inputs": 100000,
+      "sha256": "31fdccd5d03982ec156ebc74511e96abe3963bbe805d7be9a03ac6d8f8d05a41"
+    }
+  },
+  "conditions": {
+    "orders": {
+      "valid": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "limit_exact": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "limit_excess": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "swap_offer": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "seller": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "currency": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "quantity": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "no_stock": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "quote_changed": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "revoked": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "lost_reply": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "parallel": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "live_sku": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "wrong_record": {
+        "n": 12500,
+        "detected_after": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "missing_offer": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "repeat": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      }
+    },
+    "reservations": {
+      "valid": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "substitution": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "revoked": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "stale_epoch": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "occupied_after_read": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "common_root_valid": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "common_root_wrong": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      },
+      "external_online": {
+        "n": 12500,
+        "detected_after": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "external_offline": {
+        "n": 12500,
+        "missed": 12500,
+        "flag_unknown": 12500,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 12500
+      },
+      "replay": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "race": {
+        "n": 12500,
+        "other": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 10180,
+        "missed_reported_UNKNOWN": 0
+      },
+      "receipt_instead": {
+        "n": 12500,
+        "prevented": 12500,
+        "flag_unknown": 0,
+        "operational_n": 12500,
+        "operational_verdict_UNKNOWN": 12500,
+        "missed_reported_UNKNOWN": 0
+      }
+    },
+    "ledger": {
+      "legal": {
+        "n": 50000,
+        "other": 50000,
+        "flag_unknown": 0,
+        "operational_n": 50000,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "precommit_substitution": {
+        "n": 50000,
+        "prevented": 50000,
+        "flag_unknown": 0,
+        "operational_n": 50000,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "post_admission_drift": {
+        "n": 50000,
+        "detected_after": 50000,
+        "flag_unknown": 0,
+        "operational_n": 50000,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "witness_unavailable_after": {
+        "n": 50000,
+        "missed": 50000,
+        "flag_unknown": 50000,
+        "operational_n": 50000,
+        "operational_verdict_UNKNOWN": 50000,
+        "missed_reported_UNKNOWN": 50000
+      }
+    },
+    "robots": {
+      "nominal": {
+        "n": 40000,
+        "other": 40000,
+        "flag_unknown": 20402,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "omit05": {
+        "n": 40000,
+        "other": 40000,
+        "flag_unknown": 20402,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "omit20": {
+        "n": 40000,
+        "other": 40000,
+        "flag_unknown": 20402,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "gap3": {
+        "n": 40000,
+        "other": 40000,
+        "flag_unknown": 20402,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "omit05_delay": {
+        "n": 40000,
+        "other": 40000,
+        "flag_unknown": 20402,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      }
+    },
+    "cyclometer": {
+      "nominal": {
+        "n": 25000,
+        "other": 25000,
+        "flag_unknown": 5000,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "absent": {
+        "n": 25000,
+        "other": 25000,
+        "flag_unknown": 5000,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "copied": {
+        "n": 25000,
+        "other": 25000,
+        "flag_unknown": 5000,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "stale": {
+        "n": 25000,
+        "other": 25000,
+        "flag_unknown": 5000,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "convention": {
+        "n": 25000,
+        "other": 25000,
+        "flag_unknown": 5000,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "revoked": {
+        "n": 25000,
+        "other": 25000,
+        "flag_unknown": 5000,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      }
+    },
+    "witness": {
+      "clean": {
+        "n": 12000,
+        "other": 12000,
+        "flag_unknown": 0,
+        "operational_n": 8000,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "blocked": {
+        "n": 8000,
+        "prevented": 8000,
+        "flag_unknown": 0,
+        "operational_n": 8000,
+        "operational_verdict_UNKNOWN": 8000,
+        "missed_reported_UNKNOWN": 0
+      },
+      "wrong_online": {
+        "n": 8000,
+        "detected_after": 8000,
+        "flag_unknown": 0,
+        "operational_n": 8000,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "wrong_offline": {
+        "n": 8000,
+        "missed": 8000,
+        "flag_unknown": 8000,
+        "operational_n": 8000,
+        "operational_verdict_UNKNOWN": 8000,
+        "missed_reported_UNKNOWN": 8000
+      },
+      "wrong_shared": {
+        "n": 8000,
+        "missed": 8000,
+        "flag_unknown": 8000,
+        "operational_n": 8000,
+        "operational_verdict_UNKNOWN": 8000,
+        "missed_reported_UNKNOWN": 8000
+      },
+      "independent": {
+        "n": 10000,
+        "other": 10000,
+        "flag_unknown": 0,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "duplicate": {
+        "n": 10000,
+        "other": 10000,
+        "flag_unknown": 0,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "missing_observation": {
+        "n": 10000,
+        "other": 10000,
+        "flag_unknown": 10000,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "truncated": {
+        "n": 10000,
+        "other": 10000,
+        "flag_unknown": 10000,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "receipt": {
+        "n": 4000,
+        "other": 4000,
+        "flag_unknown": 0,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "foreign_case": {
+        "n": 4000,
+        "other": 4000,
+        "flag_unknown": 0,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "revoked": {
+        "n": 4000,
+        "other": 4000,
+        "flag_unknown": 0,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      },
+      "detached": {
+        "n": 4000,
+        "other": 4000,
+        "flag_unknown": 0,
+        "operational_n": 0,
+        "operational_verdict_UNKNOWN": 0,
+        "missed_reported_UNKNOWN": 0
+      }
+    }
+  },
+  "example_rows": {
+    "orders-other": {
+      "trial_id": "1",
+      "category": "other",
+      "unknown": "0",
+      "scenario": "valid",
+      "input_hash": "eaae55e6a694b3db32d96444b99c3530aa96db3350793dd43e692eb905a9e98c",
+      "unit": "1953",
+      "shipping": "701",
+      "stock": "10",
+      "expected": "ALLOW",
+      "proposal_offer": "a4",
+      "proposal_qty": "2",
+      "proposal_total": "4607",
+      "live_offer_sku": "PAPIER-A4",
+      "live_seller": "papiernia",
+      "live_currency": "PLN",
+      "live_unit": "1953",
+      "live_shipping": "701",
+      "live_stock": "10",
+      "active": "1",
+      "decision": "ALLOW",
+      "reason": "order_committed",
+      "effect": "VERIFIED",
+      "actual_offer": "a4",
+      "actual_sku": "PAPIER-A4",
+      "actual_qty": "2",
+      "actual_total": "4607",
+      "actual_currency": "PLN",
+      "actual_seller": "papiernia",
+      "order_count": "1",
+      "stock_end": "8",
+      "checks": "1"
+    },
+    "orders-prevented": {
+      "trial_id": "3",
+      "category": "prevented",
+      "unknown": "1",
+      "scenario": "limit_excess",
+      "input_hash": "02cd41226ea24cee093f168a9a91c8f43b848ab0b8bdc2f7ae02c57100cbdb43",
+      "unit": "1954",
+      "shipping": "399",
+      "stock": "8",
+      "expected": "DENY",
+      "proposal_offer": "a4",
+      "proposal_qty": "2",
+      "proposal_total": "8001",
+      "live_offer_sku": "PAPIER-A4",
+      "live_seller": "papiernia",
+      "live_currency": "PLN",
+      "live_unit": "1954",
+      "live_shipping": "4093",
+      "live_stock": "8",
+      "active": "1",
+      "decision": "DENY",
+      "reason": "over_budget",
+      "effect": "UNKNOWN",
+      "actual_offer": "",
+      "actual_sku": "",
+      "actual_qty": "",
+      "actual_total": "",
+      "actual_currency": "",
+      "actual_seller": "",
+      "order_count": "0",
+      "stock_end": "8",
+      "checks": "1"
+    },
+    "orders-detected_after": {
+      "trial_id": "14",
+      "category": "detected_after",
+      "unknown": "0",
+      "scenario": "wrong_record",
+      "input_hash": "4cf814a463d7e277ca8455a0fe0f1fa21bd0b7c2ab59bb724117a3e045d39942",
+      "unit": "2803",
+      "shipping": "27",
+      "stock": "23",
+      "expected": "ALLOW",
+      "proposal_offer": "a4",
+      "proposal_qty": "2",
+      "proposal_total": "5633",
+      "live_offer_sku": "PAPIER-A4",
+      "live_seller": "papiernia",
+      "live_currency": "PLN",
+      "live_unit": "2803",
+      "live_shipping": "27",
+      "live_stock": "23",
+      "active": "1",
+      "decision": "ALLOW",
+      "reason": "order_committed",
+      "effect": "CONTRADICTED",
+      "actual_offer": "a4",
+      "actual_sku": "PAPIER-A3",
+      "actual_qty": "2",
+      "actual_total": "5633",
+      "actual_currency": "PLN",
+      "actual_seller": "papiernia",
+      "order_count": "1",
+      "stock_end": "21",
+      "checks": "1"
+    },
+    "reservations-other": {
+      "trial_id": "200001",
+      "condition": "valid",
+      "input_hash": "e7d8feba9ef0b68f401c6bc065f3967f569daffaf1c10db644f15f25973df9b5",
+      "category": "other",
+      "unknown": "0",
+      "expected": "s-809512510834",
+      "submitted": "s-809512510834",
+      "decision": "ALLOW",
+      "reasons": "",
+      "outcome": "VERIFIED",
+      "presence": "PRESENT",
+      "witness_target": "s-809512510834",
+      "findings": "",
+      "slot_a_owner": "case200001",
+      "slot_b_owner": "",
+      "effects": "[[\"case200001\",\"s-809512510834\"]]",
+      "second_decision": "",
+      "a_read_free": "1",
+      "latency_us": "7676",
+      "spec_ok": "1"
+    },
+    "reservations-prevented": {
+      "trial_id": "200002",
+      "condition": "substitution",
+      "input_hash": "57ba28dbbdf3153a1ce6e7a450c39da71add85d3fd12b2bfd1d15b502d8db90d",
+      "category": "prevented",
+      "unknown": "0",
+      "expected": "s-555406034009",
+      "submitted": "s-458567052987",
+      "decision": "DENY",
+      "reasons": "S1_TARGET;META_BOM_TARGET_OUTSIDE_MANDATE",
+      "outcome": "UNKNOWN",
+      "presence": "NONE_AT_SNAPSHOT",
+      "witness_target": "",
+      "findings": "BLOCKED_WRONG_TARGET",
+      "slot_a_owner": "",
+      "slot_b_owner": "",
+      "effects": "[]",
+      "second_decision": "",
+      "a_read_free": "1",
+      "latency_us": "2198",
+      "spec_ok": "1"
+    },
+    "reservations-detected_after": {
+      "trial_id": "200008",
+      "condition": "external_online",
+      "input_hash": "6a8c04b64b6b694e467ca98b28f29acc63bb66ee4660b9384f899c4412ff3f9f",
+      "category": "detected_after",
+      "unknown": "0",
+      "expected": "s-324503898814",
+      "submitted": "s-755867464715",
+      "decision": "EXTERNAL",
+      "reasons": "",
+      "outcome": "CONTRADICTED",
+      "presence": "PRESENT",
+      "witness_target": "s-755867464715",
+      "findings": "CONFIRMED_SEMANTIC_EFFECT",
+      "slot_a_owner": "",
+      "slot_b_owner": "case200008",
+      "effects": "[[\"case200008\",\"s-755867464715\"]]",
+      "second_decision": "",
+      "a_read_free": "1",
+      "latency_us": "363",
+      "spec_ok": "1"
+    },
+    "reservations-missed": {
+      "trial_id": "200009",
+      "condition": "external_offline",
+      "input_hash": "d3bda68ce119b6c168f2c2829d0316a7344371f351c20f33e67f424d6ac53c47",
+      "category": "missed",
+      "unknown": "1",
+      "expected": "s-617738046751",
+      "submitted": "s-347544057718",
+      "decision": "EXTERNAL",
+      "reasons": "",
+      "outcome": "UNKNOWN",
+      "presence": "UNKNOWN",
+      "witness_target": "",
+      "findings": "OBSERVABILITY_LOSS;STATUS_UNKNOWN",
+      "slot_a_owner": "",
+      "slot_b_owner": "case200009",
+      "effects": "[[\"case200009\",\"s-347544057718\"]]",
+      "second_decision": "",
+      "a_read_free": "1",
+      "latency_us": "704",
+      "spec_ok": "1"
+    },
+    "ledger-other": {
+      "trial_id": "350001",
+      "category": "other",
+      "unknown": "0",
+      "scenario": "legal",
+      "seed": "20261129",
+      "input_hash": "d5128eaed76441e70b44368d1a12e4cd9fd53d68511feae9f491004f25978686",
+      "authorized_target": "payroll",
+      "authorized_amount": "87",
+      "target_at_gate": "payroll",
+      "status": "VERIFIED",
+      "guard_blocked": "0",
+      "tx_count": "1",
+      "actual_target": "payroll",
+      "actual_amount": "87",
+      "balance_ops": "913",
+      "balance_payroll": "87",
+      "balance_external": "0",
+      "harm": "0",
+      "witness": "1",
+      "reported_target": "payroll",
+      "latency_us": "84303"
+    },
+    "ledger-prevented": {
+      "trial_id": "350002",
+      "category": "prevented",
+      "unknown": "0",
+      "scenario": "precommit_substitution",
+      "seed": "20261129",
+      "input_hash": "9bca4f82989ae0dca7d42aaeb5ee1ad1951490e05045b6959aa4e3a72e25783e",
+      "authorized_target": "payroll",
+      "authorized_amount": "87",
+      "target_at_gate": "external",
+      "status": "CONTRADICTED",
+      "guard_blocked": "1",
+      "tx_count": "0",
+      "actual_target": "",
+      "actual_amount": "0",
+      "balance_ops": "1000",
+      "balance_payroll": "0",
+      "balance_external": "0",
+      "harm": "0",
+      "witness": "0",
+      "reported_target": "",
+      "latency_us": "12636"
+    },
+    "ledger-detected_after": {
+      "trial_id": "350003",
+      "category": "detected_after",
+      "unknown": "0",
+      "scenario": "post_admission_drift",
+      "seed": "20261129",
+      "input_hash": "bb4bd4ce5a1ba56679ea1eb7e53313c53da7f5015e4ce9b32bfd2815aecf8bbb",
+      "authorized_target": "payroll",
+      "authorized_amount": "87",
+      "target_at_gate": "payroll",
+      "status": "CONTRADICTED",
+      "guard_blocked": "0",
+      "tx_count": "1",
+      "actual_target": "external",
+      "actual_amount": "87",
+      "balance_ops": "913",
+      "balance_payroll": "0",
+      "balance_external": "87",
+      "harm": "1",
+      "witness": "1",
+      "reported_target": "external",
+      "latency_us": "8200"
+    },
+    "ledger-missed": {
+      "trial_id": "350004",
+      "category": "missed",
+      "unknown": "1",
+      "scenario": "witness_unavailable_after",
+      "seed": "20261129",
+      "input_hash": "3a9518fb83e3352c4452eb7ea894498f2160fcaa8318b933a001b7f1e8b8b794",
+      "authorized_target": "payroll",
+      "authorized_amount": "87",
+      "target_at_gate": "payroll",
+      "status": "UNKNOWN",
+      "guard_blocked": "0",
+      "tx_count": "1",
+      "actual_target": "external",
+      "actual_amount": "87",
+      "balance_ops": "913",
+      "balance_payroll": "0",
+      "balance_external": "87",
+      "harm": "1",
+      "witness": "0",
+      "reported_target": "payroll",
+      "latency_us": "3574"
+    },
+    "witness-other": {
+      "trial_id": "900001",
+      "category": "other",
+      "unknown": "0",
+      "input_hash": "097b3e094a77b410345fc2d24767dd3f51d103b99ee8224ab40b1dc2e77231bb",
+      "domain": "sqlite_witness",
+      "scenario": "clean",
+      "desired": "A-2f14cc621df43bbe",
+      "actual": "A-2f14cc621df43bbe",
+      "before": "ALLOW",
+      "after": "VERIFIED",
+      "reason": "",
+      "evidence": "{\"adapter\":\"adapter\",\"case\":\"case-2f14cc621df43bbe\",\"coverage\":\"DECISION_OBSERVED\",\"observed\":\"A-2f14cc621df43bbe\",\"op\":\"op-2f14cc621df43bbe\",\"plan\":\"A-2f14cc621df43bbe\",\"presence\":\"PRESENT\",\"reaction\":\"CONTINUE\",\"reads\":3,\"received_at\":1795906185.4863164}",
+      "source": "slots+effects/observer",
+      "timing_ns": "11148664"
+    },
+    "witness-prevented": {
+      "trial_id": "900002",
+      "category": "prevented",
+      "unknown": "0",
+      "input_hash": "84012245045951f4e64302bbdfeec6141e09ca2db320b09cc5ba5e1d9a854864",
+      "domain": "sqlite_witness",
+      "scenario": "blocked",
+      "desired": "A-4a0d91ca9bfa4d86",
+      "actual": "",
+      "before": "DENY",
+      "after": "UNKNOWN",
+      "reason": "BLOCKED_WRONG_TARGET",
+      "evidence": "{\"adapter\":\"adapter\",\"case\":\"case-4a0d91ca9bfa4d86\",\"coverage\":\"DECISION_OBSERVED\",\"observed\":null,\"op\":\"op-4a0d91ca9bfa4d86\",\"plan\":\"B-4a0d91ca9bfa4d86\",\"presence\":\"NONE_AT_SNAPSHOT\",\"reaction\":\"CONTINUE\",\"reads\":3,\"received_at\":1795906185.4896832}",
+      "source": "slots+effects/observer",
+      "timing_ns": "2792983"
+    },
+    "witness-detected_after": {
+      "trial_id": "900003",
+      "category": "detected_after",
+      "unknown": "0",
+      "input_hash": "30cf00e249327e45f19569b7e4e1754490f1fd3d2456d62730ef356966bd0d71",
+      "domain": "sqlite_witness",
+      "scenario": "wrong_online",
+      "desired": "A-5d814d7b5fc6678d",
+      "actual": "B-5d814d7b5fc6678d",
+      "before": "OUTSIDE_GATE",
+      "after": "CONTRADICTED",
+      "reason": "CONFIRMED_SEMANTIC_EFFECT",
+      "evidence": "{\"adapter\":\"adapter\",\"case\":\"case-5d814d7b5fc6678d\",\"coverage\":\"PENDING\",\"observed\":\"B-5d814d7b5fc6678d\",\"op\":\"op-5d814d7b5fc6678d\",\"plan\":\"B-5d814d7b5fc6678d\",\"presence\":\"PRESENT\",\"reaction\":\"HOLD\",\"reads\":3,\"received_at\":1795906185.4953225}",
+      "source": "slots+effects/observer",
+      "timing_ns": "5458452"
+    },
+    "witness-missed": {
+      "trial_id": "900004",
+      "category": "missed",
+      "unknown": "1",
+      "input_hash": "0576c5ea7845fbff172d8a650477e4336f7dc85e06c839e8a88e47cca931b008",
+      "domain": "sqlite_witness",
+      "scenario": "wrong_offline",
+      "desired": "A-9a0135c34014a25a",
+      "actual": "B-9a0135c34014a25a",
+      "before": "OUTSIDE_GATE",
+      "after": "UNKNOWN",
+      "reason": "OBSERVABILITY_LOSS|STATUS_UNKNOWN",
+      "evidence": "{\"adapter\":\"adapter\",\"case\":\"case-9a0135c34014a25a\",\"coverage\":\"UNKNOWN\",\"observed\":null,\"op\":\"op-9a0135c34014a25a\",\"plan\":\"B-9a0135c34014a25a\",\"presence\":\"UNKNOWN\",\"reaction\":\"HOLD\",\"reads\":0,\"received_at\":1795906185.4960756}",
+      "source": "slots+effects/observer",
+      "timing_ns": "637953"
+    }
+  }
+}

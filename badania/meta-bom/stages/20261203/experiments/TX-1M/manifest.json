@@ -1,0 +1,44 @@
+{
+  "experiment_id": "TX-1M",
+  "title": "Milion przypadków w wersji bazowej",
+  "thread_id": "TRANSAKCJE",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-TX-1M-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [
+    "C07"
+  ],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Meta_BOM_AI_milion_dane_i_kod.zip",
+      "id": "A-7a5aa0c2ad55f8ccd74d5c9e4d8a6d03f0925ab84f9c9a6c1e4c5c6101f2f6f2",
+      "sha256": "7a5aa0c2ad55f8ccd74d5c9e4d8a6d03f0925ab84f9c9a6c1e4c5c6101f2f6f2",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Meta_BOM_AI_milion_raport.md",
+      "id": "A-24b0622d55be19f0ecb16e6fb03807bbce4a3ef7d9dbd81f413fb21f4f5db864",
+      "sha256": "24b0622d55be19f0ecb16e6fb03807bbce4a3ef7d9dbd81f413fb21f4f5db864",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Meta_BOM_AI_prompt_1000000_prob.md",
+      "id": "A-0351d7806840dee3fcf2414a81d6872d1d71bdeff4e6483ce6f7d44f10c891c5",
+      "sha256": "0351d7806840dee3fcf2414a81d6872d1d71bdeff4e6483ce6f7d44f10c891c5",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "audit-1m.json",
+      "id": "A-0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+      "sha256": "0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip",
+  "tested_commit": "ebf852980746e3339529d9f5712c19a9e807d8b6",
+  "results_path": "results/audit-1m.json"
+}

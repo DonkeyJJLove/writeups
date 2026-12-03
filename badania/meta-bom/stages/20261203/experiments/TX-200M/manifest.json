@@ -1,0 +1,30 @@
+{
+  "experiment_id": "TX-200M",
+  "title": "Kampania 200 milionów prób",
+  "thread_id": "TRANSAKCJE",
+  "source_date": "2026-11-29",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-TX-200M-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [
+    "C09"
+  ],
+  "observational_scope": "Wydanie źródłowe przechowuje status per ID oraz kontrole. W tej konsolidacji nie uruchamiano ponownie kampanii 200M.",
+  "artifacts": [
+    {
+      "name": "Meta_BOM_AI_200M_raport.md",
+      "id": "A-1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+      "sha256": "1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Meta_BOM_AI_200M_wyniki_i_kod.zip",
+      "id": "A-f025a9e16336a61a4d841b155889bffd90e09a85c77a99014424c93ed9bb4a60",
+      "sha256": "f025a9e16336a61a4d841b155889bffd90e09a85c77a99014424c93ed9bb4a60",
+      "publication": "EXISTING_OWNER"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+}

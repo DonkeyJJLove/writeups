@@ -1,0 +1,656 @@
+{
+  "model": {
+    "states": 704,
+    "safe_states": 679,
+    "L": 7,
+    "reserve_capacity": 1,
+    "horizon": 48,
+    "event_names": [
+      "none",
+      "request_0",
+      "request_1",
+      "request_2",
+      "accelerate_0",
+      "accelerate_1",
+      "accelerate_2",
+      "double_accel_0_1",
+      "double_accel_0_2",
+      "double_accel_1_2",
+      "double_request_0_1",
+      "double_request_0_2",
+      "double_request_1_2"
+    ],
+    "action_names": [
+      "hold",
+      "cheap_reroute_0",
+      "cheap_reroute_1",
+      "cheap_reroute_2",
+      "isolated_reserve_0",
+      "isolated_reserve_1",
+      "isolated_reserve_2",
+      "release_reserve_0",
+      "release_reserve_1",
+      "release_reserve_2"
+    ],
+    "nominal_event_prob": [
+      0.55,
+      0.1,
+      0.1,
+      0.1,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "high_event_prob": [
+      0.1,
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.15
+    ],
+    "unmodeled_event_prob": [
+      0.09000000000000001,
+      0.135,
+      0.135,
+      0.135,
+      0.135,
+      0.135,
+      0.135,
+      0.016666666666666666,
+      0.016666666666666666,
+      0.016666666666666666,
+      0.016666666666666666,
+      0.016666666666666666,
+      0.016666666666666666
+    ],
+    "action_cost": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      5.0,
+      5.0,
+      5.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "holding_cost": 0.4,
+    "discount": 0.98
+  },
+  "kernel_counts": [
+    679,
+    609,
+    493,
+    360,
+    313,
+    295,
+    289,
+    286,
+    282
+  ],
+  "expanded_kernel_counts": [
+    679,
+    587,
+    435,
+    319,
+    277,
+    273
+  ],
+  "kernel_intersection": 273,
+  "initial_population": "uniform over nominal infinite-horizon kernel; same within a regime for all policies",
+  "valid_state_action_pairs": 1952,
+  "valid_transitions_all_events": 25376,
+  "witness": {
+    "state": [
+      0,
+      0,
+      7
+    ],
+    "action": "cheap_reroute_2",
+    "event": "none",
+    "next": [
+      2,
+      0,
+      2
+    ],
+    "safe_alternative": "hold",
+    "alternative_next": [
+      0,
+      0,
+      7
+    ],
+    "next_safe_horizons": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "rank_loss": 4,
+    "path": [
+      {
+        "state": [
+          2,
+          0,
+          2
+        ],
+        "action": "hold",
+        "event": "none",
+        "next": [
+          3,
+          0,
+          3
+        ]
+      },
+      {
+        "state": [
+          3,
+          0,
+          3
+        ],
+        "action": "STOP"
+      }
+    ]
+  },
+  "reserve_dependency_negative_control": {
+    "safe_states": 637,
+    "kernel_counts": [
+      637,
+      567,
+      451,
+      300,
+      160,
+      64,
+      19,
+      4,
+      0
+    ],
+    "nominal_kernel_states_immediately_unsafe": 42,
+    "nominal_kernel_states_viable_under_leak": 0
+  },
+  "scalar_action_audit_count": 46848,
+  "bellman_iterations": 1121,
+  "bellman_residual": 9.632827868699678e-11,
+  "results": {
+    "nominal": {
+      "h1": {
+        "n": 30000,
+        "complete": 11005,
+        "stopped": 18995,
+        "unsafe": 0,
+        "mean_cost_per_trial": 13.123479999999992,
+        "mean_cost_complete": 30.494538845979076,
+        "mean_cost_per_executed_step": 0.5648370283333545,
+        "mean_executed_steps": 23.2341,
+        "total_executed_steps": 697023,
+        "total_cost": 393704.39999999973,
+        "mean_actions": [
+          6.1654,
+          0.0,
+          0.0
+        ],
+        "median_first_stop": 7.0
+      },
+      "h2": {
+        "n": 30000,
+        "complete": 10870,
+        "stopped": 19130,
+        "unsafe": 0,
+        "mean_cost_per_trial": 11.70635999999999,
+        "mean_cost_complete": 30.593063477460877,
+        "mean_cost_per_executed_step": 0.5640133362455508,
+        "mean_executed_steps": 20.755466666666667,
+        "total_executed_steps": 622664,
+        "total_cost": 351190.7999999997,
+        "mean_actions": [
+          4.750733333333334,
+          0.0,
+          0.0
+        ],
+        "median_first_stop": 4.0
+      },
+      "h3": {
+        "n": 30000,
+        "complete": 14195,
+        "stopped": 15805,
+        "unsafe": 0,
+        "mean_cost_per_trial": 15.485479999999987,
+        "mean_cost_complete": 31.765508982035904,
+        "mean_cost_per_executed_step": 0.6255041039229621,
+        "mean_executed_steps": 24.7568,
+        "total_executed_steps": 742704,
+        "total_cost": 464564.3999999996,
+        "mean_actions": [
+          5.882366666666667,
+          0.1129,
+          0.0
+        ],
+        "median_first_stop": 2.0
+      },
+      "kernel_greedy": {
+        "n": 30000,
+        "complete": 30000,
+        "stopped": 0,
+        "unsafe": 0,
+        "mean_cost_per_trial": 32.908346666666645,
+        "mean_cost_complete": 32.908346666666645,
+        "mean_cost_per_executed_step": 0.685590555555555,
+        "mean_executed_steps": 48.0,
+        "total_executed_steps": 1440000,
+        "total_cost": 987250.3999999993,
+        "mean_actions": [
+          10.988133333333334,
+          0.6585333333333333,
+          0.021
+        ],
+        "median_first_stop": null
+      },
+      "kernel_cost": {
+        "n": 30000,
+        "complete": 30000,
+        "stopped": 0,
+        "unsafe": 0,
+        "mean_cost_per_trial": 32.908279999999976,
+        "mean_cost_complete": 32.908279999999976,
+        "mean_cost_per_executed_step": 0.6855891666666662,
+        "mean_executed_steps": 48.0,
+        "total_executed_steps": 1440000,
+        "total_cost": 987248.3999999993,
+        "mean_actions": [
+          10.988066666666667,
+          0.6585333333333333,
+          0.021
+        ],
+        "median_first_stop": null
+      },
+      "expanded_kernel": {
+        "n": 30000,
+        "complete": 29056,
+        "stopped": 944,
+        "unsafe": 0,
+        "mean_cost_per_trial": 31.944479999999974,
+        "mean_cost_complete": 32.982323788546225,
+        "mean_cost_per_executed_step": 0.6871317455947131,
+        "mean_executed_steps": 46.4896,
+        "total_executed_steps": 1394688,
+        "total_cost": 958334.3999999992,
+        "mean_actions": [
+          10.721033333333333,
+          0.6271,
+          0.0
+        ],
+        "median_first_stop": 0.0
+      }
+    },
+    "replication": {
+      "h1": {
+        "n": 30000,
+        "complete": 10944,
+        "stopped": 19056,
+        "unsafe": 0,
+        "mean_cost_per_trial": 13.065746666666659,
+        "mean_cost_complete": 30.488797514619858,
+        "mean_cost_per_executed_step": 0.5639988028570274,
+        "mean_executed_steps": 23.166266666666665,
+        "total_executed_steps": 694988,
+        "total_cost": 391972.39999999973,
+        "mean_actions": [
+          6.1428666666666665,
+          0.0,
+          0.0
+        ],
+        "median_first_stop": 7.0
+      },
+      "h2": {
+        "n": 30000,
+        "complete": 10812,
+        "stopped": 19188,
+        "unsafe": 0,
+        "mean_cost_per_trial": 11.643279999999992,
+        "mean_cost_complete": 30.58244543100257,
+        "mean_cost_per_executed_step": 0.5631538047316095,
+        "mean_executed_steps": 20.675133333333335,
+        "total_executed_steps": 620254,
+        "total_cost": 349298.39999999973,
+        "mean_actions": [
+          4.723466666666667,
+          0.0,
+          0.0
+        ],
+        "median_first_stop": 4.0
+      },
+      "h3": {
+        "n": 30000,
+        "complete": 14148,
+        "stopped": 15852,
+        "unsafe": 0,
+        "mean_cost_per_trial": 15.440666666666653,
+        "mean_cost_complete": 31.77458297992647,
+        "mean_cost_per_executed_step": 0.6251383288258374,
+        "mean_executed_steps": 24.6996,
+        "total_executed_steps": 740988,
+        "total_cost": 463219.9999999996,
+        "mean_actions": [
+          5.861166666666667,
+          0.1133,
+          0.0
+        ],
+        "median_first_stop": 2.0
+      },
+      "kernel_greedy": {
+        "n": 30000,
+        "complete": 30000,
+        "stopped": 0,
+        "unsafe": 0,
+        "mean_cost_per_trial": 32.91320666666664,
+        "mean_cost_complete": 32.91320666666664,
+        "mean_cost_per_executed_step": 0.6856918055555551,
+        "mean_executed_steps": 48.0,
+        "total_executed_steps": 1440000,
+        "total_cost": 987396.1999999993,
+        "mean_actions": [
+          10.979933333333333,
+          0.6613,
+          0.021866666666666666
+        ],
+        "median_first_stop": null
+      },
+      "kernel_cost": {
+        "n": 30000,
+        "complete": 30000,
+        "stopped": 0,
+        "unsafe": 0,
+        "mean_cost_per_trial": 32.91337333333331,
+        "mean_cost_complete": 32.91337333333331,
+        "mean_cost_per_executed_step": 0.6856952777777773,
+        "mean_executed_steps": 48.0,
+        "total_executed_steps": 1440000,
+        "total_cost": 987401.1999999993,
+        "mean_actions": [
+          10.9801,
+          0.6613,
+          0.021866666666666666
+        ],
+        "median_first_stop": null
+      },
+      "expanded_kernel": {
+        "n": 30000,
+        "complete": 29030,
+        "stopped": 970,
+        "unsafe": 0,
+        "mean_cost_per_trial": 31.92645333333331,
+        "mean_cost_complete": 32.99323458491214,
+        "mean_cost_per_executed_step": 0.6873590538523362,
+        "mean_executed_steps": 46.448,
+        "total_executed_steps": 1393440,
+        "total_cost": 957793.5999999993,
+        "mean_actions": [
+          10.708833333333333,
+          0.6289666666666667,
+          0.0
+        ],
+        "median_first_stop": 0.0
+      }
+    },
+    "high_load": {
+      "h1": {
+        "n": 30000,
+        "complete": 10940,
+        "stopped": 19060,
+        "unsafe": 0,
+        "mean_cost_per_trial": 13.50103999999999,
+        "mean_cost_complete": 31.6995978062157,
+        "mean_cost_per_executed_step": 0.5946049264728547,
+        "mean_executed_steps": 22.7059,
+        "total_executed_steps": 681177,
+        "total_cost": 405031.1999999997,
+        "mean_actions": [
+          6.5006,
+          0.0,
+          0.0
+        ],
+        "median_first_stop": 7.0
+      },
+      "h2": {
+        "n": 30000,
+        "complete": 10927,
+        "stopped": 19073,
+        "unsafe": 0,
+        "mean_cost_per_trial": 12.199786666666657,
+        "mean_cost_complete": 31.70077788963117,
+        "mean_cost_per_executed_step": 0.593771455641576,
+        "mean_executed_steps": 20.546266666666668,
+        "total_executed_steps": 616388,
+        "total_cost": 365993.59999999974,
+        "mean_actions": [
+          5.206133333333334,
+          0.0,
+          0.0
+        ],
+        "median_first_stop": 4.0
+      },
+      "h3": {
+        "n": 30000,
+        "complete": 14541,
+        "stopped": 15459,
+        "unsafe": 0,
+        "mean_cost_per_trial": 16.38792666666665,
+        "mean_cost_complete": 32.93778969809502,
+        "mean_cost_per_executed_step": 0.6568324831863273,
+        "mean_executed_steps": 24.949933333333334,
+        "total_executed_steps": 748498,
+        "total_cost": 491637.7999999996,
+        "mean_actions": [
+          6.513133333333333,
+          0.12303333333333333,
+          0.0
+        ],
+        "median_first_stop": 2.0
+      },
+      "kernel_greedy": {
+        "n": 30000,
+        "complete": 30000,
+        "stopped": 0,
+        "unsafe": 0,
+        "mean_cost_per_trial": 34.26689333333331,
+        "mean_cost_complete": 34.26689333333331,
+        "mean_cost_per_executed_step": 0.7138936111111105,
+        "mean_executed_steps": 48.0,
+        "total_executed_steps": 1440000,
+        "total_cost": 1028006.7999999991,
+        "mean_actions": [
+          12.229033333333334,
+          0.6556333333333333,
+          0.02033333333333333
+        ],
+        "median_first_stop": null
+      },
+      "kernel_cost": {
+        "n": 30000,
+        "complete": 30000,
+        "stopped": 0,
+        "unsafe": 0,
+        "mean_cost_per_trial": 34.26722666666664,
+        "mean_cost_complete": 34.26722666666664,
+        "mean_cost_per_executed_step": 0.713900555555555,
+        "mean_executed_steps": 48.0,
+        "total_executed_steps": 1440000,
+        "total_cost": 1028016.7999999991,
+        "mean_actions": [
+          12.229366666666667,
+          0.6556333333333333,
+          0.02033333333333333
+        ],
+        "median_first_stop": null
+      },
+      "expanded_kernel": {
+        "n": 30000,
+        "complete": 29101,
+        "stopped": 899,
+        "unsafe": 0,
+        "mean_cost_per_trial": 33.26797333333331,
+        "mean_cost_complete": 34.29570117865363,
+        "mean_cost_per_executed_step": 0.714493774555284,
+        "mean_executed_steps": 46.5616,
+        "total_executed_steps": 1396848,
+        "total_cost": 998039.1999999993,
+        "mean_actions": [
+          11.923466666666666,
+          0.6256666666666667,
+          0.0
+        ],
+        "median_first_stop": 0.0
+      }
+    },
+    "unmodeled_double_events": {
+      "h1": {
+        "n": 30000,
+        "complete": 10775,
+        "stopped": 19115,
+        "unsafe": 110,
+        "mean_cost_per_trial": 13.429939999999991,
+        "mean_cost_complete": 31.93186078886309,
+        "mean_cost_per_executed_step": 0.5994857701469926,
+        "mean_executed_steps": 22.402433333333335,
+        "total_executed_steps": 672073,
+        "total_cost": 402898.1999999997,
+        "mean_actions": [
+          6.5345,
+          0.0,
+          0.0
+        ],
+        "median_first_stop": 7.0
+      },
+      "h2": {
+        "n": 30000,
+        "complete": 10754,
+        "stopped": 19246,
+        "unsafe": 0,
+        "mean_cost_per_trial": 12.093013333333325,
+        "mean_cost_complete": 31.932285661149322,
+        "mean_cost_per_executed_step": 0.5985119293116926,
+        "mean_executed_steps": 20.205133333333333,
+        "total_executed_steps": 606154,
+        "total_cost": 362790.39999999973,
+        "mean_actions": [
+          5.209866666666667,
+          0.0,
+          0.0
+        ],
+        "median_first_stop": 4.0
+      },
+      "h3": {
+        "n": 30000,
+        "complete": 14427,
+        "stopped": 15573,
+        "unsafe": 0,
+        "mean_cost_per_trial": 16.372786666666652,
+        "mean_cost_complete": 33.19355375337906,
+        "mean_cost_per_executed_step": 0.6628765917936587,
+        "mean_executed_steps": 24.6996,
+        "total_executed_steps": 740988,
+        "total_cost": 491183.59999999957,
+        "mean_actions": [
+          6.561366666666666,
+          0.1253,
+          0.0
+        ],
+        "median_first_stop": 2.0
+      },
+      "kernel_greedy": {
+        "n": 30000,
+        "complete": 29987,
+        "stopped": 13,
+        "unsafe": 0,
+        "mean_cost_per_trial": 34.579053333333306,
+        "mean_cost_complete": 34.59337713008968,
+        "mean_cost_per_executed_step": 0.7207027426220425,
+        "mean_executed_steps": 47.97963333333333,
+        "total_executed_steps": 1439389,
+        "total_cost": 1037371.5999999992,
+        "mean_actions": [
+          12.489866666666666,
+          0.6616,
+          0.021233333333333333
+        ],
+        "median_first_stop": 1.0
+      },
+      "kernel_cost": {
+        "n": 30000,
+        "complete": 29987,
+        "stopped": 13,
+        "unsafe": 0,
+        "mean_cost_per_trial": 34.57961999999997,
+        "mean_cost_complete": 34.59394404241835,
+        "mean_cost_per_executed_step": 0.7207145531888872,
+        "mean_executed_steps": 47.97963333333333,
+        "total_executed_steps": 1439389,
+        "total_cost": 1037388.5999999992,
+        "mean_actions": [
+          12.490433333333334,
+          0.6616,
+          0.021233333333333333
+        ],
+        "median_first_stop": 1.0
+      },
+      "expanded_kernel": {
+        "n": 30000,
+        "complete": 29045,
+        "stopped": 955,
+        "unsafe": 0,
+        "mean_cost_per_trial": 33.506139999999974,
+        "mean_cost_complete": 34.607822344637604,
+        "mean_cost_per_executed_step": 0.7209962988466168,
+        "mean_executed_steps": 46.472,
+        "total_executed_steps": 1394160,
+        "total_cost": 1005184.1999999993,
+        "mean_actions": [
+          12.151833333333334,
+          0.6302,
+          0.0
+        ],
+        "median_first_stop": 0.0
+      }
+    }
+  },
+  "paired_cost_bootstrap": {
+    "nominal": {
+      "mean_difference": 6.666666666666667e-05,
+      "ci95": [
+        -0.0005,
+        0.0006
+      ],
+      "relative_reduction": 2.025828503082907e-06,
+      "resamples": 2000
+    },
+    "replication": {
+      "mean_difference": -0.0001666666666666669,
+      "ci95": [
+        -0.0008000000000000003,
+        0.0004333333333333333
+      ],
+      "relative_reduction": -5.0638234175906406e-06,
+      "resamples": 2000
+    },
+    "high_load": {
+      "mean_difference": -0.0003333333333333319,
+      "ci95": [
+        -0.0013333333333333283,
+        0.0006000000000000003
+      ],
+      "relative_reduction": -9.727562113402329e-06,
+      "resamples": 2000
+    }
+  },
+  "seeds": {
+    "nominal": 202612031,
+    "replication": 202612032,
+    "high_load": 202612033,
+    "unmodeled_double_events": 202612034
+  },
+  "runtime_seconds": 2.7714813980001054,
+  "numpy": "2.3.5",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+}

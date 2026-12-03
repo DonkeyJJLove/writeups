@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "scope": "finite illustrative enumeration; no real AI, network, ledger or Meta-BOM code",
+  "permutations": 6,
+  "cycle_type": [
+    1,
+    2
+  ],
+  "distinct_conjugates": 3,
+  "scenarios": {
+    "aligned": {
+      "trials": 216,
+      "closed_cycles": 216,
+      "unanimous_reports": 216,
+      "vote_false_allow": 0,
+      "ALLOW": 216,
+      "gate_false_allow": 0
+    },
+    "shared_stale_fresh_anchor": {
+      "trials": 216,
+      "closed_cycles": 216,
+      "unanimous_reports": 216,
+      "vote_false_allow": 216,
+      "DENY": 216,
+      "gate_false_allow": 0
+    },
+    "shared_stale_missing_anchor": {
+      "trials": 216,
+      "closed_cycles": 216,
+      "unanimous_reports": 216,
+      "vote_false_allow": 216,
+      "HOLD": 216,
+      "gate_false_allow": 0
+    },
+    "shared_stale_old_epoch": {
+      "trials": 216,
+      "closed_cycles": 216,
+      "unanimous_reports": 216,
+      "vote_false_allow": 216,
+      "HOLD": 216,
+      "gate_false_allow": 0
+    },
+    "false_anchor_claims_current_epoch": {
+      "trials": 216,
+      "closed_cycles": 216,
+      "unanimous_reports": 216,
+      "vote_false_allow": 216,
+      "ALLOW": 216,
+      "gate_false_allow": 216
+    },
+    "candidate_mismatch": {
+      "trials": 216,
+      "closed_cycles": 216,
+      "unanimous_reports": 216,
+      "vote_false_allow": 0,
+      "DENY": 216,
+      "gate_false_allow": 0
+    }
+  },
+  "total": {
+    "trials": 1296,
+    "closed_cycles": 1296,
+    "unanimous_reports": 1296,
+    "vote_false_allow": 864,
+    "ALLOW": 432,
+    "gate_false_allow": 216,
+    "DENY": 432,
+    "HOLD": 432
+  },
+  "limitations": [
+    "All reports in a scenario deliberately share one source.",
+    "The anchor and epoch are inputs, not authenticated measurements.",
+    "False current anchor is an explicit counterexample to unconditional safety.",
+    "Counts are enumerated cases, not real-world frequencies."
+  ]
+}

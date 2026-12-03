@@ -1,0 +1,30 @@
+{
+  "experiment_id": "M7-1142",
+  "title": "M7 i 1142 przypadki z dwóch zbiorów",
+  "thread_id": "ARTEX",
+  "source_date": "2026-11-29",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-M7-1142-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Meta_BOM_proba_zewnetrzna_1142.zip",
+      "id": "A-783a98b07ce228701a73e78437f13a4434e29469a91d04eafefd593f99d4851e",
+      "sha256": "783a98b07ce228701a73e78437f13a4434e29469a91d04eafefd593f99d4851e",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "wyniki-1142.json",
+      "id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+      "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip",
+  "tested_commit": "a74b8a00ad0bf4190e5d6ae26c88396bec0784ef",
+  "results_path": "results/wyniki-1142.json"
+}

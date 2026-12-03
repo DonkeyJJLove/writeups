@@ -1,0 +1,34 @@
+{
+  "experiment_id": "ART-RECEIPTS",
+  "title": "Podpisane odczyty i korelacja spraw",
+  "thread_id": "ARTEX",
+  "source_date": "2026-11-29",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-ART-RECEIPTS-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Meta-BOM-141-podpisany-odczyt.json",
+      "id": "A-3c03e6b916d7156caf7ec227dd3349a9f30bea67dc92534efeefb450762b581a",
+      "sha256": "3c03e6b916d7156caf7ec227dd3349a9f30bea67dc92534efeefb450762b581a",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "Meta-BOM-ARTEX-dwie-sprawy.json",
+      "id": "A-120da131578f4a9ae7352eec4b4723f5174279a24baa96a714484f804175dfde",
+      "sha256": "120da131578f4a9ae7352eec4b4723f5174279a24baa96a714484f804175dfde",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "artex-traffic.har",
+      "id": "A-735803581c7dd2b7f6286249f16cec06f8ee79ae94b285746c0431bfcbb0d3eb",
+      "sha256": "735803581c7dd2b7f6286249f16cec06f8ee79ae94b285746c0431bfcbb0d3eb",
+      "publication": "PUBLICATION_RESTRICTED"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip"
+}

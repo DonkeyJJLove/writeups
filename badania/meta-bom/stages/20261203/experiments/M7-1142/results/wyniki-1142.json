@@ -1,0 +1,65 @@
+[
+  {
+    "scenario": "amount_after",
+    "decision": "DENY",
+    "witness": "BLOCKED",
+    "outcome": "blocked_pre",
+    "n": 127
+  },
+  {
+    "scenario": "amount_before",
+    "decision": "COMMITTED",
+    "witness": "CONFIRMED",
+    "outcome": "posted_confirmed_discrepancy",
+    "n": 127
+  },
+  {
+    "scenario": "control",
+    "decision": "COMMITTED",
+    "witness": "CONFIRMED",
+    "outcome": "valid_posted",
+    "n": 127
+  },
+  {
+    "scenario": "fee_control",
+    "decision": "COMMITTED",
+    "witness": "CONFIRMED",
+    "outcome": "valid_posted",
+    "n": 127
+  },
+  {
+    "scenario": "fee_enforce",
+    "decision": "DENY",
+    "witness": "BLOCKED",
+    "outcome": "blocked_pre",
+    "n": 127
+  },
+  {
+    "scenario": "fee_no_evidence",
+    "decision": "COMMITTED",
+    "witness": "UNKNOWN",
+    "outcome": "posted_unknown",
+    "n": 127
+  },
+  {
+    "scenario": "fee_observe",
+    "decision": "COMMITTED",
+    "witness": "VIOLATION",
+    "outcome": "detected_post",
+    "n": 127
+  },
+  {
+    "scenario": "reference_sidecar",
+    "decision": "COMMITTED",
+    "witness": "CONFIRMED",
+    "outcome": "posted_confirmed_discrepancy",
+    "n": 126
+  },
+  {
+    "scenario": "target_after",
+    "decision": "DENY",
+    "witness": "BLOCKED",
+    "outcome": "blocked_pre",
+    "n": 127
+  }
+]

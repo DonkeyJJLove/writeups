@@ -1,0 +1,28 @@
+{
+  "experiment_id": "SEM-MODELE",
+  "title": "Modele ochrony semantyki",
+  "thread_id": "SEMANTYKA",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-SEM-MODELE-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Ochrona_semantyki_modele_i_wyniki.zip",
+      "id": "A-d3084c4b1bcc0d498b0ee62bd3891ec57c09036c62d342c00b247fd7e259151b",
+      "sha256": "d3084c4b1bcc0d498b0ee62bd3891ec57c09036c62d342c00b247fd7e259151b",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Badanie_teoretyczne_ochrony_semantyki.pdf",
+      "id": "A-213be11a6f12ba93cdc9ec8c3e1407c0a7c9e38560ce24d94ec279a0bb58ef76",
+      "sha256": "213be11a6f12ba93cdc9ec8c3e1407c0a7c9e38560ce24d94ec279a0bb58ef76",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip"
+}

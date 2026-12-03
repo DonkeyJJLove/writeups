@@ -1,0 +1,28 @@
+{
+  "experiment_id": "ORB-V5",
+  "title": "Orbity na danych syntetycznych · V5",
+  "thread_id": "LUSTRA",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-ORB-V5-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "rsa_orbit_v5_angle_audit.json",
+      "id": "A-c2f390c0aabdfac74347ca64745bb922a02b4f24381a171ec7779cc5697af576",
+      "sha256": "c2f390c0aabdfac74347ca64745bb922a02b4f24381a171ec7779cc5697af576",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "rsa_orbit_v5_angle_audit.py",
+      "id": "A-7f21d77dc76066b14db68c488bd35c7f36d1cb160935f864101d6fe7c2df8c91",
+      "sha256": "7f21d77dc76066b14db68c488bd35c7f36d1cb160935f864101d6fe7c2df8c91",
+      "publication": "PUBLICATION_RESTRICTED"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+}

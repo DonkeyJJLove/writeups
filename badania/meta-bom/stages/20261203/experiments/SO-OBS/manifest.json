@@ -1,0 +1,28 @@
+{
+  "experiment_id": "SO-OBS",
+  "title": "Pomiary na zarejestrowanych epizodach SO-101",
+  "thread_id": "ROBOT",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-SO-OBS-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Robot_SO101_wykrycie_zamiany_zasobu.pdf",
+      "id": "A-bc78d963273c086360b8c0caa06efe679499bfd78b28a0db362b21765852543b",
+      "sha256": "bc78d963273c086360b8c0caa06efe679499bfd78b28a0db362b21765852543b",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "Robot_SO101_pomiary_kod_i_wyniki.zip",
+      "id": "A-dbf1ed66acf7ee44d1cec5aa76df4d4267a2e103fe139a6189d3e91d8a949519",
+      "sha256": "dbf1ed66acf7ee44d1cec5aa76df4d4267a2e103fe139a6189d3e91d8a949519",
+      "publication": "EXISTING_OWNER"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip"
+}

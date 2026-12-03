@@ -1,0 +1,60 @@
+{
+  "experiment_id": "MIR-XXIV",
+  "title": "Minimalna interwencja pomiarowa",
+  "thread_id": "LUSTRA",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-MIR-XXIV-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "REPRODUCED",
+  "claims": [
+    "C05"
+  ],
+  "observational_scope": "Są pełne harmonogramy i tablica polityki. Symulacja Monte Carlo ma zapisane liczniki.",
+  "artifacts": [
+    {
+      "name": "mirror_minimal_intervention_lab_XXIV.zip",
+      "id": "A-7fe1f681a56bca3c19d15816ac7ab84880740cf55f93e3c010f95babc12b35d3",
+      "sha256": "7fe1f681a56bca3c19d15816ac7ab84880740cf55f93e3c010f95babc12b35d3",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+  "rerun_id": "RECHECK-20261203-XXIV",
+  "clean_run": {
+    "experiment": "XXIV",
+    "started_utc": "2026-12-03T10:43:58Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 2.173
+      }
+    ],
+    "comparisons": {
+      "results.json": {
+        "expected_sha256": "68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "9443384b1a6f6db469cc1486a2ce409014605c1613ee0a26981367826b633a58"
+      },
+      "static_schedules.csv": {
+        "expected_sha256": "2332270be4b2f2f6464b7112c92fcc262b300a1a1755cc109906f0474c2e7a27",
+        "status": "identical",
+        "actual_sha256": "2332270be4b2f2f6464b7112c92fcc262b300a1a1755cc109906f0474c2e7a27"
+      },
+      "policy.csv": {
+        "expected_sha256": "cab00aa29561e8a1d3f22e171af185bc48f97919b416a8222fde632fed03e5e7",
+        "status": "identical",
+        "actual_sha256": "cab00aa29561e8a1d3f22e171af185bc48f97919b416a8222fde632fed03e5e7"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:01Z",
+    "status": "REPRODUCED"
+  },
+  "source_path": "source/lab.py",
+  "results_path": "results/results.json"
+}

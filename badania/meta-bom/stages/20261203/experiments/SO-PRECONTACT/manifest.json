@@ -1,0 +1,28 @@
+{
+  "experiment_id": "SO-PRECONTACT",
+  "title": "Czas alarmu przed kontaktem",
+  "thread_id": "ROBOT",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-SO-PRECONTACT-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "SO101_alarm_przed_chwytem.pdf",
+      "id": "A-0f1a0705328389787c0c8f8a861ac63a412d43c3bf947cb62eb521bcceca0cbd",
+      "sha256": "0f1a0705328389787c0c8f8a861ac63a412d43c3bf947cb62eb521bcceca0cbd",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "SO101_przed_chwytem_kod_i_pomiary.zip",
+      "id": "A-ba9c4e4de4dd3c186a7eb4763f5037a6bde87502cef7f5e9c171a84a17711d5d",
+      "sha256": "ba9c4e4de4dd3c186a7eb4763f5037a6bde87502cef7f5e9c171a84a17711d5d",
+      "publication": "EXISTING_OWNER"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip"
+}

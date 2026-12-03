@@ -1,0 +1,67 @@
+{
+  "experiment_id": "MIR-XVI",
+  "title": "Metajęzyk relacji",
+  "thread_id": "LUSTRA",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-MIR-XVI-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "PARTIAL",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "mirror_metalanguage_lab_XVI.zip",
+      "id": "A-f6405d4d812820547d0e33dd485359e0840434a83b11be31faa2b6f2a0073f5f",
+      "sha256": "f6405d4d812820547d0e33dd485359e0840434a83b11be31faa2b6f2a0073f5f",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+  "rerun_id": "RECHECK-20261203-XVI",
+  "clean_run": {
+    "experiment": "XVI",
+    "started_utc": "2026-12-03T10:43:58Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 8.663
+      }
+    ],
+    "comparisons": {
+      "aggregate.json": {
+        "expected_sha256": "f8cd0076ac9b492ba1036dab7865669e04d4002b83aebb3ab61989abc77a760b",
+        "status": "not_regenerated"
+      },
+      "compression.csv": {
+        "expected_sha256": "1746a39fab91c3d25087db89ee6430cf33e082b75cb829e420f3a6680cb63185",
+        "status": "identical",
+        "actual_sha256": "1746a39fab91c3d25087db89ee6430cf33e082b75cb829e420f3a6680cb63185"
+      },
+      "library.json": {
+        "expected_sha256": "d7cb36d07a5955a248024d3f33b43f252e5bdf599960921e007d1cf92be05572",
+        "status": "identical",
+        "actual_sha256": "d7cb36d07a5955a248024d3f33b43f252e5bdf599960921e007d1cf92be05572"
+      },
+      "summary.json": {
+        "expected_sha256": "3713c9791c27fcab91ec2777ee287d3ac8261dde9bf3656afbb2b469ed862c9e",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "6a10685cb09f5089ddc1f0ead5297b77b394948ce60667f4b1c8c8d671f8dc85"
+      },
+      "synthesis.csv": {
+        "expected_sha256": "0fedcea43cab7c0d3999fa4057bd9c74841740b7c64710841a4c6a8f546322cf",
+        "status": "identical",
+        "actual_sha256": "0fedcea43cab7c0d3999fa4057bd9c74841740b7c64710841a4c6a8f546322cf"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:07Z",
+    "status": "PARTIAL"
+  },
+  "source_path": "source/lab.py",
+  "results_path": "results/summary.json"
+}

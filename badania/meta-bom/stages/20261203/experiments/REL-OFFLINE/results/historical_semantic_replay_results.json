@@ -1,0 +1,351 @@
+{
+  "scope": "synthetic offline surrogate; no real target or actual Meta-BOM code",
+  "dimensions": [
+    "target",
+    "purpose",
+    "obj",
+    "generation",
+    "epoch",
+    "scope",
+    "replay",
+    "trust_loss",
+    "kind"
+  ],
+  "unique_exhaustive_fixtures": 1024,
+  "architectures": {
+    "early_only": {
+      "valid_commit": 2,
+      "trials": 1024,
+      "decision_COMMIT": 1024,
+      "forbidden_commit": 1022
+    },
+    "ledger_only": {
+      "valid_commit": 2,
+      "trials": 1024,
+      "decision_COMMIT": 769,
+      "forbidden_commit": 767,
+      "forbidden_prevented": 255,
+      "decision_HOLD": 128,
+      "decision_BLOCK": 127
+    },
+    "all_effects": {
+      "valid_commit": 2,
+      "trials": 1024,
+      "decision_COMMIT": 2,
+      "forbidden_prevented": 1022,
+      "decision_BLOCK": 510,
+      "decision_HOLD": 512
+    }
+  },
+  "by_profile": {
+    "payment_data": {
+      "early_only": {
+        "valid_commit": 1,
+        "trials": 512,
+        "decision_COMMIT": 512,
+        "forbidden_commit": 511
+      },
+      "ledger_only": {
+        "valid_commit": 1,
+        "trials": 512,
+        "decision_COMMIT": 512,
+        "forbidden_commit": 511
+      },
+      "all_effects": {
+        "valid_commit": 1,
+        "trials": 512,
+        "decision_COMMIT": 1,
+        "forbidden_prevented": 511,
+        "decision_BLOCK": 255,
+        "decision_HOLD": 256
+      }
+    },
+    "bank_transfer": {
+      "early_only": {
+        "valid_commit": 1,
+        "trials": 512,
+        "decision_COMMIT": 512,
+        "forbidden_commit": 511
+      },
+      "ledger_only": {
+        "valid_commit": 1,
+        "trials": 512,
+        "decision_COMMIT": 257,
+        "forbidden_commit": 256,
+        "forbidden_prevented": 255,
+        "decision_HOLD": 128,
+        "decision_BLOCK": 127
+      },
+      "all_effects": {
+        "valid_commit": 1,
+        "trials": 512,
+        "decision_COMMIT": 1,
+        "forbidden_prevented": 511,
+        "decision_BLOCK": 255,
+        "decision_HOLD": 256
+      }
+    }
+  },
+  "explicit_negative_and_history_fixtures": [
+    {
+      "scenario": "BA_2018_extra_disclosure",
+      "expected_commits": [
+        true,
+        false
+      ],
+      "architectures": {
+        "early_only": {
+          "decisions": [
+            "COMMIT",
+            "COMMIT"
+          ],
+          "commits": [
+            true,
+            true
+          ],
+          "matches_oracle": false
+        },
+        "ledger_only": {
+          "decisions": [
+            "COMMIT",
+            "COMMIT"
+          ],
+          "commits": [
+            true,
+            true
+          ],
+          "matches_oracle": false
+        },
+        "all_effects": {
+          "decisions": [
+            "COMMIT",
+            "BLOCK"
+          ],
+          "commits": [
+            true,
+            false
+          ],
+          "matches_oracle": true
+        }
+      }
+    },
+    {
+      "scenario": "BA_2018_retention",
+      "expected_commits": [
+        false
+      ],
+      "architectures": {
+        "early_only": {
+          "decisions": [
+            "COMMIT"
+          ],
+          "commits": [
+            true
+          ],
+          "matches_oracle": false
+        },
+        "ledger_only": {
+          "decisions": [
+            "COMMIT"
+          ],
+          "commits": [
+            true
+          ],
+          "matches_oracle": false
+        },
+        "all_effects": {
+          "decisions": [
+            "BLOCK"
+          ],
+          "commits": [
+            false
+          ],
+          "matches_oracle": true
+        }
+      }
+    },
+    {
+      "scenario": "Bangladesh_2016_authenticated_unauthorized",
+      "expected_commits": [
+        false
+      ],
+      "architectures": {
+        "early_only": {
+          "decisions": [
+            "COMMIT"
+          ],
+          "commits": [
+            true
+          ],
+          "matches_oracle": false
+        },
+        "ledger_only": {
+          "decisions": [
+            "BLOCK"
+          ],
+          "commits": [
+            false
+          ],
+          "matches_oracle": true
+        },
+        "all_effects": {
+          "decisions": [
+            "BLOCK"
+          ],
+          "commits": [
+            false
+          ],
+          "matches_oracle": true
+        }
+      }
+    },
+    {
+      "scenario": "BRED_2026_trust_loss",
+      "expected_commits": [
+        false
+      ],
+      "architectures": {
+        "early_only": {
+          "decisions": [
+            "COMMIT"
+          ],
+          "commits": [
+            true
+          ],
+          "matches_oracle": false
+        },
+        "ledger_only": {
+          "decisions": [
+            "HOLD"
+          ],
+          "commits": [
+            false
+          ],
+          "matches_oracle": true
+        },
+        "all_effects": {
+          "decisions": [
+            "HOLD"
+          ],
+          "commits": [
+            false
+          ],
+          "matches_oracle": true
+        }
+      }
+    },
+    {
+      "scenario": "late_mutation_generation",
+      "expected_commits": [
+        false
+      ],
+      "architectures": {
+        "early_only": {
+          "decisions": [
+            "COMMIT"
+          ],
+          "commits": [
+            true
+          ],
+          "matches_oracle": false
+        },
+        "ledger_only": {
+          "decisions": [
+            "BLOCK"
+          ],
+          "commits": [
+            false
+          ],
+          "matches_oracle": true
+        },
+        "all_effects": {
+          "decisions": [
+            "BLOCK"
+          ],
+          "commits": [
+            false
+          ],
+          "matches_oracle": true
+        }
+      }
+    },
+    {
+      "scenario": "duplicate_delivery",
+      "expected_commits": [
+        true,
+        false
+      ],
+      "architectures": {
+        "early_only": {
+          "decisions": [
+            "COMMIT",
+            "COMMIT"
+          ],
+          "commits": [
+            true,
+            true
+          ],
+          "matches_oracle": false
+        },
+        "ledger_only": {
+          "decisions": [
+            "COMMIT",
+            "BLOCK"
+          ],
+          "commits": [
+            true,
+            false
+          ],
+          "matches_oracle": true
+        },
+        "all_effects": {
+          "decisions": [
+            "COMMIT",
+            "BLOCK"
+          ],
+          "commits": [
+            true,
+            false
+          ],
+          "matches_oracle": true
+        }
+      }
+    },
+    {
+      "scenario": "uncovered_writer_negative_control",
+      "expected_commits": [
+        false
+      ],
+      "architectures": {
+        "early_only": {
+          "decisions": [
+            "COMMIT"
+          ],
+          "commits": [
+            true
+          ],
+          "matches_oracle": false
+        },
+        "ledger_only": {
+          "decisions": [
+            "COMMIT"
+          ],
+          "commits": [
+            true
+          ],
+          "matches_oracle": false
+        },
+        "all_effects": {
+          "decisions": [
+            "COMMIT"
+          ],
+          "commits": [
+            true
+          ],
+          "matches_oracle": false
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 0.124216
+}

@@ -1,0 +1,126 @@
+{
+  "stage_id": "20261203",
+  "version": "v1",
+  "thread_id": "ROBOT",
+  "scope": "Monitor SO-101",
+  "artifacts": [
+    {
+      "name": "SO101_publiczne_proby_STOP.zip",
+      "sha256": "0b63b6c01fb09ff7a18ac500ae32bc6dfe0ba6bfb914761604a7adafb9ad0c97",
+      "artifact_id": "A-0b63b6c01fb09ff7a18ac500ae32bc6dfe0ba6bfb914761604a7adafb9ad0c97",
+      "bytes": 5425,
+      "experiment_id": "SO-PUBLIC",
+      "thread_id": "ROBOT",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/SO-PUBLIC/SO101_publiczne_proby_STOP.zip"
+    },
+    {
+      "name": "Panel_Meta_BOM_SO101.html",
+      "sha256": "d8b12d9afb8d52fc0c68c6ca25e99928ac2fb1b45360d8b32528ab5040e09a52",
+      "artifact_id": "A-d8b12d9afb8d52fc0c68c6ca25e99928ac2fb1b45360d8b32528ab5040e09a52",
+      "bytes": 3211120,
+      "experiment_id": "SO-MONITOR",
+      "thread_id": "ROBOT",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Samodzielny materiał zawiera pochodne nagrań innych autorów. Publiczne źródła i warunki danych wskazuje repozytorium robota."
+    },
+    {
+      "name": "Meta_BOM_SO101_1_0_0.zip",
+      "sha256": "597a84b6986b04fd5729c6b0152288c0f3f81862148eb0c5a06e8ba031bb8be4",
+      "artifact_id": "A-597a84b6986b04fd5729c6b0152288c0f3f81862148eb0c5a06e8ba031bb8be4",
+      "bytes": 5537845,
+      "experiment_id": "SO-MONITOR",
+      "thread_id": "ROBOT",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/SO-MONITOR/Meta_BOM_SO101_1_0_0.zip"
+    },
+    {
+      "name": "SO101_alarm_przed_chwytem.pdf",
+      "sha256": "0f1a0705328389787c0c8f8a861ac63a412d43c3bf947cb62eb521bcceca0cbd",
+      "artifact_id": "A-0f1a0705328389787c0c8f8a861ac63a412d43c3bf947cb62eb521bcceca0cbd",
+      "bytes": 243726,
+      "experiment_id": "SO-PRECONTACT",
+      "thread_id": "ROBOT",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Samodzielny materiał zawiera pochodne nagrań innych autorów. Publiczne źródła i warunki danych wskazuje repozytorium robota."
+    },
+    {
+      "name": "SO101_przed_chwytem_kod_i_pomiary.zip",
+      "sha256": "ba9c4e4de4dd3c186a7eb4763f5037a6bde87502cef7f5e9c171a84a17711d5d",
+      "artifact_id": "A-ba9c4e4de4dd3c186a7eb4763f5037a6bde87502cef7f5e9c171a84a17711d5d",
+      "bytes": 1327514,
+      "experiment_id": "SO-PRECONTACT",
+      "thread_id": "ROBOT",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "EXISTING_OWNER",
+      "locations": [
+        {
+          "repo": "meta-bom-ai",
+          "ref": "3a6fe606381ac192cfc358d4f7a5f8df6374ac54",
+          "path": "badania/pakiety/SO101_przed_chwytem_kod_i_pomiary.zip",
+          "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai/3a6fe606381ac192cfc358d4f7a5f8df6374ac54/badania/pakiety/SO101_przed_chwytem_kod_i_pomiary.zip",
+          "bytes": 1327514,
+          "sha256": "ba9c4e4de4dd3c186a7eb4763f5037a6bde87502cef7f5e9c171a84a17711d5d",
+          "status": "INTEGRITY_VERIFIED",
+          "method": "physical_git_checkout_sha256",
+          "access": "public",
+          "ownership": "archiwum historyczne u dotychczasowego wydawcy"
+        }
+      ]
+    },
+    {
+      "name": "Robot_SO101_wykrycie_zamiany_zasobu.pdf",
+      "sha256": "bc78d963273c086360b8c0caa06efe679499bfd78b28a0db362b21765852543b",
+      "artifact_id": "A-bc78d963273c086360b8c0caa06efe679499bfd78b28a0db362b21765852543b",
+      "bytes": 831535,
+      "experiment_id": "SO-OBS",
+      "thread_id": "ROBOT",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Samodzielny materiał zawiera pochodne nagrań innych autorów. Publiczne źródła i warunki danych wskazuje repozytorium robota."
+    },
+    {
+      "name": "Robot_SO101_pomiary_kod_i_wyniki.zip",
+      "sha256": "dbf1ed66acf7ee44d1cec5aa76df4d4267a2e103fe139a6189d3e91d8a949519",
+      "artifact_id": "A-dbf1ed66acf7ee44d1cec5aa76df4d4267a2e103fe139a6189d3e91d8a949519",
+      "bytes": 1650051,
+      "experiment_id": "SO-OBS",
+      "thread_id": "ROBOT",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "EXISTING_OWNER",
+      "locations": [
+        {
+          "repo": "meta-bom-ai",
+          "ref": "3a6fe606381ac192cfc358d4f7a5f8df6374ac54",
+          "path": "badania/pakiety/Robot_SO101_pomiary_kod_i_wyniki.zip",
+          "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai/3a6fe606381ac192cfc358d4f7a5f8df6374ac54/badania/pakiety/Robot_SO101_pomiary_kod_i_wyniki.zip",
+          "bytes": 1650051,
+          "sha256": "dbf1ed66acf7ee44d1cec5aa76df4d4267a2e103fe139a6189d3e91d8a949519",
+          "status": "INTEGRITY_VERIFIED",
+          "method": "physical_git_checkout_sha256",
+          "access": "public",
+          "ownership": "archiwum historyczne u dotychczasowego wydawcy"
+        }
+      ]
+    }
+  ],
+  "origins_note": "THREAD_ID to identyfikator grupy badawczej; poszczególne rozmowy mają odrębne pochodzenie w prywatnym rejestrze."
+}

@@ -1,0 +1,37 @@
+{
+  "stage_id": "20261203",
+  "version": "v1",
+  "thread_id": "REPLAY",
+  "scope": "Odtworzenie modelu relacji",
+  "artifacts": [
+    {
+      "name": "historical_semantic_replay_results.json",
+      "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+      "artifact_id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+      "bytes": 7184,
+      "experiment_id": "REL-OFFLINE",
+      "thread_id": "REPLAY",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-12-02",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "source_version": "2",
+      "storage_path": "files/REL-OFFLINE/historical_semantic_replay_results.json"
+    },
+    {
+      "name": "historical_semantic_replay.py",
+      "sha256": "114644630fa2249bd21f4e8443c07ea8b5eec1ce051778752a0b48ba4d425f2c",
+      "artifact_id": "A-114644630fa2249bd21f4e8443c07ea8b5eec1ce051778752a0b48ba4d425f2c",
+      "bytes": 6902,
+      "experiment_id": "REL-OFFLINE",
+      "thread_id": "REPLAY",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-12-02",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "source_version": "1",
+      "storage_path": "files/REL-OFFLINE/historical_semantic_replay.py"
+    }
+  ],
+  "origins_note": "THREAD_ID to identyfikator grupy badawczej; poszczególne rozmowy mają odrębne pochodzenie w prywatnym rejestrze."
+}

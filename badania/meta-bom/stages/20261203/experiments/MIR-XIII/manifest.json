@@ -1,0 +1,98 @@
+{
+  "experiment_id": "MIR-XIII",
+  "title": "Metastabilność",
+  "thread_id": "LUSTRA",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-MIR-XIII-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "PARTIAL",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "mirror_metastability_lab_XIII.zip",
+      "id": "A-63f290b377521e6f22872f910653618d80bf724234f0f36a224333c64a192bde",
+      "sha256": "63f290b377521e6f22872f910653618d80bf724234f0f36a224333c64a192bde",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+  "rerun_id": "RECHECK-20261203-XIII",
+  "clean_run": {
+    "experiment": "XIII",
+    "started_utc": "2026-12-03T10:44:30Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 19.707
+      },
+      {
+        "command": [
+          "python",
+          "extend.py"
+        ],
+        "exit": 0,
+        "seconds": 9.888
+      },
+      {
+        "command": [
+          "python",
+          "cycles.py"
+        ],
+        "exit": 0,
+        "seconds": 1.575
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "16ed184590b3eccda28194c26b6c5cc539eb1e2fe8044bc1d4f704819590aa5f",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "4a66ad992df2040648a8f21411981c023966f08709ff0ecfe9e3e8df77fdff52"
+      },
+      "extension.json": {
+        "expected_sha256": "6f9fed2d7fb40610f3d6b77fd539530bce204c127c4c05abb15014a911f5e6ce",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "796ea9e086774ce4785b33b190dc8feedd6c549ad54ba04c9d786b843aad50dd"
+      },
+      "cycles.json": {
+        "expected_sha256": "c94eb0f78d46d221d6e4645f31605e85bd9ca96381d30168db36bdc64560d9ad",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "9f8063d6fd03c59beebe688396865e4b04252004c60301055115c63902788a54"
+      },
+      "exact.json": {
+        "expected_sha256": "5656151413ee174d5fc68ca622a30d0725845b4430b79db8964a65d1127c025a",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "04feb79481862cf39d29b39be9e0c6e7e476f5cf92248f477bf2e41b409adde5"
+      },
+      "aggregate.json": {
+        "expected_sha256": "76d9355f00eed425ffdd9834627dffc361dbd2d307b40592f08334cba3372496",
+        "status": "not_regenerated"
+      },
+      "kernels.npz": {
+        "expected_sha256": "d7dae93a3cd862742fc855ef376c1b5e9714b45e7ac4e7ea2477b13537eeb38d",
+        "status": "identical",
+        "actual_sha256": "d7dae93a3cd862742fc855ef376c1b5e9714b45e7ac4e7ea2477b13537eeb38d"
+      },
+      "raw.npz": {
+        "expected_sha256": "97cffb428dc917f834d4426b3b6e8e476ffe1d106fdbcc6ddf063b35a93e9889",
+        "status": "identical",
+        "actual_sha256": "97cffb428dc917f834d4426b3b6e8e476ffe1d106fdbcc6ddf063b35a93e9889"
+      },
+      "extension_raw.npz": {
+        "expected_sha256": "a5c1b3d9fdb44ab29a889df7a9e8e07aa0c70f83007316b052f7a5d6aca44bec",
+        "status": "identical",
+        "actual_sha256": "a5c1b3d9fdb44ab29a889df7a9e8e07aa0c70f83007316b052f7a5d6aca44bec"
+      }
+    },
+    "finished_utc": "2026-12-03T10:45:01Z",
+    "status": "PARTIAL"
+  },
+  "source_path": "source/lab.py",
+  "results_path": "results/summary.json"
+}

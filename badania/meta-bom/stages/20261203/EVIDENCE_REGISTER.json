@@ -1,0 +1,101 @@
+[
+  {
+    "evidence_id": "E-C01",
+    "experiment_id": "MIR-I",
+    "run_id": "RUN-MIR-I-SOURCE",
+    "artifact_id": "A-ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+    "sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+    "container_sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+    "source_name": "mirror_identifiability_exact.json",
+    "member": null,
+    "locator": "total_pairs, observations, results.full.classes"
+  },
+  {
+    "evidence_id": "E-C02",
+    "experiment_id": "MIR-CYC",
+    "run_id": "RUN-MIR-CYC-SOURCE",
+    "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "container_sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "source_name": "wyniki-modelu.json",
+    "member": null,
+    "locator": "scenarios.shared_stale_fresh_anchor"
+  },
+  {
+    "evidence_id": "E-C03",
+    "experiment_id": "MIR-CYC",
+    "run_id": "RUN-MIR-CYC-SOURCE",
+    "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "container_sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "source_name": "wyniki-modelu.json",
+    "member": null,
+    "locator": "scenarios.false_anchor_claims_current_epoch"
+  },
+  {
+    "evidence_id": "E-C04",
+    "experiment_id": "MIR-XIV",
+    "run_id": "RUN-MIR-XIV-SOURCE",
+    "artifact_id": "A-63528b5566c70324d963e8281255669fb8c4061fa7e16a9275a64e985b123407",
+    "sha256": "63528b5566c70324d963e8281255669fb8c4061fa7e16a9275a64e985b123407",
+    "container_sha256": "9099cacf5feda7c507ebdc0630919a12cd0f3d2e2feb767d9d15a2fc8da5091e",
+    "source_name": "mirror_meta_lab_XIV.zip",
+    "member": "mirror_meta_XIV/summary.json",
+    "locator": "model_states, rules, viable_full, viable_synthesized"
+  },
+  {
+    "evidence_id": "E-C05",
+    "experiment_id": "MIR-XXIV",
+    "run_id": "RUN-MIR-XXIV-SOURCE",
+    "artifact_id": "A-68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621",
+    "sha256": "68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621",
+    "container_sha256": "7fe1f681a56bca3c19d15816ac7ab84880740cf55f93e3c010f95babc12b35d3",
+    "source_name": "mirror_minimal_intervention_lab_XXIV.zip",
+    "member": "mirror_minimal_XXIV/results.json",
+    "locator": "model, static_count, exact_optimum"
+  },
+  {
+    "evidence_id": "E-C06",
+    "experiment_id": "REL-OFFLINE",
+    "run_id": "RUN-REL-OFFLINE-SOURCE",
+    "artifact_id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+    "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+    "container_sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+    "source_name": "historical_semantic_replay_results.json",
+    "member": null,
+    "locator": "unique_exhaustive_fixtures, architectures.early_only, architectures.all_effects"
+  },
+  {
+    "evidence_id": "E-C07",
+    "experiment_id": "TX-1M",
+    "run_id": "RUN-TX-1M-SOURCE",
+    "artifact_id": "A-0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+    "sha256": "0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+    "container_sha256": "0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+    "source_name": "audit-1m.json",
+    "member": null,
+    "locator": "overall.missed, overall.detected_after; commit ebf852980746e3339529d9f5712c19a9e807d8b6"
+  },
+  {
+    "evidence_id": "E-C08",
+    "experiment_id": "TX-PAIRS",
+    "run_id": "RUN-TX-PAIRS-SOURCE",
+    "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+    "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+    "container_sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+    "source_name": "paired_audit.json",
+    "member": null,
+    "locator": "all domains: pairs, input_or_id_mismatches"
+  },
+  {
+    "evidence_id": "E-C09",
+    "experiment_id": "TX-200M",
+    "run_id": "RUN-TX-200M-SOURCE",
+    "artifact_id": "A-1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+    "sha256": "1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+    "container_sha256": "1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+    "source_name": "Meta_BOM_AI_200M_raport.md",
+    "member": null,
+    "locator": "Tabela domen i opis historii robota."
+  }
+]

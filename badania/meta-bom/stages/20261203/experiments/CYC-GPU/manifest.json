@@ -1,0 +1,118 @@
+{
+  "experiment_id": "CYC-GPU",
+  "title": "Zachowane wyniki i źródła stanowiska GPU",
+  "thread_id": "CYKLOMETR",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-CYC-GPU-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "atom.py",
+      "id": "A-075365ca78761d60f96893a08d946035a62e2e4e69c12f9ce757ed6577781f18",
+      "sha256": "075365ca78761d60f96893a08d946035a62e2e4e69c12f9ce757ed6577781f18",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "check.py",
+      "id": "A-2939c34526cfda5112fe3f3020fa431ef66b96c655eec75098a34a0da0fe4f65",
+      "sha256": "2939c34526cfda5112fe3f3020fa431ef66b96c655eec75098a34a0da0fe4f65",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "gpu.json",
+      "id": "A-f31e86c2f2fa196cf0b06f879143ea7cf4ff76e078a437d66971d6bb14407598",
+      "sha256": "f31e86c2f2fa196cf0b06f879143ea7cf4ff76e078a437d66971d6bb14407598",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "gpu_2.json",
+      "id": "A-bf27c445f7795924ec12396c17625f81698ad043d4b569d4705e45543445c701",
+      "sha256": "bf27c445f7795924ec12396c17625f81698ad043d4b569d4705e45543445c701",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "gpu_2_proby.csv",
+      "id": "A-2bd5bf4193fdbf59e436f5a802129a2852daeaa578cd3e739c9afe46665bc04f",
+      "sha256": "2bd5bf4193fdbf59e436f5a802129a2852daeaa578cd3e739c9afe46665bc04f",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "gpu_atom.json",
+      "id": "A-e5b997d99e39a0e4aa1db85fec9ba943014a90dc5bfad1b35f21c0d0ad765253",
+      "sha256": "e5b997d99e39a0e4aa1db85fec9ba943014a90dc5bfad1b35f21c0d0ad765253",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "gpu_atom_proby.csv",
+      "id": "A-003a11b63ef8d44a99ea9e14e85a3296dfdcd038c3bd865c778eb4fefbf382f2",
+      "sha256": "003a11b63ef8d44a99ea9e14e85a3296dfdcd038c3bd865c778eb4fefbf382f2",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "gpu_proby.csv",
+      "id": "A-3344c16756de6950b07bd0cfbdc08a101b509ce1c7cd7ce29a8ce86f574c0d95",
+      "sha256": "3344c16756de6950b07bd0cfbdc08a101b509ce1c7cd7ce29a8ce86f574c0d95",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "gpu_quota.py",
+      "id": "A-503cdde0d26f2be8460d21080b47b027e5fdc595ddecf36b710d4173f78e72ae",
+      "sha256": "503cdde0d26f2be8460d21080b47b027e5fdc595ddecf36b710d4173f78e72ae",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "gpu_test.py",
+      "id": "A-59a1475a142e392f15c2096cc051cd806fc6adb0dcfc9bd71bc55e3bc0310fac",
+      "sha256": "59a1475a142e392f15c2096cc051cd806fc6adb0dcfc9bd71bc55e3bc0310fac",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "hardware_rows.csv",
+      "id": "A-0d433c0d59a8a81a65f19d3a8c1444bb92a3ad2707e3128da7cb34d4637792c7",
+      "sha256": "0d433c0d59a8a81a65f19d3a8c1444bb92a3ad2707e3128da7cb34d4637792c7",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "hardware_summary.json",
+      "id": "A-e43699e260f6ec54a78063a08b9e96ef3801b8eb3f1a0809ce88ce10e69e2107",
+      "sha256": "e43699e260f6ec54a78063a08b9e96ef3801b8eb3f1a0809ce88ce10e69e2107",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "instrument.py",
+      "id": "A-8ce4b0239c27356f02542ab4b177acb530fb3e625500aea630133e0528b063dd",
+      "sha256": "8ce4b0239c27356f02542ab4b177acb530fb3e625500aea630133e0528b063dd",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "live.py",
+      "id": "A-a04acd7b3896d295fdf8f1a267742f4c67f20791f5e1f83fe6fce45be98c0fe5",
+      "sha256": "a04acd7b3896d295fdf8f1a267742f4c67f20791f5e1f83fe6fce45be98c0fe5",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "live_extra.py",
+      "id": "A-eaad52c4daaf0e4c5122933f58fe9f993408f99b9c09c70c153ab61c0088ebf2",
+      "sha256": "eaad52c4daaf0e4c5122933f58fe9f993408f99b9c09c70c153ab61c0088ebf2",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "quota_hardware_rows.csv",
+      "id": "A-77a93947e1e4e1eef7d84390800d4ff071e43d1cc2dfae2e2e73773f7b7263e8",
+      "sha256": "77a93947e1e4e1eef7d84390800d4ff071e43d1cc2dfae2e2e73773f7b7263e8",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "quota_hardware_summary.json",
+      "id": "A-a4453e9f56ff32438a33706a24f0464927e59517db0b7f24cec017172d87147d",
+      "sha256": "a4453e9f56ff32438a33706a24f0464927e59517db0b7f24cec017172d87147d",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_CYKLOMETR.zip"
+}

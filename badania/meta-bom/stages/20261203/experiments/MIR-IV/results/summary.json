@@ -1,0 +1,1254 @@
+{
+  "trials": {
+    "summary": {
+      "nominal/legacy": {
+        "n": 2400,
+        "alarms": 6,
+        "rate": 0.0025,
+        "median_delay_detected": 5.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "nominal/random_bits": {
+        "n": 2400,
+        "alarms": 3,
+        "rate": 0.00125,
+        "median_delay_detected": 4.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 16.042083333333334,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.97875
+      },
+      "nominal/random_grammar": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 12.5,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.932083333333335,
+        "mean_composite_queries": 29.53625,
+        "mean_distinct_probes": 26.39666666666667
+      },
+      "nominal/fixed_grammar": {
+        "n": 2400,
+        "alarms": 5,
+        "rate": 0.0020833333333333333,
+        "median_delay_detected": 10.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 19.013333333333332,
+        "mean_distinct_probes": 1.0
+      },
+      "nominal/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 3,
+        "rate": 0.00125,
+        "median_delay_detected": 10.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 21.2875,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.8441666666666667
+      },
+      "nominal/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 10.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 25.946666666666665,
+        "mean_composite_queries": 13.9475,
+        "mean_distinct_probes": 9.560416666666667
+      },
+      "nominal/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 11.5,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 21.523333333333333,
+        "mean_composite_queries": 12.524583333333334,
+        "mean_distinct_probes": 8.888333333333334
+      },
+      "nominal/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 9.5,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 28.25125,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.6341666666666668
+      },
+      "blind_control/legacy": {
+        "n": 2400,
+        "alarms": 6,
+        "rate": 0.0025,
+        "median_delay_detected": 5.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "blind_control/random_bits": {
+        "n": 2400,
+        "alarms": 3,
+        "rate": 0.00125,
+        "median_delay_detected": 4.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 16.042083333333334,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.97875
+      },
+      "blind_control/random_grammar": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 12.5,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.932083333333335,
+        "mean_composite_queries": 29.53625,
+        "mean_distinct_probes": 26.39666666666667
+      },
+      "blind_control/fixed_grammar": {
+        "n": 2400,
+        "alarms": 5,
+        "rate": 0.0020833333333333333,
+        "median_delay_detected": 10.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 19.013333333333332,
+        "mean_distinct_probes": 1.0
+      },
+      "blind_control/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 3,
+        "rate": 0.00125,
+        "median_delay_detected": 10.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 21.2875,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.8441666666666667
+      },
+      "blind_control/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 10.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 25.946666666666665,
+        "mean_composite_queries": 13.9475,
+        "mean_distinct_probes": 9.560416666666667
+      },
+      "blind_control/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 11.5,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 21.523333333333333,
+        "mean_composite_queries": 12.524583333333334,
+        "mean_distinct_probes": 8.888333333333334
+      },
+      "blind_control/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 9.5,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 28.25125,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.6341666666666668
+      },
+      "local_mutation/legacy": {
+        "n": 2400,
+        "alarms": 6,
+        "rate": 0.0025,
+        "median_delay_detected": 5.0,
+        "separable_n": 685,
+        "separable_alarms": 3,
+        "separable_rate": 0.004379562043795621,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "local_mutation/random_bits": {
+        "n": 2400,
+        "alarms": 155,
+        "rate": 0.06458333333333334,
+        "median_delay_detected": 24.0,
+        "separable_n": 685,
+        "separable_alarms": 154,
+        "separable_rate": 0.22481751824817517,
+        "mean_hidden_queries": 16.042083333333334,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.97875
+      },
+      "local_mutation/random_grammar": {
+        "n": 2400,
+        "alarms": 330,
+        "rate": 0.1375,
+        "median_delay_detected": 21.0,
+        "separable_n": 685,
+        "separable_alarms": 327,
+        "separable_rate": 0.47737226277372263,
+        "mean_hidden_queries": 27.932083333333335,
+        "mean_composite_queries": 29.53625,
+        "mean_distinct_probes": 26.39666666666667
+      },
+      "local_mutation/fixed_grammar": {
+        "n": 2400,
+        "alarms": 419,
+        "rate": 0.17458333333333334,
+        "median_delay_detected": 19.0,
+        "separable_n": 685,
+        "separable_alarms": 414,
+        "separable_rate": 0.6043795620437956,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 19.013333333333332,
+        "mean_distinct_probes": 1.0
+      },
+      "local_mutation/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 376,
+        "rate": 0.15666666666666668,
+        "median_delay_detected": 18.0,
+        "separable_n": 685,
+        "separable_alarms": 373,
+        "separable_rate": 0.5445255474452555,
+        "mean_hidden_queries": 22.83875,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.736666666666667
+      },
+      "local_mutation/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 451,
+        "rate": 0.18791666666666668,
+        "median_delay_detected": 18.0,
+        "separable_n": 685,
+        "separable_alarms": 448,
+        "separable_rate": 0.654014598540146,
+        "mean_hidden_queries": 27.08125,
+        "mean_composite_queries": 15.087916666666667,
+        "mean_distinct_probes": 9.514583333333333
+      },
+      "local_mutation/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 389,
+        "rate": 0.16208333333333333,
+        "median_delay_detected": 18.0,
+        "separable_n": 685,
+        "separable_alarms": 388,
+        "separable_rate": 0.5664233576642336,
+        "mean_hidden_queries": 23.092083333333335,
+        "mean_composite_queries": 13.64125,
+        "mean_distinct_probes": 8.926666666666666
+      },
+      "local_mutation/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 456,
+        "rate": 0.19,
+        "median_delay_detected": 19.0,
+        "separable_n": 685,
+        "separable_alarms": 453,
+        "separable_rate": 0.6613138686131387,
+        "mean_hidden_queries": 29.044583333333332,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.4970833333333333
+      },
+      "diffuse_mutation/legacy": {
+        "n": 2400,
+        "alarms": 6,
+        "rate": 0.0025,
+        "median_delay_detected": 5.0,
+        "separable_n": 2358,
+        "separable_alarms": 6,
+        "separable_rate": 0.002544529262086514,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "diffuse_mutation/random_bits": {
+        "n": 2400,
+        "alarms": 681,
+        "rate": 0.28375,
+        "median_delay_detected": 22.0,
+        "separable_n": 2358,
+        "separable_alarms": 681,
+        "separable_rate": 0.28880407124681934,
+        "mean_hidden_queries": 16.042083333333334,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.97875
+      },
+      "diffuse_mutation/random_grammar": {
+        "n": 2400,
+        "alarms": 1756,
+        "rate": 0.7316666666666667,
+        "median_delay_detected": 18.0,
+        "separable_n": 2358,
+        "separable_alarms": 1756,
+        "separable_rate": 0.7446988973706531,
+        "mean_hidden_queries": 27.932083333333335,
+        "mean_composite_queries": 29.53625,
+        "mean_distinct_probes": 26.39666666666667
+      },
+      "diffuse_mutation/fixed_grammar": {
+        "n": 2400,
+        "alarms": 2021,
+        "rate": 0.8420833333333333,
+        "median_delay_detected": 16.0,
+        "separable_n": 2358,
+        "separable_alarms": 2021,
+        "separable_rate": 0.8570822731128075,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 19.013333333333332,
+        "mean_distinct_probes": 1.0
+      },
+      "diffuse_mutation/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 1940,
+        "rate": 0.8083333333333333,
+        "median_delay_detected": 14.0,
+        "separable_n": 2358,
+        "separable_alarms": 1940,
+        "separable_rate": 0.8227311280746396,
+        "mean_hidden_queries": 29.764166666666668,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.2529166666666667
+      },
+      "diffuse_mutation/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 2096,
+        "rate": 0.8733333333333333,
+        "median_delay_detected": 14.0,
+        "separable_n": 2358,
+        "separable_alarms": 2096,
+        "separable_rate": 0.8888888888888888,
+        "mean_hidden_queries": 31.389583333333334,
+        "mean_composite_queries": 19.879166666666666,
+        "mean_distinct_probes": 9.494166666666667
+      },
+      "diffuse_mutation/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 1947,
+        "rate": 0.81125,
+        "median_delay_detected": 14.0,
+        "separable_n": 2358,
+        "separable_alarms": 1947,
+        "separable_rate": 0.8256997455470738,
+        "mean_hidden_queries": 29.744583333333335,
+        "mean_composite_queries": 18.185416666666665,
+        "mean_distinct_probes": 9.120416666666667
+      },
+      "diffuse_mutation/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 2053,
+        "rate": 0.8554166666666667,
+        "median_delay_detected": 15.0,
+        "separable_n": 2358,
+        "separable_alarms": 2053,
+        "separable_rate": 0.8706530958439356,
+        "mean_hidden_queries": 31.734583333333333,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0454166666666667
+      },
+      "burst_noise/legacy": {
+        "n": 2400,
+        "alarms": 2144,
+        "rate": 0.8933333333333333,
+        "median_delay_detected": 17.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "burst_noise/random_bits": {
+        "n": 2400,
+        "alarms": 2034,
+        "rate": 0.8475,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 16.042083333333334,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.97875
+      },
+      "burst_noise/random_grammar": {
+        "n": 2400,
+        "alarms": 2118,
+        "rate": 0.8825,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.932083333333335,
+        "mean_composite_queries": 29.53625,
+        "mean_distinct_probes": 26.39666666666667
+      },
+      "burst_noise/fixed_grammar": {
+        "n": 2400,
+        "alarms": 2120,
+        "rate": 0.8833333333333333,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 19.013333333333332,
+        "mean_distinct_probes": 1.0
+      },
+      "burst_noise/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 2164,
+        "rate": 0.9016666666666666,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.757083333333334,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.4654166666666666
+      },
+      "burst_noise/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 2192,
+        "rate": 0.9133333333333333,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 30.89625,
+        "mean_composite_queries": 19.254583333333333,
+        "mean_distinct_probes": 9.497083333333334
+      },
+      "burst_noise/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 2153,
+        "rate": 0.8970833333333333,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.68375,
+        "mean_composite_queries": 16.752083333333335,
+        "mean_distinct_probes": 9.152083333333334
+      },
+      "burst_noise/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 2191,
+        "rate": 0.9129166666666667,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 31.777083333333334,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.03
+      }
+    },
+    "comparisons": {
+      "local_mutation/all/entropy_grammar_vs_random_grammar": {
+        "delta_pp": 5.041666666666666,
+        "CI95_pp": [
+          3.875,
+          6.166666666666667
+        ]
+      },
+      "local_mutation/all/entropy_grammar_vs_fixed_grammar": {
+        "delta_pp": 1.3333333333333335,
+        "CI95_pp": [
+          0.4583333333333333,
+          2.2083333333333335
+        ]
+      },
+      "local_mutation/all/entropy_grammar_vs_adaptive_JS_bits": {
+        "delta_pp": 3.125,
+        "CI95_pp": [
+          2.25,
+          4.041666666666666
+        ]
+      },
+      "local_mutation/all/entropy_grammar_vs_adaptive_JS_grammar": {
+        "delta_pp": 2.5833333333333335,
+        "CI95_pp": [
+          1.625,
+          3.5416666666666665
+        ]
+      },
+      "local_mutation/all/entropy_grammar_vs_adaptive_entropy_bits": {
+        "delta_pp": -0.20833333333333334,
+        "CI95_pp": [
+          -0.6666666666666667,
+          0.2916666666666667
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_random_grammar": {
+        "delta_pp": 17.664233576642335,
+        "CI95_pp": [
+          13.843888070692195,
+          21.37518684603886
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_fixed_grammar": {
+        "delta_pp": 4.963503649635037,
+        "CI95_pp": [
+          1.960710489014883,
+          7.72661421045522
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_adaptive_JS_bits": {
+        "delta_pp": 10.948905109489052,
+        "CI95_pp": [
+          7.971014492753622,
+          14.093003572397771
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_adaptive_JS_grammar": {
+        "delta_pp": 8.75912408759124,
+        "CI95_pp": [
+          5.523234120097189,
+          11.857142857142858
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_adaptive_entropy_bits": {
+        "delta_pp": -0.7299270072992701,
+        "CI95_pp": [
+          -2.4113475177304964,
+          1.0294117647058822
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_random_grammar": {
+        "delta_pp": 14.166666666666666,
+        "CI95_pp": [
+          12.875,
+          15.458333333333332
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_fixed_grammar": {
+        "delta_pp": 3.125,
+        "CI95_pp": [
+          2.0416666666666665,
+          4.166666666666666
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_adaptive_JS_bits": {
+        "delta_pp": 6.5,
+        "CI95_pp": [
+          5.25,
+          7.875
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_adaptive_JS_grammar": {
+        "delta_pp": 6.208333333333333,
+        "CI95_pp": [
+          4.541666666666667,
+          7.916666666666666
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_adaptive_entropy_bits": {
+        "delta_pp": 1.7916666666666667,
+        "CI95_pp": [
+          0.625,
+          2.9583333333333335
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_random_grammar": {
+        "delta_pp": 14.41899915182358,
+        "CI95_pp": [
+          13.091177629765339,
+          15.74034789987272
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_fixed_grammar": {
+        "delta_pp": 3.1806615776081424,
+        "CI95_pp": [
+          2.081563296516568,
+          4.253599683766345
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_adaptive_JS_bits": {
+        "delta_pp": 6.615776081424936,
+        "CI95_pp": [
+          5.341246290801187,
+          8.025477707006369
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_adaptive_JS_grammar": {
+        "delta_pp": 6.3189143341815095,
+        "CI95_pp": [
+          4.6146844540605,
+          8.047486682006797
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_adaptive_entropy_bits": {
+        "delta_pp": 1.823579304495335,
+        "CI95_pp": [
+          0.6369426751592357,
+          3.004655099449852
+        ]
+      }
+    }
+  },
+  "validation": {
+    "summary": {
+      "nominal/legacy": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 5.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "nominal/random_bits": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 13.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 15.947916666666666,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.984166666666667
+      },
+      "nominal/random_grammar": {
+        "n": 2400,
+        "alarms": 3,
+        "rate": 0.00125,
+        "median_delay_detected": 5.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.90041666666667,
+        "mean_composite_queries": 29.548333333333332,
+        "mean_distinct_probes": 26.377083333333335
+      },
+      "nominal/fixed_grammar": {
+        "n": 2400,
+        "alarms": 1,
+        "rate": 0.0004166666666666667,
+        "median_delay_detected": 19.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 18.893333333333334,
+        "mean_distinct_probes": 1.0
+      },
+      "nominal/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 12.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 21.049166666666668,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.8533333333333335
+      },
+      "nominal/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 12.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 25.854583333333334,
+        "mean_composite_queries": 13.970833333333333,
+        "mean_distinct_probes": 9.545416666666666
+      },
+      "nominal/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 12.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 21.3275,
+        "mean_composite_queries": 12.3675,
+        "mean_distinct_probes": 8.895833333333334
+      },
+      "nominal/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 12.5,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 28.150833333333335,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.6441666666666666
+      },
+      "blind_control/legacy": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 5.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "blind_control/random_bits": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 13.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 15.947916666666666,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.984166666666667
+      },
+      "blind_control/random_grammar": {
+        "n": 2400,
+        "alarms": 3,
+        "rate": 0.00125,
+        "median_delay_detected": 5.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.90041666666667,
+        "mean_composite_queries": 29.548333333333332,
+        "mean_distinct_probes": 26.377083333333335
+      },
+      "blind_control/fixed_grammar": {
+        "n": 2400,
+        "alarms": 1,
+        "rate": 0.0004166666666666667,
+        "median_delay_detected": 19.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 18.893333333333334,
+        "mean_distinct_probes": 1.0
+      },
+      "blind_control/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 12.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 21.049166666666668,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.8533333333333335
+      },
+      "blind_control/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 12.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 25.854583333333334,
+        "mean_composite_queries": 13.970833333333333,
+        "mean_distinct_probes": 9.545416666666666
+      },
+      "blind_control/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 12.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 21.3275,
+        "mean_composite_queries": 12.3675,
+        "mean_distinct_probes": 8.895833333333334
+      },
+      "blind_control/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 2,
+        "rate": 0.0008333333333333334,
+        "median_delay_detected": 12.5,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 28.150833333333335,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.6441666666666666
+      },
+      "local_mutation/legacy": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 5.0,
+        "separable_n": 686,
+        "separable_alarms": 1,
+        "separable_rate": 0.0014577259475218659,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "local_mutation/random_bits": {
+        "n": 2400,
+        "alarms": 147,
+        "rate": 0.06125,
+        "median_delay_detected": 24.0,
+        "separable_n": 686,
+        "separable_alarms": 145,
+        "separable_rate": 0.21137026239067055,
+        "mean_hidden_queries": 15.947916666666666,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.984166666666667
+      },
+      "local_mutation/random_grammar": {
+        "n": 2400,
+        "alarms": 345,
+        "rate": 0.14375,
+        "median_delay_detected": 21.0,
+        "separable_n": 686,
+        "separable_alarms": 343,
+        "separable_rate": 0.5,
+        "mean_hidden_queries": 27.90041666666667,
+        "mean_composite_queries": 29.548333333333332,
+        "mean_distinct_probes": 26.377083333333335
+      },
+      "local_mutation/fixed_grammar": {
+        "n": 2400,
+        "alarms": 425,
+        "rate": 0.17708333333333334,
+        "median_delay_detected": 19.0,
+        "separable_n": 686,
+        "separable_alarms": 424,
+        "separable_rate": 0.6180758017492711,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 18.893333333333334,
+        "mean_distinct_probes": 1.0
+      },
+      "local_mutation/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 365,
+        "rate": 0.15208333333333332,
+        "median_delay_detected": 17.0,
+        "separable_n": 686,
+        "separable_alarms": 363,
+        "separable_rate": 0.5291545189504373,
+        "mean_hidden_queries": 22.636666666666667,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.7425
+      },
+      "local_mutation/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 436,
+        "rate": 0.18166666666666667,
+        "median_delay_detected": 17.0,
+        "separable_n": 686,
+        "separable_alarms": 434,
+        "separable_rate": 0.6326530612244898,
+        "mean_hidden_queries": 26.950416666666666,
+        "mean_composite_queries": 15.11375,
+        "mean_distinct_probes": 9.523333333333333
+      },
+      "local_mutation/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 383,
+        "rate": 0.15958333333333333,
+        "median_delay_detected": 17.0,
+        "separable_n": 686,
+        "separable_alarms": 381,
+        "separable_rate": 0.5553935860058309,
+        "mean_hidden_queries": 22.865833333333335,
+        "mean_composite_queries": 13.449583333333333,
+        "mean_distinct_probes": 8.927916666666667
+      },
+      "local_mutation/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 428,
+        "rate": 0.17833333333333334,
+        "median_delay_detected": 18.0,
+        "separable_n": 686,
+        "separable_alarms": 426,
+        "separable_rate": 0.6209912536443148,
+        "mean_hidden_queries": 28.963333333333335,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.504583333333333
+      },
+      "diffuse_mutation/legacy": {
+        "n": 2400,
+        "alarms": 4,
+        "rate": 0.0016666666666666668,
+        "median_delay_detected": 5.0,
+        "separable_n": 2359,
+        "separable_alarms": 4,
+        "separable_rate": 0.001695633743111488,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "diffuse_mutation/random_bits": {
+        "n": 2400,
+        "alarms": 680,
+        "rate": 0.2833333333333333,
+        "median_delay_detected": 22.5,
+        "separable_n": 2359,
+        "separable_alarms": 680,
+        "separable_rate": 0.28825773632895296,
+        "mean_hidden_queries": 15.947916666666666,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.984166666666667
+      },
+      "diffuse_mutation/random_grammar": {
+        "n": 2400,
+        "alarms": 1733,
+        "rate": 0.7220833333333333,
+        "median_delay_detected": 19.0,
+        "separable_n": 2359,
+        "separable_alarms": 1733,
+        "separable_rate": 0.7346333192030522,
+        "mean_hidden_queries": 27.90041666666667,
+        "mean_composite_queries": 29.548333333333332,
+        "mean_distinct_probes": 26.377083333333335
+      },
+      "diffuse_mutation/fixed_grammar": {
+        "n": 2400,
+        "alarms": 2039,
+        "rate": 0.8495833333333334,
+        "median_delay_detected": 16.0,
+        "separable_n": 2359,
+        "separable_alarms": 2039,
+        "separable_rate": 0.864349300551081,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 18.893333333333334,
+        "mean_distinct_probes": 1.0
+      },
+      "diffuse_mutation/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 1928,
+        "rate": 0.8033333333333333,
+        "median_delay_detected": 14.0,
+        "separable_n": 2359,
+        "separable_alarms": 1928,
+        "separable_rate": 0.8172954641797372,
+        "mean_hidden_queries": 29.772083333333335,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.24
+      },
+      "diffuse_mutation/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 2101,
+        "rate": 0.8754166666666666,
+        "median_delay_detected": 14.0,
+        "separable_n": 2359,
+        "separable_alarms": 2101,
+        "separable_rate": 0.890631623569309,
+        "mean_hidden_queries": 31.385833333333334,
+        "mean_composite_queries": 19.98125,
+        "mean_distinct_probes": 9.485
+      },
+      "diffuse_mutation/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 1928,
+        "rate": 0.8033333333333333,
+        "median_delay_detected": 14.0,
+        "separable_n": 2359,
+        "separable_alarms": 1928,
+        "separable_rate": 0.8172954641797372,
+        "mean_hidden_queries": 29.66125,
+        "mean_composite_queries": 18.129583333333333,
+        "mean_distinct_probes": 9.1125
+      },
+      "diffuse_mutation/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 2057,
+        "rate": 0.8570833333333333,
+        "median_delay_detected": 16.0,
+        "separable_n": 2359,
+        "separable_alarms": 2057,
+        "separable_rate": 0.8719796523950827,
+        "mean_hidden_queries": 31.748333333333335,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.04375
+      },
+      "burst_noise/legacy": {
+        "n": 2400,
+        "alarms": 2173,
+        "rate": 0.9054166666666666,
+        "median_delay_detected": 17.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 0.0,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.0
+      },
+      "burst_noise/random_bits": {
+        "n": 2400,
+        "alarms": 2063,
+        "rate": 0.8595833333333334,
+        "median_delay_detected": 17.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 15.947916666666666,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 5.984166666666667
+      },
+      "burst_noise/random_grammar": {
+        "n": 2400,
+        "alarms": 2148,
+        "rate": 0.895,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.90041666666667,
+        "mean_composite_queries": 29.548333333333332,
+        "mean_distinct_probes": 26.377083333333335
+      },
+      "burst_noise/fixed_grammar": {
+        "n": 2400,
+        "alarms": 2161,
+        "rate": 0.9004166666666666,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 32.0,
+        "mean_composite_queries": 18.893333333333334,
+        "mean_distinct_probes": 1.0
+      },
+      "burst_noise/adaptive_JS_bits": {
+        "n": 2400,
+        "alarms": 2198,
+        "rate": 0.9158333333333334,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.83125,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.4679166666666665
+      },
+      "burst_noise/adaptive_entropy_grammar": {
+        "n": 2400,
+        "alarms": 2220,
+        "rate": 0.925,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 30.969583333333333,
+        "mean_composite_queries": 19.542916666666667,
+        "mean_distinct_probes": 9.519166666666667
+      },
+      "burst_noise/adaptive_JS_grammar": {
+        "n": 2400,
+        "alarms": 2185,
+        "rate": 0.9104166666666667,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 27.696666666666665,
+        "mean_composite_queries": 16.900833333333335,
+        "mean_distinct_probes": 9.200416666666667
+      },
+      "burst_noise/adaptive_entropy_bits": {
+        "n": 2400,
+        "alarms": 2220,
+        "rate": 0.925,
+        "median_delay_detected": 18.0,
+        "separable_n": 0,
+        "separable_alarms": 0,
+        "separable_rate": null,
+        "mean_hidden_queries": 31.75583333333333,
+        "mean_composite_queries": 0.0,
+        "mean_distinct_probes": 3.035
+      }
+    },
+    "comparisons": {
+      "local_mutation/all/entropy_grammar_vs_random_grammar": {
+        "delta_pp": 3.791666666666667,
+        "CI95_pp": [
+          2.9583333333333335,
+          4.666666666666667
+        ]
+      },
+      "local_mutation/all/entropy_grammar_vs_fixed_grammar": {
+        "delta_pp": 0.4583333333333333,
+        "CI95_pp": [
+          -0.20937499999999906,
+          1.125
+        ]
+      },
+      "local_mutation/all/entropy_grammar_vs_adaptive_JS_bits": {
+        "delta_pp": 2.9583333333333335,
+        "CI95_pp": [
+          2.2916666666666665,
+          3.7083333333333335
+        ]
+      },
+      "local_mutation/all/entropy_grammar_vs_adaptive_JS_grammar": {
+        "delta_pp": 2.2083333333333335,
+        "CI95_pp": [
+          1.5833333333333335,
+          2.875
+        ]
+      },
+      "local_mutation/all/entropy_grammar_vs_adaptive_entropy_bits": {
+        "delta_pp": 0.33333333333333337,
+        "CI95_pp": [
+          -0.33333333333333337,
+          0.9583333333333333
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_random_grammar": {
+        "delta_pp": 13.26530612244898,
+        "CI95_pp": [
+          10.441176470588236,
+          16.246539974926453
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_fixed_grammar": {
+        "delta_pp": 1.4577259475218658,
+        "CI95_pp": [
+          -0.9148097673373046,
+          3.812316715542522
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_adaptive_JS_bits": {
+        "delta_pp": 10.349854227405247,
+        "CI95_pp": [
+          8.0,
+          13.019504619569716
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_adaptive_JS_grammar": {
+        "delta_pp": 7.725947521865889,
+        "CI95_pp": [
+          5.597551574242623,
+          10.06006006006006
+        ]
+      },
+      "local_mutation/separable/entropy_grammar_vs_adaptive_entropy_bits": {
+        "delta_pp": 1.1661807580174928,
+        "CI95_pp": [
+          -1.1283497884344147,
+          3.4055727554179565
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_random_grammar": {
+        "delta_pp": 15.333333333333332,
+        "CI95_pp": [
+          13.333333333333334,
+          17.375
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_fixed_grammar": {
+        "delta_pp": 2.5833333333333335,
+        "CI95_pp": [
+          1.5833333333333335,
+          3.5416666666666665
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_adaptive_JS_bits": {
+        "delta_pp": 7.208333333333333,
+        "CI95_pp": [
+          5.958333333333334,
+          8.5
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_adaptive_JS_grammar": {
+        "delta_pp": 7.208333333333333,
+        "CI95_pp": [
+          5.541666666666667,
+          9.0
+        ]
+      },
+      "diffuse_mutation/all/entropy_grammar_vs_adaptive_entropy_bits": {
+        "delta_pp": 1.8333333333333333,
+        "CI95_pp": [
+          0.7916666666666667,
+          2.9166666666666665
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_random_grammar": {
+        "delta_pp": 15.59983043662569,
+        "CI95_pp": [
+          13.578627707939845,
+          17.66441821247892
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_fixed_grammar": {
+        "delta_pp": 2.628232301822806,
+        "CI95_pp": [
+          1.6115351993214586,
+          3.5895324410949407
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_adaptive_JS_bits": {
+        "delta_pp": 7.333615938957186,
+        "CI95_pp": [
+          6.036302237230899,
+          8.655070004242681
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_adaptive_JS_grammar": {
+        "delta_pp": 7.333615938957186,
+        "CI95_pp": [
+          5.649939609806279,
+          9.156437630952244
+        ]
+      },
+      "diffuse_mutation/separable/entropy_grammar_vs_adaptive_entropy_bits": {
+        "delta_pp": 1.8651971174226365,
+        "CI95_pp": [
+          0.8054174959225757,
+          2.9598308668076108
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "experiment_id": "SO-MONITOR",
+  "title": "Wydanie monitora zgody na chwyt",
+  "thread_id": "ROBOT",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-SO-MONITOR-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Panel_Meta_BOM_SO101.html",
+      "id": "A-d8b12d9afb8d52fc0c68c6ca25e99928ac2fb1b45360d8b32528ab5040e09a52",
+      "sha256": "d8b12d9afb8d52fc0c68c6ca25e99928ac2fb1b45360d8b32528ab5040e09a52",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "Meta_BOM_SO101_1_0_0.zip",
+      "id": "A-597a84b6986b04fd5729c6b0152288c0f3f81862148eb0c5a06e8ba031bb8be4",
+      "sha256": "597a84b6986b04fd5729c6b0152288c0f3f81862148eb0c5a06e8ba031bb8be4",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip"
+}

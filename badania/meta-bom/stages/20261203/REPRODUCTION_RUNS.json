@@ -1,0 +1,1292 @@
+[
+  {
+    "experiment": "I",
+    "started_utc": "2026-12-03T10:44:01Z",
+    "steps": [
+      {
+        "command": [
+          "g++",
+          "-O3",
+          "-std=c++17",
+          "mirror_observability_lab.cpp",
+          "-o",
+          "a"
+        ],
+        "exit": 0,
+        "seconds": 2.184
+      },
+      {
+        "command": [
+          "./a"
+        ],
+        "exit": 0,
+        "seconds": 1.921
+      },
+      {
+        "command": [
+          "python",
+          "mirror_identifiability_exact.py"
+        ],
+        "exit": 0,
+        "seconds": 0.064
+      }
+    ],
+    "comparisons": {
+      "mirror_identifiability_exact.json": {
+        "expected_sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+        "status": "identical",
+        "actual_sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae"
+      },
+      "mirror_observability_summary.csv": {
+        "expected_sha256": "11e3df5dcbea5e5544af3842c0d0d82b3d0cee1a5939f5255dbb92fc0de063fa",
+        "status": "identical",
+        "actual_sha256": "11e3df5dcbea5e5544af3842c0d0d82b3d0cee1a5939f5255dbb92fc0de063fa"
+      },
+      "mirror_observability_checks.csv": {
+        "expected_sha256": "c21dac1b74c319aa27eb9c63bb94653ea8d1ff369570e997482053791d321c78",
+        "status": "identical",
+        "actual_sha256": "c21dac1b74c319aa27eb9c63bb94653ea8d1ff369570e997482053791d321c78"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:05Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "II",
+    "started_utc": "2026-12-03T10:44:04Z",
+    "steps": [
+      {
+        "command": [
+          "g++",
+          "-O3",
+          "-std=c++17",
+          "mirror_relevance_v2.cpp",
+          "-o",
+          "a"
+        ],
+        "exit": 0,
+        "seconds": 1.326
+      },
+      {
+        "command": [
+          "./a"
+        ],
+        "exit": 0,
+        "seconds": 3.984
+      },
+      {
+        "command": [
+          "python",
+          "mirror_relevance_v2_analysis.py"
+        ],
+        "exit": 0,
+        "seconds": 0.718
+      }
+    ],
+    "comparisons": {
+      "mirror_relevance_v2.csv": {
+        "expected_sha256": "49f11b78e334f69164475b886388c2357114ef4d7f6a091d25bab2d044f88e6f",
+        "status": "identical",
+        "actual_sha256": "49f11b78e334f69164475b886388c2357114ef4d7f6a091d25bab2d044f88e6f"
+      },
+      "mirror_relevance_v2_summary.json": {
+        "expected_sha256": "6f440118ec4df6ef975a32ff718ef7d03fb5e7087f0a043e4e9b26ca1da568a8",
+        "status": "identical",
+        "actual_sha256": "6f440118ec4df6ef975a32ff718ef7d03fb5e7087f0a043e4e9b26ca1da568a8"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:11Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "III",
+    "started_utc": "2026-12-03T10:44:05Z",
+    "steps": [
+      {
+        "command": [
+          "g++",
+          "-O3",
+          "-std=c++17",
+          "mirror_exit.cpp",
+          "-o",
+          "a"
+        ],
+        "exit": 0,
+        "seconds": 0.97
+      },
+      {
+        "command": [
+          "./a",
+          "."
+        ],
+        "exit": 0,
+        "seconds": 1.869
+      }
+    ],
+    "comparisons": {
+      "trials.csv": {
+        "expected_sha256": "486c5ded513143a1a40e11c66368b7737b4a486051fe1899fa4120ec875523b8",
+        "status": "identical",
+        "actual_sha256": "486c5ded513143a1a40e11c66368b7737b4a486051fe1899fa4120ec875523b8"
+      },
+      "summary.json": {
+        "expected_sha256": "97e229054d419b1cd3ff0cb10bb751789b75ba7597499614aca0a21e0ffe1f5c",
+        "status": "not_regenerated"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:08Z",
+    "status": "PARTIAL"
+  },
+  {
+    "experiment": "IV",
+    "started_utc": "2026-12-03T10:44:07Z",
+    "steps": [
+      {
+        "command": [
+          "g++",
+          "-O3",
+          "-std=c++17",
+          "lab.cpp",
+          "-o",
+          "a"
+        ],
+        "exit": 0,
+        "seconds": 1.07
+      },
+      {
+        "command": [
+          "./a",
+          "trials.csv",
+          "2026120304"
+        ],
+        "exit": 0,
+        "seconds": 2.624
+      },
+      {
+        "command": [
+          "./a",
+          "validation.csv",
+          "2026120305"
+        ],
+        "exit": 0,
+        "seconds": 2.623
+      },
+      {
+        "command": [
+          "python",
+          "analyze.py"
+        ],
+        "exit": 0,
+        "seconds": 0.667
+      }
+    ],
+    "comparisons": {
+      "trials.csv": {
+        "expected_sha256": "11b8c1c100af588aebabd1420fe5f8c944ff86574d48fdacd6f80eb767b86ed8",
+        "status": "identical",
+        "actual_sha256": "11b8c1c100af588aebabd1420fe5f8c944ff86574d48fdacd6f80eb767b86ed8"
+      },
+      "summary.json": {
+        "expected_sha256": "e513bd9a21b3d12f708e32e53fe715185b005fbc46051467790528ef62d08e60",
+        "status": "identical",
+        "actual_sha256": "e513bd9a21b3d12f708e32e53fe715185b005fbc46051467790528ef62d08e60"
+      },
+      "validation.csv": {
+        "expected_sha256": "bd5d1d2ffbbb39817c99d7c1a3aa6d92f69022886665fb331ea08f78f0d26b92",
+        "status": "identical",
+        "actual_sha256": "bd5d1d2ffbbb39817c99d7c1a3aa6d92f69022886665fb331ea08f78f0d26b92"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:14Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "V",
+    "started_utc": "2026-12-03T10:47:24Z",
+    "steps": [
+      {
+        "command": [
+          "g++",
+          "-O3",
+          "-std=c++17",
+          "experiment.cpp",
+          "-o",
+          "a"
+        ],
+        "exit": 0,
+        "seconds": 1.218
+      },
+      {
+        "command": [
+          "./a",
+          "."
+        ],
+        "exit": 0,
+        "seconds": 2.271
+      },
+      {
+        "command": [
+          "python",
+          "analyze.py"
+        ],
+        "exit": 0,
+        "seconds": 0.465
+      }
+    ],
+    "comparisons": {
+      "trials.csv": {
+        "expected_sha256": "73a29be02e77ceecc5cea1e11f18394949ebd8bb794556221e9dd78891e4a9b8",
+        "status": "identical",
+        "actual_sha256": "73a29be02e77ceecc5cea1e11f18394949ebd8bb794556221e9dd78891e4a9b8"
+      },
+      "expanded.csv": {
+        "expected_sha256": "4b53c8f0be70d064916dd5399234a38d4211b75f502967d5ac6716355e7fd14f",
+        "status": "identical",
+        "actual_sha256": "4b53c8f0be70d064916dd5399234a38d4211b75f502967d5ac6716355e7fd14f"
+      },
+      "equivalence.csv": {
+        "expected_sha256": "98e0b0fc0719fd7d1f1b971ae4a3a568221fb654469f13bc3df41e5bebdc7fa2",
+        "status": "identical",
+        "actual_sha256": "98e0b0fc0719fd7d1f1b971ae4a3a568221fb654469f13bc3df41e5bebdc7fa2"
+      },
+      "summary.json": {
+        "expected_sha256": "110fd971c9c5d6a2c74648a962256b2fb1e7e3762042677a5a49412b95e680e9",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "29f6d2e2181a3cc65631124bacc44368ca71af3839129eb01174bd034afb5ef7"
+      }
+    },
+    "finished_utc": "2026-12-03T10:47:28Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "VI",
+    "started_utc": "2026-12-03T10:44:11Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 5.683
+      },
+      {
+        "command": [
+          "python",
+          "robustness.py"
+        ],
+        "exit": 0,
+        "seconds": 0.771
+      }
+    ],
+    "comparisons": {
+      "graphs.csv": {
+        "expected_sha256": "c32bc7a19b748adc298552c402ef658143c188b66d237fa3255dfe8253c2ab63",
+        "status": "identical",
+        "actual_sha256": "c32bc7a19b748adc298552c402ef658143c188b66d237fa3255dfe8253c2ab63"
+      },
+      "two_faults.csv": {
+        "expected_sha256": "d0c7a788a2480cf963c79b7424c3fda9469599e6ab017d2d26eac495e955c0fb",
+        "status": "identical",
+        "actual_sha256": "d0c7a788a2480cf963c79b7424c3fda9469599e6ab017d2d26eac495e955c0fb"
+      },
+      "calibration.csv": {
+        "expected_sha256": "8e7079142f4aee94a6aba179a08c43bb0ce4c4114724dca2c8d7163b69ed2083",
+        "status": "identical",
+        "actual_sha256": "8e7079142f4aee94a6aba179a08c43bb0ce4c4114724dca2c8d7163b69ed2083"
+      },
+      "summary.json": {
+        "expected_sha256": "78402537439a94ad9c85721892430059fb40aad99f2b679beb4bb221b1751e2a",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "c68e565fc8649bf5575902a1614da84f9e9934b3d9e7bed1a2b18ad29be110bd"
+      },
+      "two_faults_summary.json": {
+        "expected_sha256": "33490f8767f70f369b23cb96c285661d7df5c914356319d792500fb51bd6e329",
+        "status": "identical",
+        "actual_sha256": "33490f8767f70f369b23cb96c285661d7df5c914356319d792500fb51bd6e329"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:17Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "VII",
+    "started_utc": "2026-12-03T10:44:12Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 9.064
+      },
+      {
+        "command": [
+          "python",
+          "active_challenge.py"
+        ],
+        "exit": 0,
+        "seconds": 3.98
+      }
+    ],
+    "comparisons": {
+      "active_challenge.csv": {
+        "expected_sha256": "a5b7adc11ec68e53c0a56e3f024a01eb19788af11e989f538f8a4ca8dcecb06d",
+        "status": "identical",
+        "actual_sha256": "a5b7adc11ec68e53c0a56e3f024a01eb19788af11e989f538f8a4ca8dcecb06d"
+      },
+      "summary.csv": {
+        "expected_sha256": "f465b29a3cc4c0909d52aa4233a1a82f8e671583ff868062d7838c94b4dbfb65",
+        "status": "identical",
+        "actual_sha256": "f465b29a3cc4c0909d52aa4233a1a82f8e671583ff868062d7838c94b4dbfb65"
+      },
+      "trajectories.npz": {
+        "expected_sha256": "4f182990e96c7ade6e7e88756fa3bc03162710c7a9cd0e28b112593fd356a0cf",
+        "status": "identical",
+        "actual_sha256": "4f182990e96c7ade6e7e88756fa3bc03162710c7a9cd0e28b112593fd356a0cf"
+      },
+      "active_challenge.npz": {
+        "expected_sha256": "ffb7350b01deb42f6e9ac1f6271afb872acc7747fe15ddc834853036ca5f3469",
+        "status": "identical",
+        "actual_sha256": "ffb7350b01deb42f6e9ac1f6271afb872acc7747fe15ddc834853036ca5f3469"
+      },
+      "per_seed.csv": {
+        "expected_sha256": "b5c053bdedf32f36db31036e84e40821168f80b119a4faeb7534d84b196b9b5c",
+        "status": "identical",
+        "actual_sha256": "b5c053bdedf32f36db31036e84e40821168f80b119a4faeb7534d84b196b9b5c"
+      },
+      "active_challenge.json": {
+        "expected_sha256": "fde219dc48a2d61c4b0663009ed4898fa9e4b6af8993b5d8e954af4cca2de5dc",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "fa2fda11558745a83fad223402e9787f328ec1785405eea942bce30531a0b1c0"
+      },
+      "summary.json": {
+        "expected_sha256": "6640107d671a0f0213665ad72cf9ef2fd374b7e55689da8de328d023d157c95e",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "8d624b1ee03c0a926a4729d4ccc6e2c3b5cc7b3bab91b5de9c497b2a51de835f"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:25Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "VIII",
+    "started_utc": "2026-12-03T10:44:14Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 6.207
+      },
+      {
+        "command": [
+          "python",
+          "audit.py"
+        ],
+        "exit": 0,
+        "seconds": 2.427
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "b8b02097cead736a254d20069af2812d513b8d0243e747e237b27c8d0725fa14",
+        "status": "equal_excluding_runtime_metadata",
+        "actual_sha256": "2a538f4e51596d753f443bba17a30e3235d33931130353dc9b0f20d11c2a67e3",
+        "remaining_differences": [
+          "versions.python"
+        ]
+      },
+      "audit.json": {
+        "expected_sha256": "679212d7ccc438941e12dd21b53ea81363733e3285d778b6a0c4c094e6d2062a",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "8ab5093103a643348ab59f5dc7cc29eefb1b0c59b3bab953a6494a82f7d6076c"
+      },
+      "scores.npz": {
+        "expected_sha256": "fa92f2443eccf139cbb694232220da65169b7c78ce5e1a3d0818e3a02103abe9",
+        "status": "identical",
+        "actual_sha256": "fa92f2443eccf139cbb694232220da65169b7c78ce5e1a3d0818e3a02103abe9"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:23Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "IX",
+    "started_utc": "2026-12-03T10:44:17Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 15.209
+      },
+      {
+        "command": [
+          "python",
+          "hybrid.py"
+        ],
+        "exit": 0,
+        "seconds": 13.02
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "39e9a405762997b730fcec3bfd52c298567f54bc5c7c8f42d30b6651e67d60f1",
+        "status": "equal_excluding_runtime_metadata",
+        "actual_sha256": "d742e90207db78cceaf09627dfd4cb4d07ee3b81124671beaea8ab04a14d72c1",
+        "remaining_differences": [
+          "versions.python"
+        ]
+      },
+      "hybrid_summary.json": {
+        "expected_sha256": "9b1a922bc8485523e0530bd778afff9072935f6da30ca57b466fc99df95b2337",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "155961b2ac4c4604a4ccde052b255d142d020e0d63440ab79a5a71564d196a07"
+      },
+      "results.npz": {
+        "expected_sha256": "b6b336741565f7dae728815ac1a56b8967a64496f8d176d65676c83e5208afa6",
+        "status": "identical",
+        "actual_sha256": "b6b336741565f7dae728815ac1a56b8967a64496f8d176d65676c83e5208afa6"
+      },
+      "hybrid_results.npz": {
+        "expected_sha256": "080a1d98a84e984e9c57b26cbfc84fc58f7aa4c5e8ff04588720999c1979e22a",
+        "status": "identical",
+        "actual_sha256": "080a1d98a84e984e9c57b26cbfc84fc58f7aa4c5e8ff04588720999c1979e22a"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:45Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "X",
+    "started_utc": "2026-12-03T10:44:23Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 6.491
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "80876e782a06dd13bd0954649d0e17df6d38790ac3e5ca6e583a9bb44ccfaa76",
+        "status": "equal_excluding_runtime_metadata",
+        "actual_sha256": "c13688d5de4861fa62b5987a7c4474562a62d5e715110e938222ef83f56e8906",
+        "remaining_differences": [
+          "python"
+        ]
+      },
+      "raw.npz": {
+        "expected_sha256": "0e64055d7ab4c54a5df323a26fc165544c69c8f35ce0fbaf2daa5a2dcf57b84e",
+        "status": "identical",
+        "actual_sha256": "0e64055d7ab4c54a5df323a26fc165544c69c8f35ce0fbaf2daa5a2dcf57b84e"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:29Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XI",
+    "started_utc": "2026-12-03T10:44:25Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 8.576
+      }
+    ],
+    "comparisons": {
+      "topologies.csv": {
+        "expected_sha256": "d37004c42744a6e4a5b1968e3d317317ad8ecf3c6a65b8f19aeba1b44db5da56",
+        "status": "identical",
+        "actual_sha256": "d37004c42744a6e4a5b1968e3d317317ad8ecf3c6a65b8f19aeba1b44db5da56"
+      },
+      "summary.json": {
+        "expected_sha256": "615b09745afe861fb7871827ce180e3a4a7ebb898ec73154a2acd60de334c9bd",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "c9b86fbed69af6355ffec3f20cca86fbf5da827ee5bfbf735d4cb9a925aa7511"
+      },
+      "raw.npz": {
+        "expected_sha256": "81f2033afa1e526b325d58d3d8883bc08b4afa7542ded18ad3d5b6b2e8ccce9a",
+        "status": "identical",
+        "actual_sha256": "81f2033afa1e526b325d58d3d8883bc08b4afa7542ded18ad3d5b6b2e8ccce9a"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:34Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XII",
+    "started_utc": "2026-12-03T10:44:29Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 10.908
+      },
+      {
+        "command": [
+          "python",
+          "regrowth.py"
+        ],
+        "exit": 0,
+        "seconds": 5.526
+      }
+    ],
+    "comparisons": {
+      "raw.npz": {
+        "expected_sha256": "545fec8e15cb129ee375f70bf213fa64f6d82253c54378d71d5869e9a507e994",
+        "status": "identical",
+        "actual_sha256": "545fec8e15cb129ee375f70bf213fa64f6d82253c54378d71d5869e9a507e994"
+      },
+      "regrowth_raw.npz": {
+        "expected_sha256": "26ddbfd2682c7a83e943e25f583c98456e1a1ef003d757c60c8c6aba0bc51270",
+        "status": "identical",
+        "actual_sha256": "26ddbfd2682c7a83e943e25f583c98456e1a1ef003d757c60c8c6aba0bc51270"
+      },
+      "summary.json": {
+        "expected_sha256": "6b269738e85eecf9d012040b48c3edd6398325cc73be8877f89db55d3158c6d0",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "82a14546067e09856352db9f05a8c9d6181f4fa611dcde461fe44dd582f3c2b5"
+      },
+      "regrowth.json": {
+        "expected_sha256": "de9ffa369f025b54f54c0ea4bd6a77e67cdddb7f7a2208c29adf05ae7d979ef3",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "4e955e200230fe6c6a406d7ab86c064fba4d8eb45ff405db51b4a5a8d9944ad3"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:46Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XIII",
+    "started_utc": "2026-12-03T10:44:30Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 19.707
+      },
+      {
+        "command": [
+          "python",
+          "extend.py"
+        ],
+        "exit": 0,
+        "seconds": 9.888
+      },
+      {
+        "command": [
+          "python",
+          "cycles.py"
+        ],
+        "exit": 0,
+        "seconds": 1.575
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "16ed184590b3eccda28194c26b6c5cc539eb1e2fe8044bc1d4f704819590aa5f",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "4a66ad992df2040648a8f21411981c023966f08709ff0ecfe9e3e8df77fdff52"
+      },
+      "extension.json": {
+        "expected_sha256": "6f9fed2d7fb40610f3d6b77fd539530bce204c127c4c05abb15014a911f5e6ce",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "796ea9e086774ce4785b33b190dc8feedd6c549ad54ba04c9d786b843aad50dd"
+      },
+      "cycles.json": {
+        "expected_sha256": "c94eb0f78d46d221d6e4645f31605e85bd9ca96381d30168db36bdc64560d9ad",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "9f8063d6fd03c59beebe688396865e4b04252004c60301055115c63902788a54"
+      },
+      "exact.json": {
+        "expected_sha256": "5656151413ee174d5fc68ca622a30d0725845b4430b79db8964a65d1127c025a",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "04feb79481862cf39d29b39be9e0c6e7e476f5cf92248f477bf2e41b409adde5"
+      },
+      "aggregate.json": {
+        "expected_sha256": "76d9355f00eed425ffdd9834627dffc361dbd2d307b40592f08334cba3372496",
+        "status": "not_regenerated"
+      },
+      "kernels.npz": {
+        "expected_sha256": "d7dae93a3cd862742fc855ef376c1b5e9714b45e7ac4e7ea2477b13537eeb38d",
+        "status": "identical",
+        "actual_sha256": "d7dae93a3cd862742fc855ef376c1b5e9714b45e7ac4e7ea2477b13537eeb38d"
+      },
+      "raw.npz": {
+        "expected_sha256": "97cffb428dc917f834d4426b3b6e8e476ffe1d106fdbcc6ddf063b35a93e9889",
+        "status": "identical",
+        "actual_sha256": "97cffb428dc917f834d4426b3b6e8e476ffe1d106fdbcc6ddf063b35a93e9889"
+      },
+      "extension_raw.npz": {
+        "expected_sha256": "a5c1b3d9fdb44ab29a889df7a9e8e07aa0c70f83007316b052f7a5d6aca44bec",
+        "status": "identical",
+        "actual_sha256": "a5c1b3d9fdb44ab29a889df7a9e8e07aa0c70f83007316b052f7a5d6aca44bec"
+      }
+    },
+    "finished_utc": "2026-12-03T10:45:01Z",
+    "status": "PARTIAL"
+  },
+  {
+    "experiment": "XIV",
+    "started_utc": "2026-12-03T10:44:34Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 8.792
+      },
+      {
+        "command": [
+          "python",
+          "verify.py"
+        ],
+        "exit": 0,
+        "seconds": 2.321
+      }
+    ],
+    "comparisons": {
+      "model.npz": {
+        "expected_sha256": "e654ff16add099dae2d22657503cc2e250fa28746d3a97a281f61662addf9a4c",
+        "status": "identical",
+        "actual_sha256": "e654ff16add099dae2d22657503cc2e250fa28746d3a97a281f61662addf9a4c"
+      },
+      "results.csv": {
+        "expected_sha256": "f0533af9695720022f25fe9369e704c90e2cad2e648addc2b66eaaba50c4fafd",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "cbbada9fb7f29a0cb764498e9052e081b5eca6e0fa0fd4ed4a4669542208229d",
+        "ignored_columns": [
+          "rollout_elapsed_s"
+        ]
+      },
+      "rules.csv": {
+        "expected_sha256": "a14c42b21337a5ca5f7d30e6f7dfde8a2e79d63267c256ad7690ac0bb94e62e5",
+        "status": "identical",
+        "actual_sha256": "a14c42b21337a5ca5f7d30e6f7dfde8a2e79d63267c256ad7690ac0bb94e62e5"
+      },
+      "sensitivity.csv": {
+        "expected_sha256": "6be92ef22a58c9a3d0b9d9d50629aa2ecd250dff735577b0a5a74ce0471126b9",
+        "status": "identical",
+        "actual_sha256": "6be92ef22a58c9a3d0b9d9d50629aa2ecd250dff735577b0a5a74ce0471126b9"
+      },
+      "summary.json": {
+        "expected_sha256": "63528b5566c70324d963e8281255669fb8c4061fa7e16a9275a64e985b123407",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "170c24f2fbc64972c202c737e40faefd85821cb7aa17a48bd3d38ecfa11107bb"
+      },
+      "trials.npz": {
+        "expected_sha256": "eafd67456ddcd272f839980ce278c7a499d8693ecdeceea62589c87fdd75f168",
+        "status": "identical",
+        "actual_sha256": "eafd67456ddcd272f839980ce278c7a499d8693ecdeceea62589c87fdd75f168"
+      },
+      "verification.json": {
+        "expected_sha256": "efcb91700a6a67e7e5e37175685bdd1391a9be569a131c86da33c19c053b193e",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "dde21139ae2b65b4c6297dfc822fda8124d33631509ef54fd4432d6773cd18ba"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:45Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XV",
+    "started_utc": "2026-12-03T10:43:58Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 31.663
+      }
+    ],
+    "comparisons": {
+      "trials.csv": {
+        "expected_sha256": "96cbdfb04da39a0cb7d42d5365f19f9b44b1adb2bdb97621065928d8386a8a66",
+        "status": "identical",
+        "actual_sha256": "96cbdfb04da39a0cb7d42d5365f19f9b44b1adb2bdb97621065928d8386a8a66"
+      },
+      "hidden.csv": {
+        "expected_sha256": "e418be7817272005d16e081ff88e9cbdf2d77dbb23afac830440c9a6a929f78b",
+        "status": "identical",
+        "actual_sha256": "e418be7817272005d16e081ff88e9cbdf2d77dbb23afac830440c9a6a929f78b"
+      },
+      "summary.json": {
+        "expected_sha256": "f56dc9fa7b3dd8948705bf23be1a5055d9e66b264a9da881778e21534bbdfcc8",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "acbac405a441390fad1ccb0a4e7cc52c41fdb940686cfbe77a1ab8d87328d6a9"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:30Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XVI",
+    "started_utc": "2026-12-03T10:43:58Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 8.663
+      }
+    ],
+    "comparisons": {
+      "aggregate.json": {
+        "expected_sha256": "f8cd0076ac9b492ba1036dab7865669e04d4002b83aebb3ab61989abc77a760b",
+        "status": "not_regenerated"
+      },
+      "compression.csv": {
+        "expected_sha256": "1746a39fab91c3d25087db89ee6430cf33e082b75cb829e420f3a6680cb63185",
+        "status": "identical",
+        "actual_sha256": "1746a39fab91c3d25087db89ee6430cf33e082b75cb829e420f3a6680cb63185"
+      },
+      "library.json": {
+        "expected_sha256": "d7cb36d07a5955a248024d3f33b43f252e5bdf599960921e007d1cf92be05572",
+        "status": "identical",
+        "actual_sha256": "d7cb36d07a5955a248024d3f33b43f252e5bdf599960921e007d1cf92be05572"
+      },
+      "summary.json": {
+        "expected_sha256": "3713c9791c27fcab91ec2777ee287d3ac8261dde9bf3656afbb2b469ed862c9e",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "6a10685cb09f5089ddc1f0ead5297b77b394948ce60667f4b1c8c8d671f8dc85"
+      },
+      "synthesis.csv": {
+        "expected_sha256": "0fedcea43cab7c0d3999fa4057bd9c74841740b7c64710841a4c6a8f546322cf",
+        "status": "identical",
+        "actual_sha256": "0fedcea43cab7c0d3999fa4057bd9c74841740b7c64710841a4c6a8f546322cf"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:07Z",
+    "status": "PARTIAL"
+  },
+  {
+    "experiment": "XVII",
+    "started_utc": "2026-12-03T10:44:45Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 4.179
+      },
+      {
+        "command": [
+          "python",
+          "followup.py"
+        ],
+        "exit": 0,
+        "seconds": 6.007
+      }
+    ],
+    "comparisons": {
+      "followup_groups.csv": {
+        "expected_sha256": "0a63c1ffd09a1d1aa9a7a7a6f34725337babb6b5eab4b17684ed597eff736e34",
+        "status": "identical",
+        "actual_sha256": "0a63c1ffd09a1d1aa9a7a7a6f34725337babb6b5eab4b17684ed597eff736e34"
+      },
+      "followup_summary.json": {
+        "expected_sha256": "a6f48f532216acdeb6c4c62a8962b7affef964c00e8e601e2c06bb95c070714a",
+        "status": "equal_excluding_runtime_metadata",
+        "actual_sha256": "be65eec1caeb7a9bc90b7b11c6f2e636ec6acf310eea76a06a603d93419aaf3d",
+        "remaining_differences": [
+          "time_s_including_serialization"
+        ]
+      },
+      "followup_trials.npz": {
+        "expected_sha256": "885324a0966508cf3df548b03a3bf88595dad27b06cb60642d505869297e9f7b",
+        "status": "identical",
+        "actual_sha256": "885324a0966508cf3df548b03a3bf88595dad27b06cb60642d505869297e9f7b"
+      },
+      "groups.csv": {
+        "expected_sha256": "68a3e5df156cee038237f734c0b0c1b295a5295f677d1495f73394bcb3e1bb8e",
+        "status": "identical",
+        "actual_sha256": "68a3e5df156cee038237f734c0b0c1b295a5295f677d1495f73394bcb3e1bb8e"
+      },
+      "summary.json": {
+        "expected_sha256": "bb74be5cf118e0b54ebe88b9a76fad8aff17779dda494a64129fb4941cc1ec80",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "9a2350bcd921e1c5c59df023dbeb8cfa78d9c283b0838b7b0338f1dc84f9b438"
+      },
+      "trials.npz": {
+        "expected_sha256": "f38af5563e833fcf88640cb8ee79640c75abd691990f44645acd85ed05571ecb",
+        "status": "identical",
+        "actual_sha256": "f38af5563e833fcf88640cb8ee79640c75abd691990f44645acd85ed05571ecb"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:55Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XVIII",
+    "started_utc": "2026-12-03T10:43:58Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 5.531
+      },
+      {
+        "command": [
+          "python",
+          "audit.py"
+        ],
+        "exit": 0,
+        "seconds": 0.52
+      }
+    ],
+    "comparisons": {
+      "models.csv": {
+        "expected_sha256": "ebe067955b6c6c4b1b2fbbd090d00871cd554625b152048fa776601b0b48b0b1",
+        "status": "identical",
+        "actual_sha256": "ebe067955b6c6c4b1b2fbbd090d00871cd554625b152048fa776601b0b48b0b1"
+      },
+      "probes.csv": {
+        "expected_sha256": "ecee74d0d4df42beb24f66c9278e55ca5f11ecedcaa996270a81e6c2afbc52f8",
+        "status": "identical",
+        "actual_sha256": "ecee74d0d4df42beb24f66c9278e55ca5f11ecedcaa996270a81e6c2afbc52f8"
+      },
+      "dictionary.json": {
+        "expected_sha256": "38ecdfd1f19c64865a8cce58392cb39592986c4be5accb960219b60e59e1f73d",
+        "status": "identical",
+        "actual_sha256": "38ecdfd1f19c64865a8cce58392cb39592986c4be5accb960219b60e59e1f73d"
+      },
+      "summary.json": {
+        "expected_sha256": "881ec758619f85986fef95e9f5cc1990d2f1b500557237f9b3addccb52b0cbae",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "9c248a19379b97ee6d4e9e2d7634501ae3078f6b2d156017e9ab22036727825b"
+      },
+      "audit.json": {
+        "expected_sha256": "20b4642a0d26b41cd1792090ccd2f1901c4c812d121e752599251c8201aecbcb",
+        "status": "identical",
+        "actual_sha256": "20b4642a0d26b41cd1792090ccd2f1901c4c812d121e752599251c8201aecbcb"
+      },
+      "interface_extension.csv": {
+        "expected_sha256": "e4757d0df33a261a2e5cc1325654d834355226b15499355019b462827e00a628",
+        "status": "identical",
+        "actual_sha256": "e4757d0df33a261a2e5cc1325654d834355226b15499355019b462827e00a628"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:04Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XIX",
+    "started_utc": "2026-12-03T10:44:45Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 5.284
+      },
+      {
+        "command": [
+          "python",
+          "verify_risk.py"
+        ],
+        "exit": 0,
+        "seconds": 0.666
+      }
+    ],
+    "comparisons": {
+      "risk_verification.json": {
+        "expected_sha256": "ce69a0f03030b2f3e5c43d5c39d3688ccab89c70020580f82d6571bd6c33fb33",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "c5875c6921618c85b7dbc565c703cd87d531497fea9c6f9ccae5f3f9a55bef1e"
+      },
+      "dictionary.json": {
+        "expected_sha256": "2aae29fa25ae63f64436b11e55b40fee9ea2ea58c76c72881b206e14050497a5",
+        "status": "identical",
+        "actual_sha256": "2aae29fa25ae63f64436b11e55b40fee9ea2ea58c76c72881b206e14050497a5"
+      },
+      "models.json": {
+        "expected_sha256": "42928d7ce32fecf4c813254cab869e765e1a04c8428f0f87271af2a951af2cd9",
+        "status": "identical",
+        "actual_sha256": "42928d7ce32fecf4c813254cab869e765e1a04c8428f0f87271af2a951af2cd9"
+      },
+      "summary.json": {
+        "expected_sha256": "6e64c98a3d4bd7de232ed8a04574d4f60de558046c20efbe809064bf1ec3cccf",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "61c1e1759a09e812d5f9f53cd771290c3836740494bd3bae7928aa0edb2f69f2"
+      },
+      "pairs.csv": {
+        "expected_sha256": "829c5f241b2e12211b8588196e519201614a59612815446d68a82b8469feb0e6",
+        "status": "identical",
+        "actual_sha256": "829c5f241b2e12211b8588196e519201614a59612815446d68a82b8469feb0e6"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:51Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XX",
+    "started_utc": "2026-12-03T10:44:46Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 2.573
+      },
+      {
+        "command": [
+          "python",
+          "followup.py"
+        ],
+        "exit": 0,
+        "seconds": 5.185
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "3be966389342cff7721449f3f015404284dcd0e2af16a2025f9740b240ab691d",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "fe0f25730db5e163e2d7fea1d9bbb31d9c68e08d896ebafc40ec8c43af0b98ba"
+      },
+      "grid.npz": {
+        "expected_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde",
+        "status": "identical",
+        "actual_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde"
+      },
+      "grid.csv": {
+        "expected_sha256": "53c14fd770410b2e0c72d9e06e09cfe0ed056d9cd386b88af0a74fff2edc8363",
+        "status": "identical",
+        "actual_sha256": "53c14fd770410b2e0c72d9e06e09cfe0ed056d9cd386b88af0a74fff2edc8363"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:54Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XXI",
+    "started_utc": "2026-12-03T10:44:51Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 6.762
+      },
+      {
+        "command": [
+          "python",
+          "audit.py"
+        ],
+        "exit": 0,
+        "seconds": 1.993
+      },
+      {
+        "command": [
+          "python",
+          "audit.py"
+        ],
+        "input": "XX/grid.npz",
+        "input_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde",
+        "exit": 0
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "482a9f16875940f090802f50a49b0c898c36aa044db6b2efa5312baeae9974ea",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "b789a6b9854dfd2081a3c0435e6f53739409e7ad981b28b22bdc18a03e1ea9e5"
+      },
+      "results.npz": {
+        "expected_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169",
+        "status": "identical",
+        "actual_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169"
+      }
+    },
+    "finished_utc": "2026-12-03T10:45:00Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XXII",
+    "started_utc": "2026-12-03T10:44:55Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 11.391
+      },
+      {
+        "command": [
+          "python",
+          "check.py"
+        ],
+        "exit": 0,
+        "seconds": 5.886
+      }
+    ],
+    "comparisons": {
+      "trials.csv": {
+        "expected_sha256": "88d4c13eedfd8e585f17dab6446ded48f8fb9c623baa0badcfeb817dde763a82",
+        "status": "identical",
+        "actual_sha256": "88d4c13eedfd8e585f17dab6446ded48f8fb9c623baa0badcfeb817dde763a82"
+      },
+      "summary.json": {
+        "expected_sha256": "794f6642dce2d3cbeca4e7b5fbe493f86116ca2ba5c8c6025e9f572f1c49f19f",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "3c7422d79054f064028f09388f9dd0ddbae8e71d82fc43d7f99c74100dc0936e"
+      },
+      "extra.json": {
+        "expected_sha256": "3d38f0cc9cbcafa1be45947f476597aea651a10c6d8ecc420c55198f156d6d73",
+        "status": "identical",
+        "actual_sha256": "3d38f0cc9cbcafa1be45947f476597aea651a10c6d8ecc420c55198f156d6d73"
+      }
+    },
+    "finished_utc": "2026-12-03T10:45:13Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XXIII",
+    "started_utc": "2026-12-03T10:45:00Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 5.238
+      },
+      {
+        "command": [
+          "python",
+          "interaction.py"
+        ],
+        "exit": 0,
+        "seconds": 1.819
+      },
+      {
+        "command": [
+          "python",
+          "verify.py"
+        ],
+        "exit": 0,
+        "seconds": 1.167
+      }
+    ],
+    "comparisons": {
+      "frequency.csv": {
+        "expected_sha256": "0ee0137c33fcffe738ce8a7e838b172b822af8c827f819e4c5f5111aa7cf5c75",
+        "status": "identical",
+        "actual_sha256": "0ee0137c33fcffe738ce8a7e838b172b822af8c827f819e4c5f5111aa7cf5c75"
+      },
+      "interaction.csv": {
+        "expected_sha256": "24220cc9903a11e8b1f98dbb4f8dd977e4892304cf59b7a272e7d705be5cf8d5",
+        "status": "identical",
+        "actual_sha256": "24220cc9903a11e8b1f98dbb4f8dd977e4892304cf59b7a272e7d705be5cf8d5"
+      },
+      "main.csv": {
+        "expected_sha256": "68631e72d2757d886796cfc30e6d517d82ae9a8196271ea51f40bfd7b087a8ad",
+        "status": "identical",
+        "actual_sha256": "68631e72d2757d886796cfc30e6d517d82ae9a8196271ea51f40bfd7b087a8ad"
+      },
+      "validation.csv": {
+        "expected_sha256": "2b58ad30457b9e4b901f346b3527bc5fbd46ddd93866ed9f699d599530114746",
+        "status": "identical",
+        "actual_sha256": "2b58ad30457b9e4b901f346b3527bc5fbd46ddd93866ed9f699d599530114746"
+      },
+      "interaction_histograms.npz": {
+        "expected_sha256": "82cc0eca8af57aa666e3de68f53334d203f8efa8d41968774c666650b5171dfa",
+        "status": "identical",
+        "actual_sha256": "82cc0eca8af57aa666e3de68f53334d203f8efa8d41968774c666650b5171dfa"
+      },
+      "paired_histograms.npz": {
+        "expected_sha256": "29f444fc309f1d7169fb9451212592299185c0db1e022efe237ff9400e9834f0",
+        "status": "identical",
+        "actual_sha256": "29f444fc309f1d7169fb9451212592299185c0db1e022efe237ff9400e9834f0"
+      },
+      "exact_verification.json": {
+        "expected_sha256": "1ffc46b134f1749db4cf485c1d78166d37197fd3aa547fb62c4be4badd874152",
+        "status": "identical",
+        "actual_sha256": "1ffc46b134f1749db4cf485c1d78166d37197fd3aa547fb62c4be4badd874152"
+      },
+      "interaction_summary.json": {
+        "expected_sha256": "d94dc1369b10c53f08526b45e1dfe20d2946e4c624ddcab5f07b133ec35e3a50",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "b8402b83dcf3dfc87313bffe4869488e5b52cde80766c613723d022904df22b5"
+      },
+      "summary.json": {
+        "expected_sha256": "1cdafab5b26685aa667725b9f45050c86ae643ab313276fbb355b924550cf8ed",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "b94f3f5d429c6f0dde77265bb0d20587de2be583f134edca9754ca428e032f0c"
+      }
+    },
+    "finished_utc": "2026-12-03T10:45:08Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XXIV",
+    "started_utc": "2026-12-03T10:43:58Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "lab.py"
+        ],
+        "exit": 0,
+        "seconds": 2.173
+      }
+    ],
+    "comparisons": {
+      "results.json": {
+        "expected_sha256": "68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "9443384b1a6f6db469cc1486a2ce409014605c1613ee0a26981367826b633a58"
+      },
+      "static_schedules.csv": {
+        "expected_sha256": "2332270be4b2f2f6464b7112c92fcc262b300a1a1755cc109906f0474c2e7a27",
+        "status": "identical",
+        "actual_sha256": "2332270be4b2f2f6464b7112c92fcc262b300a1a1755cc109906f0474c2e7a27"
+      },
+      "policy.csv": {
+        "expected_sha256": "cab00aa29561e8a1d3f22e171af185bc48f97919b416a8222fde632fed03e5e7",
+        "status": "identical",
+        "actual_sha256": "cab00aa29561e8a1d3f22e171af185bc48f97919b416a8222fde632fed03e5e7"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:01Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "XXI-R",
+    "started_utc": "2026-12-03T10:44:54Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "experiment.py"
+        ],
+        "exit": 0,
+        "seconds": 7.205
+      },
+      {
+        "command": [
+          "python",
+          "audit.py"
+        ],
+        "exit": 0,
+        "seconds": 1.619
+      },
+      {
+        "command": [
+          "python",
+          "extra_audit.py"
+        ],
+        "exit": 0,
+        "seconds": 1.168
+      },
+      {
+        "command": [
+          "python",
+          "audit.py"
+        ],
+        "input": "XX/grid.npz",
+        "input_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde",
+        "exit": 0
+      }
+    ],
+    "comparisons": {
+      "summary.json": {
+        "expected_sha256": "6d8b874a8e4e7952861cbfdea62b494df1e6cdd9da71d87ebc2a56d9301f4d00",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "b9423b2ceb053c6c5ff9a6d289a0a8b95232aa3099938b038a340739b11cccff"
+      },
+      "results.npz": {
+        "expected_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169",
+        "status": "identical",
+        "actual_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169"
+      }
+    },
+    "finished_utc": "2026-12-03T10:45:04Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "REPLAY",
+    "started_utc": "2026-12-03T10:44:01Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "historical_semantic_replay.py"
+        ],
+        "exit": 0,
+        "seconds": 0.114
+      }
+    ],
+    "comparisons": {
+      "historical_semantic_replay_results.json": {
+        "expected_sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+        "status": "equal_excluding_timing",
+        "actual_sha256": "3f9003e0691f2b4181954ba3475e3212134f5b22a84e1c32df0ea9371de1a58c"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:01Z",
+    "status": "REPRODUCED"
+  },
+  {
+    "experiment": "CYCLO",
+    "started_utc": "2026-12-03T10:44:01Z",
+    "steps": [
+      {
+        "command": [
+          "python",
+          "model_luster.py"
+        ],
+        "exit": 0,
+        "seconds": 0.032
+      }
+    ],
+    "comparisons": {
+      "wyniki-modelu.json": {
+        "expected_sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+        "status": "identical",
+        "actual_sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+      }
+    },
+    "finished_utc": "2026-12-03T10:44:01Z",
+    "status": "REPRODUCED"
+  }
+]

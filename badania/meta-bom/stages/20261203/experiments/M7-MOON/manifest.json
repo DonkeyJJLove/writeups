@@ -1,0 +1,34 @@
+{
+  "experiment_id": "M7-MOON",
+  "title": "Próba godzinowa M7 na MOON",
+  "thread_id": "TRANSAKCJE",
+  "source_date": "2026-11-29",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-M7-MOON-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "odczyt-aktywow-github.json",
+      "id": "A-144c7b52de44a637de711795c9f8363ee3a7fe7a3f7ec00b4367b51d80e32b2d",
+      "sha256": "144c7b52de44a637de711795c9f8363ee3a7fe7a3f7ec00b4367b51d80e32b2d",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "przeglad-zakresu.json",
+      "id": "A-9c80d685c56df5c622c571d7daeeb941ed05e1ea7cec91bccb72e74a10fa760e",
+      "sha256": "9c80d685c56df5c622c571d7daeeb941ed05e1ea7cec91bccb72e74a10fa760e",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "DANE-I-ODTWORZENIE.md",
+      "id": "A-a1492b0a479f70123b95a2c49d88ef2cf52be4cd29cc3317d3fc7e976c4ee812",
+      "sha256": "a1492b0a479f70123b95a2c49d88ef2cf52be4cd29cc3317d3fc7e976c4ee812",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+}

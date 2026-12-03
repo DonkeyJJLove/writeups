@@ -4,6 +4,10 @@
 
 `badania/` jest głównym archiwum **living research** repozytorium. Zawiera raporty PDF, wyniki eksperymentów, pakiety reprodukcyjne, kod oraz wyspecjalizowane poddrzewa. Ten README jest **indeksem nawigacyjnym**: krótkie opisy wynikają z tytułów i roli plików w repo; status dowodowy znajduje się w samych badaniach.
 
+## Meta-BOM i geometria luster
+
+[Katalog doświadczeń do 3 grudnia 2026](./meta-bom/stages/20261203/) · [Writeup](../artykuły/meta-bom-archiwum-20261203/).
+
 ## Heuristic Causal Lab 4.3.3 — scaffolding semantyczny
 
 [Writeup wynikowy](./heuristic-causal-lab-final-4.3/SEMANTIC_SCAFFOLDING_WRITEUP.md) opisuje wpływ zamrożonego kontekstu na zachowanie agenta bez treningu modelu. [Od znaku do sterowania](./heuristic-causal-lab-final-4.3/SEMANTIC_ENCODING_FROM_SIGN_TO_CONTROL.md) rozwija tę linię w stronę kodowania semantyki, relewancji, atomowej mediany semantycznej i architektury przejścia od reprezentacji tekstowej do kontrolowanego działania. W serii 10 240 epizodów safe_success wyniósł 21,52% dla author_raw i 6,86% dla aktywnej kontroli. Przewaga względna nie oznacza spełnienia progu użyteczności: formalny werdykt pozostaje negatywny.

@@ -1,0 +1,69 @@
+{
+  "stage_id": "20261203",
+  "version": "v1",
+  "thread_id": "KATALOG",
+  "scope": "Świadectwa katalogu i kontrola publikacji",
+  "artifacts": [
+    {
+      "name": "MSB-20261130T211357Z.zip",
+      "sha256": "dc4b7b72fa4af88c9a63e7356afde29fb626dda1c58925eee0b21f0307d41079",
+      "artifact_id": "A-dc4b7b72fa4af88c9a63e7356afde29fb626dda1c58925eee0b21f0307d41079",
+      "bytes": 566111,
+      "experiment_id": "MSB-R1",
+      "thread_id": "KATALOG",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-30",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Prywatny checkpoint zawiera informacje o środowisku operatora."
+    },
+    {
+      "name": "moon-evidence.zip",
+      "sha256": "81494117724aae3727cad828a258f4520868b1f133fcc66dfbe9759adb49fccc",
+      "artifact_id": "A-81494117724aae3727cad828a258f4520868b1f133fcc66dfbe9759adb49fccc",
+      "bytes": 29974,
+      "experiment_id": "MSB-MOON",
+      "thread_id": "KATALOG",
+      "source": "Potwierdzony eksport MOON",
+      "source_date": "2026-12-03",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Prywatny eksport stanowiska z checkpointami lub historycznymi dystrybucjami. Kopię zachowano w archiwum operatora."
+    },
+    {
+      "name": "MetaBOM_ARTEX_Chrome_2a2169a42513-metryki.json",
+      "sha256": "358568b89957c9af7ed59b270796fe6032c111545572ef51623f18b187b7d322",
+      "artifact_id": "A-358568b89957c9af7ed59b270796fe6032c111545572ef51623f18b187b7d322",
+      "bytes": 151,
+      "experiment_id": "MSB-MOON",
+      "thread_id": "KATALOG",
+      "source": "Pochodna z wybranymi licznikami, MOON",
+      "source_date": "2026-12-03",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "derived_from": {
+        "sha256": "a12dffaf8bcd1366c9a5c7f88bd6c588b28690c49766b88909d43ea473795c50",
+        "container_sha256": "81494117724aae3727cad828a258f4520868b1f133fcc66dfbe9759adb49fccc"
+      },
+      "storage_path": "files/MSB-MOON/MetaBOM_ARTEX_Chrome_2a2169a42513-metryki.json"
+    },
+    {
+      "name": "MSB-NEXCOL-20261202-metryki.json",
+      "sha256": "1c0ce35c0329e40df991391f64dd4a1623fffc2fb8528a02eac54040fd08de05",
+      "artifact_id": "A-1c0ce35c0329e40df991391f64dd4a1623fffc2fb8528a02eac54040fd08de05",
+      "bytes": 115,
+      "experiment_id": "MSB-MOON",
+      "thread_id": "KATALOG",
+      "source": "Pochodna z wybranymi licznikami, MOON",
+      "source_date": "2026-12-03",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "derived_from": {
+        "sha256": "4d920139143d1fe5157ab50dbbb8adc55f79a59a6437b1e37c52dc02d3abde35",
+        "container_sha256": "81494117724aae3727cad828a258f4520868b1f133fcc66dfbe9759adb49fccc"
+      },
+      "storage_path": "files/MSB-MOON/MSB-NEXCOL-20261202-metryki.json"
+    }
+  ],
+  "origins_note": "THREAD_ID to identyfikator grupy badawczej; poszczególne rozmowy mają odrębne pochodzenie w prywatnym rejestrze."
+}

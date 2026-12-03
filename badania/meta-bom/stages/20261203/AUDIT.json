@@ -1,0 +1,35 @@
+{
+  "stage": "20261203",
+  "known_source_refs": {
+    "writeups": {
+      "commit": "0eb1d0dfddc7fd0f825b1afd45a09fccc1426a0e",
+      "tree": "d2b73ffa945d0372d85d033f30e03c77f13c9ec1"
+    },
+    "meta-bom-ai": {
+      "commit": "3a6fe606381ac192cfc358d4f7a5f8df6374ac54",
+      "tree": "d979c26a453b7372f111df76e9692955238dcc1d"
+    },
+    "meta-bom-ai-transactions": {
+      "commit": "ddb21ae2afa7d5e68ef5b4dc46860e09307adb73",
+      "tree": "2e5b722b9ecd348292bb686c173307cf1d034693"
+    }
+  },
+  "sources": 153,
+  "unique_source_hashes": 147,
+  "research_groups": 12,
+  "eligible_experiments_or_campaigns": 62,
+  "supporting_collections": 8,
+  "records_with_permission_restrictions": 26,
+  "experiment_rechecks": 27,
+  "fully_reproduced_in_scoped_rechecks": 24,
+  "partial_rechecks": [
+    "III",
+    "XIII",
+    "XVI"
+  ],
+  "previous_release_assets_downloaded": 17,
+  "previous_release_bytes_downloaded": 13063358434,
+  "public_scope_complete": false,
+  "original_chat_completeness": "partial: explicit originating thread when exposed, otherwise source families",
+  "unique_chat_ids_with_direct_source_binding": 5
+}

@@ -1,0 +1,28 @@
+{
+  "experiment_id": "LIC-OWNER",
+  "title": "Warunki użycia źródeł",
+  "thread_id": "PROTOKOLY",
+  "source_date": "2026-11-30",
+  "kind": "supporting_material",
+  "original_run_id": "RUN-LIC-OWNER-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "meta-bom-ai-LICENSE.md",
+      "id": "A-9135cb62f617a8e85f59f6b135adeaf2d6fb42a2cfcee2f7ed21f59fcd4961a4",
+      "sha256": "9135cb62f617a8e85f59f6b135adeaf2d6fb42a2cfcee2f7ed21f59fcd4961a4",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "meta-bom-ai-transactions-LICENSE.md",
+      "id": "A-3e21b213cc9f8caff5bfea00746d22b2b4677748b296725c5427859cdfd00e3c",
+      "sha256": "3e21b213cc9f8caff5bfea00746d22b2b4677748b296725c5427859cdfd00e3c",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+}

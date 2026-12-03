@@ -1,0 +1,22 @@
+{
+  "experiment_id": "TX-STAGING",
+  "title": "Historyczne dystrybucje i kandydaci kodu",
+  "thread_id": "TRANSAKCJE",
+  "source_date": "2026-12-03",
+  "kind": "supporting_material",
+  "original_run_id": "RUN-TX-STAGING-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "moon-staging.zip",
+      "id": "A-5a52f4fa01aee3668b98b9aeb50501bdfb3a7187b913879aacf843ea72a14397",
+      "sha256": "5a52f4fa01aee3668b98b9aeb50501bdfb3a7187b913879aacf843ea72a14397",
+      "publication": "PUBLICATION_RESTRICTED"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+}

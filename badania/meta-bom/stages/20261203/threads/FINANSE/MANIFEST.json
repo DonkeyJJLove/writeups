@@ -1,0 +1,63 @@
+{
+  "stage_id": "20261203",
+  "version": "v1",
+  "thread_id": "FINANSE",
+  "scope": "Mutacje dyspozycji finansowych",
+  "artifacts": [
+    {
+      "name": "wyniki_symulacji.json",
+      "sha256": "08e0f3125399f2d05fd37a78b0483e68e2f8ab55cbb0ee874694d5ec5ef4eabd",
+      "artifact_id": "A-08e0f3125399f2d05fd37a78b0483e68e2f8ab55cbb0ee874694d5ec5ef4eabd",
+      "bytes": 4956,
+      "experiment_id": "FIN-MUT",
+      "thread_id": "FINANSE",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "source_version": "1",
+      "storage_path": "files/FIN-MUT/wyniki_symulacji.json"
+    },
+    {
+      "name": "RAPORT.txt",
+      "sha256": "06d9e365391efde10391302a17a439bd0d027aa4b8969158e24f6c9319d88dcb",
+      "artifact_id": "A-06d9e365391efde10391302a17a439bd0d027aa4b8969158e24f6c9319d88dcb",
+      "bytes": 7629,
+      "experiment_id": "FIN-MUT",
+      "thread_id": "FINANSE",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "source_version": "1",
+      "storage_path": "files/FIN-MUT/RAPORT.txt"
+    },
+    {
+      "name": "simulate.py",
+      "sha256": "b31988553b138148d1d4edf622fd2e8d270025266a28c7a3df676427da5c222c",
+      "artifact_id": "A-b31988553b138148d1d4edf622fd2e8d270025266a28c7a3df676427da5c222c",
+      "bytes": 6101,
+      "experiment_id": "FIN-MUT",
+      "thread_id": "FINANSE",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/FIN-MUT/simulate.py"
+    },
+    {
+      "name": "badanie_mutacji_semantycznych_finanse_2026-11-28.zip",
+      "sha256": "bdadaa87746161454f2c0394802b71c5a4379fcc5137f523960410534231e704",
+      "artifact_id": "A-bdadaa87746161454f2c0394802b71c5a4379fcc5137f523960410534231e704",
+      "bytes": 11080,
+      "experiment_id": "FIN-MUT",
+      "thread_id": "FINANSE",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-28",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "storage_path": "files/FIN-MUT/badanie_mutacji_semantycznych_finanse_2026-11-28.zip"
+    }
+  ],
+  "origins_note": "THREAD_ID to identyfikator grupy badawczej; poszczególne rozmowy mają odrębne pochodzenie w prywatnym rejestrze."
+}

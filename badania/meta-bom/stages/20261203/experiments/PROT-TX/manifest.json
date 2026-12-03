@@ -1,0 +1,28 @@
+{
+  "experiment_id": "PROT-TX",
+  "title": "Pierwotne protokoły i polecenia · TX",
+  "thread_id": "PROTOKOLY",
+  "source_date": "2026-11-29",
+  "kind": "supporting_material",
+  "original_run_id": "RUN-PROT-TX-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Metaprompt_Meta_BOM_AI_autoryzacja_transakcji(1).md",
+      "id": "A-58f153c402188823937f8933857e15408686d34dd6e4c41f57f0b7111302456b",
+      "sha256": "58f153c402188823937f8933857e15408686d34dd6e4c41f57f0b7111302456b",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Metaprompt_Meta_BOM_AI_autoryzacja_transakcji.md",
+      "id": "A-58f153c402188823937f8933857e15408686d34dd6e4c41f57f0b7111302456b",
+      "sha256": "58f153c402188823937f8933857e15408686d34dd6e4c41f57f0b7111302456b",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+}

@@ -1,0 +1,22 @@
+{
+  "experiment_id": "TX-1M-120",
+  "title": "Milion przypadków po zmianie wersji",
+  "thread_id": "TRANSAKCJE",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-TX-1M-120-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Meta_BOM_AI_1_2_0_milion_wierszy.zip",
+      "id": "A-662511f4733e615c8c6822fce32e89c4e08a5aba14ade8403044c77431edd383",
+      "sha256": "662511f4733e615c8c6822fce32e89c4e08a5aba14ade8403044c77431edd383",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+}

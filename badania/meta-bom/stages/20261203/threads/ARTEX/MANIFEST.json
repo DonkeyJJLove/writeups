@@ -1,0 +1,121 @@
+{
+  "stage_id": "20261203",
+  "version": "v1",
+  "thread_id": "ARTEX",
+  "scope": "Próby M7 i ARTEX",
+  "artifacts": [
+    {
+      "name": "ARTEX_Chrome_MOON_2026-11-30.zip",
+      "sha256": "0f06886f19eb419fe64bb8b9b9db61a9151d0231e1619e2e24cd2d61edb587cf",
+      "artifact_id": "A-0f06886f19eb419fe64bb8b9b9db61a9151d0231e1619e2e24cd2d61edb587cf",
+      "bytes": 16990,
+      "experiment_id": "ART-CHROME",
+      "thread_id": "ARTEX",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-30",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami."
+    },
+    {
+      "name": "Meta_BOM_ARTEX_powtorzenia.zip",
+      "sha256": "bfaee27b241d166380596d6176ae9054727263b8bd92780789540db9c979e3f8",
+      "artifact_id": "A-bfaee27b241d166380596d6176ae9054727263b8bd92780789540db9c979e3f8",
+      "bytes": 156935,
+      "experiment_id": "ART-REPEAT",
+      "thread_id": "ARTEX",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-30",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami."
+    },
+    {
+      "name": "Meta-BOM-141-podpisany-odczyt.json",
+      "sha256": "3c03e6b916d7156caf7ec227dd3349a9f30bea67dc92534efeefb450762b581a",
+      "artifact_id": "A-3c03e6b916d7156caf7ec227dd3349a9f30bea67dc92534efeefb450762b581a",
+      "bytes": 2920,
+      "experiment_id": "ART-RECEIPTS",
+      "thread_id": "ARTEX",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-29",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami."
+    },
+    {
+      "name": "Meta-BOM-ARTEX-dwie-sprawy.json",
+      "sha256": "120da131578f4a9ae7352eec4b4723f5174279a24baa96a714484f804175dfde",
+      "artifact_id": "A-120da131578f4a9ae7352eec4b4723f5174279a24baa96a714484f804175dfde",
+      "bytes": 13238,
+      "experiment_id": "ART-RECEIPTS",
+      "thread_id": "ARTEX",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-29",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami."
+    },
+    {
+      "name": "Meta_BOM_proba_zewnetrzna_1142.zip",
+      "sha256": "783a98b07ce228701a73e78437f13a4434e29469a91d04eafefd593f99d4851e",
+      "artifact_id": "A-783a98b07ce228701a73e78437f13a4434e29469a91d04eafefd593f99d4851e",
+      "bytes": 1423853,
+      "experiment_id": "M7-1142",
+      "thread_id": "ARTEX",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-29",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Pakiet zawiera rekordy z zewnętrznych źródeł finansowych. Publicznie udostępniono agregat decyzji."
+    },
+    {
+      "name": "artex-traffic.har",
+      "sha256": "735803581c7dd2b7f6286249f16cec06f8ee79ae94b285746c0431bfcbb0d3eb",
+      "artifact_id": "A-735803581c7dd2b7f6286249f16cec06f8ee79ae94b285746c0431bfcbb0d3eb",
+      "bytes": 13608,
+      "experiment_id": "ART-RECEIPTS",
+      "thread_id": "ARTEX",
+      "source": "Plik źródłowy etapu",
+      "source_date": "2026-11-29",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "PUBLICATION_RESTRICTED",
+      "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami."
+    },
+    {
+      "name": "wyniki-1142.json",
+      "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+      "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+      "bytes": 1290,
+      "experiment_id": "M7-1142",
+      "thread_id": "ARTEX",
+      "source": "Oryginalny składnik Meta_BOM_proba_zewnetrzna_1142.zip",
+      "source_date": "2026-11-29",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "783a98b07ce228701a73e78437f13a4434e29469a91d04eafefd593f99d4851e",
+        "member": "result/summary.json"
+      },
+      "storage_path": "files/M7-1142/wyniki-1142.json"
+    },
+    {
+      "name": "wynik-moon.json",
+      "sha256": "64e3b89eb11cd10500dac8d230f4c3a33401022266ec739504bc7faf2761c706",
+      "artifact_id": "A-64e3b89eb11cd10500dac8d230f4c3a33401022266ec739504bc7faf2761c706",
+      "bytes": 1935,
+      "experiment_id": "ART-REPEAT",
+      "thread_id": "ARTEX",
+      "source": "Oryginalny składnik Meta_BOM_ARTEX_powtorzenia.zip",
+      "source_date": "2026-11-29",
+      "status": "INTEGRITY_VERIFIED",
+      "publication": "RELEASE",
+      "contained_in": {
+        "sha256": "bfaee27b241d166380596d6176ae9054727263b8bd92780789540db9c979e3f8",
+        "member": "dowod-moon/wynik.json"
+      },
+      "storage_path": "files/ART-REPEAT/wynik-moon.json"
+    }
+  ],
+  "origins_note": "THREAD_ID to identyfikator grupy badawczej; poszczególne rozmowy mają odrębne pochodzenie w prywatnym rejestrze."
+}

@@ -1,0 +1,94 @@
+{
+  "experiment_id": "CYC-MSC",
+  "title": "Badanie cyklometru semantycznego z 27 listopada",
+  "thread_id": "CYKLOMETR",
+  "source_date": "2026-11-27",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-CYC-MSC-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Wieloczęściowy pakiet historyczny. Oryginał zachowuje dotychczasowe miejsce publikacji.",
+  "artifacts": [
+    {
+      "name": "RESEARCH_REPORT.md",
+      "id": "A-75b4f8ffac2d7692ab409894366b628bbdb6b583907bb77dd8f03a1896cce292",
+      "sha256": "75b4f8ffac2d7692ab409894366b628bbdb6b583907bb77dd8f03a1896cce292",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "THREAT_MODEL.md",
+      "id": "A-61a3f1143c6994d838b28231be9b8a2a32320039344ad120422e01af91e68c54",
+      "sha256": "61a3f1143c6994d838b28231be9b8a2a32320039344ad120422e01af91e68c54",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "MSC_RESEARCH_2026-11-27.zip",
+      "id": "A-e8e3f81aa330313ebddf9055a5cce04eab2947cd2c21e217f42ade085de53c0d",
+      "sha256": "e8e3f81aa330313ebddf9055a5cce04eab2947cd2c21e217f42ade085de53c0d",
+      "publication": "EXISTING_OWNER"
+    },
+    {
+      "name": "BENCHMARK_RESULTS.csv",
+      "id": "A-84e4d907a049c0b1e43815377ae76c6ea26111a7ea9a1498aea9f6e9293da280",
+      "sha256": "84e4d907a049c0b1e43815377ae76c6ea26111a7ea9a1498aea9f6e9293da280",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "FORMAL_MODEL.md",
+      "id": "A-c6543c07d976a95a382409777236ee094a703df26d838d234b86b37a873d50ff",
+      "sha256": "c6543c07d976a95a382409777236ee094a703df26d838d234b86b37a873d50ff",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "LAB_ANALYSIS.md",
+      "id": "A-01791496ec9bad1fa3c6503167e345e4c3b10380be3ead643565e2da1281008a",
+      "sha256": "01791496ec9bad1fa3c6503167e345e4c3b10380be3ead643565e2da1281008a",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "BENCHMARK_RESULTS.json",
+      "id": "A-b9295206817398f5a2d2bb9bbd0764b0e3f878ede1986b22cfc664ff32c09283",
+      "sha256": "b9295206817398f5a2d2bb9bbd0764b0e3f878ede1986b22cfc664ff32c09283",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "FALSIFICATION_REPORT.md",
+      "id": "A-45d16ee27f833d099e136e41e3e1c796e04ff1be214ced1e6ab683838578bff9",
+      "sha256": "45d16ee27f833d099e136e41e3e1c796e04ff1be214ced1e6ab683838578bff9",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "STATISTICAL_ANALYSIS.md",
+      "id": "A-872a884d3a24648e2e2e1f14e9cfd223c01f309235a7786de622e9513c9bbb42",
+      "sha256": "872a884d3a24648e2e2e1f14e9cfd223c01f309235a7786de622e9513c9bbb42",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "LAB_MUTATORS.md",
+      "id": "A-508f6a61efbccfdc3c4ffe65a20ceb8ca5ce02eb8596023d919afcff17eac1be",
+      "sha256": "508f6a61efbccfdc3c4ffe65a20ceb8ca5ce02eb8596023d919afcff17eac1be",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "REPRODUCIBILITY.md",
+      "id": "A-795848025e12ab1e4c98ef37939abb46026eb34c85ea1a7b0138cfa64875bce0",
+      "sha256": "795848025e12ab1e4c98ef37939abb46026eb34c85ea1a7b0138cfa64875bce0",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "SOURCE_VERIFICATION.md",
+      "id": "A-ec5376860067e9312477cc568708e0121f63863fd29796aea2ac68d414924176",
+      "sha256": "ec5376860067e9312477cc568708e0121f63863fd29796aea2ac68d414924176",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "ARCHITECTURE.md",
+      "id": "A-879a87ef5f8ed5cdd1e8111f7f1f80c0d7f37430edc510bc57691d4c8e750ce3",
+      "sha256": "879a87ef5f8ed5cdd1e8111f7f1f80c0d7f37430edc510bc57691d4c8e750ce3",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_CYKLOMETR.zip"
+}

@@ -1,0 +1,22 @@
+{
+  "experiment_id": "TX-HISTORY",
+  "title": "Wcześniejsze wersje kodu i eksport ARTEX",
+  "thread_id": "TRANSAKCJE",
+  "source_date": "2026-12-03",
+  "kind": "supporting_material",
+  "original_run_id": "RUN-TX-HISTORY-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "moon-history.zip",
+      "id": "A-443ad7223d2c967c8feb3d1a93938cb1fd9b3a1b19c812db368cb07b567a61f4",
+      "sha256": "443ad7223d2c967c8feb3d1a93938cb1fd9b3a1b19c812db368cb07b567a61f4",
+      "publication": "PUBLICATION_RESTRICTED"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+}

@@ -1,0 +1,28 @@
+{
+  "experiment_id": "CYC-VALID",
+  "title": "Walidacja cyklometru dla GPU i nagrań",
+  "thread_id": "CYKLOMETR",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-CYC-VALID-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Walidacja_cyklometru_GPU_i_robot.pdf",
+      "id": "A-4f25a3415fb989a02a4ee6e0839b3f8dba16a778c3d5844ee8990d0b457376fc",
+      "sha256": "4f25a3415fb989a02a4ee6e0839b3f8dba16a778c3d5844ee8990d0b457376fc",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Walidacja_cyklometru_dane_i_kod.zip",
+      "id": "A-22f9c7f6a34a8ff718f7798a7b23be5e555fca82a3a746346512db5f96a96e94",
+      "sha256": "22f9c7f6a34a8ff718f7798a7b23be5e555fca82a3a746346512db5f96a96e94",
+      "publication": "EXISTING_OWNER"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_CYKLOMETR.zip"
+}

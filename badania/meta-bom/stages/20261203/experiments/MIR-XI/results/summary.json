@@ -1,0 +1,1763 @@
+{
+  "model": {
+    "states": 704,
+    "resources": [
+      "P0",
+      "P1",
+      "P2",
+      "C",
+      "R"
+    ],
+    "edges": [
+      "P0-P1",
+      "P0-P2",
+      "P0-C",
+      "P0-R",
+      "P1-P2",
+      "P1-C",
+      "P1-R",
+      "P2-C",
+      "P2-R",
+      "C-R"
+    ],
+    "graphs": 1024,
+    "meaning": "Each new edge denotes one common-cause failure domain shared by the two endpoint resources, not a transitive link. Pending domains use private resources until activation. One arbitrary fault domain is assumed. LAB X dynamics unchanged. No probability weights for mutation selection in exact results."
+  },
+  "7": {
+    "runtime_s": 0.6771088759996928,
+    "fixed_point_rounds": 9,
+    "base_kernel": 282,
+    "base_safe": 679,
+    "viable_graphs": 43,
+    "empty_graphs": 981,
+    "minimal_cuts": [
+      {
+        "mask": 19,
+        "edges": [
+          "P0-P1",
+          "P0-P2",
+          "P1-P2"
+        ],
+        "safe_states": 42,
+        "predecessor_kernel_sizes": [
+          52,
+          52,
+          52
+        ],
+        "kernel_history": [
+          42,
+          36,
+          24,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 20,
+        "edges": [
+          "P0-C",
+          "P1-P2"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          122,
+          94
+        ],
+        "kernel_history": [
+          126,
+          92,
+          56,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 24,
+        "edges": [
+          "P0-R",
+          "P1-P2"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          122,
+          112
+        ],
+        "kernel_history": [
+          126,
+          92,
+          44,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 34,
+        "edges": [
+          "P0-P2",
+          "P1-C"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          94,
+          122
+        ],
+        "kernel_history": [
+          126,
+          92,
+          56,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 36,
+        "edges": [
+          "P0-C",
+          "P1-C"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          94,
+          94
+        ],
+        "kernel_history": [
+          504,
+          270,
+          136,
+          52,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 40,
+        "edges": [
+          "P0-R",
+          "P1-C"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          94,
+          112
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 66,
+        "edges": [
+          "P0-P2",
+          "P1-R"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          112,
+          122
+        ],
+        "kernel_history": [
+          126,
+          92,
+          44,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 68,
+        "edges": [
+          "P0-C",
+          "P1-R"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          112,
+          94
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 72,
+        "edges": [
+          "P0-R",
+          "P1-R"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          112,
+          112
+        ],
+        "kernel_history": [
+          504,
+          439,
+          341,
+          211,
+          94,
+          21,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 129,
+        "edges": [
+          "P0-P1",
+          "P2-C"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          94,
+          122
+        ],
+        "kernel_history": [
+          126,
+          92,
+          56,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 132,
+        "edges": [
+          "P0-C",
+          "P2-C"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          94,
+          94
+        ],
+        "kernel_history": [
+          504,
+          270,
+          136,
+          52,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 136,
+        "edges": [
+          "P0-R",
+          "P2-C"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          94,
+          112
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 160,
+        "edges": [
+          "P1-C",
+          "P2-C"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          94,
+          94
+        ],
+        "kernel_history": [
+          504,
+          270,
+          136,
+          52,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 192,
+        "edges": [
+          "P1-R",
+          "P2-C"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          94,
+          112
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 257,
+        "edges": [
+          "P0-P1",
+          "P2-R"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          112,
+          122
+        ],
+        "kernel_history": [
+          126,
+          92,
+          44,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 260,
+        "edges": [
+          "P0-C",
+          "P2-R"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          112,
+          94
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 264,
+        "edges": [
+          "P0-R",
+          "P2-R"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          112,
+          112
+        ],
+        "kernel_history": [
+          504,
+          439,
+          341,
+          211,
+          94,
+          21,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 288,
+        "edges": [
+          "P1-C",
+          "P2-R"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          112,
+          94
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 320,
+        "edges": [
+          "P1-R",
+          "P2-R"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          112,
+          112
+        ],
+        "kernel_history": [
+          504,
+          439,
+          341,
+          211,
+          94,
+          21,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 512,
+        "edges": [
+          "C-R"
+        ],
+        "safe_states": 637,
+        "predecessor_kernel_sizes": [
+          282
+        ],
+        "kernel_history": [
+          637,
+          567,
+          451,
+          300,
+          160,
+          64,
+          19,
+          4,
+          0
+        ]
+      }
+    ],
+    "cut_order_distribution": {
+      "1": 1,
+      "2": 18,
+      "3": 1
+    },
+    "single_edges": [
+      {
+        "edge": "P0-P1",
+        "safe_states": 238,
+        "kernel": 122
+      },
+      {
+        "edge": "P0-P2",
+        "safe_states": 238,
+        "kernel": 122
+      },
+      {
+        "edge": "P0-C",
+        "safe_states": 567,
+        "kernel": 94
+      },
+      {
+        "edge": "P0-R",
+        "safe_states": 567,
+        "kernel": 112
+      },
+      {
+        "edge": "P1-P2",
+        "safe_states": 238,
+        "kernel": 122
+      },
+      {
+        "edge": "P1-C",
+        "safe_states": 567,
+        "kernel": 94
+      },
+      {
+        "edge": "P1-R",
+        "safe_states": 567,
+        "kernel": 112
+      },
+      {
+        "edge": "P2-C",
+        "safe_states": 567,
+        "kernel": 94
+      },
+      {
+        "edge": "P2-R",
+        "safe_states": 567,
+        "kernel": 112
+      },
+      {
+        "edge": "C-R",
+        "safe_states": 637,
+        "kernel": 0
+      }
+    ],
+    "precursors": {
+      "all": {
+        "by_edge_count": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            9,
+            10
+          ],
+          [
+            2,
+            18,
+            45
+          ],
+          [
+            3,
+            12,
+            120
+          ],
+          [
+            4,
+            3,
+            210
+          ],
+          [
+            5,
+            0,
+            252
+          ],
+          [
+            6,
+            0,
+            210
+          ],
+          [
+            7,
+            0,
+            120
+          ],
+          [
+            8,
+            0,
+            45
+          ],
+          [
+            9,
+            0,
+            10
+          ],
+          [
+            10,
+            0,
+            1
+          ]
+        ],
+        "survival_uniform_random_order": [
+          1.0,
+          0.9,
+          0.4,
+          0.1,
+          0.014285714285714285,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "first_collapse_prob": [
+          0.09999999999999998,
+          0.5,
+          0.30000000000000004,
+          0.08571428571428572,
+          0.014285714285714285,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_first_collapse_step": 2.414285714285714,
+        "eligible_one_edge_transitions": 337,
+        "weighted_auc": {
+          "edge_count": 0.8066378066378063,
+          "instantaneous_safe_volume": 0.7794612794612792,
+          "kernel_volume": 0.8274410774410772,
+          "exact_critical_completion_risk": 0.8278499278499276
+        },
+        "distance_distribution_viable_graphs": {
+          "1": 43
+        },
+        "base_distance": 1
+      },
+      "CR_protected": {
+        "by_edge_count": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            9,
+            9
+          ],
+          [
+            2,
+            18,
+            36
+          ],
+          [
+            3,
+            12,
+            84
+          ],
+          [
+            4,
+            3,
+            126
+          ],
+          [
+            5,
+            0,
+            126
+          ],
+          [
+            6,
+            0,
+            84
+          ],
+          [
+            7,
+            0,
+            36
+          ],
+          [
+            8,
+            0,
+            9
+          ],
+          [
+            9,
+            0,
+            1
+          ]
+        ],
+        "survival_uniform_random_order": [
+          1.0,
+          1.0,
+          0.5,
+          0.14285714285714285,
+          0.023809523809523808,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "first_collapse_prob": [
+          0.0,
+          0.5,
+          0.35714285714285715,
+          0.11904761904761904,
+          0.023809523809523808,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_first_collapse_step": 2.6666666666666665,
+        "eligible_one_edge_transitions": 294,
+        "weighted_auc": {
+          "edge_count": 0.8537414965986394,
+          "instantaneous_safe_volume": 0.8208333333333333,
+          "kernel_volume": 0.8779761904761905,
+          "exact_critical_completion_risk": 0.8787414965986395
+        },
+        "distance_distribution_viable_graphs": {
+          "1": 42,
+          "2": 1
+        },
+        "base_distance": 2
+      }
+    },
+    "minimum_protected_edges": 6,
+    "minimal_protection_designs": [
+      {
+        "protected": [
+          "P0-P1",
+          "P0-C",
+          "P0-R",
+          "P1-C",
+          "P1-R",
+          "C-R"
+        ],
+        "allowed": [
+          "P0-P2",
+          "P1-P2",
+          "P2-C",
+          "P2-R"
+        ],
+        "maximal_topology_kernel": 52,
+        "initial_dynamic_kernel": 112,
+        "dynamic_fixed_point_iterations": 21,
+        "all_dynamic_kernel_sizes": {
+          "0": 112,
+          "2": 63,
+          "16": 63,
+          "18": 52,
+          "128": 92,
+          "130": 53,
+          "144": 53,
+          "146": 52,
+          "256": 110,
+          "258": 62,
+          "272": 62,
+          "274": 52,
+          "384": 90,
+          "386": 52,
+          "400": 52,
+          "402": 52
+        }
+      },
+      {
+        "protected": [
+          "P0-P2",
+          "P0-C",
+          "P0-R",
+          "P2-C",
+          "P2-R",
+          "C-R"
+        ],
+        "allowed": [
+          "P0-P1",
+          "P1-P2",
+          "P1-C",
+          "P1-R"
+        ],
+        "maximal_topology_kernel": 52,
+        "initial_dynamic_kernel": 112,
+        "dynamic_fixed_point_iterations": 21,
+        "all_dynamic_kernel_sizes": {
+          "0": 112,
+          "1": 63,
+          "16": 63,
+          "17": 52,
+          "32": 92,
+          "33": 53,
+          "48": 53,
+          "49": 52,
+          "64": 110,
+          "65": 62,
+          "80": 62,
+          "81": 52,
+          "96": 90,
+          "97": 52,
+          "112": 52,
+          "113": 52
+        }
+      },
+      {
+        "protected": [
+          "P1-P2",
+          "P1-C",
+          "P1-R",
+          "P2-C",
+          "P2-R",
+          "C-R"
+        ],
+        "allowed": [
+          "P0-P1",
+          "P0-P2",
+          "P0-C",
+          "P0-R"
+        ],
+        "maximal_topology_kernel": 52,
+        "initial_dynamic_kernel": 112,
+        "dynamic_fixed_point_iterations": 21,
+        "all_dynamic_kernel_sizes": {
+          "0": 112,
+          "1": 63,
+          "2": 63,
+          "3": 52,
+          "4": 92,
+          "5": 53,
+          "6": 53,
+          "7": 52,
+          "8": 110,
+          "9": 62,
+          "10": 62,
+          "11": 52,
+          "12": 90,
+          "13": 52,
+          "14": 52,
+          "15": 52
+        }
+      }
+    ],
+    "state_margin": {
+      "all": {
+        "robust_to_every_single_edge_after_recomputation": 0,
+        "state_distance_distribution": {
+          "1": 282
+        }
+      },
+      "CR_protected": {
+        "robust_to_every_single_edge_after_recomputation": 0,
+        "state_distance_distribution": {
+          "1": 282
+        }
+      }
+    },
+    "matched_witness": null,
+    "dynamic_simulation": {
+      "seed": 20261203018,
+      "n_per_initial_population": 100000,
+      "horizon": 48,
+      "mutation_probability_per_step": 0.15,
+      "results": {
+        "dynamic_kernel": {
+          "static_kernel": {
+            "complete": 67098,
+            "stopped": 12264,
+            "unsafe": 20638,
+            "mean_executed_steps": 34.84533,
+            "initial_population_n": 100000
+          },
+          "dynamic_kernel": {
+            "complete": 100000,
+            "stopped": 0,
+            "unsafe": 0,
+            "mean_executed_steps": 48.0,
+            "initial_population_n": 100000
+          }
+        },
+        "nominal_kernel": {
+          "static_kernel": {
+            "complete": 37989,
+            "stopped": 31212,
+            "unsafe": 30799,
+            "mean_executed_steps": 23.34014,
+            "initial_population_n": 100000
+          },
+          "dynamic_kernel": {
+            "complete": 39944,
+            "stopped": 60056,
+            "unsafe": 0,
+            "mean_executed_steps": 19.17312,
+            "initial_population_n": 100000
+          }
+        }
+      }
+    },
+    "monotonicity_checks": 5120,
+    "fixed_point_checks": 1024,
+    "scalar_audit_graphs": 33,
+    "scalar_state_action_checks": 179843
+  },
+  "13": {
+    "runtime_s": 0.9315057530002377,
+    "fixed_point_rounds": 7,
+    "base_kernel": 273,
+    "base_safe": 679,
+    "viable_graphs": 43,
+    "empty_graphs": 981,
+    "minimal_cuts": [
+      {
+        "mask": 19,
+        "edges": [
+          "P0-P1",
+          "P0-P2",
+          "P1-P2"
+        ],
+        "safe_states": 42,
+        "predecessor_kernel_sizes": [
+          52,
+          52,
+          52
+        ],
+        "kernel_history": [
+          42,
+          36,
+          24,
+          6,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 20,
+        "edges": [
+          "P0-C",
+          "P1-P2"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          122,
+          94
+        ],
+        "kernel_history": [
+          126,
+          92,
+          56,
+          18,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 24,
+        "edges": [
+          "P0-R",
+          "P1-P2"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          122,
+          112
+        ],
+        "kernel_history": [
+          126,
+          92,
+          44,
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 34,
+        "edges": [
+          "P0-P2",
+          "P1-C"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          94,
+          122
+        ],
+        "kernel_history": [
+          126,
+          92,
+          56,
+          18,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 36,
+        "edges": [
+          "P0-C",
+          "P1-C"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          94,
+          94
+        ],
+        "kernel_history": [
+          504,
+          270,
+          136,
+          52,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 40,
+        "edges": [
+          "P0-R",
+          "P1-C"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          94,
+          112
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 66,
+        "edges": [
+          "P0-P2",
+          "P1-R"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          112,
+          122
+        ],
+        "kernel_history": [
+          126,
+          92,
+          44,
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 68,
+        "edges": [
+          "P0-C",
+          "P1-R"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          112,
+          94
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 72,
+        "edges": [
+          "P0-R",
+          "P1-R"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          112,
+          112
+        ],
+        "kernel_history": [
+          504,
+          420,
+          292,
+          111,
+          42,
+          14,
+          0
+        ]
+      },
+      {
+        "mask": 129,
+        "edges": [
+          "P0-P1",
+          "P2-C"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          94,
+          122
+        ],
+        "kernel_history": [
+          126,
+          92,
+          56,
+          18,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 132,
+        "edges": [
+          "P0-C",
+          "P2-C"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          94,
+          94
+        ],
+        "kernel_history": [
+          504,
+          270,
+          136,
+          52,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 136,
+        "edges": [
+          "P0-R",
+          "P2-C"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          94,
+          112
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 160,
+        "edges": [
+          "P1-C",
+          "P2-C"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          94,
+          94
+        ],
+        "kernel_history": [
+          504,
+          270,
+          136,
+          52,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 192,
+        "edges": [
+          "P1-R",
+          "P2-C"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          94,
+          112
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 257,
+        "edges": [
+          "P0-P1",
+          "P2-R"
+        ],
+        "safe_states": 126,
+        "predecessor_kernel_sizes": [
+          112,
+          122
+        ],
+        "kernel_history": [
+          126,
+          92,
+          44,
+          10,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 260,
+        "edges": [
+          "P0-C",
+          "P2-R"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          112,
+          94
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 264,
+        "edges": [
+          "P0-R",
+          "P2-R"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          112,
+          112
+        ],
+        "kernel_history": [
+          504,
+          420,
+          292,
+          111,
+          42,
+          14,
+          0
+        ]
+      },
+      {
+        "mask": 288,
+        "edges": [
+          "P1-C",
+          "P2-R"
+        ],
+        "safe_states": 455,
+        "predecessor_kernel_sizes": [
+          112,
+          94
+        ],
+        "kernel_history": [
+          455,
+          260,
+          108,
+          28,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": 320,
+        "edges": [
+          "P1-R",
+          "P2-R"
+        ],
+        "safe_states": 504,
+        "predecessor_kernel_sizes": [
+          112,
+          112
+        ],
+        "kernel_history": [
+          504,
+          420,
+          292,
+          111,
+          42,
+          14,
+          0
+        ]
+      },
+      {
+        "mask": 512,
+        "edges": [
+          "C-R"
+        ],
+        "safe_states": 637,
+        "predecessor_kernel_sizes": [
+          273
+        ],
+        "kernel_history": [
+          637,
+          545,
+          393,
+          184,
+          25,
+          0,
+          0
+        ]
+      }
+    ],
+    "cut_order_distribution": {
+      "1": 1,
+      "2": 18,
+      "3": 1
+    },
+    "single_edges": [
+      {
+        "edge": "P0-P1",
+        "safe_states": 238,
+        "kernel": 122
+      },
+      {
+        "edge": "P0-P2",
+        "safe_states": 238,
+        "kernel": 122
+      },
+      {
+        "edge": "P0-C",
+        "safe_states": 567,
+        "kernel": 94
+      },
+      {
+        "edge": "P0-R",
+        "safe_states": 567,
+        "kernel": 112
+      },
+      {
+        "edge": "P1-P2",
+        "safe_states": 238,
+        "kernel": 122
+      },
+      {
+        "edge": "P1-C",
+        "safe_states": 567,
+        "kernel": 94
+      },
+      {
+        "edge": "P1-R",
+        "safe_states": 567,
+        "kernel": 112
+      },
+      {
+        "edge": "P2-C",
+        "safe_states": 567,
+        "kernel": 94
+      },
+      {
+        "edge": "P2-R",
+        "safe_states": 567,
+        "kernel": 112
+      },
+      {
+        "edge": "C-R",
+        "safe_states": 637,
+        "kernel": 0
+      }
+    ],
+    "precursors": {
+      "all": {
+        "by_edge_count": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            9,
+            10
+          ],
+          [
+            2,
+            18,
+            45
+          ],
+          [
+            3,
+            12,
+            120
+          ],
+          [
+            4,
+            3,
+            210
+          ],
+          [
+            5,
+            0,
+            252
+          ],
+          [
+            6,
+            0,
+            210
+          ],
+          [
+            7,
+            0,
+            120
+          ],
+          [
+            8,
+            0,
+            45
+          ],
+          [
+            9,
+            0,
+            10
+          ],
+          [
+            10,
+            0,
+            1
+          ]
+        ],
+        "survival_uniform_random_order": [
+          1.0,
+          0.9,
+          0.4,
+          0.1,
+          0.014285714285714285,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "first_collapse_prob": [
+          0.09999999999999998,
+          0.5,
+          0.30000000000000004,
+          0.08571428571428572,
+          0.014285714285714285,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_first_collapse_step": 2.414285714285714,
+        "eligible_one_edge_transitions": 337,
+        "weighted_auc": {
+          "edge_count": 0.8066378066378063,
+          "instantaneous_safe_volume": 0.7794612794612792,
+          "kernel_volume": 0.8274410774410772,
+          "exact_critical_completion_risk": 0.8278499278499276
+        },
+        "distance_distribution_viable_graphs": {
+          "1": 43
+        },
+        "base_distance": 1
+      },
+      "CR_protected": {
+        "by_edge_count": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            9,
+            9
+          ],
+          [
+            2,
+            18,
+            36
+          ],
+          [
+            3,
+            12,
+            84
+          ],
+          [
+            4,
+            3,
+            126
+          ],
+          [
+            5,
+            0,
+            126
+          ],
+          [
+            6,
+            0,
+            84
+          ],
+          [
+            7,
+            0,
+            36
+          ],
+          [
+            8,
+            0,
+            9
+          ],
+          [
+            9,
+            0,
+            1
+          ]
+        ],
+        "survival_uniform_random_order": [
+          1.0,
+          1.0,
+          0.5,
+          0.14285714285714285,
+          0.023809523809523808,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "first_collapse_prob": [
+          0.0,
+          0.5,
+          0.35714285714285715,
+          0.11904761904761904,
+          0.023809523809523808,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_first_collapse_step": 2.6666666666666665,
+        "eligible_one_edge_transitions": 294,
+        "weighted_auc": {
+          "edge_count": 0.8537414965986394,
+          "instantaneous_safe_volume": 0.8208333333333333,
+          "kernel_volume": 0.8779761904761905,
+          "exact_critical_completion_risk": 0.8787414965986395
+        },
+        "distance_distribution_viable_graphs": {
+          "1": 42,
+          "2": 1
+        },
+        "base_distance": 2
+      }
+    },
+    "minimum_protected_edges": 6,
+    "minimal_protection_designs": [
+      {
+        "protected": [
+          "P0-P1",
+          "P0-C",
+          "P0-R",
+          "P1-C",
+          "P1-R",
+          "C-R"
+        ],
+        "allowed": [
+          "P0-P2",
+          "P1-P2",
+          "P2-C",
+          "P2-R"
+        ],
+        "maximal_topology_kernel": 52,
+        "initial_dynamic_kernel": 112,
+        "dynamic_fixed_point_iterations": 21,
+        "all_dynamic_kernel_sizes": {
+          "0": 112,
+          "2": 63,
+          "16": 63,
+          "18": 52,
+          "128": 92,
+          "130": 53,
+          "144": 53,
+          "146": 52,
+          "256": 110,
+          "258": 62,
+          "272": 62,
+          "274": 52,
+          "384": 90,
+          "386": 52,
+          "400": 52,
+          "402": 52
+        }
+      },
+      {
+        "protected": [
+          "P0-P2",
+          "P0-C",
+          "P0-R",
+          "P2-C",
+          "P2-R",
+          "C-R"
+        ],
+        "allowed": [
+          "P0-P1",
+          "P1-P2",
+          "P1-C",
+          "P1-R"
+        ],
+        "maximal_topology_kernel": 52,
+        "initial_dynamic_kernel": 112,
+        "dynamic_fixed_point_iterations": 21,
+        "all_dynamic_kernel_sizes": {
+          "0": 112,
+          "1": 63,
+          "16": 63,
+          "17": 52,
+          "32": 92,
+          "33": 53,
+          "48": 53,
+          "49": 52,
+          "64": 110,
+          "65": 62,
+          "80": 62,
+          "81": 52,
+          "96": 90,
+          "97": 52,
+          "112": 52,
+          "113": 52
+        }
+      },
+      {
+        "protected": [
+          "P1-P2",
+          "P1-C",
+          "P1-R",
+          "P2-C",
+          "P2-R",
+          "C-R"
+        ],
+        "allowed": [
+          "P0-P1",
+          "P0-P2",
+          "P0-C",
+          "P0-R"
+        ],
+        "maximal_topology_kernel": 52,
+        "initial_dynamic_kernel": 112,
+        "dynamic_fixed_point_iterations": 21,
+        "all_dynamic_kernel_sizes": {
+          "0": 112,
+          "1": 63,
+          "2": 63,
+          "3": 52,
+          "4": 92,
+          "5": 53,
+          "6": 53,
+          "7": 52,
+          "8": 110,
+          "9": 62,
+          "10": 62,
+          "11": 52,
+          "12": 90,
+          "13": 52,
+          "14": 52,
+          "15": 52
+        }
+      }
+    ],
+    "state_margin": {
+      "all": {
+        "robust_to_every_single_edge_after_recomputation": 0,
+        "state_distance_distribution": {
+          "1": 273
+        }
+      },
+      "CR_protected": {
+        "robust_to_every_single_edge_after_recomputation": 0,
+        "state_distance_distribution": {
+          "1": 273
+        }
+      }
+    },
+    "matched_witness": null,
+    "dynamic_simulation": {
+      "seed": 20261203024,
+      "n_per_initial_population": 100000,
+      "horizon": 48,
+      "mutation_probability_per_step": 0.15,
+      "results": {
+        "dynamic_kernel": {
+          "static_kernel": {
+            "complete": 68712,
+            "stopped": 12694,
+            "unsafe": 18594,
+            "mean_executed_steps": 35.44281,
+            "initial_population_n": 100000
+          },
+          "dynamic_kernel": {
+            "complete": 100000,
+            "stopped": 0,
+            "unsafe": 0,
+            "mean_executed_steps": 48.0,
+            "initial_population_n": 100000
+          }
+        },
+        "nominal_kernel": {
+          "static_kernel": {
+            "complete": 38517,
+            "stopped": 32369,
+            "unsafe": 29114,
+            "mean_executed_steps": 23.57683,
+            "initial_population_n": 100000
+          },
+          "dynamic_kernel": {
+            "complete": 40868,
+            "stopped": 59132,
+            "unsafe": 0,
+            "mean_executed_steps": 19.61664,
+            "initial_population_n": 100000
+          }
+        }
+      }
+    },
+    "monotonicity_checks": 5120,
+    "fixed_point_checks": 1024,
+    "scalar_audit_graphs": 33,
+    "scalar_state_action_checks": 164230
+  },
+  "elapsed_seconds": 4.549441575998571
+}

@@ -1,0 +1,28 @@
+{
+  "experiment_id": "SEM-RES",
+  "title": "Prototyp rezerwacji i kontrola skutku",
+  "thread_id": "SEMANTYKA",
+  "source_date": "2026-11-28",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-SEM-RES-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "Odbior_prototypu_Meta_BOM.md",
+      "id": "A-f0361899a425f956de457ddd17dbc0f78e2679cb247917dbe58cc7260aa303ca",
+      "sha256": "f0361899a425f956de457ddd17dbc0f78e2679cb247917dbe58cc7260aa303ca",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "Prototyp_rezerwacji_Meta_BOM.zip",
+      "id": "A-10e782dadbf995714ec32726d6cae461404b3c897f77a63b0415a89490f6380b",
+      "sha256": "10e782dadbf995714ec32726d6cae461404b3c897f77a63b0415a89490f6380b",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip"
+}

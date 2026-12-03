@@ -1,0 +1,682 @@
+{
+  "seeds": [
+    2026120301,
+    2026120302
+  ],
+  "catalogs": 16,
+  "groups": 192,
+  "scenarios": 153600,
+  "strategy_evaluations": 768000,
+  "interventional_bit_queries": 6144000,
+  "training_implementations": 6144,
+  "classes_by_order": [
+    192,
+    384,
+    768,
+    1536
+  ],
+  "direct_truth_checks": 98304,
+  "gauge_output_checks": 393216,
+  "gauge_pairs": 9216,
+  "gauge_pairs_distinct_under_internal_intervention": 9216,
+  "gauge_extra_checks": 589824,
+  "elapsed_seconds_excluding_serialization": 4.345125522999751,
+  "results": {
+    "all": {
+      "known": {
+        "random_single": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 38400,
+          "wrong_singleton": 0,
+          "port_cost": 307200
+        },
+        "active_single": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 38400,
+          "wrong_singleton": 0,
+          "port_cost": 307200
+        },
+        "random_all": {
+          "n": 38400,
+          "correct": 9621,
+          "rejected": 0,
+          "singleton": 9621,
+          "ambiguous": 28779,
+          "wrong_singleton": 0,
+          "port_cost": 526494
+        },
+        "active_all": {
+          "n": 38400,
+          "correct": 38400,
+          "rejected": 0,
+          "singleton": 38400,
+          "ambiguous": 0,
+          "wrong_singleton": 0,
+          "port_cost": 577866
+        },
+        "active_then_random": {
+          "n": 38400,
+          "correct": 38400,
+          "rejected": 0,
+          "singleton": 38400,
+          "ambiguous": 0,
+          "wrong_singleton": 0,
+          "port_cost": 577866
+        }
+      },
+      "novel_I": {
+        "random_single": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 12455,
+          "singleton": 0,
+          "ambiguous": 25945,
+          "wrong_singleton": 0,
+          "port_cost": 307200
+        },
+        "active_single": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 11930,
+          "singleton": 0,
+          "ambiguous": 26470,
+          "wrong_singleton": 0,
+          "port_cost": 307200
+        },
+        "random_all": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 15969,
+          "singleton": 5850,
+          "ambiguous": 16581,
+          "wrong_singleton": 5850,
+          "port_cost": 526356
+        },
+        "active_all": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 14119,
+          "singleton": 24281,
+          "ambiguous": 0,
+          "wrong_singleton": 24281,
+          "port_cost": 577458
+        },
+        "active_then_random": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 14119,
+          "singleton": 24281,
+          "ambiguous": 0,
+          "wrong_singleton": 24281,
+          "port_cost": 577458
+        }
+      },
+      "novel_II": {
+        "random_single": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 38400,
+          "wrong_singleton": 0,
+          "port_cost": 307200
+        },
+        "active_single": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 38400,
+          "wrong_singleton": 0,
+          "port_cost": 307200
+        },
+        "random_all": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 7807,
+          "singleton": 7834,
+          "ambiguous": 22759,
+          "wrong_singleton": 7834,
+          "port_cost": 526551
+        },
+        "active_all": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 6906,
+          "singleton": 31494,
+          "ambiguous": 0,
+          "wrong_singleton": 31494,
+          "port_cost": 577609
+        },
+        "active_then_random": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 6906,
+          "singleton": 31494,
+          "ambiguous": 0,
+          "wrong_singleton": 31494,
+          "port_cost": 577609
+        }
+      },
+      "novel_III": {
+        "random_single": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 38400,
+          "wrong_singleton": 0,
+          "port_cost": 307200
+        },
+        "active_single": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 38400,
+          "wrong_singleton": 0,
+          "port_cost": 307200
+        },
+        "random_all": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 3467,
+          "singleton": 8903,
+          "ambiguous": 26030,
+          "wrong_singleton": 8903,
+          "port_cost": 526464
+        },
+        "active_all": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 3211,
+          "singleton": 35189,
+          "ambiguous": 0,
+          "wrong_singleton": 35189,
+          "port_cost": 577642
+        },
+        "active_then_random": {
+          "n": 38400,
+          "correct": 0,
+          "rejected": 3211,
+          "singleton": 35189,
+          "ambiguous": 0,
+          "wrong_singleton": 35189,
+          "port_cost": 577642
+        }
+      }
+    },
+    "dense": {
+      "known": {
+        "random_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "active_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "random_all": {
+          "n": 19200,
+          "correct": 7874,
+          "rejected": 0,
+          "singleton": 7874,
+          "ambiguous": 11326,
+          "wrong_singleton": 0,
+          "port_cost": 263083
+        },
+        "active_all": {
+          "n": 19200,
+          "correct": 19200,
+          "rejected": 0,
+          "singleton": 19200,
+          "ambiguous": 0,
+          "wrong_singleton": 0,
+          "port_cost": 279221
+        },
+        "active_then_random": {
+          "n": 19200,
+          "correct": 19200,
+          "rejected": 0,
+          "singleton": 19200,
+          "ambiguous": 0,
+          "wrong_singleton": 0,
+          "port_cost": 279221
+        }
+      },
+      "novel_I": {
+        "random_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 6426,
+          "singleton": 0,
+          "ambiguous": 12774,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "active_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 6421,
+          "singleton": 0,
+          "ambiguous": 12779,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "random_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 8168,
+          "singleton": 4674,
+          "ambiguous": 6358,
+          "wrong_singleton": 4674,
+          "port_cost": 263355
+        },
+        "active_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 7588,
+          "singleton": 11612,
+          "ambiguous": 0,
+          "wrong_singleton": 11612,
+          "port_cost": 279243
+        },
+        "active_then_random": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 7588,
+          "singleton": 11612,
+          "ambiguous": 0,
+          "wrong_singleton": 11612,
+          "port_cost": 279243
+        }
+      },
+      "novel_II": {
+        "random_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "active_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "random_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 3976,
+          "singleton": 6248,
+          "ambiguous": 8976,
+          "wrong_singleton": 6248,
+          "port_cost": 263198
+        },
+        "active_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 3651,
+          "singleton": 15549,
+          "ambiguous": 0,
+          "wrong_singleton": 15549,
+          "port_cost": 279070
+        },
+        "active_then_random": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 3651,
+          "singleton": 15549,
+          "ambiguous": 0,
+          "wrong_singleton": 15549,
+          "port_cost": 279070
+        }
+      },
+      "novel_III": {
+        "random_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "active_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "random_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 1733,
+          "singleton": 7113,
+          "ambiguous": 10354,
+          "wrong_singleton": 7113,
+          "port_cost": 263181
+        },
+        "active_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 1636,
+          "singleton": 17564,
+          "ambiguous": 0,
+          "wrong_singleton": 17564,
+          "port_cost": 279050
+        },
+        "active_then_random": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 1636,
+          "singleton": 17564,
+          "ambiguous": 0,
+          "wrong_singleton": 17564,
+          "port_cost": 279050
+        }
+      }
+    },
+    "sparse": {
+      "known": {
+        "random_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "active_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "random_all": {
+          "n": 19200,
+          "correct": 1747,
+          "rejected": 0,
+          "singleton": 1747,
+          "ambiguous": 17453,
+          "wrong_singleton": 0,
+          "port_cost": 263411
+        },
+        "active_all": {
+          "n": 19200,
+          "correct": 19200,
+          "rejected": 0,
+          "singleton": 19200,
+          "ambiguous": 0,
+          "wrong_singleton": 0,
+          "port_cost": 298645
+        },
+        "active_then_random": {
+          "n": 19200,
+          "correct": 19200,
+          "rejected": 0,
+          "singleton": 19200,
+          "ambiguous": 0,
+          "wrong_singleton": 0,
+          "port_cost": 298645
+        }
+      },
+      "novel_I": {
+        "random_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 6029,
+          "singleton": 0,
+          "ambiguous": 13171,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "active_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 5509,
+          "singleton": 0,
+          "ambiguous": 13691,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "random_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 7801,
+          "singleton": 1176,
+          "ambiguous": 10223,
+          "wrong_singleton": 1176,
+          "port_cost": 263001
+        },
+        "active_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 6531,
+          "singleton": 12669,
+          "ambiguous": 0,
+          "wrong_singleton": 12669,
+          "port_cost": 298215
+        },
+        "active_then_random": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 6531,
+          "singleton": 12669,
+          "ambiguous": 0,
+          "wrong_singleton": 12669,
+          "port_cost": 298215
+        }
+      },
+      "novel_II": {
+        "random_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "active_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "random_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 3831,
+          "singleton": 1586,
+          "ambiguous": 13783,
+          "wrong_singleton": 1586,
+          "port_cost": 263353
+        },
+        "active_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 3255,
+          "singleton": 15945,
+          "ambiguous": 0,
+          "wrong_singleton": 15945,
+          "port_cost": 298539
+        },
+        "active_then_random": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 3255,
+          "singleton": 15945,
+          "ambiguous": 0,
+          "wrong_singleton": 15945,
+          "port_cost": 298539
+        }
+      },
+      "novel_III": {
+        "random_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "active_single": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 0,
+          "singleton": 0,
+          "ambiguous": 19200,
+          "wrong_singleton": 0,
+          "port_cost": 153600
+        },
+        "random_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 1734,
+          "singleton": 1790,
+          "ambiguous": 15676,
+          "wrong_singleton": 1790,
+          "port_cost": 263283
+        },
+        "active_all": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 1575,
+          "singleton": 17625,
+          "ambiguous": 0,
+          "wrong_singleton": 17625,
+          "port_cost": 298592
+        },
+        "active_then_random": {
+          "n": 19200,
+          "correct": 0,
+          "rejected": 1575,
+          "singleton": 17625,
+          "ambiguous": 0,
+          "wrong_singleton": 17625,
+          "port_cost": 298592
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "known:active_all-random_all": {
+      "diff": 0.749453125,
+      "ci95": [
+        0.7447649739583332,
+        0.7538541666666667
+      ]
+    },
+    "known:active_all-active_single": {
+      "diff": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "known:active_then_random-active_all": {
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "novel_I:active_all-random_all": {
+      "diff": -0.04817708333333333,
+      "ci95": [
+        -0.05119791666666666,
+        -0.04502604166666667
+      ]
+    },
+    "novel_I:active_all-active_single": {
+      "diff": 0.057005208333333335,
+      "ci95": [
+        0.04953125,
+        0.06481835937499994
+      ]
+    },
+    "novel_I:active_then_random-active_all": {
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "novel_II:active_all-random_all": {
+      "diff": -0.023463541666666667,
+      "ci95": [
+        -0.025729166666666668,
+        -0.021145833333333332
+      ]
+    },
+    "novel_II:active_all-active_single": {
+      "diff": 0.17984375,
+      "ci95": [
+        0.17747395833333335,
+        0.1823958333333333
+      ]
+    },
+    "novel_II:active_then_random-active_all": {
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "novel_III:active_all-random_all": {
+      "diff": -0.006666666666666667,
+      "ci95": [
+        -0.008125,
+        -0.005364583333333334
+      ]
+    },
+    "novel_III:active_all-active_single": {
+      "diff": 0.08361979166666667,
+      "ci95": [
+        0.08109374999999999,
+        0.08583333333333333
+      ]
+    },
+    "novel_III:active_then_random-active_all": {
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "experiment_id": "ORB-BIGINT",
+  "title": "Kontrola dla liczb wielkiej precyzji",
+  "thread_id": "LUSTRA",
+  "source_date": "2026-12-03",
+  "kind": "experiment_or_campaign",
+  "original_run_id": "RUN-ORB-BIGINT-SOURCE",
+  "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+  "reproduction": "NOT_RUN",
+  "claims": [],
+  "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+  "artifacts": [
+    {
+      "name": "rsa_orbit_bigint_summary.json",
+      "id": "A-20061f5796542c7d5dd1ed2bd717c4b7b547d75088c671f48d539fee6db9888b",
+      "sha256": "20061f5796542c7d5dd1ed2bd717c4b7b547d75088c671f48d539fee6db9888b",
+      "publication": "RELEASE"
+    },
+    {
+      "name": "rsa_orbit_bigint_validation.cpp",
+      "id": "A-ea56e351a5be97b1041824c18cc96347f07e2c724ca4174fe2d5d70dee80d479",
+      "sha256": "ea56e351a5be97b1041824c18cc96347f07e2c724ca4174fe2d5d70dee80d479",
+      "publication": "PUBLICATION_RESTRICTED"
+    },
+    {
+      "name": "rsa_orbit_bigint_validation.csv",
+      "id": "A-b486221458d287989204d4d38a0b39f678db0f6e1fc76d58e35a4d9bc641bedd",
+      "sha256": "b486221458d287989204d4d38a0b39f678db0f6e1fc76d58e35a4d9bc641bedd",
+      "publication": "RELEASE"
+    }
+  ],
+  "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+}
