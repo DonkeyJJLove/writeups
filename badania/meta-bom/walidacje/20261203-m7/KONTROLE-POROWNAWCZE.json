@@ -1,0 +1,74 @@
+{
+  "experiment_id": "M7-ANCHOR-20261203",
+  "started_utc": "2026-12-03T12:33:39.410685+00:00",
+  "source": "Linux, same five test methods on two Git revisions in separate directories",
+  "python": "3.12.16",
+  "sqlite": "3.53.1",
+  "test_module": "transakcje/test_autoryzacji_prowizji.py",
+  "test_module_sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+  "runs": [
+    {
+      "phase": "baseline",
+      "commit": "88ed6c5fc8f9be5d8d7f34c9a283cea131f1b89b",
+      "cases": [
+        {
+          "method": "test_posting_rechecks_the_enrolled_authority_and_exact_case",
+          "outcome": "FAIL",
+          "exit_code": 1
+        },
+        {
+          "method": "test_negative_verification_at_posting_holds_both_balances_unchanged",
+          "outcome": "FAIL",
+          "exit_code": 1
+        },
+        {
+          "method": "test_current_mandate_requires_matching_issuer_and_epoch",
+          "outcome": "PASS",
+          "exit_code": 0
+        },
+        {
+          "method": "test_fee_verification_failure_rolls_back_first_posting",
+          "outcome": "FAIL",
+          "exit_code": 1
+        },
+        {
+          "method": "test_scoped_writer_registers_the_same_signature_verifier",
+          "outcome": "ERROR",
+          "exit_code": 1
+        }
+      ]
+    },
+    {
+      "phase": "tested",
+      "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+      "cases": [
+        {
+          "method": "test_posting_rechecks_the_enrolled_authority_and_exact_case",
+          "outcome": "PASS",
+          "exit_code": 0
+        },
+        {
+          "method": "test_negative_verification_at_posting_holds_both_balances_unchanged",
+          "outcome": "PASS",
+          "exit_code": 0
+        },
+        {
+          "method": "test_current_mandate_requires_matching_issuer_and_epoch",
+          "outcome": "PASS",
+          "exit_code": 0
+        },
+        {
+          "method": "test_fee_verification_failure_rolls_back_first_posting",
+          "outcome": "PASS",
+          "exit_code": 0
+        },
+        {
+          "method": "test_scoped_writer_registers_the_same_signature_verifier",
+          "outcome": "PASS",
+          "exit_code": 0
+        }
+      ]
+    }
+  ],
+  "finished_utc": "2026-12-03T12:33:40.822909+00:00"
+}

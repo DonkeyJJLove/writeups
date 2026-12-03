@@ -1,0 +1,84 @@
+{
+  "experiment_id": "M7-ANCHOR-20261203",
+  "source": "Windows MOON, ordinary developer working copies after fast-forward",
+  "started_utc": "2026-12-03T12:35:04.206764+00:00",
+  "environment": {
+    "python": "3.12.10",
+    "sqlite": "3.49.1",
+    "packages": {
+      "cryptography": "50.0.0",
+      "pydantic": "2.13.4",
+      "fastapi": "0.141.1",
+      "httpx": "0.28.1"
+    }
+  },
+  "suites": [
+    {
+      "suite": "ledger",
+      "repo": "meta-bom-ai",
+      "relative_cwd": "przyklady/ksiega-m7",
+      "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+      "tree": "03a21944ce4b3946c048c1d8ca2d3aaf52433192",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "test_ledger"
+      ],
+      "test_count": 20,
+      "exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "6a4b1110a8e063fcd2535a7dc932f4eb00adb4919c92209f00e14a56811cc653",
+      "elapsed_seconds": 0.438,
+      "tracked_clean_after": true
+    },
+    {
+      "suite": "transactions",
+      "repo": "meta-bom-ai-transactions",
+      "relative_cwd": ".",
+      "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+      "tree": "21cd28e2d39ad53bb716924d40c6dfda560891e8",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "transakcje",
+        "-t",
+        "."
+      ],
+      "test_count": 139,
+      "exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "826718a4c666603bb4c6617de87f337db518ba78383466a2213d30c7ee1fd8a4",
+      "elapsed_seconds": 21.656,
+      "tracked_clean_after": true
+    },
+    {
+      "suite": "portal",
+      "repo": "meta-bom-ai-transactions",
+      "relative_cwd": ".",
+      "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+      "tree": "21cd28e2d39ad53bb716924d40c6dfda560891e8",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "portal",
+        "-t",
+        "."
+      ],
+      "test_count": 41,
+      "exit_code": 0,
+      "status": "PASS",
+      "log_sha256": "681cfd87a9629ecec241d4bd1ed37a071efd8757a94a6ad464e1e5e83ba6ead2",
+      "elapsed_seconds": 14.062,
+      "tracked_clean_after": true
+    }
+  ],
+  "free_bytes_at_start": 1392624713728,
+  "finished_utc": "2026-12-03T12:35:40.582779+00:00"
+}

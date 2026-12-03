@@ -4,6 +4,10 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Od trzech zgodnych luster do jednego zapisu w księdze
+
+Jak wynik MIR-CYC doprowadził do sprawdzania generacji mandatu i podpisu prowizji przy księgowaniu. [Artykuł, grafy i wykresy](./m7-od-luster-do-ksiegi/) · [Dane z obu systemów](../badania/meta-bom/walidacje/20261203-m7/).
+
 ## Meta-BOM. Gdy obserwator zmienia wynik
 
 [Writeup etapu](./meta-bom-archiwum-20261203/) · [Doświadczenia, źródła i reprodukcje](../badania/meta-bom/stages/20261203/).

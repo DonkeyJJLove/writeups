@@ -6,7 +6,7 @@ W demonstracyjnej księdze SQLite właściciel ustala identyfikator polityki i z
 
 W silniku transakcyjnym wykorzystaliśmy istniejący profil z osobno przypisanym kluczem wystawcy reguły prowizji. W poprzedniej wersji poprawny certyfikat przeszedł kontrolę przy instalacji. Pomiar poprawnej operacji nie zarejestrował ponownej weryfikacji podpisu przy księgowaniu. Zmieniony silnik sprawdza podpis Ed25519 przy decyzji i przed każdym z dwóch wpisów. W teście kontrolowany negatywny wynik weryfikacji przy drugim wpisie wycofał również pierwszy. Osobne połączenie SQLite odczytało pierwotne salda. Przy prawidłowej weryfikacji ponowienie operacji zaksięgowało obie pozycje. Z pięciu nowych testów jeden przechodził na poprzedniej wersji, a na zmienionej przeszło pięć. Odrzucenie obcego wystawcy przy instalacji i odmowa dla przestarzałej epoki działały już wcześniej. [Testy przy zapisie i odczyt skutku](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py)
 
-| Zestaw | Linux | Windows MOON |
+| Zestaw | Linux | Windows MOON, pierwsza walidacja |
 |---|---:|---:|
 | Samodzielna księga M7 | 20/20 | 20/20 |
 | Pełny zestaw transakcyjny | 139/139 | 139/139 |
@@ -19,3 +19,9 @@ Pierwszy przebieg na Linuksie zatrzymał osiem testów przy zbyt małej ilości 
 Pobierz dokładne rewizje podane w wynikach. W repozytorium transakcyjnym zainstaluj zależności z pliku `transakcje/requirements.txt`. Uruchom zestawy z katalogów wskazanych w rejestrze. Dla pełnego zestawu transakcyjnego ustaw katalog tymczasowy na woluminie z co najmniej 12 GiB wolnego miejsca oraz zapasem na dane próby. Przeliczenie historycznych kampanii wielkoskalowych pozostaje odrębnym doświadczeniem.
 
 [Rewizje, polecenia i wyniki Linux](WYNIKI.json) · [Próby kontrolne i skróty plików na MOON](MOON.json) · [Pełny przebieg transakcyjny na MOON](MOON-transakcje.json)
+
+## Powtórzenie z kopii roboczych
+
+Po aktualizacji obu repozytoriów na Windows MOON bezpośrednio z kopii roboczych przeszły pełne zestawy księgi (20/20), transakcji (139/139) i portalu (41/41). Odrębne powtórzenie na Linuksie przeciwko starej i nowej rewizji zapisało wynik każdej z pięciu metod testujących prowizję. [Odczyt rewizji i pełny przebieg Windows](MOON-kopie-robocze.json) · [Wyniki każdej metody na dwóch rewizjach](KONTROLE-POROWNAWCZE.json).
+
+[Od trzech zgodnych luster do jednego zapisu w księdze. Artykuł, grafy i wykresy](../../../../artykuły/m7-od-luster-do-ksiegi/)

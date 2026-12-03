@@ -19,3 +19,5 @@ Porównanie wersji wymaga najpierw ustalenia, czy dostały to samo zadanie. Po p
 [Pokwitowania pobrania i dodatkowe materiały z kampanii MOON](../../badania/meta-bom/receipts/20261203-v1/README.md)
 
 [Kontynuacja eksperymentalna. Zmiany w kodzie M7 i wyniki regresji](../../badania/meta-bom/walidacje/20261203-m7/README.md)
+
+[Od trzech zgodnych luster do jednego zapisu w księdze. Pełny artykuł o kontynuacji badań](../m7-od-luster-do-ksiegi/)
