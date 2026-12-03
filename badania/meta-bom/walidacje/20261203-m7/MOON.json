@@ -1,0 +1,128 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "sqlite": "3.49.1",
+  "refs": {
+    "meta-bom-ai": "cbeac37787af929dc72ebbf8c705b77d92026bed",
+    "meta-bom-ai-transactions": "88ed6c5fc8f9be5d8d7f34c9a283cea131f1b89b"
+  },
+  "packages": {
+    "cryptography": "50.0.0",
+    "httpx": "0.28.1",
+    "pydantic": "2.13.4",
+    "fastapi": "0.141.1"
+  },
+  "format": "M7 independent validation / 1",
+  "source": "Windows MOON, newly cloned isolated worktrees, byte-verified overlays",
+  "runs": [
+    {
+      "scope": "ledger-normal-baseline",
+      "started_utc": "2026-12-03T12:15:12.056791+00:00",
+      "source_hashes": {},
+      "base": "cbeac37787af929dc72ebbf8c705b77d92026bed",
+      "runs": [
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "test_ledger.ResourceTests.test_default_admission_and_resource",
+            "test_ledger.ResourceTests.test_retry_after_disconnect_and_revocation"
+          ],
+          "cwd": "przyklady/ksiega-m7",
+          "exit_code": 0,
+          "test_count": 2,
+          "result": "pass"
+        }
+      ],
+      "completed_utc": "2026-12-03T12:15:12.239916+00:00"
+    },
+    {
+      "scope": "fee-positive-control-final-baseline",
+      "started_utc": "2026-12-03T12:16:30.916264+00:00",
+      "source_hashes": {
+        "transakcje/test_autoryzacji_prowizji.py": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df"
+      },
+      "base": "88ed6c5fc8f9be5d8d7f34c9a283cea131f1b89b",
+      "runs": [
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_posting_rechecks_the_enrolled_authority_and_exact_case"
+          ],
+          "cwd": ".",
+          "exit_code": 1,
+          "test_count": 1,
+          "result": "expected_baseline_failure",
+          "failure": "valid enrolled authorization had no recorded call to cryptographic fee verification during posting"
+        }
+      ],
+      "completed_utc": "2026-12-03T12:16:31.207833+00:00"
+    },
+    {
+      "scope": "owner-anchor-final-cli",
+      "started_utc": "2026-12-03T12:19:01.927124+00:00",
+      "source_hashes": {
+        "przyklady/ksiega-m7/ledger.py": "097e762ae8330bcbc9e30df3120f4d682e7cd16679d76e5a096442ff7a18dfd0",
+        "przyklady/ksiega-m7/test_ledger.py": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+        "przyklady/ksiega-m7/benchmark.py": "63cd59175dbe27dbbbd9bae85fb4088b30a448e800f8299cd474a28dd2dcceb8",
+        "badanie/proby-2m/m7.py": "d52973574bf5d5c94e02b43d0918728fd04b5dccfaafc8c1e36f94b7d08e6f5b"
+      },
+      "base": "cbeac37787af929dc72ebbf8c705b77d92026bed",
+      "runs": [
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "test_ledger"
+          ],
+          "cwd": "przyklady/ksiega-m7",
+          "exit_code": 0,
+          "test_count": 20,
+          "result": "pass"
+        }
+      ],
+      "completed_utc": "2026-12-03T12:19:02.332758+00:00"
+    },
+    {
+      "scope": "fee-posting-final",
+      "started_utc": "2026-12-03T12:16:21.525849+00:00",
+      "source_hashes": {
+        "transakcje/engine.py": "c9cbeb58c192f26faa8a9fd20f801300e404f758ac6e190348c951ef81a51f09",
+        "transakcje/autoryzacja_prowizji.py": "74414a8c9d7660f1aa52361d98a658103d70239760a27d7a1c490a93166afdf2",
+        "transakcje/test_autoryzacji_prowizji.py": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+        "przyklady/ksiega-m7/ledger.py": "f54e54c344eddb8d290523bc50161ca13e83403443d437e3bfa1393f90385a5f"
+      },
+      "base": "88ed6c5fc8f9be5d8d7f34c9a283cea131f1b89b",
+      "runs": [
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "transakcje.test_autoryzacji_prowizji",
+            "transakcje.test_engine",
+            "transakcje.test_engine_wal"
+          ],
+          "cwd": ".",
+          "exit_code": 0,
+          "test_count": 26,
+          "result": "pass"
+        },
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "portal.test_incident_catalog",
+            "portal.test_relation_lab",
+            "portal.test_read_disclosure"
+          ],
+          "cwd": ".",
+          "exit_code": 0,
+          "test_count": 10,
+          "result": "pass"
+        }
+      ],
+      "completed_utc": "2026-12-03T12:16:35.402632+00:00"
+    }
+  ]
+}

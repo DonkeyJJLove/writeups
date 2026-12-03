@@ -1,0 +1,34 @@
+{
+  "started_utc": "2026-12-03T12:17:46.084929+00:00",
+  "ended_utc": "2026-12-03T12:18:06.536632+00:00",
+  "duration_seconds": 20.452,
+  "free_bytes_at_start": 1392673148928,
+  "returncode": 0,
+  "failures_and_errors": [],
+  "summary": [
+    "----------------------------------------------------------------------",
+    "Ran 139 tests in 19.536s",
+    "",
+    "OK"
+  ],
+  "command": [
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "transakcje",
+    "-t",
+    "."
+  ],
+  "test_count": 139,
+  "host": "MOON",
+  "suite_cwd": "meta-bom-ai-transactions",
+  "base": "88ed6c5fc8f9be5d8d7f34c9a283cea131f1b89b",
+  "source_hashes": {
+    "transakcje/engine.py": "c9cbeb58c192f26faa8a9fd20f801300e404f758ac6e190348c951ef81a51f09",
+    "transakcje/autoryzacja_prowizji.py": "74414a8c9d7660f1aa52361d98a658103d70239760a27d7a1c490a93166afdf2",
+    "transakcje/test_autoryzacji_prowizji.py": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "przyklady/ksiega-m7/ledger.py": "f54e54c344eddb8d290523bc50161ca13e83403443d437e3bfa1393f90385a5f"
+  },
+  "environment": "TMP, TEMP and TMPDIR under an isolated directory on E:. The original disk floor was used."
+}

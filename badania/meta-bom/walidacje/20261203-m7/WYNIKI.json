@@ -1,0 +1,56 @@
+{
+  "experiment_id": "M7-ANCHOR-20261203",
+  "inspiration": "MIR-CYC",
+  "repositories": {
+    "meta-bom-ai": {
+      "baseline": "cbeac37787af929dc72ebbf8c705b77d92026bed",
+      "tested": "af10c955310b09ec11c5acd89cd2b16b1c2083fc"
+    },
+    "meta-bom-ai-transactions": {
+      "baseline": "88ed6c5fc8f9be5d8d7f34c9a283cea131f1b89b",
+      "tested": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d"
+    }
+  },
+  "linux": {
+    "python": "3.12.16",
+    "sqlite": "3.53.1",
+    "cryptography": "50.0.0",
+    "suites": [
+      {
+        "repo": "meta-bom-ai",
+        "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+        "command": "cd przyklady/ksiega-m7 && python -m unittest -v test_ledger",
+        "passed": 20,
+        "status": "PASS",
+        "log_sha256": "a91eacdb4f0990cc158b637df332a8f57e83d041ed1416b493996edbc4de92bf"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+        "command": "python -m unittest discover -s transakcje -t .",
+        "passed": 139,
+        "status": "PASS",
+        "log_sha256": "d241b4239362c3256ef94e09ac756a36a22bff7c293234c117d78a85fc1c9eb7"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+        "command": "python -m unittest discover -s portal -t .",
+        "passed": 41,
+        "status": "PASS",
+        "log_sha256": "63bfccca035ca1c2f9097a70ffded516023757628072ed53a5efcd8074dd532b"
+      }
+    ],
+    "initial_disk_floor_failures": 8,
+    "resolved_by": "Set TMPDIR to a volume with at least the required free space; no change to threshold or tests."
+  },
+  "fee_regression_cases": {
+    "new_tests": 5,
+    "passing_against_previous_sources": 1,
+    "passing_against_new_sources": 5
+  },
+  "windows_receipts": [
+    "MOON.json",
+    "MOON-transakcje.json"
+  ]
+}
