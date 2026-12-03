@@ -1,5 +1,7 @@
 # Meta-BOM. Od obserwacji do zweryfikowanego skutku
 
+[Wydanie v2 z pełnym ZIP-em](wydania/20261203-v2/) · [Trzy odnalezione zbiory portalu](walidacje/20261203-portal/) · [Ponowna weryfikacja 27 procedur](receipts/20261203-wznowienie/).
+
 **[Ilustrowane artykuły wszystkich 12 pakietów](../../artykuły/meta-bom-pakiety-20261203/)** · **[Spis 112 osobnych opisów](INDEKS_WRITEUPOW.md)** · **[Od trzech zgodnych luster do jednego zapisu w księdze](../../artykuły/m7-od-luster-do-ksiegi/)**.
 
 Badania zaczynają się od pytania, co można ustalić ze śladu obserwacji. Kończą się tam, gdzie inny czytnik sprawdza rzeczywisty stan po działaniu. Każdy z poniższych artykułów łączy wykres, grafikę lub schemat z wynikami, granicą wniosku i konkretnym ZIP-em. Rejestr odróżnia doświadczenia, materiały metodyczne oraz próby składowe.

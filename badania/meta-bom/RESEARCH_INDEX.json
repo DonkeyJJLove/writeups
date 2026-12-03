@@ -19,6 +19,25 @@
       "path": "walidacje/20261203-m7/README.md",
       "tested_sources": "walidacje/20261203-m7/WYNIKI.json",
       "named_runs": "walidacje/20261203-m7/METODY-TESTOW.json"
+    },
+    {
+      "id": "PORTAL-ODCZYTY",
+      "path": "walidacje/20261203-portal/README.md",
+      "experiments": "walidacje/20261203-portal/EXPERIMENTS_INDEX.json"
+    },
+    {
+      "id": "ARCH-R23-20261203",
+      "path": "receipts/20261203-wznowienie/README.md",
+      "results": "receipts/20261203-wznowienie/AUDYT.json"
+    }
+  ],
+  "editions": [
+    {
+      "version": "v2",
+      "stage": "20261203",
+      "path": "wydania/20261203-v2/README.md",
+      "manifest": "wydania/20261203-v2/MASTER.json",
+      "release": "https://github.com/DonkeyJJLove/writeups/releases/tag/meta-bom-20261203-v2"
     }
   ]
 }

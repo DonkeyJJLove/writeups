@@ -1,0 +1,29 @@
+[
+  {
+    "claim_id": "C-PORTAL-38",
+    "statement": "Podpisany odczyt zgadza się z oczekiwanym rozstrzygnięciem w 38 sprawach. W 36 świadek potwierdził blokadę, w dwóch dopuszczony skutek. W jednej z dopuszczonych spraw wystąpiło ponowienie.",
+    "experiment_id": "PORTAL-38",
+    "run_id": "R23-OFFLINE-PORTAL-38",
+    "evidence_id": "E-PORTAL-38",
+    "artifact_id": "A-e6df54c88b9aceb8e4b73ad35bae45eef486eefec1c8aad17828a38b45ccadac",
+    "sha256": "e6df54c88b9aceb8e4b73ad35bae45eef486eefec1c8aad17828a38b45ccadac"
+  },
+  {
+    "claim_id": "C-PORTAL-137",
+    "statement": "W 137 przebiegach obejmujących 84 karty oraz kontrole odczytano 139 identyfikatorów spraw. Weryfikator sklasyfikował 133 przebiegi jako zablokowane i cztery jako potwierdzone. W historii decyzji odczytał sześć zapisów COMMITTED i jedno ponowienie REPLAY.",
+    "experiment_id": "PORTAL-137",
+    "run_id": "R23-OFFLINE-PORTAL-137",
+    "evidence_id": "E-PORTAL-137",
+    "artifact_id": "A-8c1f7cfe44c8de7ff980e890ee76d03a87ba76195422ed49a746d92f8fd01d03",
+    "sha256": "8c1f7cfe44c8de7ff980e890ee76d03a87ba76195422ed49a746d92f8fd01d03"
+  },
+  {
+    "claim_id": "C-PORTAL-NAV4",
+    "statement": "Dwie pary obejmują wydanie pliku i płatność. W każdej parze zgodna dyspozycja pozostawiła jeden wpis, a zmieniona zero. Wszystkie cztery zachowane odpowiedzi zweryfikowano z przypisanym identyfikatorem i wyzwaniem.",
+    "experiment_id": "PORTAL-NAV4",
+    "run_id": "R23-OFFLINE-PORTAL-NAV4",
+    "evidence_id": "E-PORTAL-NAV4",
+    "artifact_id": "A-f30494137ab185879ec8c9ed01507d9ef5f80be89126a0a5ac6f5aed4250b0f1",
+    "sha256": "f30494137ab185879ec8c9ed01507d9ef5f80be89126a0a5ac6f5aed4250b0f1"
+  }
+]

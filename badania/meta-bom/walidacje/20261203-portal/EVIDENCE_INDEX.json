@@ -1,0 +1,26 @@
+[
+  {
+    "evidence_id": "E-PORTAL-38",
+    "run_id": "R23-OFFLINE-PORTAL-38",
+    "source_id": "A-e6df54c88b9aceb8e4b73ad35bae45eef486eefec1c8aad17828a38b45ccadac",
+    "location": "archives/raporty-20261129.zip",
+    "result_locator": "results/odczyty.json#PORTAL-38",
+    "output_sha256": "d30161bc37ba64f4b7b14b4207725214d84fe2ea397f625b1ec6f5902739e283"
+  },
+  {
+    "evidence_id": "E-PORTAL-137",
+    "run_id": "R23-OFFLINE-PORTAL-137",
+    "source_id": "A-8c1f7cfe44c8de7ff980e890ee76d03a87ba76195422ed49a746d92f8fd01d03",
+    "location": "archives/raporty-katalog-v2.zip",
+    "result_locator": "results/odczyty.json#PORTAL-137",
+    "output_sha256": "d30161bc37ba64f4b7b14b4207725214d84fe2ea397f625b1ec6f5902739e283"
+  },
+  {
+    "evidence_id": "E-PORTAL-NAV4",
+    "run_id": "R23-OFFLINE-PORTAL-NAV4",
+    "source_id": "A-f30494137ab185879ec8c9ed01507d9ef5f80be89126a0a5ac6f5aed4250b0f1",
+    "location": "archives/nawigacja-20261129.zip",
+    "result_locator": "results/odczyty.json#PORTAL-NAV4",
+    "output_sha256": "d30161bc37ba64f4b7b14b4207725214d84fe2ea397f625b1ec6f5902739e283"
+  }
+]

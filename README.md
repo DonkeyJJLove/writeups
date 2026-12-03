@@ -203,3 +203,5 @@ Dla pracy z materiałem dowodowym właściwa kolejność to: dokument wynikowy, 
 ### LION Semantic Cloud
 
 Program badawczy: [dynamiczna przestrzeń relewancji i organizacja chmury agentów](./badania/lion-semantic-cloud/README.md). Wyniki badawcze nie stanowią authority ani live architecture truth.
+
+[Archiwum Meta-BOM v2](./badania/meta-bom/wydania/20261203-v2/) · [Podpisane odczyty portalu](./artykuły/meta-bom-odczyty-portalu-20261203/).

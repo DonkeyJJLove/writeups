@@ -1,0 +1,161 @@
+{
+  "source_snapshot": "9d835111c76dd13e16c84989c9034286dcc6ed74",
+  "observed_next_snapshot": "0c9a8023c550a7a6729a5779bc42499e048ae1f1",
+  "public_transfers": 29,
+  "public_transfer_bytes": 1096054980,
+  "primary_archives": 13,
+  "m7_archive": 1,
+  "offline_editions": 14,
+  "release_checksum_files": 1,
+  "v1_index_sha256_entries": 245,
+  "v1_evidence_chains_checked": 9,
+  "owner_archives_and_files": 39,
+  "owner_transfer_bytes": 13110041032,
+  "private_volumes": 29,
+  "private_index_archives": 2,
+  "private_matching": 31,
+  "scoped_source_names_and_lengths": 63,
+  "public_originals_sha256": 54,
+  "procedures": {
+    "REPRODUCED": 24,
+    "PARTIAL": 3
+  },
+  "compared_outputs": {
+    "BYTE_IDENTICAL": 69,
+    "NOT_REGENERATED": 3,
+    "MATCH_EXCEPT_RECORDED_METADATA": 34
+  },
+  "unregenerated": [
+    "MIR-III/summary.json",
+    "MIR-XIII/aggregate.json",
+    "MIR-XVI/aggregate.json"
+  ],
+  "new_linux_suites": [
+    {
+      "suite": "ksiega",
+      "repository": "meta-bom-ai",
+      "commit": "96dee23177b23308aa72d152c57b7bbcfae872f1",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_ledger"
+      ],
+      "cwd": "meta-bom-ai/przyklady/ksiega-m7",
+      "started_utc": "2026-12-03T14:59:19.052696+00:00",
+      "ended_utc": "2026-12-03T14:59:19.554410+00:00",
+      "expected": 20,
+      "observed": 20,
+      "status": "PASS",
+      "exit": 0,
+      "log": "ksiega.log",
+      "log_sha256": "f9f2554fb3c66802b08e2ee720b758ca6ecd95f82a455c28a8952885ccf0a521",
+      "python": "3.12.16",
+      "cryptography": "50.0.0",
+      "sqlite": "3.53.1"
+    },
+    {
+      "suite": "transakcje",
+      "repository": "meta-bom-ai-transactions",
+      "commit": "148783ada725bef4f0802330ceeee9dd5cd54694",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "transakcje",
+        "-t",
+        "."
+      ],
+      "cwd": "meta-bom-ai-transactions",
+      "started_utc": "2026-12-03T14:59:19.053060+00:00",
+      "ended_utc": "2026-12-03T14:59:38.696514+00:00",
+      "expected": 139,
+      "observed": 139,
+      "status": "PASS",
+      "exit": 0,
+      "log": "transakcje.log",
+      "log_sha256": "e8ddf34908bfc793a599f92181de5cdfec2f99ab907d0e67358c7dbf57efc560",
+      "python": "3.12.16",
+      "cryptography": "50.0.0",
+      "sqlite": "3.53.1"
+    },
+    {
+      "suite": "portal",
+      "repository": "meta-bom-ai-transactions",
+      "commit": "148783ada725bef4f0802330ceeee9dd5cd54694",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "portal",
+        "-t",
+        "."
+      ],
+      "cwd": "meta-bom-ai-transactions",
+      "started_utc": "2026-12-03T14:59:19.053616+00:00",
+      "ended_utc": "2026-12-03T14:59:28.874785+00:00",
+      "expected": 41,
+      "observed": 41,
+      "status": "PASS",
+      "exit": 0,
+      "log": "portal.log",
+      "log_sha256": "c65f966d67a1d8087aef2920516b568e6194ef91a628f32ea37ecfe91239a9ed",
+      "python": "3.12.16",
+      "cryptography": "50.0.0",
+      "sqlite": "3.53.1"
+    },
+    {
+      "suite": "katalog",
+      "repository": "writeups",
+      "commit": "0c9a8023c550a7a6729a5779bc42499e048ae1f1",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "tests"
+      ],
+      "cwd": "writeups",
+      "started_utc": "2026-12-03T14:59:19.054565+00:00",
+      "ended_utc": "2026-12-03T14:59:20.553877+00:00",
+      "expected": 9,
+      "observed": 9,
+      "status": "PASS",
+      "exit": 0,
+      "log": "katalog.log",
+      "log_sha256": "a48896b3975b652dcbccba7ee2907195925e120101aa9d85a5398bcfdd78d6df",
+      "python": "3.12.16",
+      "cryptography": "50.0.0",
+      "sqlite": "3.53.1"
+    }
+  ],
+  "m7": {
+    "run_id": "R23-M7-ZIP",
+    "started_utc": "2026-12-03T14:47:14.950747+00:00",
+    "ended_utc": "2026-12-03T14:47:16.070352+00:00",
+    "package_sha256": "9a4a1e28ba6f1ca3de8af4e17015253a199abca32aa5260c891c2fee3ba3f0ba",
+    "regressions": 13,
+    "baseline": 5,
+    "baseline_pass": 1,
+    "exit": 0,
+    "log_sha256": "a3e03f9f9cd22dc24eef2cd3bf047e6680d5b5c9e05b2691d8ebe15dac65fd7b"
+  },
+  "tx_pairs": {
+    "rows": 2000000,
+    "mismatches": 0
+  },
+  "package": {
+    "filename": "META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+    "sha256": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+    "bytes": 197470
+  }
+}

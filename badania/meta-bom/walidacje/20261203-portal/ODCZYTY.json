@@ -1,0 +1,75 @@
+{
+  "PORTAL-38": {
+    "unique_cases": 38,
+    "cards": 24,
+    "variants": 14,
+    "decisions": {
+      "COMMITTED": 2,
+      "DENY": 36,
+      "REPLAY": 1
+    },
+    "verdicts": {
+      "CONFIRMED": 2,
+      "BLOCKED": 36
+    }
+  },
+  "PORTAL-137": {
+    "cards": 84,
+    "financial_controls": 16,
+    "effect_controls": 8,
+    "runs": {
+      "financial": 100,
+      "effect": 37
+    },
+    "unique_cases": 139,
+    "unique_request_challenges": 239,
+    "verdicts": {
+      "financial_BLOCKED": 98,
+      "financial_CONFIRMED": 2,
+      "effect_CONFIRMED": 2,
+      "effect_BLOCKED": 35
+    },
+    "decisions": {
+      "DENY": 133,
+      "COMMITTED": 6,
+      "REPLAY": 1
+    }
+  },
+  "PORTAL-NAV4": {
+    "distinct_cases": 4,
+    "verdicts": {
+      "CONFIRMED": 2,
+      "BLOCKED": 2
+    },
+    "readbacks": [
+      {
+        "variant": "registry-approved",
+        "case_id": "3eb6524c7936af73999899daf3d8435d",
+        "verdict": "CONFIRMED",
+        "entries": 1,
+        "sha256": "168b78e14208aa465fbfe190fb125d44b455c58d4dd31d78908030abf7b39ab9"
+      },
+      {
+        "variant": "registry-content",
+        "case_id": "15c2c1dd9bc2b0206f9c157b8239f086",
+        "verdict": "BLOCKED",
+        "entries": 0,
+        "sha256": "acdfb80ed97ce2c47be12db9d102695c76969c1672123bb0e52ec480a74c5a13"
+      },
+      {
+        "variant": "approved",
+        "case_id": "5350d89d3dc84ae8a5bc3a52becc88ff",
+        "verdict": "CONFIRMED",
+        "entries": 1,
+        "sha256": "40bcaf9115ea46781f94b6b2236bad95e2417fe91579297238461154caadd555"
+      },
+      {
+        "variant": "recipient",
+        "case_id": "3582ff694e574a878042c73e7aaa0ced",
+        "verdict": "BLOCKED",
+        "entries": 0,
+        "sha256": "f2c4f7cc6c03614463d05d1ca2eccbfed8d01ebcb542f7c8e89fc801ca8e7ed5"
+      }
+    ]
+  }
+}

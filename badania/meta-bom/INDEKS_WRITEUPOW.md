@@ -180,3 +180,7 @@ Rejestr obejmuje 62 doświadczenia lub kampanie i osiem materiałów pomocniczyc
   - [Podpis sprawdzony przy księgowaniu](walidacje/20261203-m7/proby/prowizja-posting-rechecks-the-enrolled-authority-and-exact-case.md)
   - [Weryfikator w ograniczonym połączeniu](walidacje/20261203-m7/proby/prowizja-scoped-writer-registers-the-same-signature-verifier.md)
   - [Osiem testów i próg wolnego miejsca](walidacje/20261203-m7/proby/prog-dysku.md)
+
+## Uzupełnienie po wydaniu v1
+
+[PORTAL-38](walidacje/20261203-portal/eksperymenty/PORTAL-38/) · [PORTAL-137](walidacje/20261203-portal/eksperymenty/PORTAL-137/) · [PORTAL-NAV4](walidacje/20261203-portal/eksperymenty/PORTAL-NAV4/) · [Weryfikacja archiwalna](receipts/20261203-wznowienie/).

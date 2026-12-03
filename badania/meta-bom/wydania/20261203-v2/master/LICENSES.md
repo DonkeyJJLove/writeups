@@ -1,0 +1,1 @@
+Warunki licencji poszczególnych kontenerów i źródeł pozostają w ich LICENSES.md lub oryginalnych plikach. Pełne brzmienie licencji źródłowej weryfikatorów portalu znajduje się także w PORTAL-ODCZYTY/source/LICENSE.md.

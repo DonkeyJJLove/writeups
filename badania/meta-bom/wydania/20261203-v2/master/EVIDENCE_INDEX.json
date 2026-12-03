@@ -1,0 +1,581 @@
+[
+  {
+    "evidence_id": "E-C01",
+    "experiment_id": "MIR-I",
+    "run_id": "RUN-MIR-I-SOURCE",
+    "artifact_id": "A-ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+    "sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+    "container_sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+    "source_name": "mirror_identifiability_exact.json",
+    "member": null,
+    "locator": "total_pairs, observations, results.full.classes"
+  },
+  {
+    "evidence_id": "E-C02",
+    "experiment_id": "MIR-CYC",
+    "run_id": "RUN-MIR-CYC-SOURCE",
+    "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "container_sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "source_name": "wyniki-modelu.json",
+    "member": null,
+    "locator": "scenarios.shared_stale_fresh_anchor"
+  },
+  {
+    "evidence_id": "E-C03",
+    "experiment_id": "MIR-CYC",
+    "run_id": "RUN-MIR-CYC-SOURCE",
+    "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "container_sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+    "source_name": "wyniki-modelu.json",
+    "member": null,
+    "locator": "scenarios.false_anchor_claims_current_epoch"
+  },
+  {
+    "evidence_id": "E-C04",
+    "experiment_id": "MIR-XIV",
+    "run_id": "RUN-MIR-XIV-SOURCE",
+    "artifact_id": "A-63528b5566c70324d963e8281255669fb8c4061fa7e16a9275a64e985b123407",
+    "sha256": "63528b5566c70324d963e8281255669fb8c4061fa7e16a9275a64e985b123407",
+    "container_sha256": "9099cacf5feda7c507ebdc0630919a12cd0f3d2e2feb767d9d15a2fc8da5091e",
+    "source_name": "mirror_meta_lab_XIV.zip",
+    "member": "mirror_meta_XIV/summary.json",
+    "locator": "model_states, rules, viable_full, viable_synthesized"
+  },
+  {
+    "evidence_id": "E-C05",
+    "experiment_id": "MIR-XXIV",
+    "run_id": "RUN-MIR-XXIV-SOURCE",
+    "artifact_id": "A-68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621",
+    "sha256": "68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621",
+    "container_sha256": "7fe1f681a56bca3c19d15816ac7ab84880740cf55f93e3c010f95babc12b35d3",
+    "source_name": "mirror_minimal_intervention_lab_XXIV.zip",
+    "member": "mirror_minimal_XXIV/results.json",
+    "locator": "model, static_count, exact_optimum"
+  },
+  {
+    "evidence_id": "E-C06",
+    "experiment_id": "REL-OFFLINE",
+    "run_id": "RUN-REL-OFFLINE-SOURCE",
+    "artifact_id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+    "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+    "container_sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+    "source_name": "historical_semantic_replay_results.json",
+    "member": null,
+    "locator": "unique_exhaustive_fixtures, architectures.early_only, architectures.all_effects"
+  },
+  {
+    "evidence_id": "E-C07",
+    "experiment_id": "TX-1M",
+    "run_id": "RUN-TX-1M-SOURCE",
+    "artifact_id": "A-0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+    "sha256": "0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+    "container_sha256": "0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+    "source_name": "audit-1m.json",
+    "member": null,
+    "locator": "overall.missed, overall.detected_after; commit ebf852980746e3339529d9f5712c19a9e807d8b6"
+  },
+  {
+    "evidence_id": "E-C08",
+    "experiment_id": "TX-PAIRS",
+    "run_id": "RUN-TX-PAIRS-SOURCE",
+    "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+    "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+    "container_sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+    "source_name": "paired_audit.json",
+    "member": null,
+    "locator": "all domains: pairs, input_or_id_mismatches"
+  },
+  {
+    "evidence_id": "E-C09",
+    "experiment_id": "TX-200M",
+    "run_id": "RUN-TX-200M-SOURCE",
+    "artifact_id": "A-1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+    "sha256": "1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+    "container_sha256": "1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+    "source_name": "Meta_BOM_AI_200M_raport.md",
+    "member": null,
+    "locator": "Tabela domen i opis historii robota."
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "test_ledger.ResourceTests.test_enrollment_matches_independent_owner_profile_and_rolls_back",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+    "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "locator": "test_enrollment_matches_independent_owner_profile_and_rolls_back",
+    "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back-2",
+    "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "test_ledger.ResourceTests.test_historical_pending_mandate_requires_fresh_enrollment",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+    "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "locator": "test_historical_pending_mandate_requires_fresh_enrollment",
+    "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment-2",
+    "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "test_ledger.ResourceTests.test_open_writer_detects_restore_of_pre_migration_schema",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+    "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "locator": "test_open_writer_detects_restore_of_pre_migration_schema",
+    "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema-2",
+    "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "test_ledger.ResourceTests.test_open_writer_needs_initialized_shared_memory",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+    "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "locator": "test_open_writer_needs_initialized_shared_memory",
+    "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory-2",
+    "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "test_ledger.ResourceTests.test_owner_anchor_rotation_back_requires_new_grant",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+    "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "locator": "test_owner_anchor_rotation_back_requires_new_grant",
+    "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant-2",
+    "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "test_ledger.ResourceTests.test_owner_reprovision_is_idempotent_and_replay_stays_one_payment",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+    "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "locator": "test_owner_reprovision_is_idempotent_and_replay_stays_one_payment",
+    "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment-2",
+    "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "test_ledger.ResourceTests.test_same_epoch_owner_anchor_rotation_blocks_pending_write",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+    "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "locator": "test_same_epoch_owner_anchor_rotation_blocks_pending_write",
+    "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write-2",
+    "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "test_ledger.ResourceTests.test_unrelated_resource_cannot_supply_a_writer",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+    "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "locator": "test_unrelated_resource_cannot_supply_a_writer",
+    "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+    "evidence_id": "E-M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer-2",
+    "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_current_mandate_requires_matching_issuer_and_epoch",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+    "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "locator": "test_current_mandate_requires_matching_issuer_and_epoch",
+    "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch-2",
+    "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+    "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "locator": "test_current_mandate_requires_matching_issuer_and_epoch",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch-3",
+    "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_fee_verification_failure_rolls_back_first_posting",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+    "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "locator": "test_fee_verification_failure_rolls_back_first_posting",
+    "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting-2",
+    "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+    "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "locator": "test_fee_verification_failure_rolls_back_first_posting",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting-3",
+    "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_negative_verification_at_posting_holds_both_balances_unchanged",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+    "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "locator": "test_negative_verification_at_posting_holds_both_balances_unchanged",
+    "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged-2",
+    "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+    "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "locator": "test_negative_verification_at_posting_holds_both_balances_unchanged",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged-3",
+    "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_posting_rechecks_the_enrolled_authority_and_exact_case",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+    "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "locator": "test_posting_rechecks_the_enrolled_authority_and_exact_case",
+    "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case-2",
+    "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+    "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "locator": "test_posting_rechecks_the_enrolled_authority_and_exact_case",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case-3",
+    "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_scoped_writer_registers_the_same_signature_verifier",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier-1",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+    "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "locator": "test_scoped_writer_registers_the_same_signature_verifier",
+    "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier-2",
+    "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier",
+    "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+    "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "locator": "test_scoped_writer_registers_the_same_signature_verifier",
+    "evidence_id": "E-M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier-3",
+    "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203--prog-dysku",
+    "run_id": "M7-ANCHOR-20261203-LINUX",
+    "path": "badania/meta-bom/walidacje/20261203-m7/WYNIKI.json",
+    "sha256": "26ee91742d50c3ba5498df2219674dd8b6d7f22e8242a48118b35b7770b08b23",
+    "locator": "linux.initial_disk_floor_failures i linux.resolved_by",
+    "evidence_id": "E-M7-ANCHOR-20261203--prog-dysku-1",
+    "artifact_id": "A-26ee91742d50c3ba5498df2219674dd8b6d7f22e8242a48118b35b7770b08b23",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203",
+    "run_id": "M7-ANCHOR-20261203",
+    "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+    "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "locator": "runs",
+    "evidence_id": "E-M7-ANCHOR-20261203-1",
+    "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203",
+    "run_id": "M7-ANCHOR-20261203",
+    "path": "badania/meta-bom/walidacje/20261203-m7/MOON-kopie-robocze.json",
+    "sha256": "75b3b05001a2370b23af018be0d897996a83fd55654013bd868ab0a708e4b57f",
+    "locator": "suites",
+    "evidence_id": "E-M7-ANCHOR-20261203-2",
+    "artifact_id": "A-75b3b05001a2370b23af018be0d897996a83fd55654013bd868ab0a708e4b57f",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "M7-ANCHOR-20261203",
+    "run_id": "M7-ANCHOR-20261203",
+    "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+    "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "locator": "suites[].methods",
+    "evidence_id": "E-M7-ANCHOR-20261203-3",
+    "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "evidence_id": "E-PORTAL-38",
+    "run_id": "R23-OFFLINE-PORTAL-38",
+    "source_id": "A-e6df54c88b9aceb8e4b73ad35bae45eef486eefec1c8aad17828a38b45ccadac",
+    "location": "archives/raporty-20261129.zip",
+    "result_locator": "results/odczyty.json#PORTAL-38",
+    "output_sha256": "d30161bc37ba64f4b7b14b4207725214d84fe2ea397f625b1ec6f5902739e283",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip"
+  },
+  {
+    "evidence_id": "E-PORTAL-137",
+    "run_id": "R23-OFFLINE-PORTAL-137",
+    "source_id": "A-8c1f7cfe44c8de7ff980e890ee76d03a87ba76195422ed49a746d92f8fd01d03",
+    "location": "archives/raporty-katalog-v2.zip",
+    "result_locator": "results/odczyty.json#PORTAL-137",
+    "output_sha256": "d30161bc37ba64f4b7b14b4207725214d84fe2ea397f625b1ec6f5902739e283",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip"
+  },
+  {
+    "evidence_id": "E-PORTAL-NAV4",
+    "run_id": "R23-OFFLINE-PORTAL-NAV4",
+    "source_id": "A-f30494137ab185879ec8c9ed01507d9ef5f80be89126a0a5ac6f5aed4250b0f1",
+    "location": "archives/nawigacja-20261129.zip",
+    "result_locator": "results/odczyty.json#PORTAL-NAV4",
+    "output_sha256": "d30161bc37ba64f4b7b14b4207725214d84fe2ea397f625b1ec6f5902739e283",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip"
+  },
+  {
+    "claim_id": "C-R23-V1",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-V1",
+    "evidence_id": "E-R23-V1",
+    "artifact_id": "A-331f7cf2c9578308132f07ff84fac3be06c8fc81364702a7aefa67e5b2708ef8",
+    "sha256": "331f7cf2c9578308132f07ff84fac3be06c8fc81364702a7aefa67e5b2708ef8",
+    "path": "results/TRANSFERY.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  },
+  {
+    "claim_id": "C-R23-MIR",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-MIR",
+    "evidence_id": "E-R23-MIR",
+    "artifact_id": "A-db91031e93850de019193f3444880d546cef1d57f23077309c3b7d168b08a006",
+    "sha256": "db91031e93850de019193f3444880d546cef1d57f23077309c3b7d168b08a006",
+    "path": "results/REPRODUKCJE.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  },
+  {
+    "claim_id": "C-R23-M7",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-M7",
+    "evidence_id": "E-R23-M7",
+    "artifact_id": "A-0a4fad8f0ec2abe42d80039f4d4095391c34541f71e9c7123555d367d47892b3",
+    "sha256": "0a4fad8f0ec2abe42d80039f4d4095391c34541f71e9c7123555d367d47892b3",
+    "path": "results/M7.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  },
+  {
+    "claim_id": "C-R23-TX",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-TX",
+    "evidence_id": "E-R23-TX",
+    "artifact_id": "A-03985b56f5a518c4ca21278f04dc98e95fa6b6632730f563e74e539eff35a116",
+    "sha256": "03985b56f5a518c4ca21278f04dc98e95fa6b6632730f563e74e539eff35a116",
+    "path": "results/TX-PAIRS.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  },
+  {
+    "claim_id": "C-R23-OWNER",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-OWNER",
+    "evidence_id": "E-R23-OWNER",
+    "artifact_id": "A-2e8cb380b55741b8f9c98b1b94a60bfedb890687cb3b5f98ab14f99212bc963a",
+    "sha256": "2e8cb380b55741b8f9c98b1b94a60bfedb890687cb3b5f98ab14f99212bc963a",
+    "path": "results/ARCHIWA-WLASCICIELI.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  },
+  {
+    "claim_id": "C-R23-MOON",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-MOON",
+    "evidence_id": "E-R23-MOON",
+    "artifact_id": "A-872c96a06199eaa0c0a0e8ac3815db7f1011150c593da6685377543c5a6f0d2a",
+    "sha256": "872c96a06199eaa0c0a0e8ac3815db7f1011150c593da6685377543c5a6f0d2a",
+    "path": "results/WOLUMINY.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  },
+  {
+    "claim_id": "C-R23-SUITES",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-SUITES",
+    "evidence_id": "E-R23-SUITES",
+    "artifact_id": "A-2fe2022729c83db1cc29b2f8c119e739af9e6ae0af65f4cb206d75fc745b8421",
+    "sha256": "2fe2022729c83db1cc29b2f8c119e739af9e6ae0af65f4cb206d75fc745b8421",
+    "path": "results/TESTY.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  },
+  {
+    "claim_id": "C-R23-ORIG",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-ORIG",
+    "evidence_id": "E-R23-ORIG",
+    "artifact_id": "A-5fb497c1b0f5c720756af1f15b11fc816d118cdd6118aadf8f8578d1a0bcf170",
+    "sha256": "5fb497c1b0f5c720756af1f15b11fc816d118cdd6118aadf8f8578d1a0bcf170",
+    "path": "results/ORYGINALY.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  },
+  {
+    "claim_id": "C-R23-INDEX",
+    "experiment_id": "ARCH-R23-20261203",
+    "run_id": "R23-INDEX",
+    "evidence_id": "E-R23-INDEX",
+    "artifact_id": "A-205c5fb385fcaa01480e026bb7c586049aaec9fc2d208cc45ca42776426da38a",
+    "sha256": "205c5fb385fcaa01480e026bb7c586049aaec9fc2d208cc45ca42776426da38a",
+    "path": "results/REJESTRY.json",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  }
+]

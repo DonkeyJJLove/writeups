@@ -1,0 +1,38 @@
+[
+  {
+    "file": "nawigacja-20261129.zip",
+    "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/nawigacja-20261129.zip",
+    "bytes": 9964,
+    "sha256_before": "f30494137ab185879ec8c9ed01507d9ef5f80be89126a0a5ac6f5aed4250b0f1",
+    "sha256_after": "f30494137ab185879ec8c9ed01507d9ef5f80be89126a0a5ac6f5aed4250b0f1",
+    "crc": "PASS",
+    "extracted": 5,
+    "started_utc": "2026-12-03T15:02:31.210552+00:00",
+    "ended_utc": "2026-12-03T15:02:35.728134+00:00",
+    "status": "DOWNLOAD_VERIFIED"
+  },
+  {
+    "file": "raporty-20261129.zip",
+    "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/raporty-20261129.zip",
+    "bytes": 100681,
+    "sha256_before": "e6df54c88b9aceb8e4b73ad35bae45eef486eefec1c8aad17828a38b45ccadac",
+    "sha256_after": "e6df54c88b9aceb8e4b73ad35bae45eef486eefec1c8aad17828a38b45ccadac",
+    "crc": "PASS",
+    "extracted": 40,
+    "started_utc": "2026-12-03T15:02:31.210952+00:00",
+    "ended_utc": "2026-12-03T15:02:35.742379+00:00",
+    "status": "DOWNLOAD_VERIFIED"
+  },
+  {
+    "file": "raporty-katalog-v2.zip",
+    "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/raporty-katalog-v2.zip",
+    "bytes": 592102,
+    "sha256_before": "8c1f7cfe44c8de7ff980e890ee76d03a87ba76195422ed49a746d92f8fd01d03",
+    "sha256_after": "8c1f7cfe44c8de7ff980e890ee76d03a87ba76195422ed49a746d92f8fd01d03",
+    "crc": "PASS",
+    "extracted": 142,
+    "started_utc": "2026-12-03T15:02:31.211295+00:00",
+    "ended_utc": "2026-12-03T15:02:35.866920+00:00",
+    "status": "DOWNLOAD_VERIFIED"
+  }
+]

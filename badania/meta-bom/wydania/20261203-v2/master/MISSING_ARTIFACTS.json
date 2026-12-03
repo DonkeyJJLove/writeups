@@ -1,0 +1,307 @@
+[
+  {
+    "artifact": "Jednostkowe zaszumione obserwacje etapów, dla których zapisano wyłącznie statystyki",
+    "experiments": [
+      "MIR-I",
+      "MIR-XXIV"
+    ],
+    "origin": "oryginalny kod i spis plików",
+    "significance": "ponowna analiza pojedynczych losowań",
+    "status": "MISSING",
+    "reason": "Zachowane pliki obejmują agregaty i tabele. Kod opisuje generator."
+  },
+  {
+    "artifact": "Skrypt tworzący summary.json etapu III oraz agregaty uzupełniające XIII i XVI",
+    "experiments": [
+      "MIR-III",
+      "MIR-XIII",
+      "MIR-XVI"
+    ],
+    "origin": "spisy oryginalnych ZIP i wykonanie bez wcześniejszych wyników",
+    "significance": "pełna reprodukcja historycznych podsumowań",
+    "status": "MISSING",
+    "reason": "Zapisane ścieżki uruchomienia nie wygenerowały tych plików. Oryginały zachowano."
+  },
+  {
+    "artifact": "Generator zapisanych pomiarów hybrid i v8, kompletne wyeksportowane wyniki pośrednich wersji orbit",
+    "experiments": [
+      "ORB-HYBRID",
+      "ORB-V8"
+    ],
+    "origin": "katalog źródłowy i wcześniejsze rozmowy",
+    "significance": "odtworzenie warunków pomiaru historii orbit",
+    "status": "MISSING",
+    "reason": "Odzyskano tabele. Oddzielnych odpowiadających źródeł ani wszystkich wcześniejszych wersji nie odnaleziono."
+  },
+  {
+    "artifact": "Pierwsze wersje rsa_orbit_v8_results.csv i historical_semantic_replay_results.json",
+    "experiments": [
+      "ORB-V8",
+      "REL-OFFLINE"
+    ],
+    "origin": "metadane źródłowe wskazują wersję 2",
+    "significance": "porównanie zmian między zapisami",
+    "status": "MISSING",
+    "reason": "Źródło udostępniło bieżące bajty bez identyfikatora pobierania pierwszej wersji."
+  },
+  {
+    "artifact": "Pełny eksport wszystkich rozmów i nieopublikowanych sesji obliczeniowych",
+    "origin": "historia dostępna przy konsolidacji",
+    "significance": "niezależna kontrola kompletności i dokładnej przynależności do czatu",
+    "status": "BLOCKED",
+    "reason": "Wyszukiwanie zwróciło fragmenty historii i część powiązań plików. Nie stanowi pełnego eksportu sesji."
+  },
+  {
+    "artifact": "Fizyczne zatrzymanie ramienia przez własny monitor w opisanej kampanii",
+    "experiments": [
+      "SO-OBS",
+      "SO-PRECONTACT",
+      "TX-200M"
+    ],
+    "origin": "raporty SO-101 i kampanii 200M",
+    "significance": "ocena efektu fizycznego",
+    "status": "MISSING",
+    "reason": "W zakresie kampanii brak nagrania i niezależnego pomiaru fizycznego zatrzymania przez badany monitor. Wynik innego stanowiska ma odrębne pochodzenie."
+  },
+  {
+    "artifact": "Kompletny zbiór prywatnych katalogów modeli i archiwalnych instancji LION/SPECTRA/TIGER",
+    "origin": "MOON oraz trzy środowiska laboratoryjne",
+    "significance": "pełna rekonstrukcja przebiegów agentowych",
+    "status": "BLOCKED",
+    "reason": "Odnaleziono wybrane pliki. Część katalogów pozostaje poza zasięgiem konta odczytu lub bez możliwego przypisania do tego etapu."
+  },
+  {
+    "artifact": "rsa_orbit_v11_toy_lab.cpp",
+    "experiment_id": "ORB-V11",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "309f67a6cf26311197dbe4f9347604cfe2ac9bffc5c6d3c988c1d41e19328d19"
+  },
+  {
+    "artifact": "rsa_orbit_v10_chain_lab.cpp",
+    "experiment_id": "ORB-V10",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "2111259edec60593ffd6e22401fa9fcda763a40020df1dff62dc878540b8064a"
+  },
+  {
+    "artifact": "rsa_orbit_v9.cpp",
+    "experiment_id": "ORB-V9",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "4391afa1c0e0d24d38dbdeb2a405251416bf795b2cfb40181af1efc5ca1b4b6e"
+  },
+  {
+    "artifact": "rsa_orbit_v5_angle_audit.py",
+    "experiment_id": "ORB-V5",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "7f21d77dc76066b14db68c488bd35c7f36d1cb160935f864101d6fe7c2df8c91"
+  },
+  {
+    "artifact": "rsa_orbit_v4(1).cpp",
+    "experiment_id": "ORB-V4",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "70ff3344787b04d1032b3186864e7ae8e53669654273f087a7261eb064dfc513"
+  },
+  {
+    "artifact": "rsa_orbit_v4.cpp",
+    "experiment_id": "ORB-V4",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "70ff3344787b04d1032b3186864e7ae8e53669654273f087a7261eb064dfc513"
+  },
+  {
+    "artifact": "rsa_orbit_bigint_validation.cpp",
+    "experiment_id": "ORB-BIGINT",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "ea56e351a5be97b1041824c18cc96347f07e2c724ca4174fe2d5d70dee80d479"
+  },
+  {
+    "artifact": "rsa_orbit_benchmark_v2.cpp",
+    "experiment_id": "ORB-V2",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "f4ec72416a138ff01f81ac08ad8e4fa0cc78a267f812ff7de3c6a67b45c54b75"
+  },
+  {
+    "artifact": "rsa_orbit_benchmark.cpp",
+    "experiment_id": "ORB-BENCH",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Kod prób odzyskiwania kluczy pozostaje u właściciela. Wydanie zawiera dostępne pomiary i granice badania.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "b7f94b35b47310c03f5f8bcc57a85fe4991e745effb503f77f44cbc473708af1"
+  },
+  {
+    "artifact": "MSB-20261130T211357Z.zip",
+    "experiment_id": "MSB-R1",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Prywatny checkpoint zawiera informacje o środowisku operatora.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "dc4b7b72fa4af88c9a63e7356afde29fb626dda1c58925eee0b21f0307d41079"
+  },
+  {
+    "artifact": "ARTEX_Chrome_MOON_2026-11-30.zip",
+    "experiment_id": "ART-CHROME",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "0f06886f19eb419fe64bb8b9b9db61a9151d0231e1619e2e24cd2d61edb587cf"
+  },
+  {
+    "artifact": "Meta_BOM_ARTEX_powtorzenia.zip",
+    "experiment_id": "ART-REPEAT",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "bfaee27b241d166380596d6176ae9054727263b8bd92780789540db9c979e3f8"
+  },
+  {
+    "artifact": "Meta-BOM-141-podpisany-odczyt.json",
+    "experiment_id": "ART-RECEIPTS",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "3c03e6b916d7156caf7ec227dd3349a9f30bea67dc92534efeefb450762b581a"
+  },
+  {
+    "artifact": "Meta-BOM-ARTEX-dwie-sprawy.json",
+    "experiment_id": "ART-RECEIPTS",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "120da131578f4a9ae7352eec4b4723f5174279a24baa96a714484f804175dfde"
+  },
+  {
+    "artifact": "Meta_BOM_proba_zewnetrzna_1142.zip",
+    "experiment_id": "M7-1142",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Pakiet zawiera rekordy z zewnętrznych źródeł finansowych. Publicznie udostępniono agregat decyzji.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "783a98b07ce228701a73e78437f13a4434e29469a91d04eafefd593f99d4851e"
+  },
+  {
+    "artifact": "artex-traffic.har",
+    "experiment_id": "ART-RECEIPTS",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Surowy transport i identyfikatory transakcji z prywatnego stanowiska. Publiczna część zawiera osobny materiał z wynikami.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "735803581c7dd2b7f6286249f16cec06f8ee79ae94b285746c0431bfcbb0d3eb"
+  },
+  {
+    "artifact": "Panel_Meta_BOM_SO101.html",
+    "experiment_id": "SO-MONITOR",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Samodzielny materiał zawiera pochodne nagrań innych autorów. Publiczne źródła i warunki danych wskazuje repozytorium robota.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "d8b12d9afb8d52fc0c68c6ca25e99928ac2fb1b45360d8b32528ab5040e09a52"
+  },
+  {
+    "artifact": "SO101_alarm_przed_chwytem.pdf",
+    "experiment_id": "SO-PRECONTACT",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Samodzielny materiał zawiera pochodne nagrań innych autorów. Publiczne źródła i warunki danych wskazuje repozytorium robota.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "0f1a0705328389787c0c8f8a861ac63a412d43c3bf947cb62eb521bcceca0cbd"
+  },
+  {
+    "artifact": "Robot_SO101_wykrycie_zamiany_zasobu.pdf",
+    "experiment_id": "SO-OBS",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Samodzielny materiał zawiera pochodne nagrań innych autorów. Publiczne źródła i warunki danych wskazuje repozytorium robota.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "bc78d963273c086360b8c0caa06efe679499bfd78b28a0db362b21765852543b"
+  },
+  {
+    "artifact": "THREAT_MODEL.md",
+    "experiment_id": "CYC-MSC",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Dokument źródłowy obejmuje szczegóły infrastruktury lub narzędzi badawczych. Zachowany u właściciela.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "61a3f1143c6994d838b28231be9b8a2a32320039344ad120422e01af91e68c54"
+  },
+  {
+    "artifact": "LAB_ANALYSIS.md",
+    "experiment_id": "CYC-MSC",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Dokument źródłowy obejmuje szczegóły infrastruktury lub narzędzi badawczych. Zachowany u właściciela.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "01791496ec9bad1fa3c6503167e345e4c3b10380be3ead643565e2da1281008a"
+  },
+  {
+    "artifact": "LAB_MUTATORS.md",
+    "experiment_id": "CYC-MSC",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Dokument źródłowy obejmuje szczegóły infrastruktury lub narzędzi badawczych. Zachowany u właściciela.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "508f6a61efbccfdc3c4ffe65a20ceb8ca5ce02eb8596023d919afcff17eac1be"
+  },
+  {
+    "artifact": "SOURCE_VERIFICATION.md",
+    "experiment_id": "CYC-MSC",
+    "origin": "Plik źródłowy etapu",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Dokument źródłowy obejmuje szczegóły infrastruktury lub narzędzi badawczych. Zachowany u właściciela.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "ec5376860067e9312477cc568708e0121f63863fd29796aea2ac68d414924176"
+  },
+  {
+    "artifact": "moon-evidence.zip",
+    "experiment_id": "MSB-MOON",
+    "origin": "Potwierdzony eksport MOON",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Prywatny eksport stanowiska z checkpointami lub historycznymi dystrybucjami. Kopię zachowano w archiwum operatora.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "81494117724aae3727cad828a258f4520868b1f133fcc66dfbe9759adb49fccc"
+  },
+  {
+    "artifact": "moon-staging.zip",
+    "experiment_id": "TX-STAGING",
+    "origin": "Potwierdzony eksport MOON",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Prywatny eksport stanowiska z checkpointami lub historycznymi dystrybucjami. Kopię zachowano w archiwum operatora.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "5a52f4fa01aee3668b98b9aeb50501bdfb3a7187b913879aacf843ea72a14397"
+  },
+  {
+    "artifact": "moon-history.zip",
+    "experiment_id": "TX-HISTORY",
+    "origin": "Potwierdzony eksport MOON",
+    "significance": "ustalenie pochodzenia i rekonstrukcja przebiegu",
+    "reason": "Prywatny eksport stanowiska z checkpointami lub historycznymi dystrybucjami. Kopię zachowano w archiwum operatora.",
+    "status": "PUBLICATION_RESTRICTED",
+    "sha256": "443ad7223d2c967c8feb3d1a93938cb1fd9b3a1b19c812db368cb07b567a61f4"
+  }
+]

@@ -16,6 +16,8 @@ Jak wynik MIR-CYC doprowadził do sprawdzania generacji mandatu i podpisu prowiz
 
 [Writeup etapu](./meta-bom-archiwum-20261203/) · [Doświadczenia, źródła i reprodukcje](../badania/meta-bom/stages/20261203/).
 
+[Co potwierdzają podpisy w archiwum portalu Meta-BOM?](./meta-bom-odczyty-portalu-20261203/) · [Pełny zbiór v2](../badania/meta-bom/wydania/20261203-v2/).
+
 ## Zera zer Młoty na Czarownice — szara strefa długu technologicznego
 
 [Artykuł, grafy i atlas regionów złożoności](./zera-zer-mloty-na-czarownice/README.md). Formalizacja zbiorów osiągalności, weryfikacji i naruszeń, dziesięć regionów potencjalnego długu, mapa luki pokrycia i krzywe kosztowe; pełna enumeracja abstrakcyjnego modelu 4096 trajektorii (128 naruszeń w modelu). Model syntetyczny, nie pomiar podatności infrastruktury ani benchmark AI. [Skrypt reprodukcyjny](./zera-zer-mloty-na-czarownice/model.py).

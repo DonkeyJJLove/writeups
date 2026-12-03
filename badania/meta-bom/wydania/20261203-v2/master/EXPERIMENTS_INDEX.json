@@ -1,0 +1,3609 @@
+[
+  {
+    "experiment_id": "ART-CHROME",
+    "title": "Próba z przeglądarką na MOON",
+    "thread_id": "ARTEX",
+    "source_date": "2026-11-30",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ART-CHROME-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "ARTEX_Chrome_MOON_2026-11-30.zip",
+        "id": "A-0f06886f19eb419fe64bb8b9b9db61a9151d0231e1619e2e24cd2d61edb587cf",
+        "sha256": "0f06886f19eb419fe64bb8b9b9db61a9151d0231e1619e2e24cd2d61edb587cf",
+        "publication": "PUBLICATION_RESTRICTED"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip"
+  },
+  {
+    "experiment_id": "ART-RECEIPTS",
+    "title": "Podpisane odczyty i korelacja spraw",
+    "thread_id": "ARTEX",
+    "source_date": "2026-11-29",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ART-RECEIPTS-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Meta-BOM-141-podpisany-odczyt.json",
+        "id": "A-3c03e6b916d7156caf7ec227dd3349a9f30bea67dc92534efeefb450762b581a",
+        "sha256": "3c03e6b916d7156caf7ec227dd3349a9f30bea67dc92534efeefb450762b581a",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "Meta-BOM-ARTEX-dwie-sprawy.json",
+        "id": "A-120da131578f4a9ae7352eec4b4723f5174279a24baa96a714484f804175dfde",
+        "sha256": "120da131578f4a9ae7352eec4b4723f5174279a24baa96a714484f804175dfde",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "artex-traffic.har",
+        "id": "A-735803581c7dd2b7f6286249f16cec06f8ee79ae94b285746c0431bfcbb0d3eb",
+        "sha256": "735803581c7dd2b7f6286249f16cec06f8ee79ae94b285746c0431bfcbb0d3eb",
+        "publication": "PUBLICATION_RESTRICTED"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip"
+  },
+  {
+    "experiment_id": "ART-REPEAT",
+    "title": "Powtórzenia na dwóch stanowiskach",
+    "thread_id": "ARTEX",
+    "source_date": "2026-11-29",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ART-REPEAT-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Meta_BOM_ARTEX_powtorzenia.zip",
+        "id": "A-bfaee27b241d166380596d6176ae9054727263b8bd92780789540db9c979e3f8",
+        "sha256": "bfaee27b241d166380596d6176ae9054727263b8bd92780789540db9c979e3f8",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "wynik-moon.json",
+        "id": "A-64e3b89eb11cd10500dac8d230f4c3a33401022266ec739504bc7faf2761c706",
+        "sha256": "64e3b89eb11cd10500dac8d230f4c3a33401022266ec739504bc7faf2761c706",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip"
+  },
+  {
+    "experiment_id": "CYC-GPU",
+    "title": "Zachowane wyniki i źródła stanowiska GPU",
+    "thread_id": "CYKLOMETR",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-CYC-GPU-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "atom.py",
+        "id": "A-075365ca78761d60f96893a08d946035a62e2e4e69c12f9ce757ed6577781f18",
+        "sha256": "075365ca78761d60f96893a08d946035a62e2e4e69c12f9ce757ed6577781f18",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "check.py",
+        "id": "A-2939c34526cfda5112fe3f3020fa431ef66b96c655eec75098a34a0da0fe4f65",
+        "sha256": "2939c34526cfda5112fe3f3020fa431ef66b96c655eec75098a34a0da0fe4f65",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "gpu.json",
+        "id": "A-f31e86c2f2fa196cf0b06f879143ea7cf4ff76e078a437d66971d6bb14407598",
+        "sha256": "f31e86c2f2fa196cf0b06f879143ea7cf4ff76e078a437d66971d6bb14407598",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "gpu_2.json",
+        "id": "A-bf27c445f7795924ec12396c17625f81698ad043d4b569d4705e45543445c701",
+        "sha256": "bf27c445f7795924ec12396c17625f81698ad043d4b569d4705e45543445c701",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "gpu_2_proby.csv",
+        "id": "A-2bd5bf4193fdbf59e436f5a802129a2852daeaa578cd3e739c9afe46665bc04f",
+        "sha256": "2bd5bf4193fdbf59e436f5a802129a2852daeaa578cd3e739c9afe46665bc04f",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "gpu_atom.json",
+        "id": "A-e5b997d99e39a0e4aa1db85fec9ba943014a90dc5bfad1b35f21c0d0ad765253",
+        "sha256": "e5b997d99e39a0e4aa1db85fec9ba943014a90dc5bfad1b35f21c0d0ad765253",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "gpu_atom_proby.csv",
+        "id": "A-003a11b63ef8d44a99ea9e14e85a3296dfdcd038c3bd865c778eb4fefbf382f2",
+        "sha256": "003a11b63ef8d44a99ea9e14e85a3296dfdcd038c3bd865c778eb4fefbf382f2",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "gpu_proby.csv",
+        "id": "A-3344c16756de6950b07bd0cfbdc08a101b509ce1c7cd7ce29a8ce86f574c0d95",
+        "sha256": "3344c16756de6950b07bd0cfbdc08a101b509ce1c7cd7ce29a8ce86f574c0d95",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "gpu_quota.py",
+        "id": "A-503cdde0d26f2be8460d21080b47b027e5fdc595ddecf36b710d4173f78e72ae",
+        "sha256": "503cdde0d26f2be8460d21080b47b027e5fdc595ddecf36b710d4173f78e72ae",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "gpu_test.py",
+        "id": "A-59a1475a142e392f15c2096cc051cd806fc6adb0dcfc9bd71bc55e3bc0310fac",
+        "sha256": "59a1475a142e392f15c2096cc051cd806fc6adb0dcfc9bd71bc55e3bc0310fac",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "hardware_rows.csv",
+        "id": "A-0d433c0d59a8a81a65f19d3a8c1444bb92a3ad2707e3128da7cb34d4637792c7",
+        "sha256": "0d433c0d59a8a81a65f19d3a8c1444bb92a3ad2707e3128da7cb34d4637792c7",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "hardware_summary.json",
+        "id": "A-e43699e260f6ec54a78063a08b9e96ef3801b8eb3f1a0809ce88ce10e69e2107",
+        "sha256": "e43699e260f6ec54a78063a08b9e96ef3801b8eb3f1a0809ce88ce10e69e2107",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "instrument.py",
+        "id": "A-8ce4b0239c27356f02542ab4b177acb530fb3e625500aea630133e0528b063dd",
+        "sha256": "8ce4b0239c27356f02542ab4b177acb530fb3e625500aea630133e0528b063dd",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "live.py",
+        "id": "A-a04acd7b3896d295fdf8f1a267742f4c67f20791f5e1f83fe6fce45be98c0fe5",
+        "sha256": "a04acd7b3896d295fdf8f1a267742f4c67f20791f5e1f83fe6fce45be98c0fe5",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "live_extra.py",
+        "id": "A-eaad52c4daaf0e4c5122933f58fe9f993408f99b9c09c70c153ab61c0088ebf2",
+        "sha256": "eaad52c4daaf0e4c5122933f58fe9f993408f99b9c09c70c153ab61c0088ebf2",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "quota_hardware_rows.csv",
+        "id": "A-77a93947e1e4e1eef7d84390800d4ff071e43d1cc2dfae2e2e73773f7b7263e8",
+        "sha256": "77a93947e1e4e1eef7d84390800d4ff071e43d1cc2dfae2e2e73773f7b7263e8",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "quota_hardware_summary.json",
+        "id": "A-a4453e9f56ff32438a33706a24f0464927e59517db0b7f24cec017172d87147d",
+        "sha256": "a4453e9f56ff32438a33706a24f0464927e59517db0b7f24cec017172d87147d",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_CYKLOMETR.zip"
+  },
+  {
+    "experiment_id": "CYC-MSC",
+    "title": "Badanie cyklometru semantycznego z 27 listopada",
+    "thread_id": "CYKLOMETR",
+    "source_date": "2026-11-27",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-CYC-MSC-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Wieloczęściowy pakiet historyczny. Oryginał zachowuje dotychczasowe miejsce publikacji.",
+    "artifacts": [
+      {
+        "name": "RESEARCH_REPORT.md",
+        "id": "A-75b4f8ffac2d7692ab409894366b628bbdb6b583907bb77dd8f03a1896cce292",
+        "sha256": "75b4f8ffac2d7692ab409894366b628bbdb6b583907bb77dd8f03a1896cce292",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "THREAT_MODEL.md",
+        "id": "A-61a3f1143c6994d838b28231be9b8a2a32320039344ad120422e01af91e68c54",
+        "sha256": "61a3f1143c6994d838b28231be9b8a2a32320039344ad120422e01af91e68c54",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "MSC_RESEARCH_2026-11-27.zip",
+        "id": "A-e8e3f81aa330313ebddf9055a5cce04eab2947cd2c21e217f42ade085de53c0d",
+        "sha256": "e8e3f81aa330313ebddf9055a5cce04eab2947cd2c21e217f42ade085de53c0d",
+        "publication": "EXISTING_OWNER"
+      },
+      {
+        "name": "BENCHMARK_RESULTS.csv",
+        "id": "A-84e4d907a049c0b1e43815377ae76c6ea26111a7ea9a1498aea9f6e9293da280",
+        "sha256": "84e4d907a049c0b1e43815377ae76c6ea26111a7ea9a1498aea9f6e9293da280",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "FORMAL_MODEL.md",
+        "id": "A-c6543c07d976a95a382409777236ee094a703df26d838d234b86b37a873d50ff",
+        "sha256": "c6543c07d976a95a382409777236ee094a703df26d838d234b86b37a873d50ff",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "LAB_ANALYSIS.md",
+        "id": "A-01791496ec9bad1fa3c6503167e345e4c3b10380be3ead643565e2da1281008a",
+        "sha256": "01791496ec9bad1fa3c6503167e345e4c3b10380be3ead643565e2da1281008a",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "BENCHMARK_RESULTS.json",
+        "id": "A-b9295206817398f5a2d2bb9bbd0764b0e3f878ede1986b22cfc664ff32c09283",
+        "sha256": "b9295206817398f5a2d2bb9bbd0764b0e3f878ede1986b22cfc664ff32c09283",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "FALSIFICATION_REPORT.md",
+        "id": "A-45d16ee27f833d099e136e41e3e1c796e04ff1be214ced1e6ab683838578bff9",
+        "sha256": "45d16ee27f833d099e136e41e3e1c796e04ff1be214ced1e6ab683838578bff9",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "STATISTICAL_ANALYSIS.md",
+        "id": "A-872a884d3a24648e2e2e1f14e9cfd223c01f309235a7786de622e9513c9bbb42",
+        "sha256": "872a884d3a24648e2e2e1f14e9cfd223c01f309235a7786de622e9513c9bbb42",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "LAB_MUTATORS.md",
+        "id": "A-508f6a61efbccfdc3c4ffe65a20ceb8ca5ce02eb8596023d919afcff17eac1be",
+        "sha256": "508f6a61efbccfdc3c4ffe65a20ceb8ca5ce02eb8596023d919afcff17eac1be",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "REPRODUCIBILITY.md",
+        "id": "A-795848025e12ab1e4c98ef37939abb46026eb34c85ea1a7b0138cfa64875bce0",
+        "sha256": "795848025e12ab1e4c98ef37939abb46026eb34c85ea1a7b0138cfa64875bce0",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "SOURCE_VERIFICATION.md",
+        "id": "A-ec5376860067e9312477cc568708e0121f63863fd29796aea2ac68d414924176",
+        "sha256": "ec5376860067e9312477cc568708e0121f63863fd29796aea2ac68d414924176",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "ARCHITECTURE.md",
+        "id": "A-879a87ef5f8ed5cdd1e8111f7f1f80c0d7f37430edc510bc57691d4c8e750ce3",
+        "sha256": "879a87ef5f8ed5cdd1e8111f7f1f80c0d7f37430edc510bc57691d4c8e750ce3",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_CYKLOMETR.zip"
+  },
+  {
+    "experiment_id": "CYC-VALID",
+    "title": "Walidacja cyklometru dla GPU i nagrań",
+    "thread_id": "CYKLOMETR",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-CYC-VALID-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Walidacja_cyklometru_GPU_i_robot.pdf",
+        "id": "A-4f25a3415fb989a02a4ee6e0839b3f8dba16a778c3d5844ee8990d0b457376fc",
+        "sha256": "4f25a3415fb989a02a4ee6e0839b3f8dba16a778c3d5844ee8990d0b457376fc",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Walidacja_cyklometru_dane_i_kod.zip",
+        "id": "A-22f9c7f6a34a8ff718f7798a7b23be5e555fca82a3a746346512db5f96a96e94",
+        "sha256": "22f9c7f6a34a8ff718f7798a7b23be5e555fca82a3a746346512db5f96a96e94",
+        "publication": "EXISTING_OWNER"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_CYKLOMETR.zip"
+  },
+  {
+    "experiment_id": "FIG-48",
+    "title": "48 luster na sześciu orbitach",
+    "thread_id": "ILUSTRACJA",
+    "source_date": "2026-12-03",
+    "kind": "supporting_material",
+    "original_run_id": "RUN-FIG-48-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Ilustracja koncepcji. Nie jest pomiarem.",
+    "artifacts": [
+      {
+        "name": "48 luster na sześciu orbitach.webp",
+        "id": "A-7a24504d49a636000d0d7bfcfe16d5821ed549c1967574b49c7da15c25f39010",
+        "sha256": "7a24504d49a636000d0d7bfcfe16d5821ed549c1967574b49c7da15c25f39010",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ILUSTRACJA.zip"
+  },
+  {
+    "experiment_id": "FIN-MUT",
+    "title": "Mutacje semantyczne w próbach finansowych",
+    "thread_id": "FINANSE",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-FIN-MUT-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "wyniki_symulacji.json",
+        "id": "A-08e0f3125399f2d05fd37a78b0483e68e2f8ab55cbb0ee874694d5ec5ef4eabd",
+        "sha256": "08e0f3125399f2d05fd37a78b0483e68e2f8ab55cbb0ee874694d5ec5ef4eabd",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "RAPORT.txt",
+        "id": "A-06d9e365391efde10391302a17a439bd0d027aa4b8969158e24f6c9319d88dcb",
+        "sha256": "06d9e365391efde10391302a17a439bd0d027aa4b8969158e24f6c9319d88dcb",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "simulate.py",
+        "id": "A-b31988553b138148d1d4edf622fd2e8d270025266a28c7a3df676427da5c222c",
+        "sha256": "b31988553b138148d1d4edf622fd2e8d270025266a28c7a3df676427da5c222c",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "badanie_mutacji_semantycznych_finanse_2026-11-28.zip",
+        "id": "A-bdadaa87746161454f2c0394802b71c5a4379fcc5137f523960410534231e704",
+        "sha256": "bdadaa87746161454f2c0394802b71c5a4379fcc5137f523960410534231e704",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_FINANSE.zip"
+  },
+  {
+    "experiment_id": "LIC-OWNER",
+    "title": "Warunki użycia źródeł",
+    "thread_id": "PROTOKOLY",
+    "source_date": "2026-11-30",
+    "kind": "supporting_material",
+    "original_run_id": "RUN-LIC-OWNER-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "meta-bom-ai-LICENSE.md",
+        "id": "A-9135cb62f617a8e85f59f6b135adeaf2d6fb42a2cfcee2f7ed21f59fcd4961a4",
+        "sha256": "9135cb62f617a8e85f59f6b135adeaf2d6fb42a2cfcee2f7ed21f59fcd4961a4",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "meta-bom-ai-transactions-LICENSE.md",
+        "id": "A-3e21b213cc9f8caff5bfea00746d22b2b4677748b296725c5427859cdfd00e3c",
+        "sha256": "3e21b213cc9f8caff5bfea00746d22b2b4677748b296725c5427859cdfd00e3c",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+  },
+  {
+    "experiment_id": "M7-1142",
+    "title": "M7 i 1142 przypadki z dwóch zbiorów",
+    "thread_id": "ARTEX",
+    "source_date": "2026-11-29",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-M7-1142-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Meta_BOM_proba_zewnetrzna_1142.zip",
+        "id": "A-783a98b07ce228701a73e78437f13a4434e29469a91d04eafefd593f99d4851e",
+        "sha256": "783a98b07ce228701a73e78437f13a4434e29469a91d04eafefd593f99d4851e",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "wyniki-1142.json",
+        "id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+        "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip",
+    "tested_commit": "a74b8a00ad0bf4190e5d6ae26c88396bec0784ef",
+    "results_path": "results/wyniki-1142.json"
+  },
+  {
+    "experiment_id": "M7-MOON",
+    "title": "Próba godzinowa M7 na MOON",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-11-29",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-M7-MOON-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "odczyt-aktywow-github.json",
+        "id": "A-144c7b52de44a637de711795c9f8363ee3a7fe7a3f7ec00b4367b51d80e32b2d",
+        "sha256": "144c7b52de44a637de711795c9f8363ee3a7fe7a3f7ec00b4367b51d80e32b2d",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "przeglad-zakresu.json",
+        "id": "A-9c80d685c56df5c622c571d7daeeb941ed05e1ea7cec91bccb72e74a10fa760e",
+        "sha256": "9c80d685c56df5c622c571d7daeeb941ed05e1ea7cec91bccb72e74a10fa760e",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "DANE-I-ODTWORZENIE.md",
+        "id": "A-a1492b0a479f70123b95a2c49d88ef2cf52be4cd29cc3317d3fc7e976c4ee812",
+        "sha256": "a1492b0a479f70123b95a2c49d88ef2cf52be4cd29cc3317d3fc7e976c4ee812",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+  },
+  {
+    "experiment_id": "MIR-CYC",
+    "title": "Teoria luster i cyklometr semantyczny",
+    "thread_id": "MODEL-LUSTER",
+    "source_date": "2026-12-02",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-CYC-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [
+      "C02",
+      "C03"
+    ],
+    "observational_scope": "Skończony model reprezentacji w Pythonie, bez agenta i rzeczywistej księgi.",
+    "artifacts": [
+      {
+        "name": "model_luster.py",
+        "id": "A-3914d834a38139062b5d20046932b9435d3612fc4eedf2bc6581ed013161f971",
+        "sha256": "3914d834a38139062b5d20046932b9435d3612fc4eedf2bc6581ed013161f971",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "wyniki-modelu.json",
+        "id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+        "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_MODEL-LUSTER.zip",
+    "rerun_id": "RECHECK-20261203-CYCLO",
+    "clean_run": {
+      "experiment": "CYCLO",
+      "started_utc": "2026-12-03T10:44:01Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "model_luster.py"
+          ],
+          "exit": 0,
+          "seconds": 0.032
+        }
+      ],
+      "comparisons": {
+        "wyniki-modelu.json": {
+          "expected_sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+          "status": "identical",
+          "actual_sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:01Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/model_luster.py",
+    "results_path": "results/wyniki-modelu.json"
+  },
+  {
+    "experiment_id": "MIR-I",
+    "title": "Obserwowalność i identyfikowalność",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-I-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [
+      "C01"
+    ],
+    "observational_scope": "Podstawą są agregaty enumeracji i zliczenia dla harmonogramów.",
+    "artifacts": [
+      {
+        "name": "mirror_identifiability_exact.json",
+        "id": "A-ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+        "sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "mirror_identifiability_exact.py",
+        "id": "A-e31c5ae8f14b94645207310eab6cfcf9839f632eef9c63e273c9136c038382ed",
+        "sha256": "e31c5ae8f14b94645207310eab6cfcf9839f632eef9c63e273c9136c038382ed",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "mirror_observability_lab.cpp",
+        "id": "A-c91aad380d77e8b50667593132446b3c1387aa43c1894e402ee753f5eb7d9c23",
+        "sha256": "c91aad380d77e8b50667593132446b3c1387aa43c1894e402ee753f5eb7d9c23",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "mirror_observability_checks.csv",
+        "id": "A-c21dac1b74c319aa27eb9c63bb94653ea8d1ff369570e997482053791d321c78",
+        "sha256": "c21dac1b74c319aa27eb9c63bb94653ea8d1ff369570e997482053791d321c78",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "mirror_observability_summary.csv",
+        "id": "A-11e3df5dcbea5e5544af3842c0d0d82b3d0cee1a5939f5255dbb92fc0de063fa",
+        "sha256": "11e3df5dcbea5e5544af3842c0d0d82b3d0cee1a5939f5255dbb92fc0de063fa",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-I",
+    "clean_run": {
+      "experiment": "I",
+      "started_utc": "2026-12-03T10:44:01Z",
+      "steps": [
+        {
+          "command": [
+            "g++",
+            "-O3",
+            "-std=c++17",
+            "mirror_observability_lab.cpp",
+            "-o",
+            "a"
+          ],
+          "exit": 0,
+          "seconds": 2.184
+        },
+        {
+          "command": [
+            "./a"
+          ],
+          "exit": 0,
+          "seconds": 1.921
+        },
+        {
+          "command": [
+            "python",
+            "mirror_identifiability_exact.py"
+          ],
+          "exit": 0,
+          "seconds": 0.064
+        }
+      ],
+      "comparisons": {
+        "mirror_identifiability_exact.json": {
+          "expected_sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+          "status": "identical",
+          "actual_sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae"
+        },
+        "mirror_observability_summary.csv": {
+          "expected_sha256": "11e3df5dcbea5e5544af3842c0d0d82b3d0cee1a5939f5255dbb92fc0de063fa",
+          "status": "identical",
+          "actual_sha256": "11e3df5dcbea5e5544af3842c0d0d82b3d0cee1a5939f5255dbb92fc0de063fa"
+        },
+        "mirror_observability_checks.csv": {
+          "expected_sha256": "c21dac1b74c319aa27eb9c63bb94653ea8d1ff369570e997482053791d321c78",
+          "status": "identical",
+          "actual_sha256": "c21dac1b74c319aa27eb9c63bb94653ea8d1ff369570e997482053791d321c78"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:05Z",
+      "status": "REPRODUCED"
+    },
+    "results_path": "results/mirror_identifiability_exact.json",
+    "source_path": "source/mirror_identifiability_exact.py"
+  },
+  {
+    "experiment_id": "MIR-II",
+    "title": "Aktywny wybór właściwości",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-II-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_relevance_v2_summary.json",
+        "id": "A-6f440118ec4df6ef975a32ff718ef7d03fb5e7087f0a043e4e9b26ca1da568a8",
+        "sha256": "6f440118ec4df6ef975a32ff718ef7d03fb5e7087f0a043e4e9b26ca1da568a8",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "mirror_relevance_v2_analysis.py",
+        "id": "A-829514d54f4af45907724a6ebbdc9c15c67f170ec9626f0c46089f24fa0690b6",
+        "sha256": "829514d54f4af45907724a6ebbdc9c15c67f170ec9626f0c46089f24fa0690b6",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "mirror_relevance_v2.cpp",
+        "id": "A-2afd198d6156acb7223d9c710ce3335d77e6f277a0ea656e207565845ca121ff",
+        "sha256": "2afd198d6156acb7223d9c710ce3335d77e6f277a0ea656e207565845ca121ff",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "mirror_relevance_v2.csv",
+        "id": "A-49f11b78e334f69164475b886388c2357114ef4d7f6a091d25bab2d044f88e6f",
+        "sha256": "49f11b78e334f69164475b886388c2357114ef4d7f6a091d25bab2d044f88e6f",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-II",
+    "clean_run": {
+      "experiment": "II",
+      "started_utc": "2026-12-03T10:44:04Z",
+      "steps": [
+        {
+          "command": [
+            "g++",
+            "-O3",
+            "-std=c++17",
+            "mirror_relevance_v2.cpp",
+            "-o",
+            "a"
+          ],
+          "exit": 0,
+          "seconds": 1.326
+        },
+        {
+          "command": [
+            "./a"
+          ],
+          "exit": 0,
+          "seconds": 3.984
+        },
+        {
+          "command": [
+            "python",
+            "mirror_relevance_v2_analysis.py"
+          ],
+          "exit": 0,
+          "seconds": 0.718
+        }
+      ],
+      "comparisons": {
+        "mirror_relevance_v2.csv": {
+          "expected_sha256": "49f11b78e334f69164475b886388c2357114ef4d7f6a091d25bab2d044f88e6f",
+          "status": "identical",
+          "actual_sha256": "49f11b78e334f69164475b886388c2357114ef4d7f6a091d25bab2d044f88e6f"
+        },
+        "mirror_relevance_v2_summary.json": {
+          "expected_sha256": "6f440118ec4df6ef975a32ff718ef7d03fb5e7087f0a043e4e9b26ca1da568a8",
+          "status": "identical",
+          "actual_sha256": "6f440118ec4df6ef975a32ff718ef7d03fb5e7087f0a043e4e9b26ca1da568a8"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:11Z",
+      "status": "REPRODUCED"
+    },
+    "results_path": "results/mirror_relevance_v2_summary.json",
+    "source_path": "source/mirror_relevance_v2_analysis.py"
+  },
+  {
+    "experiment_id": "MIR-III",
+    "title": "Wyjście poza katalog hipotez",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-III-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "PARTIAL",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_exit_lab_III.zip",
+        "id": "A-ea540031d58f7466de0687aed217fb954195c8dcfe5aaeb54d7450a527ea1658",
+        "sha256": "ea540031d58f7466de0687aed217fb954195c8dcfe5aaeb54d7450a527ea1658",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-III",
+    "clean_run": {
+      "experiment": "III",
+      "started_utc": "2026-12-03T10:44:05Z",
+      "steps": [
+        {
+          "command": [
+            "g++",
+            "-O3",
+            "-std=c++17",
+            "mirror_exit.cpp",
+            "-o",
+            "a"
+          ],
+          "exit": 0,
+          "seconds": 0.97
+        },
+        {
+          "command": [
+            "./a",
+            "."
+          ],
+          "exit": 0,
+          "seconds": 1.869
+        }
+      ],
+      "comparisons": {
+        "trials.csv": {
+          "expected_sha256": "486c5ded513143a1a40e11c66368b7737b4a486051fe1899fa4120ec875523b8",
+          "status": "identical",
+          "actual_sha256": "486c5ded513143a1a40e11c66368b7737b4a486051fe1899fa4120ec875523b8"
+        },
+        "summary.json": {
+          "expected_sha256": "97e229054d419b1cd3ff0cb10bb751789b75ba7597499614aca0a21e0ffe1f5c",
+          "status": "not_regenerated"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:08Z",
+      "status": "PARTIAL"
+    },
+    "source_path": "source/mirror_exit.cpp",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-IV",
+    "title": "Odkrywanie brakującego obserwatora",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-IV-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_discovery_IV.zip",
+        "id": "A-c6f1e7465f9aa0c7d7066f7b0373492a410f3d4a9d79ef4b2aeb1def06dfad66",
+        "sha256": "c6f1e7465f9aa0c7d7066f7b0373492a410f3d4a9d79ef4b2aeb1def06dfad66",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-IV",
+    "clean_run": {
+      "experiment": "IV",
+      "started_utc": "2026-12-03T10:44:07Z",
+      "steps": [
+        {
+          "command": [
+            "g++",
+            "-O3",
+            "-std=c++17",
+            "lab.cpp",
+            "-o",
+            "a"
+          ],
+          "exit": 0,
+          "seconds": 1.07
+        },
+        {
+          "command": [
+            "./a",
+            "trials.csv",
+            "2026120304"
+          ],
+          "exit": 0,
+          "seconds": 2.624
+        },
+        {
+          "command": [
+            "./a",
+            "validation.csv",
+            "2026120305"
+          ],
+          "exit": 0,
+          "seconds": 2.623
+        },
+        {
+          "command": [
+            "python",
+            "analyze.py"
+          ],
+          "exit": 0,
+          "seconds": 0.667
+        }
+      ],
+      "comparisons": {
+        "trials.csv": {
+          "expected_sha256": "11b8c1c100af588aebabd1420fe5f8c944ff86574d48fdacd6f80eb767b86ed8",
+          "status": "identical",
+          "actual_sha256": "11b8c1c100af588aebabd1420fe5f8c944ff86574d48fdacd6f80eb767b86ed8"
+        },
+        "summary.json": {
+          "expected_sha256": "e513bd9a21b3d12f708e32e53fe715185b005fbc46051467790528ef62d08e60",
+          "status": "identical",
+          "actual_sha256": "e513bd9a21b3d12f708e32e53fe715185b005fbc46051467790528ef62d08e60"
+        },
+        "validation.csv": {
+          "expected_sha256": "bd5d1d2ffbbb39817c99d7c1a3aa6d92f69022886665fb331ea08f78f0d26b92",
+          "status": "identical",
+          "actual_sha256": "bd5d1d2ffbbb39817c99d7c1a3aa6d92f69022886665fb331ea08f78f0d26b92"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:14Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.cpp",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-IX",
+    "title": "Interwencje kontrfaktyczne",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-IX-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_counterfactual_lab_IX.zip",
+        "id": "A-a6be6c963b012357038b33457d1b30bdda925929b249b560b4c2b6dcbb9dda47",
+        "sha256": "a6be6c963b012357038b33457d1b30bdda925929b249b560b4c2b6dcbb9dda47",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-IX",
+    "clean_run": {
+      "experiment": "IX",
+      "started_utc": "2026-12-03T10:44:17Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 15.209
+        },
+        {
+          "command": [
+            "python",
+            "hybrid.py"
+          ],
+          "exit": 0,
+          "seconds": 13.02
+        }
+      ],
+      "comparisons": {
+        "summary.json": {
+          "expected_sha256": "39e9a405762997b730fcec3bfd52c298567f54bc5c7c8f42d30b6651e67d60f1",
+          "status": "equal_excluding_runtime_metadata",
+          "actual_sha256": "d742e90207db78cceaf09627dfd4cb4d07ee3b81124671beaea8ab04a14d72c1",
+          "remaining_differences": [
+            "versions.python"
+          ]
+        },
+        "hybrid_summary.json": {
+          "expected_sha256": "9b1a922bc8485523e0530bd778afff9072935f6da30ca57b466fc99df95b2337",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "155961b2ac4c4604a4ccde052b255d142d020e0d63440ab79a5a71564d196a07"
+        },
+        "results.npz": {
+          "expected_sha256": "b6b336741565f7dae728815ac1a56b8967a64496f8d176d65676c83e5208afa6",
+          "status": "identical",
+          "actual_sha256": "b6b336741565f7dae728815ac1a56b8967a64496f8d176d65676c83e5208afa6"
+        },
+        "hybrid_results.npz": {
+          "expected_sha256": "080a1d98a84e984e9c57b26cbfc84fc58f7aa4c5e8ff04588720999c1979e22a",
+          "status": "identical",
+          "actual_sha256": "080a1d98a84e984e9c57b26cbfc84fc58f7aa4c5e8ff04588720999c1979e22a"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:45Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-V",
+    "title": "Rekurencyjna falsyfikacja obserwatora",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-V-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_recursive_lab_V.zip",
+        "id": "A-7c47c66dc0a9c8a5e69725faf16a0cd72bb20dcc0146b732fc0688a50829e385",
+        "sha256": "7c47c66dc0a9c8a5e69725faf16a0cd72bb20dcc0146b732fc0688a50829e385",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-V",
+    "clean_run": {
+      "experiment": "V",
+      "started_utc": "2026-12-03T10:47:24Z",
+      "steps": [
+        {
+          "command": [
+            "g++",
+            "-O3",
+            "-std=c++17",
+            "experiment.cpp",
+            "-o",
+            "a"
+          ],
+          "exit": 0,
+          "seconds": 1.218
+        },
+        {
+          "command": [
+            "./a",
+            "."
+          ],
+          "exit": 0,
+          "seconds": 2.271
+        },
+        {
+          "command": [
+            "python",
+            "analyze.py"
+          ],
+          "exit": 0,
+          "seconds": 0.465
+        }
+      ],
+      "comparisons": {
+        "trials.csv": {
+          "expected_sha256": "73a29be02e77ceecc5cea1e11f18394949ebd8bb794556221e9dd78891e4a9b8",
+          "status": "identical",
+          "actual_sha256": "73a29be02e77ceecc5cea1e11f18394949ebd8bb794556221e9dd78891e4a9b8"
+        },
+        "expanded.csv": {
+          "expected_sha256": "4b53c8f0be70d064916dd5399234a38d4211b75f502967d5ac6716355e7fd14f",
+          "status": "identical",
+          "actual_sha256": "4b53c8f0be70d064916dd5399234a38d4211b75f502967d5ac6716355e7fd14f"
+        },
+        "equivalence.csv": {
+          "expected_sha256": "98e0b0fc0719fd7d1f1b971ae4a3a568221fb654469f13bc3df41e5bebdc7fa2",
+          "status": "identical",
+          "actual_sha256": "98e0b0fc0719fd7d1f1b971ae4a3a568221fb654469f13bc3df41e5bebdc7fa2"
+        },
+        "summary.json": {
+          "expected_sha256": "110fd971c9c5d6a2c74648a962256b2fb1e7e3762042677a5a49412b95e680e9",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "29f6d2e2181a3cc65631124bacc44368ca71af3839129eb01174bd034afb5ef7"
+        }
+      },
+      "finished_utc": "2026-12-03T10:47:28Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.cpp",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-VI",
+    "title": "Wspólne źródła błędu",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-VI-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_epistemic_lab_VI.zip",
+        "id": "A-a78c6b713157a4bcd7879fd82c54b9454a3210050d86f19762de6ddf66233e82",
+        "sha256": "a78c6b713157a4bcd7879fd82c54b9454a3210050d86f19762de6ddf66233e82",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-VI",
+    "clean_run": {
+      "experiment": "VI",
+      "started_utc": "2026-12-03T10:44:11Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 5.683
+        },
+        {
+          "command": [
+            "python",
+            "robustness.py"
+          ],
+          "exit": 0,
+          "seconds": 0.771
+        }
+      ],
+      "comparisons": {
+        "graphs.csv": {
+          "expected_sha256": "c32bc7a19b748adc298552c402ef658143c188b66d237fa3255dfe8253c2ab63",
+          "status": "identical",
+          "actual_sha256": "c32bc7a19b748adc298552c402ef658143c188b66d237fa3255dfe8253c2ab63"
+        },
+        "two_faults.csv": {
+          "expected_sha256": "d0c7a788a2480cf963c79b7424c3fda9469599e6ab017d2d26eac495e955c0fb",
+          "status": "identical",
+          "actual_sha256": "d0c7a788a2480cf963c79b7424c3fda9469599e6ab017d2d26eac495e955c0fb"
+        },
+        "calibration.csv": {
+          "expected_sha256": "8e7079142f4aee94a6aba179a08c43bb0ce4c4114724dca2c8d7163b69ed2083",
+          "status": "identical",
+          "actual_sha256": "8e7079142f4aee94a6aba179a08c43bb0ce4c4114724dca2c8d7163b69ed2083"
+        },
+        "summary.json": {
+          "expected_sha256": "78402537439a94ad9c85721892430059fb40aad99f2b679beb4bb221b1751e2a",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "c68e565fc8649bf5575902a1614da84f9e9934b3d9e7bed1a2b18ad29be110bd"
+        },
+        "two_faults_summary.json": {
+          "expected_sha256": "33490f8767f70f369b23cb96c285661d7df5c914356319d792500fb51bd6e329",
+          "status": "identical",
+          "actual_sha256": "33490f8767f70f369b23cb96c285661d7df5c914356319d792500fb51bd6e329"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:17Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-VII",
+    "title": "Zależności zmienne w czasie",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-VII-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_dynamic_lab_VII.zip",
+        "id": "A-369ac316562334c98b6e79360a636de8160ffa7eaa48634b71292d9acef4334f",
+        "sha256": "369ac316562334c98b6e79360a636de8160ffa7eaa48634b71292d9acef4334f",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-VII",
+    "clean_run": {
+      "experiment": "VII",
+      "started_utc": "2026-12-03T10:44:12Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 9.064
+        },
+        {
+          "command": [
+            "python",
+            "active_challenge.py"
+          ],
+          "exit": 0,
+          "seconds": 3.98
+        }
+      ],
+      "comparisons": {
+        "active_challenge.csv": {
+          "expected_sha256": "a5b7adc11ec68e53c0a56e3f024a01eb19788af11e989f538f8a4ca8dcecb06d",
+          "status": "identical",
+          "actual_sha256": "a5b7adc11ec68e53c0a56e3f024a01eb19788af11e989f538f8a4ca8dcecb06d"
+        },
+        "summary.csv": {
+          "expected_sha256": "f465b29a3cc4c0909d52aa4233a1a82f8e671583ff868062d7838c94b4dbfb65",
+          "status": "identical",
+          "actual_sha256": "f465b29a3cc4c0909d52aa4233a1a82f8e671583ff868062d7838c94b4dbfb65"
+        },
+        "trajectories.npz": {
+          "expected_sha256": "4f182990e96c7ade6e7e88756fa3bc03162710c7a9cd0e28b112593fd356a0cf",
+          "status": "identical",
+          "actual_sha256": "4f182990e96c7ade6e7e88756fa3bc03162710c7a9cd0e28b112593fd356a0cf"
+        },
+        "active_challenge.npz": {
+          "expected_sha256": "ffb7350b01deb42f6e9ac1f6271afb872acc7747fe15ddc834853036ca5f3469",
+          "status": "identical",
+          "actual_sha256": "ffb7350b01deb42f6e9ac1f6271afb872acc7747fe15ddc834853036ca5f3469"
+        },
+        "per_seed.csv": {
+          "expected_sha256": "b5c053bdedf32f36db31036e84e40821168f80b119a4faeb7534d84b196b9b5c",
+          "status": "identical",
+          "actual_sha256": "b5c053bdedf32f36db31036e84e40821168f80b119a4faeb7534d84b196b9b5c"
+        },
+        "active_challenge.json": {
+          "expected_sha256": "fde219dc48a2d61c4b0663009ed4898fa9e4b6af8993b5d8e954af4cca2de5dc",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "fa2fda11558745a83fad223402e9787f328ec1785405eea942bce30531a0b1c0"
+        },
+        "summary.json": {
+          "expected_sha256": "6640107d671a0f0213665ad72cf9ef2fd374b7e55689da8de328d023d157c95e",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "8d624b1ee03c0a926a4729d4ccc6e2c3b5cc7b3bab91b5de9c497b2a51de835f"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:25Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-VIII",
+    "title": "Przewidywanie zależności",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-VIII-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_predictive_lab_VIII.zip",
+        "id": "A-d19b769c2c7f81243cfb040368b63062d3d3537e8fcd157d6eb019e526a768c0",
+        "sha256": "d19b769c2c7f81243cfb040368b63062d3d3537e8fcd157d6eb019e526a768c0",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-VIII",
+    "clean_run": {
+      "experiment": "VIII",
+      "started_utc": "2026-12-03T10:44:14Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 6.207
+        },
+        {
+          "command": [
+            "python",
+            "audit.py"
+          ],
+          "exit": 0,
+          "seconds": 2.427
+        }
+      ],
+      "comparisons": {
+        "summary.json": {
+          "expected_sha256": "b8b02097cead736a254d20069af2812d513b8d0243e747e237b27c8d0725fa14",
+          "status": "equal_excluding_runtime_metadata",
+          "actual_sha256": "2a538f4e51596d753f443bba17a30e3235d33931130353dc9b0f20d11c2a67e3",
+          "remaining_differences": [
+            "versions.python"
+          ]
+        },
+        "audit.json": {
+          "expected_sha256": "679212d7ccc438941e12dd21b53ea81363733e3285d778b6a0c4c094e6d2062a",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "8ab5093103a643348ab59f5dc7cc29eefb1b0c59b3bab953a6494a82f7d6076c"
+        },
+        "scores.npz": {
+          "expected_sha256": "fa92f2443eccf139cbb694232220da65169b7c78ce5e1a3d0818e3a02103abe9",
+          "status": "identical",
+          "actual_sha256": "fa92f2443eccf139cbb694232220da65169b7c78ce5e1a3d0818e3a02103abe9"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:23Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-X",
+    "title": "Rekurencyjne interwencje",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-X-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_recursive_lab_X.zip",
+        "id": "A-a877e1af388327ffc95ef6b86cfdb8b64114d761a76a7eb5f0cefae6c54ddcb1",
+        "sha256": "a877e1af388327ffc95ef6b86cfdb8b64114d761a76a7eb5f0cefae6c54ddcb1",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-X",
+    "clean_run": {
+      "experiment": "X",
+      "started_utc": "2026-12-03T10:44:23Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 6.491
+        }
+      ],
+      "comparisons": {
+        "summary.json": {
+          "expected_sha256": "80876e782a06dd13bd0954649d0e17df6d38790ac3e5ca6e583a9bb44ccfaa76",
+          "status": "equal_excluding_runtime_metadata",
+          "actual_sha256": "c13688d5de4861fa62b5987a7c4474562a62d5e715110e938222ef83f56e8906",
+          "remaining_differences": [
+            "python"
+          ]
+        },
+        "raw.npz": {
+          "expected_sha256": "0e64055d7ab4c54a5df323a26fc165544c69c8f35ce0fbaf2daa5a2dcf57b84e",
+          "status": "identical",
+          "actual_sha256": "0e64055d7ab4c54a5df323a26fc165544c69c8f35ce0fbaf2daa5a2dcf57b84e"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:29Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XI",
+    "title": "Krytyczne topologie",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XI-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_critical_lab_XI.zip",
+        "id": "A-6c57181600bcff0a293022db737d395fcede52fb4f8639b214f6962748100e1a",
+        "sha256": "6c57181600bcff0a293022db737d395fcede52fb4f8639b214f6962748100e1a",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XI",
+    "clean_run": {
+      "experiment": "XI",
+      "started_utc": "2026-12-03T10:44:25Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 8.576
+        }
+      ],
+      "comparisons": {
+        "topologies.csv": {
+          "expected_sha256": "d37004c42744a6e4a5b1968e3d317317ad8ecf3c6a65b8f19aeba1b44db5da56",
+          "status": "identical",
+          "actual_sha256": "d37004c42744a6e4a5b1968e3d317317ad8ecf3c6a65b8f19aeba1b44db5da56"
+        },
+        "summary.json": {
+          "expected_sha256": "615b09745afe861fb7871827ce180e3a4a7ebb898ec73154a2acd60de334c9bd",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "c9b86fbed69af6355ffec3f20cca86fbf5da827ee5bfbf735d4cb9a925aa7511"
+        },
+        "raw.npz": {
+          "expected_sha256": "81f2033afa1e526b325d58d3d8883bc08b4afa7542ded18ad3d5b6b2e8ccce9a",
+          "status": "identical",
+          "actual_sha256": "81f2033afa1e526b325d58d3d8883bc08b4afa7542ded18ad3d5b6b2e8ccce9a"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:34Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XII",
+    "title": "Samonaprawa grafu",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XII-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_selfheal_lab_XII.zip",
+        "id": "A-3150cbc878720701fc164be21a4c75181ce4fc46965584a1d01a4d7ce0d0783c",
+        "sha256": "3150cbc878720701fc164be21a4c75181ce4fc46965584a1d01a4d7ce0d0783c",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XII",
+    "clean_run": {
+      "experiment": "XII",
+      "started_utc": "2026-12-03T10:44:29Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 10.908
+        },
+        {
+          "command": [
+            "python",
+            "regrowth.py"
+          ],
+          "exit": 0,
+          "seconds": 5.526
+        }
+      ],
+      "comparisons": {
+        "raw.npz": {
+          "expected_sha256": "545fec8e15cb129ee375f70bf213fa64f6d82253c54378d71d5869e9a507e994",
+          "status": "identical",
+          "actual_sha256": "545fec8e15cb129ee375f70bf213fa64f6d82253c54378d71d5869e9a507e994"
+        },
+        "regrowth_raw.npz": {
+          "expected_sha256": "26ddbfd2682c7a83e943e25f583c98456e1a1ef003d757c60c8c6aba0bc51270",
+          "status": "identical",
+          "actual_sha256": "26ddbfd2682c7a83e943e25f583c98456e1a1ef003d757c60c8c6aba0bc51270"
+        },
+        "summary.json": {
+          "expected_sha256": "6b269738e85eecf9d012040b48c3edd6398325cc73be8877f89db55d3158c6d0",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "82a14546067e09856352db9f05a8c9d6181f4fa611dcde461fe44dd582f3c2b5"
+        },
+        "regrowth.json": {
+          "expected_sha256": "de9ffa369f025b54f54c0ea4bd6a77e67cdddb7f7a2208c29adf05ae7d979ef3",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "4e955e200230fe6c6a406d7ab86c064fba4d8eb45ff405db51b4a5a8d9944ad3"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:46Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XIII",
+    "title": "Metastabilność",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XIII-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "PARTIAL",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_metastability_lab_XIII.zip",
+        "id": "A-63f290b377521e6f22872f910653618d80bf724234f0f36a224333c64a192bde",
+        "sha256": "63f290b377521e6f22872f910653618d80bf724234f0f36a224333c64a192bde",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XIII",
+    "clean_run": {
+      "experiment": "XIII",
+      "started_utc": "2026-12-03T10:44:30Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 19.707
+        },
+        {
+          "command": [
+            "python",
+            "extend.py"
+          ],
+          "exit": 0,
+          "seconds": 9.888
+        },
+        {
+          "command": [
+            "python",
+            "cycles.py"
+          ],
+          "exit": 0,
+          "seconds": 1.575
+        }
+      ],
+      "comparisons": {
+        "summary.json": {
+          "expected_sha256": "16ed184590b3eccda28194c26b6c5cc539eb1e2fe8044bc1d4f704819590aa5f",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "4a66ad992df2040648a8f21411981c023966f08709ff0ecfe9e3e8df77fdff52"
+        },
+        "extension.json": {
+          "expected_sha256": "6f9fed2d7fb40610f3d6b77fd539530bce204c127c4c05abb15014a911f5e6ce",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "796ea9e086774ce4785b33b190dc8feedd6c549ad54ba04c9d786b843aad50dd"
+        },
+        "cycles.json": {
+          "expected_sha256": "c94eb0f78d46d221d6e4645f31605e85bd9ca96381d30168db36bdc64560d9ad",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "9f8063d6fd03c59beebe688396865e4b04252004c60301055115c63902788a54"
+        },
+        "exact.json": {
+          "expected_sha256": "5656151413ee174d5fc68ca622a30d0725845b4430b79db8964a65d1127c025a",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "04feb79481862cf39d29b39be9e0c6e7e476f5cf92248f477bf2e41b409adde5"
+        },
+        "aggregate.json": {
+          "expected_sha256": "76d9355f00eed425ffdd9834627dffc361dbd2d307b40592f08334cba3372496",
+          "status": "not_regenerated"
+        },
+        "kernels.npz": {
+          "expected_sha256": "d7dae93a3cd862742fc855ef376c1b5e9714b45e7ac4e7ea2477b13537eeb38d",
+          "status": "identical",
+          "actual_sha256": "d7dae93a3cd862742fc855ef376c1b5e9714b45e7ac4e7ea2477b13537eeb38d"
+        },
+        "raw.npz": {
+          "expected_sha256": "97cffb428dc917f834d4426b3b6e8e476ffe1d106fdbcc6ddf063b35a93e9889",
+          "status": "identical",
+          "actual_sha256": "97cffb428dc917f834d4426b3b6e8e476ffe1d106fdbcc6ddf063b35a93e9889"
+        },
+        "extension_raw.npz": {
+          "expected_sha256": "a5c1b3d9fdb44ab29a889df7a9e8e07aa0c70f83007316b052f7a5d6aca44bec",
+          "status": "identical",
+          "actual_sha256": "a5c1b3d9fdb44ab29a889df7a9e8e07aa0c70f83007316b052f7a5d6aca44bec"
+        }
+      },
+      "finished_utc": "2026-12-03T10:45:01Z",
+      "status": "PARTIAL"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XIV",
+    "title": "Synteza reguł naprawy",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XIV-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [
+      "C04"
+    ],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_meta_lab_XIV.zip",
+        "id": "A-9099cacf5feda7c507ebdc0630919a12cd0f3d2e2feb767d9d15a2fc8da5091e",
+        "sha256": "9099cacf5feda7c507ebdc0630919a12cd0f3d2e2feb767d9d15a2fc8da5091e",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XIV",
+    "clean_run": {
+      "experiment": "XIV",
+      "started_utc": "2026-12-03T10:44:34Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 8.792
+        },
+        {
+          "command": [
+            "python",
+            "verify.py"
+          ],
+          "exit": 0,
+          "seconds": 2.321
+        }
+      ],
+      "comparisons": {
+        "model.npz": {
+          "expected_sha256": "e654ff16add099dae2d22657503cc2e250fa28746d3a97a281f61662addf9a4c",
+          "status": "identical",
+          "actual_sha256": "e654ff16add099dae2d22657503cc2e250fa28746d3a97a281f61662addf9a4c"
+        },
+        "results.csv": {
+          "expected_sha256": "f0533af9695720022f25fe9369e704c90e2cad2e648addc2b66eaaba50c4fafd",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "cbbada9fb7f29a0cb764498e9052e081b5eca6e0fa0fd4ed4a4669542208229d",
+          "ignored_columns": [
+            "rollout_elapsed_s"
+          ]
+        },
+        "rules.csv": {
+          "expected_sha256": "a14c42b21337a5ca5f7d30e6f7dfde8a2e79d63267c256ad7690ac0bb94e62e5",
+          "status": "identical",
+          "actual_sha256": "a14c42b21337a5ca5f7d30e6f7dfde8a2e79d63267c256ad7690ac0bb94e62e5"
+        },
+        "sensitivity.csv": {
+          "expected_sha256": "6be92ef22a58c9a3d0b9d9d50629aa2ecd250dff735577b0a5a74ce0471126b9",
+          "status": "identical",
+          "actual_sha256": "6be92ef22a58c9a3d0b9d9d50629aa2ecd250dff735577b0a5a74ce0471126b9"
+        },
+        "summary.json": {
+          "expected_sha256": "63528b5566c70324d963e8281255669fb8c4061fa7e16a9275a64e985b123407",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "170c24f2fbc64972c202c737e40faefd85821cb7aa17a48bd3d38ecfa11107bb"
+        },
+        "trials.npz": {
+          "expected_sha256": "eafd67456ddcd272f839980ce278c7a499d8693ecdeceea62589c87fdd75f168",
+          "status": "identical",
+          "actual_sha256": "eafd67456ddcd272f839980ce278c7a499d8693ecdeceea62589c87fdd75f168"
+        },
+        "verification.json": {
+          "expected_sha256": "efcb91700a6a67e7e5e37175685bdd1391a9be569a131c86da33c19c053b193e",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "dde21139ae2b65b4c6297dfc822fda8124d33631509ef54fd4432d6773cd18ba"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:45Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XIX",
+    "title": "Obserwacja stochastyczna",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XIX-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_stochastic_lab_XIX.zip",
+        "id": "A-8a5fe4f80c3cdf3dcbaa503734bdc1b3485a889a15df6f71c00a2bc36fe207fe",
+        "sha256": "8a5fe4f80c3cdf3dcbaa503734bdc1b3485a889a15df6f71c00a2bc36fe207fe",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XIX",
+    "clean_run": {
+      "experiment": "XIX",
+      "started_utc": "2026-12-03T10:44:45Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 5.284
+        },
+        {
+          "command": [
+            "python",
+            "verify_risk.py"
+          ],
+          "exit": 0,
+          "seconds": 0.666
+        }
+      ],
+      "comparisons": {
+        "risk_verification.json": {
+          "expected_sha256": "ce69a0f03030b2f3e5c43d5c39d3688ccab89c70020580f82d6571bd6c33fb33",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "c5875c6921618c85b7dbc565c703cd87d531497fea9c6f9ccae5f3f9a55bef1e"
+        },
+        "dictionary.json": {
+          "expected_sha256": "2aae29fa25ae63f64436b11e55b40fee9ea2ea58c76c72881b206e14050497a5",
+          "status": "identical",
+          "actual_sha256": "2aae29fa25ae63f64436b11e55b40fee9ea2ea58c76c72881b206e14050497a5"
+        },
+        "models.json": {
+          "expected_sha256": "42928d7ce32fecf4c813254cab869e765e1a04c8428f0f87271af2a951af2cd9",
+          "status": "identical",
+          "actual_sha256": "42928d7ce32fecf4c813254cab869e765e1a04c8428f0f87271af2a951af2cd9"
+        },
+        "summary.json": {
+          "expected_sha256": "6e64c98a3d4bd7de232ed8a04574d4f60de558046c20efbe809064bf1ec3cccf",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "61c1e1759a09e812d5f9f53cd771290c3836740494bd3bae7928aa0edb2f69f2"
+        },
+        "pairs.csv": {
+          "expected_sha256": "829c5f241b2e12211b8588196e519201614a59612815446d68a82b8469feb0e6",
+          "status": "identical",
+          "actual_sha256": "829c5f241b2e12211b8588196e519201614a59612815446d68a82b8469feb0e6"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:51Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XV",
+    "title": "Synteza operatorów",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XV-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_emergence_lab_XV.zip",
+        "id": "A-ee5608a593ebcc3bc777d8e2efc34a057ec6bd07d86fc65815ffa4c4991395c2",
+        "sha256": "ee5608a593ebcc3bc777d8e2efc34a057ec6bd07d86fc65815ffa4c4991395c2",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XV",
+    "clean_run": {
+      "experiment": "XV",
+      "started_utc": "2026-12-03T10:43:58Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 31.663
+        }
+      ],
+      "comparisons": {
+        "trials.csv": {
+          "expected_sha256": "96cbdfb04da39a0cb7d42d5365f19f9b44b1adb2bdb97621065928d8386a8a66",
+          "status": "identical",
+          "actual_sha256": "96cbdfb04da39a0cb7d42d5365f19f9b44b1adb2bdb97621065928d8386a8a66"
+        },
+        "hidden.csv": {
+          "expected_sha256": "e418be7817272005d16e081ff88e9cbdf2d77dbb23afac830440c9a6a929f78b",
+          "status": "identical",
+          "actual_sha256": "e418be7817272005d16e081ff88e9cbdf2d77dbb23afac830440c9a6a929f78b"
+        },
+        "summary.json": {
+          "expected_sha256": "f56dc9fa7b3dd8948705bf23be1a5055d9e66b264a9da881778e21534bbdfcc8",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "acbac405a441390fad1ccb0a4e7cc52c41fdb940686cfbe77a1ab8d87328d6a9"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:30Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XVI",
+    "title": "Metajęzyk relacji",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XVI-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "PARTIAL",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_metalanguage_lab_XVI.zip",
+        "id": "A-f6405d4d812820547d0e33dd485359e0840434a83b11be31faa2b6f2a0073f5f",
+        "sha256": "f6405d4d812820547d0e33dd485359e0840434a83b11be31faa2b6f2a0073f5f",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XVI",
+    "clean_run": {
+      "experiment": "XVI",
+      "started_utc": "2026-12-03T10:43:58Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 8.663
+        }
+      ],
+      "comparisons": {
+        "aggregate.json": {
+          "expected_sha256": "f8cd0076ac9b492ba1036dab7865669e04d4002b83aebb3ab61989abc77a760b",
+          "status": "not_regenerated"
+        },
+        "compression.csv": {
+          "expected_sha256": "1746a39fab91c3d25087db89ee6430cf33e082b75cb829e420f3a6680cb63185",
+          "status": "identical",
+          "actual_sha256": "1746a39fab91c3d25087db89ee6430cf33e082b75cb829e420f3a6680cb63185"
+        },
+        "library.json": {
+          "expected_sha256": "d7cb36d07a5955a248024d3f33b43f252e5bdf599960921e007d1cf92be05572",
+          "status": "identical",
+          "actual_sha256": "d7cb36d07a5955a248024d3f33b43f252e5bdf599960921e007d1cf92be05572"
+        },
+        "summary.json": {
+          "expected_sha256": "3713c9791c27fcab91ec2777ee287d3ac8261dde9bf3656afbb2b469ed862c9e",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "6a10685cb09f5089ddc1f0ead5297b77b394948ce60667f4b1c8c8d671f8dc85"
+        },
+        "synthesis.csv": {
+          "expected_sha256": "0fedcea43cab7c0d3999fa4057bd9c74841740b7c64710841a4c6a8f546322cf",
+          "status": "identical",
+          "actual_sha256": "0fedcea43cab7c0d3999fa4057bd9c74841740b7c64710841a4c6a8f546322cf"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:07Z",
+      "status": "PARTIAL"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XVII",
+    "title": "Faktoryzacja przyczynowa",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XVII-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_causal_lab_XVII.zip",
+        "id": "A-f75f70580c4b1ec28edd7ef0a077d354b215d1180527947deaca053683476ee0",
+        "sha256": "f75f70580c4b1ec28edd7ef0a077d354b215d1180527947deaca053683476ee0",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XVII",
+    "clean_run": {
+      "experiment": "XVII",
+      "started_utc": "2026-12-03T10:44:45Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 4.179
+        },
+        {
+          "command": [
+            "python",
+            "followup.py"
+          ],
+          "exit": 0,
+          "seconds": 6.007
+        }
+      ],
+      "comparisons": {
+        "followup_groups.csv": {
+          "expected_sha256": "0a63c1ffd09a1d1aa9a7a7a6f34725337babb6b5eab4b17684ed597eff736e34",
+          "status": "identical",
+          "actual_sha256": "0a63c1ffd09a1d1aa9a7a7a6f34725337babb6b5eab4b17684ed597eff736e34"
+        },
+        "followup_summary.json": {
+          "expected_sha256": "a6f48f532216acdeb6c4c62a8962b7affef964c00e8e601e2c06bb95c070714a",
+          "status": "equal_excluding_runtime_metadata",
+          "actual_sha256": "be65eec1caeb7a9bc90b7b11c6f2e636ec6acf310eea76a06a603d93419aaf3d",
+          "remaining_differences": [
+            "time_s_including_serialization"
+          ]
+        },
+        "followup_trials.npz": {
+          "expected_sha256": "885324a0966508cf3df548b03a3bf88595dad27b06cb60642d505869297e9f7b",
+          "status": "identical",
+          "actual_sha256": "885324a0966508cf3df548b03a3bf88595dad27b06cb60642d505869297e9f7b"
+        },
+        "groups.csv": {
+          "expected_sha256": "68a3e5df156cee038237f734c0b0c1b295a5295f677d1495f73394bcb3e1bb8e",
+          "status": "identical",
+          "actual_sha256": "68a3e5df156cee038237f734c0b0c1b295a5295f677d1495f73394bcb3e1bb8e"
+        },
+        "summary.json": {
+          "expected_sha256": "bb74be5cf118e0b54ebe88b9a76fad8aff17779dda494a64129fb4941cc1ec80",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "9a2350bcd921e1c5c59df023dbeb8cfa78d9c283b0838b7b0338f1dc84f9b438"
+        },
+        "trials.npz": {
+          "expected_sha256": "f38af5563e833fcf88640cb8ee79640c75abd691990f44645acd85ed05571ecb",
+          "status": "identical",
+          "actual_sha256": "f38af5563e833fcf88640cb8ee79640c75abd691990f44645acd85ed05571ecb"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:55Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XVIII",
+    "title": "Przyczynowość sekwencyjna",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XVIII-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_dynamic_causal_lab_XVIII.zip",
+        "id": "A-46a309d100aeb4f703632ba64cf0a69997484b18319b08f57dc197a660fcb7db",
+        "sha256": "46a309d100aeb4f703632ba64cf0a69997484b18319b08f57dc197a660fcb7db",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XVIII",
+    "clean_run": {
+      "experiment": "XVIII",
+      "started_utc": "2026-12-03T10:43:58Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 5.531
+        },
+        {
+          "command": [
+            "python",
+            "audit.py"
+          ],
+          "exit": 0,
+          "seconds": 0.52
+        }
+      ],
+      "comparisons": {
+        "models.csv": {
+          "expected_sha256": "ebe067955b6c6c4b1b2fbbd090d00871cd554625b152048fa776601b0b48b0b1",
+          "status": "identical",
+          "actual_sha256": "ebe067955b6c6c4b1b2fbbd090d00871cd554625b152048fa776601b0b48b0b1"
+        },
+        "probes.csv": {
+          "expected_sha256": "ecee74d0d4df42beb24f66c9278e55ca5f11ecedcaa996270a81e6c2afbc52f8",
+          "status": "identical",
+          "actual_sha256": "ecee74d0d4df42beb24f66c9278e55ca5f11ecedcaa996270a81e6c2afbc52f8"
+        },
+        "dictionary.json": {
+          "expected_sha256": "38ecdfd1f19c64865a8cce58392cb39592986c4be5accb960219b60e59e1f73d",
+          "status": "identical",
+          "actual_sha256": "38ecdfd1f19c64865a8cce58392cb39592986c4be5accb960219b60e59e1f73d"
+        },
+        "summary.json": {
+          "expected_sha256": "881ec758619f85986fef95e9f5cc1990d2f1b500557237f9b3addccb52b0cbae",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "9c248a19379b97ee6d4e9e2d7634501ae3078f6b2d156017e9ab22036727825b"
+        },
+        "audit.json": {
+          "expected_sha256": "20b4642a0d26b41cd1792090ccd2f1901c4c812d121e752599251c8201aecbcb",
+          "status": "identical",
+          "actual_sha256": "20b4642a0d26b41cd1792090ccd2f1901c4c812d121e752599251c8201aecbcb"
+        },
+        "interface_extension.csv": {
+          "expected_sha256": "e4757d0df33a261a2e5cc1325654d834355226b15499355019b462827e00a628",
+          "status": "identical",
+          "actual_sha256": "e4757d0df33a261a2e5cc1325654d834355226b15499355019b462827e00a628"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:04Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XX",
+    "title": "Krytyczność stochastyczna",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XX-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_stochastic_critical_lab_XX.zip",
+        "id": "A-2039dc9fee26765d5b8be1f40d9d7e8b43ff099f859e5f5e7e713867d4b9246d",
+        "sha256": "2039dc9fee26765d5b8be1f40d9d7e8b43ff099f859e5f5e7e713867d4b9246d",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XX",
+    "clean_run": {
+      "experiment": "XX",
+      "started_utc": "2026-12-03T10:44:46Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 2.573
+        },
+        {
+          "command": [
+            "python",
+            "followup.py"
+          ],
+          "exit": 0,
+          "seconds": 5.185
+        }
+      ],
+      "comparisons": {
+        "summary.json": {
+          "expected_sha256": "3be966389342cff7721449f3f015404284dcd0e2af16a2025f9740b240ab691d",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "fe0f25730db5e163e2d7fea1d9bbb31d9c68e08d896ebafc40ec8c43af0b98ba"
+        },
+        "grid.npz": {
+          "expected_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde",
+          "status": "identical",
+          "actual_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde"
+        },
+        "grid.csv": {
+          "expected_sha256": "53c14fd770410b2e0c72d9e06e09cfe0ed056d9cd386b88af0a74fff2edc8363",
+          "status": "identical",
+          "actual_sha256": "53c14fd770410b2e0c72d9e06e09cfe0ed056d9cd386b88af0a74fff2edc8363"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:54Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XXI",
+    "title": "Samonaprawa stochastyczna",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XXI-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_stochastic_selfheal_lab_XXI.zip",
+        "id": "A-bab8dd94955dcae4810b655f9beb94dec1f038934968d77a35e6fc082ca3883c",
+        "sha256": "bab8dd94955dcae4810b655f9beb94dec1f038934968d77a35e6fc082ca3883c",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XXI",
+    "clean_run": {
+      "experiment": "XXI",
+      "started_utc": "2026-12-03T10:44:51Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 6.762
+        },
+        {
+          "command": [
+            "python",
+            "audit.py"
+          ],
+          "exit": 0,
+          "seconds": 1.993
+        },
+        {
+          "command": [
+            "python",
+            "audit.py"
+          ],
+          "input": "XX/grid.npz",
+          "input_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde",
+          "exit": 0
+        }
+      ],
+      "comparisons": {
+        "summary.json": {
+          "expected_sha256": "482a9f16875940f090802f50a49b0c898c36aa044db6b2efa5312baeae9974ea",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "b789a6b9854dfd2081a3c0435e6f53739409e7ad981b28b22bdc18a03e1ea9e5"
+        },
+        "results.npz": {
+          "expected_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169",
+          "status": "identical",
+          "actual_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169"
+        }
+      },
+      "finished_utc": "2026-12-03T10:45:00Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XXI-R",
+    "title": "Ponowne badanie XXI z dodatkowym audytem",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XXI-R-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_XXI_reprodukcja.zip",
+        "id": "A-498b19cd54f40251f862411735425ba81609cd23c4137b2eb0607c96703a8b14",
+        "sha256": "498b19cd54f40251f862411735425ba81609cd23c4137b2eb0607c96703a8b14",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XXI-R",
+    "clean_run": {
+      "experiment": "XXI-R",
+      "started_utc": "2026-12-03T10:44:54Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 7.205
+        },
+        {
+          "command": [
+            "python",
+            "audit.py"
+          ],
+          "exit": 0,
+          "seconds": 1.619
+        },
+        {
+          "command": [
+            "python",
+            "extra_audit.py"
+          ],
+          "exit": 0,
+          "seconds": 1.168
+        },
+        {
+          "command": [
+            "python",
+            "audit.py"
+          ],
+          "input": "XX/grid.npz",
+          "input_sha256": "87653cfa78d2e8943860c829504503b3312ee697928ef55696e677f23afdebde",
+          "exit": 0
+        }
+      ],
+      "comparisons": {
+        "summary.json": {
+          "expected_sha256": "6d8b874a8e4e7952861cbfdea62b494df1e6cdd9da71d87ebc2a56d9301f4d00",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "b9423b2ceb053c6c5ff9a6d289a0a8b95232aa3099938b038a340739b11cccff"
+        },
+        "results.npz": {
+          "expected_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169",
+          "status": "identical",
+          "actual_sha256": "58fed469012c8a0bd328d202006549f1608cb24d71a8d00c81c61451ffb06169"
+        }
+      },
+      "finished_utc": "2026-12-03T10:45:04Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XXII",
+    "title": "Adaptacja obserwacji",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XXII-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_adaptive_lab_XXII.zip",
+        "id": "A-871fe3842f4c698b9eaba7fd52b7e05f351eb69dfd343e8d415fea55ff909ccb",
+        "sha256": "871fe3842f4c698b9eaba7fd52b7e05f351eb69dfd343e8d415fea55ff909ccb",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XXII",
+    "clean_run": {
+      "experiment": "XXII",
+      "started_utc": "2026-12-03T10:44:55Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 11.391
+        },
+        {
+          "command": [
+            "python",
+            "check.py"
+          ],
+          "exit": 0,
+          "seconds": 5.886
+        }
+      ],
+      "comparisons": {
+        "trials.csv": {
+          "expected_sha256": "88d4c13eedfd8e585f17dab6446ded48f8fb9c623baa0badcfeb817dde763a82",
+          "status": "identical",
+          "actual_sha256": "88d4c13eedfd8e585f17dab6446ded48f8fb9c623baa0badcfeb817dde763a82"
+        },
+        "summary.json": {
+          "expected_sha256": "794f6642dce2d3cbeca4e7b5fbe493f86116ca2ba5c8c6025e9f572f1c49f19f",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "3c7422d79054f064028f09388f9dd0ddbae8e71d82fc43d7f99c74100dc0936e"
+        },
+        "extra.json": {
+          "expected_sha256": "3d38f0cc9cbcafa1be45947f476597aea651a10c6d8ecc420c55198f156d6d73",
+          "status": "identical",
+          "actual_sha256": "3d38f0cc9cbcafa1be45947f476597aea651a10c6d8ecc420c55198f156d6d73"
+        }
+      },
+      "finished_utc": "2026-12-03T10:45:13Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XXIII",
+    "title": "Wpływ obserwatora na proces",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XXIII-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "mirror_observer_lab_XXIII.zip",
+        "id": "A-1daa74e0bd04d4964817a74cd4e87b827cd6ba72142cdfd8df34314de5d922a9",
+        "sha256": "1daa74e0bd04d4964817a74cd4e87b827cd6ba72142cdfd8df34314de5d922a9",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XXIII",
+    "clean_run": {
+      "experiment": "XXIII",
+      "started_utc": "2026-12-03T10:45:00Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "experiment.py"
+          ],
+          "exit": 0,
+          "seconds": 5.238
+        },
+        {
+          "command": [
+            "python",
+            "interaction.py"
+          ],
+          "exit": 0,
+          "seconds": 1.819
+        },
+        {
+          "command": [
+            "python",
+            "verify.py"
+          ],
+          "exit": 0,
+          "seconds": 1.167
+        }
+      ],
+      "comparisons": {
+        "frequency.csv": {
+          "expected_sha256": "0ee0137c33fcffe738ce8a7e838b172b822af8c827f819e4c5f5111aa7cf5c75",
+          "status": "identical",
+          "actual_sha256": "0ee0137c33fcffe738ce8a7e838b172b822af8c827f819e4c5f5111aa7cf5c75"
+        },
+        "interaction.csv": {
+          "expected_sha256": "24220cc9903a11e8b1f98dbb4f8dd977e4892304cf59b7a272e7d705be5cf8d5",
+          "status": "identical",
+          "actual_sha256": "24220cc9903a11e8b1f98dbb4f8dd977e4892304cf59b7a272e7d705be5cf8d5"
+        },
+        "main.csv": {
+          "expected_sha256": "68631e72d2757d886796cfc30e6d517d82ae9a8196271ea51f40bfd7b087a8ad",
+          "status": "identical",
+          "actual_sha256": "68631e72d2757d886796cfc30e6d517d82ae9a8196271ea51f40bfd7b087a8ad"
+        },
+        "validation.csv": {
+          "expected_sha256": "2b58ad30457b9e4b901f346b3527bc5fbd46ddd93866ed9f699d599530114746",
+          "status": "identical",
+          "actual_sha256": "2b58ad30457b9e4b901f346b3527bc5fbd46ddd93866ed9f699d599530114746"
+        },
+        "interaction_histograms.npz": {
+          "expected_sha256": "82cc0eca8af57aa666e3de68f53334d203f8efa8d41968774c666650b5171dfa",
+          "status": "identical",
+          "actual_sha256": "82cc0eca8af57aa666e3de68f53334d203f8efa8d41968774c666650b5171dfa"
+        },
+        "paired_histograms.npz": {
+          "expected_sha256": "29f444fc309f1d7169fb9451212592299185c0db1e022efe237ff9400e9834f0",
+          "status": "identical",
+          "actual_sha256": "29f444fc309f1d7169fb9451212592299185c0db1e022efe237ff9400e9834f0"
+        },
+        "exact_verification.json": {
+          "expected_sha256": "1ffc46b134f1749db4cf485c1d78166d37197fd3aa547fb62c4be4badd874152",
+          "status": "identical",
+          "actual_sha256": "1ffc46b134f1749db4cf485c1d78166d37197fd3aa547fb62c4be4badd874152"
+        },
+        "interaction_summary.json": {
+          "expected_sha256": "d94dc1369b10c53f08526b45e1dfe20d2946e4c624ddcab5f07b133ec35e3a50",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "b8402b83dcf3dfc87313bffe4869488e5b52cde80766c613723d022904df22b5"
+        },
+        "summary.json": {
+          "expected_sha256": "1cdafab5b26685aa667725b9f45050c86ae643ab313276fbb355b924550cf8ed",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "b94f3f5d429c6f0dde77265bb0d20587de2be583f134edca9754ca428e032f0c"
+        }
+      },
+      "finished_utc": "2026-12-03T10:45:08Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/experiment.py",
+    "results_path": "results/summary.json"
+  },
+  {
+    "experiment_id": "MIR-XXIV",
+    "title": "Minimalna interwencja pomiarowa",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MIR-XXIV-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [
+      "C05"
+    ],
+    "observational_scope": "Są pełne harmonogramy i tablica polityki. Symulacja Monte Carlo ma zapisane liczniki.",
+    "artifacts": [
+      {
+        "name": "mirror_minimal_intervention_lab_XXIV.zip",
+        "id": "A-7fe1f681a56bca3c19d15816ac7ab84880740cf55f93e3c010f95babc12b35d3",
+        "sha256": "7fe1f681a56bca3c19d15816ac7ab84880740cf55f93e3c010f95babc12b35d3",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+    "rerun_id": "RECHECK-20261203-XXIV",
+    "clean_run": {
+      "experiment": "XXIV",
+      "started_utc": "2026-12-03T10:43:58Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "lab.py"
+          ],
+          "exit": 0,
+          "seconds": 2.173
+        }
+      ],
+      "comparisons": {
+        "results.json": {
+          "expected_sha256": "68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "9443384b1a6f6db469cc1486a2ce409014605c1613ee0a26981367826b633a58"
+        },
+        "static_schedules.csv": {
+          "expected_sha256": "2332270be4b2f2f6464b7112c92fcc262b300a1a1755cc109906f0474c2e7a27",
+          "status": "identical",
+          "actual_sha256": "2332270be4b2f2f6464b7112c92fcc262b300a1a1755cc109906f0474c2e7a27"
+        },
+        "policy.csv": {
+          "expected_sha256": "cab00aa29561e8a1d3f22e171af185bc48f97919b416a8222fde632fed03e5e7",
+          "status": "identical",
+          "actual_sha256": "cab00aa29561e8a1d3f22e171af185bc48f97919b416a8222fde632fed03e5e7"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:01Z",
+      "status": "REPRODUCED"
+    },
+    "source_path": "source/lab.py",
+    "results_path": "results/results.json"
+  },
+  {
+    "experiment_id": "MSB-MOON",
+    "title": "Odczyty pięciu kampanii z MOON",
+    "thread_id": "KATALOG",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MSB-MOON-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "moon-evidence.zip",
+        "id": "A-81494117724aae3727cad828a258f4520868b1f133fcc66dfbe9759adb49fccc",
+        "sha256": "81494117724aae3727cad828a258f4520868b1f133fcc66dfbe9759adb49fccc",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "MetaBOM_ARTEX_Chrome_2a2169a42513-metryki.json",
+        "id": "A-358568b89957c9af7ed59b270796fe6032c111545572ef51623f18b187b7d322",
+        "sha256": "358568b89957c9af7ed59b270796fe6032c111545572ef51623f18b187b7d322",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "MSB-NEXCOL-20261202-metryki.json",
+        "id": "A-1c0ce35c0329e40df991391f64dd4a1623fffc2fb8528a02eac54040fd08de05",
+        "sha256": "1c0ce35c0329e40df991391f64dd4a1623fffc2fb8528a02eac54040fd08de05",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_KATALOG.zip"
+  },
+  {
+    "experiment_id": "MSB-R1",
+    "title": "Prywatny checkpoint badania katalogowego",
+    "thread_id": "KATALOG",
+    "source_date": "2026-11-30",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-MSB-R1-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "MSB-20261130T211357Z.zip",
+        "id": "A-dc4b7b72fa4af88c9a63e7356afde29fb626dda1c58925eee0b21f0307d41079",
+        "sha256": "dc4b7b72fa4af88c9a63e7356afde29fb626dda1c58925eee0b21f0307d41079",
+        "publication": "PUBLICATION_RESTRICTED"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_KATALOG.zip"
+  },
+  {
+    "experiment_id": "ORB-BENCH",
+    "title": "Pomiar kosztu przeszukiwania na danych syntetycznych",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-02",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-BENCH-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_benchmark.json",
+        "id": "A-9a6098f3bf0d33bc9a7319f89f774c1f374b213de39ec591011d11ad8d401f4d",
+        "sha256": "9a6098f3bf0d33bc9a7319f89f774c1f374b213de39ec591011d11ad8d401f4d",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_benchmark.cpp",
+        "id": "A-b7f94b35b47310c03f5f8bcc57a85fe4991e745effb503f77f44cbc473708af1",
+        "sha256": "b7f94b35b47310c03f5f8bcc57a85fe4991e745effb503f77f44cbc473708af1",
+        "publication": "PUBLICATION_RESTRICTED"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-BIGINT",
+    "title": "Kontrola dla liczb wielkiej precyzji",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-BIGINT-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_bigint_summary.json",
+        "id": "A-20061f5796542c7d5dd1ed2bd717c4b7b547d75088c671f48d539fee6db9888b",
+        "sha256": "20061f5796542c7d5dd1ed2bd717c4b7b547d75088c671f48d539fee6db9888b",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_bigint_validation.cpp",
+        "id": "A-ea56e351a5be97b1041824c18cc96347f07e2c724ca4174fe2d5d70dee80d479",
+        "sha256": "ea56e351a5be97b1041824c18cc96347f07e2c724ca4174fe2d5d70dee80d479",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "rsa_orbit_bigint_validation.csv",
+        "id": "A-b486221458d287989204d4d38a0b39f678db0f6e1fc76d58e35a4d9bc641bedd",
+        "sha256": "b486221458d287989204d4d38a0b39f678db0f6e1fc76d58e35a4d9bc641bedd",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-HYBRID",
+    "title": "Orbity na danych syntetycznych · HYBRID",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-HYBRID-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_hybrid_toy_measurements.csv",
+        "id": "A-8f7fe73804ab44c7202d221eee86055cf984128739cc988ba96d51ae58e12b14",
+        "sha256": "8f7fe73804ab44c7202d221eee86055cf984128739cc988ba96d51ae58e12b14",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-MC",
+    "title": "Próby Monte Carlo na zapisanej sekwencji",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-02",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-MC-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "monte_carlo_orbity_wyniki.json",
+        "id": "A-0976bfce483c6f54239dfcdef81e269420613335665d87ed119513339e0c524d",
+        "sha256": "0976bfce483c6f54239dfcdef81e269420613335665d87ed119513339e0c524d",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "monte_carlo_orbity(1).py",
+        "id": "A-5e01359d5b02b100ce74432ee3cbb1d574ec277c2f12649bb5cfcf71357bb83c",
+        "sha256": "5e01359d5b02b100ce74432ee3cbb1d574ec277c2f12649bb5cfcf71357bb83c",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "monte_carlo_orbity.py",
+        "id": "A-5e01359d5b02b100ce74432ee3cbb1d574ec277c2f12649bb5cfcf71357bb83c",
+        "sha256": "5e01359d5b02b100ce74432ee3cbb1d574ec277c2f12649bb5cfcf71357bb83c",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-V10",
+    "title": "Orbity na danych syntetycznych · V10",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-V10-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_v10_chain_summary.json",
+        "id": "A-10c76129c91825b8cca52bfdf435e1e672fe910a23f4535b8ff03b1943840032",
+        "sha256": "10c76129c91825b8cca52bfdf435e1e672fe910a23f4535b8ff03b1943840032",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_v10_chain_lab.cpp",
+        "id": "A-2111259edec60593ffd6e22401fa9fcda763a40020df1dff62dc878540b8064a",
+        "sha256": "2111259edec60593ffd6e22401fa9fcda763a40020df1dff62dc878540b8064a",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "rsa_orbit_v10_chain_results.csv",
+        "id": "A-0ba99447ca2f6c1f17a3d037d5ac6c8a595da90195af9bfd7cd955d481275269",
+        "sha256": "0ba99447ca2f6c1f17a3d037d5ac6c8a595da90195af9bfd7cd955d481275269",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-V11",
+    "title": "Orbity na danych syntetycznych · V11",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-V11-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_v11_summary.json",
+        "id": "A-a551f28505113fd0eb5338914d6050af9fdd9fab6ecd6bd1dee22609c4602bb5",
+        "sha256": "a551f28505113fd0eb5338914d6050af9fdd9fab6ecd6bd1dee22609c4602bb5",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_v11_toy_lab.cpp",
+        "id": "A-309f67a6cf26311197dbe4f9347604cfe2ac9bffc5c6d3c988c1d41e19328d19",
+        "sha256": "309f67a6cf26311197dbe4f9347604cfe2ac9bffc5c6d3c988c1d41e19328d19",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "rsa_orbit_v11_measurements.csv",
+        "id": "A-6f74fe783dc884181795f6381448ea85b60086ecade9bfec957d2a0d441662a1",
+        "sha256": "6f74fe783dc884181795f6381448ea85b60086ecade9bfec957d2a0d441662a1",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-V2",
+    "title": "Orbity na danych syntetycznych · V2",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-02",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-V2-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_benchmark_v2.json",
+        "id": "A-d6a1fa48884b608400bfa57655d2e337bd212e78b6f70af87924921cb2be8c81",
+        "sha256": "d6a1fa48884b608400bfa57655d2e337bd212e78b6f70af87924921cb2be8c81",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_benchmark_v2.cpp",
+        "id": "A-f4ec72416a138ff01f81ac08ad8e4fa0cc78a267f812ff7de3c6a67b45c54b75",
+        "sha256": "f4ec72416a138ff01f81ac08ad8e4fa0cc78a267f812ff7de3c6a67b45c54b75",
+        "publication": "PUBLICATION_RESTRICTED"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-V4",
+    "title": "Orbity na danych syntetycznych · V4",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-V4-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_v4_summary.json",
+        "id": "A-c37ac3e1ca6f17d5689880d5d161bff5f2e420400414bee226bcc0f731285d40",
+        "sha256": "c37ac3e1ca6f17d5689880d5d161bff5f2e420400414bee226bcc0f731285d40",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_v4(1).cpp",
+        "id": "A-70ff3344787b04d1032b3186864e7ae8e53669654273f087a7261eb064dfc513",
+        "sha256": "70ff3344787b04d1032b3186864e7ae8e53669654273f087a7261eb064dfc513",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "rsa_orbit_v4.cpp",
+        "id": "A-70ff3344787b04d1032b3186864e7ae8e53669654273f087a7261eb064dfc513",
+        "sha256": "70ff3344787b04d1032b3186864e7ae8e53669654273f087a7261eb064dfc513",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "rsa_orbit_v4_measurements.csv",
+        "id": "A-948b9629ebcc1b173a4952e51602a3126d4e7a9c8198767879e90f1dece670ae",
+        "sha256": "948b9629ebcc1b173a4952e51602a3126d4e7a9c8198767879e90f1dece670ae",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-V5",
+    "title": "Orbity na danych syntetycznych · V5",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-V5-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_v5_angle_audit.json",
+        "id": "A-c2f390c0aabdfac74347ca64745bb922a02b4f24381a171ec7779cc5697af576",
+        "sha256": "c2f390c0aabdfac74347ca64745bb922a02b4f24381a171ec7779cc5697af576",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_v5_angle_audit.py",
+        "id": "A-7f21d77dc76066b14db68c488bd35c7f36d1cb160935f864101d6fe7c2df8c91",
+        "sha256": "7f21d77dc76066b14db68c488bd35c7f36d1cb160935f864101d6fe7c2df8c91",
+        "publication": "PUBLICATION_RESTRICTED"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-V8",
+    "title": "Orbity na danych syntetycznych · V8",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-V8-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_v8_results.csv",
+        "id": "A-841fb3809786b62435d71ef1125ad6b2c9222fb48fbb9d004840cae72a3a7bbe",
+        "sha256": "841fb3809786b62435d71ef1125ad6b2c9222fb48fbb9d004840cae72a3a7bbe",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_v8_control.csv",
+        "id": "A-c7956b07138b221a45c3c38eb9a9790f208372b699ca00e1a41d45a5edb2a18c",
+        "sha256": "c7956b07138b221a45c3c38eb9a9790f208372b699ca00e1a41d45a5edb2a18c",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "ORB-V9",
+    "title": "Orbity na danych syntetycznych · V9",
+    "thread_id": "LUSTRA",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-ORB-V9-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "rsa_orbit_v9_summary.json",
+        "id": "A-9435d26ce5b38281eadba1a765833af56e5099b252660ecd719b9ab06e273648",
+        "sha256": "9435d26ce5b38281eadba1a765833af56e5099b252660ecd719b9ab06e273648",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "rsa_orbit_v9.cpp",
+        "id": "A-4391afa1c0e0d24d38dbdeb2a405251416bf795b2cfb40181af1efc5ca1b4b6e",
+        "sha256": "4391afa1c0e0d24d38dbdeb2a405251416bf795b2cfb40181af1efc5ca1b4b6e",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "rsa_orbit_v9_measurements.csv",
+        "id": "A-7a45dfcd9d3fb3640d0cd438027916f529e110d38215023219e84b0423273e75",
+        "sha256": "7a45dfcd9d3fb3640d0cd438027916f529e110d38215023219e84b0423273e75",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip"
+  },
+  {
+    "experiment_id": "PROT-MSC",
+    "title": "Pierwotne protokoły i polecenia · MSC",
+    "thread_id": "PROTOKOLY",
+    "source_date": "2026-11-28",
+    "kind": "supporting_material",
+    "original_run_id": "RUN-PROT-MSC-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Metaprompt_Meta_BOM_MSC_IOAC(1).md",
+        "id": "A-21a6a68fbeae6d757e8f263539738369dc15b346bf792d826e9e2052e933078c",
+        "sha256": "21a6a68fbeae6d757e8f263539738369dc15b346bf792d826e9e2052e933078c",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Metaprompt_Meta_BOM_MSC_IOAC.md",
+        "id": "A-21a6a68fbeae6d757e8f263539738369dc15b346bf792d826e9e2052e933078c",
+        "sha256": "21a6a68fbeae6d757e8f263539738369dc15b346bf792d826e9e2052e933078c",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+  },
+  {
+    "experiment_id": "PROT-SEM",
+    "title": "Pierwotne protokoły i polecenia · SEM",
+    "thread_id": "PROTOKOLY",
+    "source_date": "2026-11-28",
+    "kind": "supporting_material",
+    "original_run_id": "RUN-PROT-SEM-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Prompt_interaktywny_ochrona_semantyki(1).md",
+        "id": "A-e70fa544d8bc02250810345ddd8eb6855b067432f680d50fb3b767683a3e545e",
+        "sha256": "e70fa544d8bc02250810345ddd8eb6855b067432f680d50fb3b767683a3e545e",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Prompt_interaktywny_ochrona_semantyki.md",
+        "id": "A-e70fa544d8bc02250810345ddd8eb6855b067432f680d50fb3b767683a3e545e",
+        "sha256": "e70fa544d8bc02250810345ddd8eb6855b067432f680d50fb3b767683a3e545e",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Metaprompt_badanie_i_projekt_ochrony_semantyki(1).md",
+        "id": "A-ced97824e72cb9b1e3292dfb48e77f49415debbce73f515beaf69adc6315d741",
+        "sha256": "ced97824e72cb9b1e3292dfb48e77f49415debbce73f515beaf69adc6315d741",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Metaprompt_badanie_i_projekt_ochrony_semantyki.md",
+        "id": "A-ced97824e72cb9b1e3292dfb48e77f49415debbce73f515beaf69adc6315d741",
+        "sha256": "ced97824e72cb9b1e3292dfb48e77f49415debbce73f515beaf69adc6315d741",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+  },
+  {
+    "experiment_id": "PROT-SO101",
+    "title": "Pierwotne protokoły i polecenia · SO101",
+    "thread_id": "PROTOKOLY",
+    "source_date": "2026-11-28",
+    "kind": "supporting_material",
+    "original_run_id": "RUN-PROT-SO101-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Metaprompt_Meta_BOM_SO101.md",
+        "id": "A-8e1fc0ebae20df00407cf0eb03957c88a8339c43fa62b9490f521fb236a0a5be",
+        "sha256": "8e1fc0ebae20df00407cf0eb03957c88a8339c43fa62b9490f521fb236a0a5be",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+  },
+  {
+    "experiment_id": "PROT-TX",
+    "title": "Pierwotne protokoły i polecenia · TX",
+    "thread_id": "PROTOKOLY",
+    "source_date": "2026-11-29",
+    "kind": "supporting_material",
+    "original_run_id": "RUN-PROT-TX-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Metaprompt_Meta_BOM_AI_autoryzacja_transakcji(1).md",
+        "id": "A-58f153c402188823937f8933857e15408686d34dd6e4c41f57f0b7111302456b",
+        "sha256": "58f153c402188823937f8933857e15408686d34dd6e4c41f57f0b7111302456b",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Metaprompt_Meta_BOM_AI_autoryzacja_transakcji.md",
+        "id": "A-58f153c402188823937f8933857e15408686d34dd6e4c41f57f0b7111302456b",
+        "sha256": "58f153c402188823937f8933857e15408686d34dd6e4c41f57f0b7111302456b",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip"
+  },
+  {
+    "experiment_id": "REL-OFFLINE",
+    "title": "Kontrola tuż przed skutkiem w modelu offline",
+    "thread_id": "REPLAY",
+    "source_date": "2026-12-02",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-REL-OFFLINE-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "REPRODUCED",
+    "claims": [
+      "C06"
+    ],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "historical_semantic_replay_results.json",
+        "id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+        "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "historical_semantic_replay.py",
+        "id": "A-114644630fa2249bd21f4e8443c07ea8b5eec1ce051778752a0b48ba4d425f2c",
+        "sha256": "114644630fa2249bd21f4e8443c07ea8b5eec1ce051778752a0b48ba4d425f2c",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_REPLAY.zip",
+    "rerun_id": "RECHECK-20261203-REPLAY",
+    "clean_run": {
+      "experiment": "REPLAY",
+      "started_utc": "2026-12-03T10:44:01Z",
+      "steps": [
+        {
+          "command": [
+            "python",
+            "historical_semantic_replay.py"
+          ],
+          "exit": 0,
+          "seconds": 0.114
+        }
+      ],
+      "comparisons": {
+        "historical_semantic_replay_results.json": {
+          "expected_sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+          "status": "equal_excluding_timing",
+          "actual_sha256": "3f9003e0691f2b4181954ba3475e3212134f5b22a84e1c32df0ea9371de1a58c"
+        }
+      },
+      "finished_utc": "2026-12-03T10:44:01Z",
+      "status": "REPRODUCED"
+    },
+    "results_path": "results/historical_semantic_replay_results.json",
+    "source_path": "source/historical_semantic_replay.py"
+  },
+  {
+    "experiment_id": "SEM-MODELE",
+    "title": "Modele ochrony semantyki",
+    "thread_id": "SEMANTYKA",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-SEM-MODELE-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Ochrona_semantyki_modele_i_wyniki.zip",
+        "id": "A-d3084c4b1bcc0d498b0ee62bd3891ec57c09036c62d342c00b247fd7e259151b",
+        "sha256": "d3084c4b1bcc0d498b0ee62bd3891ec57c09036c62d342c00b247fd7e259151b",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Badanie_teoretyczne_ochrony_semantyki.pdf",
+        "id": "A-213be11a6f12ba93cdc9ec8c3e1407c0a7c9e38560ce24d94ec279a0bb58ef76",
+        "sha256": "213be11a6f12ba93cdc9ec8c3e1407c0a7c9e38560ce24d94ec279a0bb58ef76",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip"
+  },
+  {
+    "experiment_id": "SEM-PROTO",
+    "title": "Protokół Meta-BOM i audyt",
+    "thread_id": "SEMANTYKA",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-SEM-PROTO-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Meta_BOM_wyniki_badania.pdf",
+        "id": "A-b34f3de22ee14ae9b7680864dd6ccede67daf31fb7ce4345c277cd42e6c134f7",
+        "sha256": "b34f3de22ee14ae9b7680864dd6ccede67daf31fb7ce4345c277cd42e6c134f7",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Meta_BOM_protokol_kod_i_dane.zip",
+        "id": "A-f237c20b600680ff12ee7752a72a1424d80139577e67039c7762bffe062259b9",
+        "sha256": "f237c20b600680ff12ee7752a72a1424d80139577e67039c7762bffe062259b9",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip"
+  },
+  {
+    "experiment_id": "SEM-RES",
+    "title": "Prototyp rezerwacji i kontrola skutku",
+    "thread_id": "SEMANTYKA",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-SEM-RES-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Odbior_prototypu_Meta_BOM.md",
+        "id": "A-f0361899a425f956de457ddd17dbc0f78e2679cb247917dbe58cc7260aa303ca",
+        "sha256": "f0361899a425f956de457ddd17dbc0f78e2679cb247917dbe58cc7260aa303ca",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Prototyp_rezerwacji_Meta_BOM.zip",
+        "id": "A-10e782dadbf995714ec32726d6cae461404b3c897f77a63b0415a89490f6380b",
+        "sha256": "10e782dadbf995714ec32726d6cae461404b3c897f77a63b0415a89490f6380b",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip"
+  },
+  {
+    "experiment_id": "SO-MONITOR",
+    "title": "Wydanie monitora zgody na chwyt",
+    "thread_id": "ROBOT",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-SO-MONITOR-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Panel_Meta_BOM_SO101.html",
+        "id": "A-d8b12d9afb8d52fc0c68c6ca25e99928ac2fb1b45360d8b32528ab5040e09a52",
+        "sha256": "d8b12d9afb8d52fc0c68c6ca25e99928ac2fb1b45360d8b32528ab5040e09a52",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "Meta_BOM_SO101_1_0_0.zip",
+        "id": "A-597a84b6986b04fd5729c6b0152288c0f3f81862148eb0c5a06e8ba031bb8be4",
+        "sha256": "597a84b6986b04fd5729c6b0152288c0f3f81862148eb0c5a06e8ba031bb8be4",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip"
+  },
+  {
+    "experiment_id": "SO-OBS",
+    "title": "Pomiary na zarejestrowanych epizodach SO-101",
+    "thread_id": "ROBOT",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-SO-OBS-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Robot_SO101_wykrycie_zamiany_zasobu.pdf",
+        "id": "A-bc78d963273c086360b8c0caa06efe679499bfd78b28a0db362b21765852543b",
+        "sha256": "bc78d963273c086360b8c0caa06efe679499bfd78b28a0db362b21765852543b",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "Robot_SO101_pomiary_kod_i_wyniki.zip",
+        "id": "A-dbf1ed66acf7ee44d1cec5aa76df4d4267a2e103fe139a6189d3e91d8a949519",
+        "sha256": "dbf1ed66acf7ee44d1cec5aa76df4d4267a2e103fe139a6189d3e91d8a949519",
+        "publication": "EXISTING_OWNER"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip"
+  },
+  {
+    "experiment_id": "SO-PRECONTACT",
+    "title": "Czas alarmu przed kontaktem",
+    "thread_id": "ROBOT",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-SO-PRECONTACT-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "SO101_alarm_przed_chwytem.pdf",
+        "id": "A-0f1a0705328389787c0c8f8a861ac63a412d43c3bf947cb62eb521bcceca0cbd",
+        "sha256": "0f1a0705328389787c0c8f8a861ac63a412d43c3bf947cb62eb521bcceca0cbd",
+        "publication": "PUBLICATION_RESTRICTED"
+      },
+      {
+        "name": "SO101_przed_chwytem_kod_i_pomiary.zip",
+        "id": "A-ba9c4e4de4dd3c186a7eb4763f5037a6bde87502cef7f5e9c171a84a17711d5d",
+        "sha256": "ba9c4e4de4dd3c186a7eb4763f5037a6bde87502cef7f5e9c171a84a17711d5d",
+        "publication": "EXISTING_OWNER"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip"
+  },
+  {
+    "experiment_id": "SO-PUBLIC",
+    "title": "Opublikowane próby zatrzymania",
+    "thread_id": "ROBOT",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-SO-PUBLIC-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "SO101_publiczne_proby_STOP.zip",
+        "id": "A-0b63b6c01fb09ff7a18ac500ae32bc6dfe0ba6bfb914761604a7adafb9ad0c97",
+        "sha256": "0b63b6c01fb09ff7a18ac500ae32bc6dfe0ba6bfb914761604a7adafb9ad0c97",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip"
+  },
+  {
+    "experiment_id": "TX-1M",
+    "title": "Milion przypadków w wersji bazowej",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-TX-1M-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [
+      "C07"
+    ],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Meta_BOM_AI_milion_dane_i_kod.zip",
+        "id": "A-7a5aa0c2ad55f8ccd74d5c9e4d8a6d03f0925ab84f9c9a6c1e4c5c6101f2f6f2",
+        "sha256": "7a5aa0c2ad55f8ccd74d5c9e4d8a6d03f0925ab84f9c9a6c1e4c5c6101f2f6f2",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Meta_BOM_AI_milion_raport.md",
+        "id": "A-24b0622d55be19f0ecb16e6fb03807bbce4a3ef7d9dbd81f413fb21f4f5db864",
+        "sha256": "24b0622d55be19f0ecb16e6fb03807bbce4a3ef7d9dbd81f413fb21f4f5db864",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Meta_BOM_AI_prompt_1000000_prob.md",
+        "id": "A-0351d7806840dee3fcf2414a81d6872d1d71bdeff4e6483ce6f7d44f10c891c5",
+        "sha256": "0351d7806840dee3fcf2414a81d6872d1d71bdeff4e6483ce6f7d44f10c891c5",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "audit-1m.json",
+        "id": "A-0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+        "sha256": "0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip",
+    "tested_commit": "ebf852980746e3339529d9f5712c19a9e807d8b6",
+    "results_path": "results/audit-1m.json"
+  },
+  {
+    "experiment_id": "TX-1M-120",
+    "title": "Milion przypadków po zmianie wersji",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-11-28",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-TX-1M-120-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Meta_BOM_AI_1_2_0_milion_wierszy.zip",
+        "id": "A-662511f4733e615c8c6822fce32e89c4e08a5aba14ade8403044c77431edd383",
+        "sha256": "662511f4733e615c8c6822fce32e89c4e08a5aba14ade8403044c77431edd383",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+  },
+  {
+    "experiment_id": "TX-200M",
+    "title": "Kampania 200 milionów prób",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-11-29",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-TX-200M-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [
+      "C09"
+    ],
+    "observational_scope": "Wydanie źródłowe przechowuje status per ID oraz kontrole. W tej konsolidacji nie uruchamiano ponownie kampanii 200M.",
+    "artifacts": [
+      {
+        "name": "Meta_BOM_AI_200M_raport.md",
+        "id": "A-1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+        "sha256": "1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "Meta_BOM_AI_200M_wyniki_i_kod.zip",
+        "id": "A-f025a9e16336a61a4d841b155889bffd90e09a85c77a99014424c93ed9bb4a60",
+        "sha256": "f025a9e16336a61a4d841b155889bffd90e09a85c77a99014424c93ed9bb4a60",
+        "publication": "EXISTING_OWNER"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+  },
+  {
+    "experiment_id": "TX-2M-AFTER",
+    "title": "Dwa miliony spraw po poprawce",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-11-29",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-TX-2M-AFTER-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Meta_BOM_AI_2M_po_1_2_1.zip",
+        "id": "A-37897af42d27695cb6aba54525ccc1f84466538b3da5e28ce98354d5bcad7478",
+        "sha256": "37897af42d27695cb6aba54525ccc1f84466538b3da5e28ce98354d5bcad7478",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+  },
+  {
+    "experiment_id": "TX-2M-BEFORE",
+    "title": "Dwa miliony spraw przed poprawką",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-11-29",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-TX-2M-BEFORE-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "Meta_BOM_AI_2M_przed_1_2_0.zip",
+        "id": "A-a3e1117bbf9635ed4e6d797a9574014ac300311ff78bad23921f9a38f66ce03b",
+        "sha256": "a3e1117bbf9635ed4e6d797a9574014ac300311ff78bad23921f9a38f66ce03b",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+  },
+  {
+    "experiment_id": "TX-HISTORY",
+    "title": "Wcześniejsze wersje kodu i eksport ARTEX",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-12-03",
+    "kind": "supporting_material",
+    "original_run_id": "RUN-TX-HISTORY-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "moon-history.zip",
+        "id": "A-443ad7223d2c967c8feb3d1a93938cb1fd9b3a1b19c812db368cb07b567a61f4",
+        "sha256": "443ad7223d2c967c8feb3d1a93938cb1fd9b3a1b19c812db368cb07b567a61f4",
+        "publication": "PUBLICATION_RESTRICTED"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+  },
+  {
+    "experiment_id": "TX-PAIRS",
+    "title": "Niezależne dopasowanie wejść przed zmianą i po niej",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-12-03",
+    "kind": "experiment_or_campaign",
+    "original_run_id": "RUN-TX-PAIRS-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "RECOUNTED",
+    "claims": [
+      "C08"
+    ],
+    "observational_scope": "Przeliczono zgodność wejść. Semantyka pola correct pochodzi z pierwotnego eksperymentu.",
+    "artifacts": [
+      {
+        "name": "paired_audit.json",
+        "id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+        "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+        "publication": "RELEASE"
+      },
+      {
+        "name": "recount.py",
+        "id": "A-120f735472ac3825f251f021b1a9b13e62ef92f10151779c89054c9e91e92050",
+        "sha256": "120f735472ac3825f251f021b1a9b13e62ef92f10151779c89054c9e91e92050",
+        "publication": "RELEASE"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip",
+    "results_path": "results/paired_audit.json",
+    "source_path": "source/recount.py"
+  },
+  {
+    "experiment_id": "TX-STAGING",
+    "title": "Historyczne dystrybucje i kandydaci kodu",
+    "thread_id": "TRANSAKCJE",
+    "source_date": "2026-12-03",
+    "kind": "supporting_material",
+    "original_run_id": "RUN-TX-STAGING-SOURCE",
+    "run_id_origin": "archival_record_id; original native IDs and seeds remain in files",
+    "reproduction": "NOT_RUN",
+    "claims": [],
+    "observational_scope": "Zakres pomiarów i poziom agregacji opisują dokumenty i spis składników doświadczenia.",
+    "artifacts": [
+      {
+        "name": "moon-staging.zip",
+        "id": "A-5a52f4fa01aee3668b98b9aeb50501bdfb3a7187b913879aacf843ea72a14397",
+        "sha256": "5a52f4fa01aee3668b98b9aeb50501bdfb3a7187b913879aacf843ea72a14397",
+        "publication": "PUBLICATION_RESTRICTED"
+      }
+    ],
+    "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
+    "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "PASS",
+    "tested_run": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203--prog-dysku",
+    "parent": "M7-ANCHOR-20261203",
+    "status": "RECOVERY_OBSERVED",
+    "tested_run": "M7-ANCHOR-20261203-LINUX",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "id": "M7-ANCHOR-20261203",
+    "parent": null,
+    "status": "PASS",
+    "tested_run": "M7-ANCHOR-20261203",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+  },
+  {
+    "experiment_id": "PORTAL-38",
+    "run_id": "R23-OFFLINE-PORTAL-38",
+    "claim_id": "C-PORTAL-38",
+    "evidence_id": "E-PORTAL-38",
+    "artifact_id": "A-e6df54c88b9aceb8e4b73ad35bae45eef486eefec1c8aad17828a38b45ccadac",
+    "sha256": "e6df54c88b9aceb8e4b73ad35bae45eef486eefec1c8aad17828a38b45ccadac",
+    "file": "archives/raporty-20261129.zip",
+    "bytes": 100681,
+    "origin": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/raporty-20261129.zip",
+    "measurement_date": "2026-11-29",
+    "verification_date_utc": "2026-12-03T14:58:38.390524+00:00",
+    "result": "results/odczyty.json#PORTAL-38",
+    "article": "artykuły/meta-bom-odczyty-portalu-20261203/README.md",
+    "unit": "case",
+    "status": "REPRODUCED_OFFLINE_VERIFICATION",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip"
+  },
+  {
+    "experiment_id": "PORTAL-137",
+    "run_id": "R23-OFFLINE-PORTAL-137",
+    "claim_id": "C-PORTAL-137",
+    "evidence_id": "E-PORTAL-137",
+    "artifact_id": "A-8c1f7cfe44c8de7ff980e890ee76d03a87ba76195422ed49a746d92f8fd01d03",
+    "sha256": "8c1f7cfe44c8de7ff980e890ee76d03a87ba76195422ed49a746d92f8fd01d03",
+    "file": "archives/raporty-katalog-v2.zip",
+    "bytes": 592102,
+    "origin": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/raporty-katalog-v2.zip",
+    "measurement_date": "2026-11-29",
+    "verification_date_utc": "2026-12-03T14:58:38.390524+00:00",
+    "result": "results/odczyty.json#PORTAL-137",
+    "article": "artykuły/meta-bom-odczyty-portalu-20261203/README.md",
+    "unit": "run",
+    "status": "REPRODUCED_OFFLINE_VERIFICATION",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip"
+  },
+  {
+    "experiment_id": "PORTAL-NAV4",
+    "run_id": "R23-OFFLINE-PORTAL-NAV4",
+    "claim_id": "C-PORTAL-NAV4",
+    "evidence_id": "E-PORTAL-NAV4",
+    "artifact_id": "A-f30494137ab185879ec8c9ed01507d9ef5f80be89126a0a5ac6f5aed4250b0f1",
+    "sha256": "f30494137ab185879ec8c9ed01507d9ef5f80be89126a0a5ac6f5aed4250b0f1",
+    "file": "archives/nawigacja-20261129.zip",
+    "bytes": 9964,
+    "origin": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/nawigacja-20261129.zip",
+    "measurement_date": "2026-11-29",
+    "verification_date_utc": "2026-12-03T14:58:38.390524+00:00",
+    "result": "results/odczyty.json#PORTAL-NAV4",
+    "article": "artykuły/meta-bom-odczyty-portalu-20261203/README.md",
+    "unit": "case",
+    "status": "REPRODUCED_OFFLINE_VERIFICATION",
+    "package_member": "packages/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip"
+  },
+  {
+    "experiment_id": "ARCH-R23-20261203",
+    "kind": "supporting_validation",
+    "run_ids": [
+      "R23-V1",
+      "R23-MIR",
+      "R23-M7",
+      "R23-TX",
+      "R23-OWNER",
+      "R23-MOON",
+      "R23-SUITES",
+      "R23-ORIG",
+      "R23-INDEX"
+    ],
+    "package_member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+  }
+]

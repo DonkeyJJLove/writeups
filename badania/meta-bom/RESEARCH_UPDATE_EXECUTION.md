@@ -8,6 +8,8 @@ Ustal aktualne domyślne gałęzie i ich identyfikatory oraz ostatnie pokwitowan
 
 ## RESEARCH_ARCHIVE_TRANSFER_AND_PUBLICATION
 
+[Wydanie v2](wydania/20261203-v2/) dodaje trzy oryginalne kontenery i bieżące pokwitowanie. Przy kolejnym wznowieniu sprawdź [master v2](wydania/20261203-v2/MASTER.json), [trzy źródła](walidacje/20261203-portal/POBRANIE-ZRODEL.json) i [wyniki reprodukcji](receipts/20261203-wznowienie/AUDYT.json). Ostatnie potwierdzone wydanie portalu wskazuje [rejestr odbioru v2](wydania/20261203-v2/).
+
 | Materiał | Źródło i cel | Sprawdzenie i uprawnienie |
 |---|---|---|
 | Dwanaście pakietów oraz master v1 | [Indeks rodzin](stages/20261203/packages/PACKAGES_INDEX.json) i [master](stages/20261203/packages/MASTER.json) → wersjonowane wydanie właściciela | Przy przywracaniu pobierz bajty, sprawdź nazwę, długość, SHA-256, CRC i rozpakowanie. Dawne publiczne pobrania mają [pokwitowanie](receipts/20261203-v1/RELEASE_DOWNLOADS.json). |

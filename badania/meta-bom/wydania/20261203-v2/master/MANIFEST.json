@@ -1,0 +1,137 @@
+{
+  "stage_id": "20261203",
+  "version": "v2",
+  "packages": [
+    {
+      "id": "MASTER-V1",
+      "member": "packages/META_BOM_MASTER_RESEARCH_20261203_v1.zip",
+      "bytes": 547831107,
+      "sha256": "b6cd6927874797dfc72c5a3a058ad48272f2dbdc6945ab3a32f034df716de589",
+      "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_MASTER_RESEARCH_20261203_v1.zip"
+    },
+    {
+      "id": "M7-ANCHOR",
+      "member": "packages/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip",
+      "bytes": 94298,
+      "sha256": "9a4a1e28ba6f1ca3de8af4e17015253a199abca32aa5260c891c2fee3ba3f0ba",
+      "repo_path": "badania/meta-bom/walidacje/20261203-m7/pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip"
+    },
+    {
+      "id": "PORTAL-ODCZYTY",
+      "member": "packages/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+      "bytes": 781800,
+      "sha256": "30acbd8cdbcd9258e6ee82f790450d83df2b7db583ee412b039e844f3adf085d",
+      "repo_path": "badania/meta-bom/walidacje/20261203-portal/pakiety/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip"
+    },
+    {
+      "id": "REWALIDACJA",
+      "member": "packages/META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+      "bytes": 197470,
+      "sha256": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+      "repo_path": "badania/meta-bom/receipts/20261203-wznowienie/pakiety/META_BOM_RESEARCH_20261203_REWALIDACJA.zip"
+    },
+    {
+      "id": "LEKTURA-LUSTRA",
+      "member": "publications/LUSTRA-ARTYKUL.zip",
+      "bytes": 39088,
+      "sha256": "34bf703c50214ccaccc758a18a410731a8a696aae6c0b84d09fa764f44f3f105",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/LUSTRA/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-MODEL-LUSTER",
+      "member": "publications/MODEL-LUSTER-ARTYKUL.zip",
+      "bytes": 13985,
+      "sha256": "ecfa5b5ae3c2af6b8cb3c669e3f2d2ec3050f0433842c55e702f03ad624a2b3e",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/MODEL-LUSTER/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-CYKLOMETR",
+      "member": "publications/CYKLOMETR-ARTYKUL.zip",
+      "bytes": 9690,
+      "sha256": "fe5fb93f492cbc9ed759047502e51cb0f39a3de6a9761703e86e0d1d89504e54",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/CYKLOMETR/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-FINANSE",
+      "member": "publications/FINANSE-ARTYKUL.zip",
+      "bytes": 7297,
+      "sha256": "6285821b3c63d63d5c34d16e8a31b6bf3b5408e368b7c9a47cb112cc5a185f23",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/FINANSE/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-ILUSTRACJA",
+      "member": "publications/ILUSTRACJA-ARTYKUL.zip",
+      "bytes": 90777,
+      "sha256": "6768f5837d1c221b1c64e1ab7a18e98b40b2514fcfb1260f0b77581fa8f1e0d1",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/ILUSTRACJA/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-SEMANTYKA",
+      "member": "publications/SEMANTYKA-ARTYKUL.zip",
+      "bytes": 9148,
+      "sha256": "cb49f9a1b35850a071d19ab43052ecc4e55284ed0302c696bd06a986e0ac7467",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/SEMANTYKA/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-REPLAY",
+      "member": "publications/REPLAY-ARTYKUL.zip",
+      "bytes": 9190,
+      "sha256": "d30fb79b9ec9841ed709244f7f23455a37bc901f124eba5304cd637d653646ec",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/REPLAY/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-TRANSAKCJE",
+      "member": "publications/TRANSAKCJE-ARTYKUL.zip",
+      "bytes": 17920,
+      "sha256": "44b7857932e71054abbeb3173167f3d9b304515ef5f60aebe2b5cdba9edd1eab",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/TRANSAKCJE/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-ARTEX",
+      "member": "publications/ARTEX-ARTYKUL.zip",
+      "bytes": 14101,
+      "sha256": "7e672d723d656a374b916a4df920e73bc06400b776543f30b9f4f70bdb77e4ed",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/ARTEX/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-ROBOT",
+      "member": "publications/ROBOT-ARTYKUL.zip",
+      "bytes": 10442,
+      "sha256": "5e33bba52fa5f6682331ced3f2b418a7a9f313a698a969474f56495fc3a033f9",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/ROBOT/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-KATALOG",
+      "member": "publications/KATALOG-ARTYKUL.zip",
+      "bytes": 8280,
+      "sha256": "0a955ab1e5982f1291e1bbc4e768bd5041d3cb83d5eb89f29c6879fa80ff2f47",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/KATALOG/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-PROTOKOLY",
+      "member": "publications/PROTOKOLY-ARTYKUL.zip",
+      "bytes": 10739,
+      "sha256": "75ec1e415d8a8d5a46ce05024a99ddefb3011c0a065a22b32518a3db15dce279",
+      "repo_path": "badania/meta-bom/stages/20261203/threads/PROTOKOLY/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-MASTER-20261203",
+      "member": "publications/MASTER-20261203-ARTYKUL.zip",
+      "bytes": 77495,
+      "sha256": "658031d1ccee620ee344db78a64399a1bfd926ae8a120d8e544d05d7243e961c",
+      "repo_path": "artykuły/meta-bom-archiwum-20261203/ARTYKUL.zip"
+    },
+    {
+      "id": "LEKTURA-PKG-M7-ANCHOR-20261203",
+      "member": "publications/PKG-M7-ANCHOR-20261203-ARTYKUL.zip",
+      "bytes": 42013,
+      "sha256": "35b21550f8c878084f06d6aedc455cf6da9e54a0d6285e3191e614098cd0642d",
+      "repo_path": "badania/meta-bom/walidacje/20261203-m7/ARTYKUL.zip"
+    }
+  ],
+  "deduplication": "Canonical master v1 contains its original content-addressed objects. Each additional source container appears once per SHA-256. Original signed ZIP bytes remain intact. Byte-identical outputs of reruns reference their source hashes.",
+  "v1_index_owner": "packages/META_BOM_MASTER_RESEARCH_20261203_v1.zip",
+  "external_owners": "EXTERNAL_ARCHIVES.json",
+  "cutoff_v1": "2026-12-03T10:36:01Z",
+  "known_limitations": "MISSING_ARTIFACTS.json"
+}
