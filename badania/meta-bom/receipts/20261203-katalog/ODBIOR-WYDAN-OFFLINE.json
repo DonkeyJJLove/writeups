@@ -1,0 +1,781 @@
+{
+  "scope": "Receipt for the published content revision. The later commit adding this receipt and updating the handoff is a documentation revision.",
+  "utc": "2026-12-03T13:45:42.696508+00:00",
+  "writeups_reader_commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+  "writeups_reader_tree": "d567dc5807760ebbe3814c67e63be08c593bfd15",
+  "public_https": {
+    "utc": "2026-12-03T13:43:54.489223+00:00",
+    "status": "PASS",
+    "method": "Pinned public HTTPS read, comparing complete length and SHA-256 with the publication source bytes",
+    "files": [
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "README.md",
+        "http_status": 200,
+        "bytes": 34058,
+        "sha256": "029a2e836c3f4293b1344d42206dfcff181aedf8667cb56c7f17130fe597e909",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/README.md",
+        "http_status": 200,
+        "bytes": 11158,
+        "sha256": "c3278b8a328357949d78909d7debe3ed07fd08d90ebc3f9e0437188fc5c73e98",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/RAPORT_DLA_PROMPTU_23.md",
+        "http_status": 200,
+        "bytes": 13838,
+        "sha256": "5d1a09218fea2ddbf023418a1991e9fec9c0fae28de0d4a65f007d56d74ce67b",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/RESEARCH_UPDATE_EXECUTION.md",
+        "http_status": 200,
+        "bytes": 3722,
+        "sha256": "4b3040c89d73ab376438090a21735c943328d0c5d031e15d7268f125296acbd7",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/PUBLIKACJE.json",
+        "http_status": 200,
+        "bytes": 195130,
+        "sha256": "299c15dbb10ee45c6e75af7e79fb28d13375f113212b0bbe7fbed88fa49fded1",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/INDEKS_WRITEUPOW.md",
+        "http_status": 200,
+        "bytes": 14167,
+        "sha256": "c659172ecabbe425b656e2dacb8c60f324f78dea0df824d8d404dce560155303",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/README.md",
+        "http_status": 200,
+        "bytes": 5405,
+        "sha256": "43fa709ba49ede48954a71aa1d4a9630cbc3a59d5f48b7406ccaa665029984de",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-archiwum-20261203/README.md",
+        "http_status": 200,
+        "bytes": 5541,
+        "sha256": "ecedf1077f498a816a17e13323207c347626d4a93affc67e5fa209d0f44f0412",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-archiwum-20261203/wynik.svg",
+        "http_status": 200,
+        "bytes": 5622,
+        "sha256": "3422d863721862db844953a7d2f1d270d64f0ea3ef9468ff2493a43c35463db1",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/m7-od-luster-do-ksiegi/README.md",
+        "http_status": 200,
+        "bytes": 16262,
+        "sha256": "dc8bcd07da2706b080ee86d196998e9f5afcdfbbeb3ca2edf7a7b22551777b24",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/m7-od-luster-do-ksiegi/figury/00-mapa-badan.svg",
+        "http_status": 200,
+        "bytes": 14131,
+        "sha256": "062595983bbcc62c4017c16820e98ceea00a072f9671d2fe1fa17d0178320ab6",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/m7-od-luster-do-ksiegi/figury/01-model-luster.svg",
+        "http_status": 200,
+        "bytes": 13060,
+        "sha256": "abd84c1f1f6ca078b30213ad37e11046fed5c23949b43b6dcc235f562e187a11",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/m7-od-luster-do-ksiegi/figury/02-generacja-mandatu.svg",
+        "http_status": 200,
+        "bytes": 9857,
+        "sha256": "2fdf70222f7f9f389840d283329cd5db00441e8c646b477bf9092dabd8cd4842",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/m7-od-luster-do-ksiegi/figury/03-atomowosc-ksiegowania.svg",
+        "http_status": 200,
+        "bytes": 9313,
+        "sha256": "73b78be48b75056d4ef8197177bfb8ab0a037ead0bea368303970947ef9497b0",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/m7-od-luster-do-ksiegi/figury/04-macierz-regresji.svg",
+        "http_status": 200,
+        "bytes": 8801,
+        "sha256": "bfaea58281900334872edc10c209d2f8d737ccc3760cbd4b2d0e5c7fb22d8366",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/m7-od-luster-do-ksiegi/figury/05-zakres-testow.svg",
+        "http_status": 200,
+        "bytes": 9786,
+        "sha256": "380aaa378f44523c250b835d11bdbe3a5cae3e9ce14c2103e68252e39a1feae7",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/lustra/README.md",
+        "http_status": 200,
+        "bytes": 8526,
+        "sha256": "9b8486175ba31ea55c0a8c9c04e2991df1999d7f08acc9be601fd51599dca97c",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/lustra/wynik.svg",
+        "http_status": 200,
+        "bytes": 4379,
+        "sha256": "84b82edc92248b32d401d92481e3b7c61e02f5fc810c5f1705f87ba55a95925a",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/model-luster/README.md",
+        "http_status": 200,
+        "bytes": 2914,
+        "sha256": "df56b578fd79c27e9fbae0bdb9d06e4a530e481f682ebc6a503cc3f1534566c6",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/model-luster/wynik.svg",
+        "http_status": 200,
+        "bytes": 7471,
+        "sha256": "3194ee19937fd8fcc640c1933402a2eaa20f19aca8fbf11f5e57ad706c977d62",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/cyklometr/README.md",
+        "http_status": 200,
+        "bytes": 3184,
+        "sha256": "20419babb58a88cbd1768196a1845f5c3530bfdac7162741882a92612ef39066",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/cyklometr/wynik.svg",
+        "http_status": 200,
+        "bytes": 5543,
+        "sha256": "33b1c0429e2189946a2b66ef9d95122f10d4a73caa61432f95dc9be4a16537dc",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/finanse/README.md",
+        "http_status": 200,
+        "bytes": 2704,
+        "sha256": "c1f90fd13145b4a92a0bd8e1f98032427b0773aa49b57d639bae048f7436e6fb",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/finanse/wynik.svg",
+        "http_status": 200,
+        "bytes": 4818,
+        "sha256": "f533f74075916615aa91e7f93e643f8acc527888c0fc5ecb344a75ce60666902",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/ilustracja/README.md",
+        "http_status": 200,
+        "bytes": 2662,
+        "sha256": "21b383ae23dd674f33b9f8ea82645c4cb13bd46204561e2fc5a5046cc0940723",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/ilustracja/podglad.webp",
+        "http_status": 200,
+        "bytes": 84664,
+        "sha256": "0fe03cc2094f989459cece895fe9d65732a5ab257813be6e0ac22f217e5bb30f",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/semantyka/README.md",
+        "http_status": 200,
+        "bytes": 3080,
+        "sha256": "2b5c89633f50937bc66eb546cb2a905e4d6347e5659fd31807287dbf99c9da61",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/semantyka/wynik.svg",
+        "http_status": 200,
+        "bytes": 4960,
+        "sha256": "ff64e85676bce0b1f44059a9165afa27e1c0f5c8c08d8b9995386da08a82e0e7",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/replay/README.md",
+        "http_status": 200,
+        "bytes": 2688,
+        "sha256": "6091f05a767c01b12959d364aa0226add1c047c305a7ca3ef591ed982e564d89",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/replay/wynik.svg",
+        "http_status": 200,
+        "bytes": 5616,
+        "sha256": "2087347eeea238ae26382e8eff22b4651ef11fe4db24889e2c5743546c533bb2",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/transakcje/README.md",
+        "http_status": 200,
+        "bytes": 4078,
+        "sha256": "b34ed2ef1e929e4377ae31033a5a0c9ca797dd472a8dfe466b7905da60e709e7",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/transakcje/wynik.svg",
+        "http_status": 200,
+        "bytes": 4238,
+        "sha256": "b644dda7117283853f2faf63c8e072617346aac53d56a3bb5352b183fbb5a222",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/artex/README.md",
+        "http_status": 200,
+        "bytes": 3296,
+        "sha256": "0fea184b1de87e27995ce9ca3f66fe901ca6bd21d9ffa804873ae8d4b59518ab",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/artex/wynik.svg",
+        "http_status": 200,
+        "bytes": 6228,
+        "sha256": "b95fe0ba6192f1d877ae17cfd46f470d2d59b1de0e769d75b2c4596f50adb04e",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/robot/README.md",
+        "http_status": 200,
+        "bytes": 3136,
+        "sha256": "dc75b6f84f6f51449dfbc333a265bd806ff076572796c371e6a9f64512400259",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/robot/wynik.svg",
+        "http_status": 200,
+        "bytes": 6328,
+        "sha256": "3e7d33ac7f57426ec23479bbb9381d7b06e5c141d502e5d40d178d9afdfca9c9",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/katalog/README.md",
+        "http_status": 200,
+        "bytes": 2799,
+        "sha256": "3ac66881c52402d3f26089b4813e8247ce4b9001cf13106fdfb44c9c4191ce06",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/katalog/wynik.svg",
+        "http_status": 200,
+        "bytes": 4772,
+        "sha256": "594ba8b5efa055faa3d1f09e3230a73d5c2ba82c7d84b49efaa729ceafa1360e",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/protokoly/README.md",
+        "http_status": 200,
+        "bytes": 3449,
+        "sha256": "5537bf5d8f1bb988595aceb3bb1af3fb2580bbb5712e676aea98a85ddb4fe83b",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/protokoly/wynik.svg",
+        "http_status": 200,
+        "bytes": 8508,
+        "sha256": "92012126defdc012f7baeaee44ecfb77142b0f5d3d56ac9a23f07a3578137a5f",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/walidacje/20261203-m7/pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip",
+        "http_status": 200,
+        "bytes": 94298,
+        "sha256": "9a4a1e28ba6f1ca3de8af4e17015253a199abca32aa5260c891c2fee3ba3f0ba",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-pakiety-20261203/PAKIETY-DO-LEKTURY.json",
+        "http_status": 200,
+        "bytes": 4867,
+        "sha256": "c4e280367e8c16058e1ec2916a3e2d5116dae5b35e14073682e8d1061fc4e645",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/receipts/20261203-katalog/ODBIOR-PUBLIKACJI.json",
+        "http_status": 200,
+        "bytes": 23363,
+        "sha256": "d1d06fd3f46d075fa07a0651bc9aef088b1e96f408f586dfb80bb7f2fd77e301",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/LUSTRA/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 39088,
+        "sha256": "34bf703c50214ccaccc758a18a410731a8a696aae6c0b84d09fa764f44f3f105",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/MODEL-LUSTER/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 13985,
+        "sha256": "ecfa5b5ae3c2af6b8cb3c669e3f2d2ec3050f0433842c55e702f03ad624a2b3e",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/CYKLOMETR/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 9690,
+        "sha256": "fe5fb93f492cbc9ed759047502e51cb0f39a3de6a9761703e86e0d1d89504e54",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/FINANSE/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 7297,
+        "sha256": "6285821b3c63d63d5c34d16e8a31b6bf3b5408e368b7c9a47cb112cc5a185f23",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/ILUSTRACJA/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 90777,
+        "sha256": "6768f5837d1c221b1c64e1ab7a18e98b40b2514fcfb1260f0b77581fa8f1e0d1",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/SEMANTYKA/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 9148,
+        "sha256": "cb49f9a1b35850a071d19ab43052ecc4e55284ed0302c696bd06a986e0ac7467",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/REPLAY/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 9190,
+        "sha256": "d30fb79b9ec9841ed709244f7f23455a37bc901f124eba5304cd637d653646ec",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/TRANSAKCJE/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 17920,
+        "sha256": "44b7857932e71054abbeb3173167f3d9b304515ef5f60aebe2b5cdba9edd1eab",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/ARTEX/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 14101,
+        "sha256": "7e672d723d656a374b916a4df920e73bc06400b776543f30b9f4f70bdb77e4ed",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/ROBOT/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 10442,
+        "sha256": "5e33bba52fa5f6682331ced3f2b418a7a9f313a698a969474f56495fc3a033f9",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/KATALOG/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 8280,
+        "sha256": "0a955ab1e5982f1291e1bbc4e768bd5041d3cb83d5eb89f29c6879fa80ff2f47",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/stages/20261203/threads/PROTOKOLY/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 10739,
+        "sha256": "75ec1e415d8a8d5a46ce05024a99ddefb3011c0a065a22b32518a3db15dce279",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "artykuły/meta-bom-archiwum-20261203/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 77495,
+        "sha256": "658031d1ccee620ee344db78a64399a1bfd926ae8a120d8e544d05d7243e961c",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "writeups",
+        "commit": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "path": "badania/meta-bom/walidacje/20261203-m7/ARTYKUL.zip",
+        "http_status": 200,
+        "bytes": 42013,
+        "sha256": "35b21550f8c878084f06d6aedc455cf6da9e54a0d6285e3191e614098cd0642d",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "meta-bom-ai",
+        "commit": "96dee23177b23308aa72d152c57b7bbcfae872f1",
+        "path": "README.md",
+        "http_status": 200,
+        "bytes": 15080,
+        "sha256": "7328d0916bfaaece3967b500c0f07408702396e0c6d51cb824c2d18b8e828dce",
+        "origin": "raw.githubusercontent.com"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "commit": "148783ada725bef4f0802330ceeee9dd5cd54694",
+        "path": "README.md",
+        "http_status": 200,
+        "bytes": 24241,
+        "sha256": "f844c7d97d8a3fff2a8cc184fc99f18d863dab8812a63d6f9a0278153cab36ea",
+        "origin": "raw.githubusercontent.com"
+      }
+    ]
+  },
+  "active_linux_copies": [
+    {
+      "repository": "meta-bom-ai",
+      "branch": "main",
+      "head": "96dee23177b23308aa72d152c57b7bbcfae872f1",
+      "tree": "290967dad41b7c33f9acb9df5f0ed8268a8f96fb",
+      "ahead": 0,
+      "behind": 0,
+      "working_tree": "clean"
+    },
+    {
+      "repository": "meta-bom-ai-transactions",
+      "branch": "main",
+      "head": "148783ada725bef4f0802330ceeee9dd5cd54694",
+      "tree": "ab4685d4673e34a9757c739afa7f889d8b14f4cf",
+      "ahead": 0,
+      "behind": 0,
+      "working_tree": "clean"
+    },
+    {
+      "repository": "writeups",
+      "branch": "master",
+      "head": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+      "tree": "d567dc5807760ebbe3814c67e63be08c593bfd15",
+      "ahead": 0,
+      "behind": 0,
+      "working_tree": "clean"
+    }
+  ],
+  "windows_moon": {
+    "at": "2026-12-03T13:42:58.475119+00:00",
+    "repos": [
+      {
+        "repository": "meta-bom-ai",
+        "branch": "main",
+        "head": "96dee23177b23308aa72d152c57b7bbcfae872f1",
+        "tree": "290967dad41b7c33f9acb9df5f0ed8268a8f96fb",
+        "live_remote": "96dee23177b23308aa72d152c57b7bbcfae872f1",
+        "remote_tree": "290967dad41b7c33f9acb9df5f0ed8268a8f96fb",
+        "divergence": [
+          0,
+          0
+        ],
+        "tracked_clean": true,
+        "local_untracked_count": 0,
+        "unchanged_untracked": true
+      },
+      {
+        "repository": "meta-bom-ai-transactions",
+        "branch": "main",
+        "head": "148783ada725bef4f0802330ceeee9dd5cd54694",
+        "tree": "ab4685d4673e34a9757c739afa7f889d8b14f4cf",
+        "live_remote": "148783ada725bef4f0802330ceeee9dd5cd54694",
+        "remote_tree": "ab4685d4673e34a9757c739afa7f889d8b14f4cf",
+        "divergence": [
+          0,
+          0
+        ],
+        "tracked_clean": true,
+        "local_untracked_count": 3,
+        "unchanged_untracked": true
+      },
+      {
+        "repository": "writeups",
+        "branch": "master",
+        "head": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "tree": "d567dc5807760ebbe3814c67e63be08c593bfd15",
+        "live_remote": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "remote_tree": "d567dc5807760ebbe3814c67e63be08c593bfd15",
+        "divergence": [
+          0,
+          0
+        ],
+        "tracked_clean": true,
+        "local_untracked_count": 84,
+        "unchanged_untracked": true
+      }
+    ],
+    "tests": {
+      "platform": "Windows MOON",
+      "utc_start": "2026-12-03T13:44:09.993602+00:00",
+      "python": "3.12.10",
+      "requirements": {
+        "path": "transakcje/requirements.txt",
+        "sha256": "7906795d77c636e105ff7e11c32b05bc26b70020fe3b0bdd8483cc741672a32b"
+      },
+      "suites": [
+        {
+          "repository": "meta-bom-ai",
+          "suite": "ledger",
+          "head": "96dee23177b23308aa72d152c57b7bbcfae872f1",
+          "expected": 20,
+          "ran": 20,
+          "exit_code": 0,
+          "pass_all": true,
+          "since": "2026-12-03T13:44:16.967101+00:00",
+          "until": "2026-12-03T13:44:17.547400+00:00",
+          "log_sha256": "6262026e2b38d4c2ea9afabb723ec815825f2bddadbf4f1feee342c46633d9f4"
+        },
+        {
+          "repository": "meta-bom-ai-transactions",
+          "suite": "transactions",
+          "head": "148783ada725bef4f0802330ceeee9dd5cd54694",
+          "expected": 139,
+          "ran": 139,
+          "exit_code": 0,
+          "pass_all": true,
+          "since": "2026-12-03T13:44:16.967101+00:00",
+          "until": "2026-12-03T13:44:42.440518+00:00",
+          "log_sha256": "f4bd14355aba13b0ba1d6927e19ca54ccf306e397fe8738d5108940fa4596154"
+        },
+        {
+          "repository": "meta-bom-ai-transactions",
+          "suite": "portal",
+          "head": "148783ada725bef4f0802330ceeee9dd5cd54694",
+          "expected": 41,
+          "ran": 41,
+          "exit_code": 0,
+          "pass_all": true,
+          "since": "2026-12-03T13:44:16.967101+00:00",
+          "until": "2026-12-03T13:44:34.808066+00:00",
+          "log_sha256": "bbd86dd4ed2218d315bbea35252b624df591ca13d72c434769a36953fed0cca7"
+        },
+        {
+          "repository": "writeups",
+          "suite": "publications",
+          "head": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+          "expected": 9,
+          "ran": 9,
+          "exit_code": 0,
+          "pass_all": true,
+          "since": "2026-12-03T13:44:16.967101+00:00",
+          "until": "2026-12-03T13:44:30.689763+00:00",
+          "log_sha256": "570def894b92edb4e7560c84c454c99a27b3a91c972f7cc8062f28dd42eb4277"
+        }
+      ],
+      "utc_end": "2026-12-03T13:44:42.532336+00:00",
+      "status": "PASS"
+    }
+  },
+  "linux_tests": {
+    "platform": "Linux",
+    "utc_start": "2026-12-03T13:43:57.401498+00:00",
+    "python": "3.12.16",
+    "requirements": {
+      "path": "transakcje/requirements.txt",
+      "sha256": "7906795d77c636e105ff7e11c32b05bc26b70020fe3b0bdd8483cc741672a32b"
+    },
+    "suites": [
+      {
+        "repository": "meta-bom-ai",
+        "suite": "ledger",
+        "head": "96dee23177b23308aa72d152c57b7bbcfae872f1",
+        "expected": 20,
+        "ran": 20,
+        "exit_code": 0,
+        "pass_all": true,
+        "since": "2026-12-03T13:43:57.409212+00:00",
+        "until": "2026-12-03T13:43:57.845648+00:00",
+        "log_sha256": "9660e63c15074fedaeb46397809f597fd7d2b41ae7bc9125de4d36b6abc3af67"
+      },
+      {
+        "repository": "meta-bom-ai-transactions",
+        "suite": "transactions",
+        "head": "148783ada725bef4f0802330ceeee9dd5cd54694",
+        "expected": 139,
+        "ran": 139,
+        "exit_code": 0,
+        "pass_all": true,
+        "since": "2026-12-03T13:43:57.409466+00:00",
+        "until": "2026-12-03T13:44:16.732182+00:00",
+        "log_sha256": "625cbd925b9fad61a00f259cd428f7820a41ce66b4bf6d940f214651b0647c5b"
+      },
+      {
+        "repository": "meta-bom-ai-transactions",
+        "suite": "portal",
+        "head": "148783ada725bef4f0802330ceeee9dd5cd54694",
+        "expected": 41,
+        "ran": 41,
+        "exit_code": 0,
+        "pass_all": true,
+        "since": "2026-12-03T13:43:57.409790+00:00",
+        "until": "2026-12-03T13:44:06.660528+00:00",
+        "log_sha256": "840f8712857e5cf1a2e58c0519c4586e3aa353690c77f76e42802d0327139595"
+      },
+      {
+        "repository": "writeups",
+        "suite": "publications",
+        "head": "bbbb1ad036e99c068f5bbfbf54166a687d885db0",
+        "expected": 9,
+        "ran": 9,
+        "exit_code": 0,
+        "pass_all": true,
+        "since": "2026-12-03T13:43:57.410148+00:00",
+        "until": "2026-12-03T13:43:58.647549+00:00",
+        "log_sha256": "54dabe447800e4070819ed653e7f2f81d823746284eafa0dd39393e186e9eab6"
+      }
+    ],
+    "utc_end": "2026-12-03T13:44:16.733422+00:00",
+    "status": "PASS"
+  },
+  "navigation_from_live_railway": {
+    "utc": "2026-12-03T13:45:20.403970+00:00",
+    "status": "PASS",
+    "existing_archive_page": {
+      "url": "https://preview-dcfc7772539816cf.up.railway.app/archiwum-badan.html",
+      "status": 200,
+      "bytes": 8533,
+      "sha256": "c82f3cd0f33380f413f62923dd065cdd58d89c4ddb027c1493e41ed980c93c11"
+    },
+    "linked_master_article": {
+      "url": "https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/meta-bom-archiwum-20261203",
+      "status": 200,
+      "bytes": 199744,
+      "sha256": "b1506f720374771400352d9d082dfa6732845e05a99d052860f89a000610e014"
+    },
+    "linked_gallery": {
+      "url": "https://github.com/DonkeyJJLove/writeups/blob/master/artyku%C5%82y/meta-bom-pakiety-20261203",
+      "status": 200,
+      "bytes": 242916,
+      "sha256": "3cec7d8ea2a46bcde4702d25fe6d17e121b7cd24eb9eac8e14cd70c5e33f1c60"
+    },
+    "package_article_links_in_rendered_gallery": [
+      "ARTEX",
+      "CYKLOMETR",
+      "FINANSE",
+      "ILUSTRACJA",
+      "KATALOG",
+      "LUSTRA",
+      "MODEL-LUSTER",
+      "PROTOKOLY",
+      "REPLAY",
+      "ROBOT",
+      "SEMANTYKA",
+      "TRANSAKCJE"
+    ]
+  }
+}
