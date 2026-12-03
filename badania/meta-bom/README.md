@@ -61,4 +61,4 @@ W wydaniu v1 osobno zarejestrowano 62 doświadczenia lub kampanie i osiem materi
 
 [Archiwum etapu v1](stages/20261203/) · [Pakiet zbiorczy i jego SHA-256](stages/20261203/packages/MASTER.json) · [Weryfikacja pobrań i zakres archiwum prywatnego](receipts/20261203-v1/) · [Historyczny cyklometr](../cyklometr/MSC_RESEARCH_2026-11-27.zip) · [Późniejsza walidacja M7](walidacje/20261203-m7/).
 
-**[Raport całego wątku dla promptu #23](RAPORT_DLA_PROMPTU_23.md)** · [Procedura wznowienia](RESEARCH_UPDATE_EXECUTION.md).
+[Procedura wznowienia badań z promptem #23](RESEARCH_UPDATE_EXECUTION.md).

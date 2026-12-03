@@ -1,6 +1,6 @@
 # Wznowienie badania z promptem #23
 
-Przeczytaj najpierw [raport całego wątku](RAPORT_DLA_PROMPTU_23.md) oraz [koncepcję i formalizację procesu](README.md). Następnie odczytaj [indeks publikacji](PUBLIKACJE.json), [indeks etapów](RESEARCH_INDEX.json) i [aktualny spis braków w oryginalnym wydaniu](stages/20261203/MISSING_ARTIFACTS.json). W nowym wątku można otworzyć raport bez wcześniejszego kontekstu. [Bezpośredni odczyt raportu](https://raw.githubusercontent.com/DonkeyJJLove/writeups/master/badania/meta-bom/RAPORT_DLA_PROMPTU_23.md).
+Zacznij od [koncepcji i formalizacji procesu](README.md). Następnie odczytaj [indeks publikacji](PUBLIKACJE.json), [indeks etapów](RESEARCH_INDEX.json) i [spis braków w oryginalnym wydaniu](stages/20261203/MISSING_ARTIFACTS.json). Ostatnią synchronizację repozytoriów i wyniki testów na obu systemach znajdziesz w [pokwitowaniu odbioru](receipts/20261203-katalog/ODBIOR-WYDAN-OFFLINE.json).
 
 Ustal aktualne domyślne gałęzie i ich identyfikatory oraz ostatnie pokwitowanie publikacji. Odróżnij zmiany README od testowanych rewizji implementacji. Dla każdej nowej tezy zapisz jednostkę próby, warunki obserwacji, kontrprzykład, datę, wersję, publiczny lub prywatny zakres i relację z poprzednim doświadczeniem. Wyniki tej sesji są punktem odniesienia do kolejnej, z osobnymi identyfikatorami wykonań.
 

@@ -90,8 +90,8 @@ class MetaBomPublications(unittest.TestCase):
     def test_articles_figures_packages_and_links(self):
         pkgs = {p["thread_id"]: p for p in read(STAGE / "packages/PACKAGES_INDEX.json")}
         self.assertEqual(set(pkgs), {p["id"] for p in self.index["article_packages"]})
-        pages = {HUB / "README.md", HUB / "INDEKS_WRITEUPOW.md", GALLERY / "README.md",
-                 HUB / "RAPORT_DLA_PROMPTU_23.md", HUB / "RESEARCH_UPDATE_EXECUTION.md"}
+        handoff = read(HUB / "RESEARCH_INDEX.json")["handoff"]
+        pages = {HUB / "README.md", HUB / "INDEKS_WRITEUPOW.md", GALLERY / "README.md", HUB / handoff}
         for p in self.index["article_packages"]:
             article = ROOT / p["article"]
             pages.add(article)
