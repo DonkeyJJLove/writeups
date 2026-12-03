@@ -1,0 +1,1361 @@
+{
+  "owner": "DonkeyJJLove/meta-bom-ai-transactions",
+  "commit": "ddb21ae2afa7d5e68ef5b4dc46860e09307adb73",
+  "transfer_method": "Git fetch and read of full blob payloads from pinned tree",
+  "files": [
+    {
+      "path": "walidacja/godzina/KSIEGA-TRWALA.md",
+      "git_blob": "1d7a2ea79fb611cbf9973c90f0240d86487dbdfb",
+      "bytes": 4536,
+      "sha256": "e23882a3dd2715243584ee90757eb80df45465009258d6a88bbd0e2353dabcd6",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/KSIEGA-TRWALA.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/ODTWORZENIE.md",
+      "git_blob": "33ac4a8e8ae17a7be6ae88b5acef83663b594f0c",
+      "bytes": 6826,
+      "sha256": "44a4c25f298aa212021f81cf602ad0fc785613b87b8b57ebfb4353931755e6af",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/ODTWORZENIE.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/PELNE-M7.md",
+      "git_blob": "eb99bd515037b049e867ea49d5cc7f2e2e094071",
+      "bytes": 10439,
+      "sha256": "4225cf53893c05462ca10e4c822662a801a142ed38043b342a778351057891ca",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/PELNE-M7.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/PROTOKOL.md",
+      "git_blob": "ae99d676e4a4a04e53379609cfab2e1409e70b29",
+      "bytes": 12139,
+      "sha256": "6980d24b7cf57bf0eb37bbdf15fcfc2054a067e63244e9ae9e25962dc1701b50",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/PROTOKOL.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/README.md",
+      "git_blob": "f67672a450f4d5276a1f2c6652cc625d69d39ce0",
+      "bytes": 7711,
+      "sha256": "26895fbdaad2f59732f4ff0b25a147d5435447323ba1fd65d8fe78d72256acfc",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/README.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/audyt-koncowy-wal-anchor.json",
+      "git_blob": "839e48ef2e20d484947628694629b4998d2f9abd",
+      "bytes": 2354,
+      "sha256": "e813efe15c7841d29fc1447830e2a17189e77e99338654c8ff7a7f60546fd435",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/audyt-koncowy-wal-anchor.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/audyt_godziny.py",
+      "git_blob": "ab044f3ab4a81688dd8503befcbd00ed808770b4",
+      "bytes": 12138,
+      "sha256": "f04d493a8b23f52b4a3c4ba1ac7e2f2fcf00b02aa31ee148fa7a3718f747acdd",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/audyt_godziny.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/cpu-audytora-moon.json",
+      "git_blob": "d283d2b997e6a7d67860437e65055985efe06de4",
+      "bytes": 1487,
+      "sha256": "7bf35e7a06ea358f3f8bb15a9071ec2e4eb75b4cc74b1175fd47249ebaafcce7",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/cpu-audytora-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/domknij_audyt.py",
+      "git_blob": "3b93b70a50104d6e296a31da1d0e38f591a8749b",
+      "bytes": 3392,
+      "sha256": "87c77155737aee0f0fb574dedbabbf36c74237e08312ffc8a28782dc0b610990",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/domknij_audyt.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/granice-czasu-moon.json",
+      "git_blob": "54c4ad4fce152bcf9f4547d136eb9d29f3583ce7",
+      "bytes": 12691,
+      "sha256": "30b8b26a806cea65ad179b360e739f6b5683ba8da905a073f387369d30ef3b10",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/granice-czasu-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/granice_czasu.py",
+      "git_blob": "bf897660fe0dfdcd0e6a72c33df0846635d5ecee",
+      "bytes": 3916,
+      "sha256": "1e035be19a393ef8dfd49a0b16982ba04f169c2ad0869813a05102fbff2518a3",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/granice_czasu.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/indeksy-stanowisk/run-m7-primary-12.json",
+      "git_blob": "0e1b41e15e1b75464569261a55978d738000bcfe",
+      "bytes": 7909,
+      "sha256": "57b7daf69f83d078f25a2a3fda6b3deb3a43dba1ea04a75505dcefe88e423b27",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/indeksy-stanowisk/run-m7-primary-12.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/indeksy-stanowisk/run-m7-relief-4.json",
+      "git_blob": "7ed2f6da6d0294f457ead45f48eff0632f9f4249",
+      "bytes": 2581,
+      "sha256": "6895f0582d68469c434d96e73382e9a68f58c7ff9d10eecb7bc704c8e4c8b370",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/indeksy-stanowisk/run-m7-relief-4.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/indeksy-stanowisk/run-m7-wal-4.json",
+      "git_blob": "c3c0e2e4e9cae15381f4a76d2b9cdd73a2000633",
+      "bytes": 1491,
+      "sha256": "3663582ad08b6f9605aef13b24b11eca12e6ed8dac9679052b7bac949fac6bee",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/indeksy-stanowisk/run-m7-wal-4.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/indeksy-stanowisk/run-m7-wal-anchor-4.json",
+      "git_blob": "d0ffd740a75a16e5b50e1e15ef9439e6877a8d1f",
+      "bytes": 1287,
+      "sha256": "2a761c71c392f975ef3eab0dcf7c543738bf062514694c13da0931bbd5a04f08",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/indeksy-stanowisk/run-m7-wal-anchor-4.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/index-wszystkich-stanowisk.json",
+      "git_blob": "02015fb341d00a5caca9d94d6bc8fd22e6cd0072",
+      "bytes": 5468,
+      "sha256": "82e7f380d867dc5c3fe1161b6ed07146804c4f697ac70bcb1b0013b68a4ab7ae",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/index-wszystkich-stanowisk.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/kalibracja-moon.json",
+      "git_blob": "b58fb2051057fbfdf7484d2ef4070574ae6ebd8f",
+      "bytes": 8322,
+      "sha256": "3def22d545e04a6af832e2c64286faebc72f9e7da884026cff6a7ac6bdf233a3",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/kalibracja-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/README.md",
+      "git_blob": "09c12fe7184c4440d4a0fb3f24e175e955aa2d91",
+      "bytes": 5280,
+      "sha256": "4d33921fabb48647d4eb9ac55967786bf2f0fc81c44561fbdd657af06ee4a3c1",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/README.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/archiwum.json",
+      "git_blob": "f7eb3e36b76375f1b239220bd1ea224546ce1c8b",
+      "bytes": 288,
+      "sha256": "0d5c8215d2134b13d9d0dac97738df01b83376932d2be4ee9260572f5f14db4f",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/archiwum.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/audyt.py",
+      "git_blob": "67bfd9372e5bdeae62dad62b8661d341dd69b1e5",
+      "bytes": 7023,
+      "sha256": "4ee63af4a8693943ceca92bb6ae642c6d81b323463961c002768e225b5452cc3",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/audyt.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/benchmark.py",
+      "git_blob": "ac77ebd8bb846f1d945434afaee75094aa530a46",
+      "bytes": 9647,
+      "sha256": "0e2d1ac3ab4b75f7683b472f2ae47b613f02e4b05183169c62461fe9ba9af401",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/benchmark.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/komparator-moon-wyniki.zip",
+      "git_blob": "339afb8525bdd4017adb229876f5a41af992cf45",
+      "bytes": 26609435,
+      "sha256": "a8d76ee64f3314d4071117c3e9c2fcd8d236ccfbb6b75c220678611ae23ae240",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/komparator-moon-wyniki.zip",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/kontrola_wywolania.py",
+      "git_blob": "0cbe6a2033627c8b8b7fd7bb94bb84f947b20633",
+      "bytes": 1829,
+      "sha256": "83d5538f39f4c40056383b315e9f6a7774e5e3fc51987f5403d926829f910024",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/kontrola_wywolania.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/licznik-wywolan.json",
+      "git_blob": "bf5a4368189de21cb9435534039ae99eefd457ea",
+      "bytes": 265,
+      "sha256": "8f9befc3ff1d020fdb44350d5f4b155c7b2f5b467d060e409ceae600247bbd17",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/licznik-wywolan.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/odczyt-2mld.json",
+      "git_blob": "24ed32e3c3ff849d524f590df84f95af1d042306",
+      "bytes": 141165,
+      "sha256": "b35e8945cd9e303bd232b4f93403e19ec6de5fc94883ec871ccad89b9f8d9803",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/odczyt-2mld.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/pilot-2.json",
+      "git_blob": "386d28538747fd2cafc44107dde390328ea48712",
+      "bytes": 454,
+      "sha256": "63c921c5bfc1a183632db54af6154948bb4fbab65ae4d5ddc55dff5e7220674d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/pilot-2.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/pilot-4.json",
+      "git_blob": "bf3a2e41bfbfa808d62cd89ac72040e5ac58f32a",
+      "bytes": 456,
+      "sha256": "0137176614187d237b06ad929ac9c36d3304c07664a584a092505610e9639e0a",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/pilot-4.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/pilot-8.json",
+      "git_blob": "a1982c690503c181717ff68025fbea8ac70cd813",
+      "bytes": 458,
+      "sha256": "be83ddb81863f5be8ffddd9df841f7f9284593c49b364ec9746fcf32cbbac3c6",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/pilot-8.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/plan-moon.json",
+      "git_blob": "affbf35204a5509d19573723755ad845b496c1fa",
+      "bytes": 889,
+      "sha256": "a3346c8a352d1d495b1d9a10d244c35465f4549202ea82ef2d23a7c0007f9e9d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/plan-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/regresja-audytu.json",
+      "git_blob": "79314daa4cbed3e215474fbd910a86a0919e0208",
+      "bytes": 224,
+      "sha256": "b5bd0a63d911ed67334279eabd3bb25d6778506ba51c18c26316f3535cf37830",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/regresja-audytu.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/regresja-wejsc.json",
+      "git_blob": "58e59323b5120feef0e31ba2de5508e09080dc3b",
+      "bytes": 437,
+      "sha256": "03b31e51191fe0e36a7068f1630cffa55f7d24c3a26d4e3139cc19601ad6542f",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/regresja-wejsc.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/komparator-python/wynik-moon.json",
+      "git_blob": "8f0d97ad4f91fd9b930c845624a5289c7cb7d464",
+      "bytes": 468,
+      "sha256": "9bee4274c810bc0fb94e0ef999e135cf19f02b7907a3f863d7773567b14a6ef8",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/komparator-python/wynik-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/kontrola-final-pooled.json",
+      "git_blob": "c296569ac6259c1806a1212855f253ab52a1494b",
+      "bytes": 1723,
+      "sha256": "1a6bdaa6ed49e3a58eb08bb27e0b531dd5f8f4b02e823396b25e73d62ddc33bc",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/kontrola-final-pooled.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/kontrola-final-reference.json",
+      "git_blob": "77932ca92e8d6ab687b0264c2dd683caa5430bbd",
+      "bytes": 1726,
+      "sha256": "227d216f943fd49a7202ce0f8394c2e3d0253ab3ef7d4e3c50698efbcb78e961",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/kontrola-final-reference.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/kontrole-granicy-moon.json",
+      "git_blob": "4d9d9333d1c34c4d1722237e7ff3f945cf2d03f8",
+      "bytes": 562,
+      "sha256": "a726412709c95c112348106773f316696d93c018a6ddd229bc135a38e10c2a5b",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/kontrole-granicy-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/kontrole_audytu_godziny.py",
+      "git_blob": "40978ea0db4be9f0d646a24638fbd095a7e129cd",
+      "bytes": 4735,
+      "sha256": "01add38343a9933be83024d517e1ef36698f4667f9dc2da369793a53fcf504db",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/kontrole_audytu_godziny.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/licznik-koncowy.json",
+      "git_blob": "8fb48bdc22e7252201000adddbffc5f378d6c2d6",
+      "bytes": 4533,
+      "sha256": "92dbb620f002930058e64c96c7912662b5416c580554dd65cdc32e3222b6f153",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/licznik-koncowy.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/nadzor_audytu.py",
+      "git_blob": "a83c63886d32f2db7b41d7243fc46a32f32fbf63",
+      "bytes": 6314,
+      "sha256": "801a2648cf2fa4497d1a00e8be45ed6e97ed602875511d64b7a762d113ccd60d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/nadzor_audytu.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/odtworz_godzine.py",
+      "git_blob": "5188cc3964820131ab5e2a84f3b13d57ca54234f",
+      "bytes": 3496,
+      "sha256": "8a3813463489baf667d43a9fb00e7b8339ced400f2a0162292c1bfb489af4842",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/odtworz_godzine.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/okno-moon.json",
+      "git_blob": "407a158d9be10d5d472c35d815e138e0966c14d6",
+      "bytes": 183,
+      "sha256": "8fd061dcdac818e71776f9585d4d1e8a84c3d389c27c0055580cba92ddd9b70f",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/okno-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/osobne-wszystkie-kalibracje-moon.json",
+      "git_blob": "855f7c19f63ada861f0958193ff580a9721eb0e3",
+      "bytes": 4405,
+      "sha256": "f1eb9e0fc1ac6867c462702edc631a06f0c397ffb4142366bd78b41cfccc7087",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/osobne-wszystkie-kalibracje-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/pakuj_godzine.py",
+      "git_blob": "753e419eb2fb50f09cf85d9344881cdda964c9ca",
+      "bytes": 9346,
+      "sha256": "7fd487620b8bcc9e2502b12408eed6e6bfdc63d84d4ab2b99df0b19a8c777056",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/pakuj_godzine.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/podpisy_moon.py",
+      "git_blob": "c190c04afbe36e9c684be3c2ce4fac73be5a2e49",
+      "bytes": 4613,
+      "sha256": "136bbda568d25306f83fc451e7c974f32dd01470bfce9c6fd4e34d1b7f87b6e6",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/podpisy_moon.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/podsumuj_m7.py",
+      "git_blob": "02311ccaadcfe0073a6ea75d07e68beb19577e9b",
+      "bytes": 5061,
+      "sha256": "fb9432e526ea446ce419e4bdd96152e37cccdd0f2793361f7af4ae8045304387",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/podsumuj_m7.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/porownaj_maski.py",
+      "git_blob": "9a280013eb10fa4a10d76b713e56a98b6260c000",
+      "bytes": 4304,
+      "sha256": "6d456ad6abc22048794d5a7489bb64ed21ffd605d71931711a37bc67f61aa6cc",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/porownaj_maski.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/porownaj_trwale_przebiegi.py",
+      "git_blob": "a603687353f8fdec2c42f29c69819658929c0ac4",
+      "bytes": 4788,
+      "sha256": "8d14e3cf5d3a84f3f17142324d7ea19c1c9702cad071466a0083e7a58508f957",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/porownaj_trwale_przebiegi.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/porownanie-dysk-wspolne-minuty.json",
+      "git_blob": "6e8050e6e586f9cbe0534c7aa62e582a21cdea4e",
+      "bytes": 4981,
+      "sha256": "8dc9bcfe4492eca5726abca10bfb415c477dd4daa7bd7029e9ed211493849f25",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/porownanie-dysk-wspolne-minuty.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/przebieg.jsonl.gz",
+      "git_blob": "4d8e4be46fe55ff40fac7cd30d016a3cb6ebd351",
+      "bytes": 5536,
+      "sha256": "f1131e741c7282971fc6e11b276947023d944f7646b2802407ed61eda34ef22d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/przebieg.jsonl.gz",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/przepustowosc-podpisow.json",
+      "git_blob": "45acf369231b9c02df09bea6b4eb3f1e40faddeb",
+      "bytes": 2255,
+      "sha256": "ce07f84bed3b78830b90b299810f702b993cead5207dde1d722ab788f2110874",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/przepustowosc-podpisow.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/regresja-porownania-masek.json",
+      "git_blob": "7d70a14d0e916c5b65b0a7c779f576aaf3bf3f75",
+      "bytes": 243,
+      "sha256": "f5a205ad5d56badd323750ab90d33d019f68b5198756bb91b65e0ac6068f0094",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/regresja-porownania-masek.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/regresje-stanowisk-moon.json",
+      "git_blob": "1f68690dfc8428bcb60955138e19e042355a3c6b",
+      "bytes": 874,
+      "sha256": "ac32931a80a04a905618a77c4b15b6de87b3f6c2d8631e32c2dd62cf5591cd80",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/regresje-stanowisk-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/run-m7-primary-12-final.json",
+      "git_blob": "0d4fb7138982946cf4b50558b6b316dd2373dd64",
+      "bytes": 2469,
+      "sha256": "3944d9f64ca5c753fd5fb9b5a8d52e37e3af5ae62fcb3fc98c2f939184e312ea",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/run-m7-primary-12-final.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/run-m7-relief-4-final.json",
+      "git_blob": "3a6bec19496871f481b398e93241939996401bf0",
+      "bytes": 2371,
+      "sha256": "e0eb0f877af9684d62741331c83f2d965d27373a48cc1fd85e47a7d89695bfb8",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/run-m7-relief-4-final.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/run-m7-wal-4-final.json",
+      "git_blob": "06e39863cdee873ec00e811c753b55ea9c0dff7c",
+      "bytes": 2385,
+      "sha256": "cd5b15357ada82f253d13be3079e3e63697adbda24b202ed631ad6f842b8fb34",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/run-m7-wal-4-final.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/run-m7-wal-anchor-4-final.json",
+      "git_blob": "839e48ef2e20d484947628694629b4998d2f9abd",
+      "bytes": 2354,
+      "sha256": "e813efe15c7841d29fc1447830e2a17189e77e99338654c8ff7a7f60546fd435",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/run-m7-wal-anchor-4-final.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/spis-wszystkich-plikow.json",
+      "git_blob": "33daff1a2247319a4197df2138812fb7f4e34884",
+      "bytes": 15094,
+      "sha256": "717343eae9b22cb9441c184a9267705e50ebea6348b1fb0aa880c759b3399248",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/spis-wszystkich-plikow.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/spis_wydania.py",
+      "git_blob": "bbe62d28a180c372c3875cdaf0692cfc61365a51",
+      "bytes": 2720,
+      "sha256": "10d6f425ac073557a8727efc48b4c8950b00b0b9a111af9ed8e649092a09d49b",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/spis_wydania.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/sprawdz_odbudowane.py",
+      "git_blob": "8772d33eb9fa54cafffa8ab40fbb3518ee20a501",
+      "bytes": 3442,
+      "sha256": "af2d8d28980c028b8ed990aee3e6f6874ef6fe1a21b02f1f4c1d806ea81a571b",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/sprawdz_odbudowane.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/sprawdz_wzorce.py",
+      "git_blob": "40c7fda1e07975330fa3c2348488dff32b69816e",
+      "bytes": 6401,
+      "sha256": "671e080c9b742f601ec239ea7ffdbd510497ef8027aa9180e0ba9b6c5ca35294",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/sprawdz_wzorce.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/sprawdzenie-odbudowanych-baz.json",
+      "git_blob": "add78835695df8bea73ed1756c156a659de2e155",
+      "bytes": 2846,
+      "sha256": "b9243bd8c5ae0daa04e9e1786024feeb084c8faa5e6e9c3f11050a327c6c447c",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/sprawdzenie-odbudowanych-baz.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/stan-minutowy-moon.jsonl",
+      "git_blob": "ae8181d4dbf6c9796aaae1253b41efccfa3c65dd",
+      "bytes": 56568,
+      "sha256": "9c00444f25bfa94e6e0b6c0e12f564b483bb2b4082185061a92db5bde5be0b6a",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/stan-minutowy-moon.jsonl",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/stanowisko-moon.json",
+      "git_blob": "268ed907b4988e24087b13a0e8b6b6c30699b268",
+      "bytes": 988,
+      "sha256": "99b99fafd22d26df079e0a23ca3638b1e9b9faae77e8678e40af8d3b56043cef",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/stanowisko-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/tempo.csv",
+      "git_blob": "3f42797d85b77025f843f6dce48d831e7817fc9a",
+      "bytes": 1552,
+      "sha256": "8c3e8d97632920ee208832a85eb696da1bb4a513f15577d3af7d1b48b6c6e39e",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/tempo.csv",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/tempo.json",
+      "git_blob": "2327a903b69cc8ed063e506b910b8a1e6ecb26e9",
+      "bytes": 6522,
+      "sha256": "65add1bedba25b90e77295b149b4e2d8d3b888dd5fa3756926807a199534396a",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/tempo.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/tempo.py",
+      "git_blob": "4ac928bf1658500ae9cf903439496057065211ab",
+      "bytes": 3481,
+      "sha256": "0fef4e3011fafef01f722c9b118b58902b4919c83dcb2ef2405dba1e0c6e9e09",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/tempo.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/test_pakietu_koncowki.py",
+      "git_blob": "dcb5f4bb31292e4e90c2eb750f208ba345af8dc4",
+      "bytes": 3156,
+      "sha256": "06b8f27ae5e8853721b5c96ea2fc7f09fcd48cb589f32ee7f4a65487cdb531b8",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/test_pakietu_koncowki.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/wersje-cztery-stacje-moon.json",
+      "git_blob": "48bf582d2811420b66e806499f98ed5a8e6d1c53",
+      "bytes": 2784,
+      "sha256": "29341687e070df8f28ef5c4c1b23286e76263243845be485410b44e351db774e",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/wersje-cztery-stacje-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/wzorce-i-przekroje-moon.json",
+      "git_blob": "625521dd2e93de84c428be5c191d3b9724825f73",
+      "bytes": 16451,
+      "sha256": "f8c23f3547d32c73b80ef2b749f039628d8de2e27ea4ad23c322252f0f050e5d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/wzorce-i-przekroje-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/zakres-koncowy-moon.json",
+      "git_blob": "ef9c3410fd67721ae0c2783ca55b267edadd609e",
+      "bytes": 2356,
+      "sha256": "ec0a6a041f1c3ac8ffdde9b05d4cb55f6d30e67d29a5b73f10a5b6667883d2be",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/zakres-koncowy-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/zakres_indeksow.py",
+      "git_blob": "c245564d165e42f8bb5085dd7873451fa560e737",
+      "bytes": 3712,
+      "sha256": "fd126dcbfefc95297323b22fafa7b9f80c2e743d06ee168c4b2373c91336f15c",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/zakres_indeksow.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/zamknij_wydanie.py",
+      "git_blob": "30c766c203fdd3bf5897e32a5f255ed93bb39695",
+      "bytes": 3066,
+      "sha256": "60440dcb78a0bf57724d34085650f5f784f8c1b7d0a7c9106bb4500bdbe6c2f3",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/zamknij_wydanie.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/zgodnosc-200-czesci.json",
+      "git_blob": "e892dfbedf1472f53e05d7558ef4ae8173543c70",
+      "bytes": 102564,
+      "sha256": "858e78d49143fbf7703939f250ad85744df4c0d1c680fc5d2aedd22d6ae1d4c5",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/zgodnosc-200-czesci.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/zgodnosc-2mld-moon.json",
+      "git_blob": "9a6a66260c4e875d0c5ff3abd467a5855e1d398e",
+      "bytes": 666,
+      "sha256": "3f8cc140122aa2c65aebefb35c23b925f2e9082abbc2ad026a36cb64cfec24e4",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/zgodnosc-2mld-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/godzina/zrodla.json",
+      "git_blob": "b063a66be251b7bf4ce3e48d7fe82726383bf5a5",
+      "bytes": 344,
+      "sha256": "0ba42dc467b737e2912b93c20f777eea140989ab2e9c237824774661a521bd7a",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/zrodla.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/EKSPORT.md",
+      "git_blob": "bac3f76fc9f7a5f5759ddfd6d0add258a04e8e1e",
+      "bytes": 7784,
+      "sha256": "92ce884a0612bdb6223f9f077fa1777e0e7d5fe914bc1ebf7df0f31c9a62bf22",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/EKSPORT.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/PROTOKOL.md",
+      "git_blob": "277a3dcb309da6530ca44e9f38dd66433719945e",
+      "bytes": 12087,
+      "sha256": "9196af89b9da36c1e82542fa4152e7ca5f69a539a60834d500c83e2e4a7f5a1c",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/PROTOKOL.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/PUBLIKACJA.md",
+      "git_blob": "511e36a924c96b7cadea90aef6b10df4b7a6f619",
+      "bytes": 3082,
+      "sha256": "ecf971c14b7ca15d4caf52d8c3f95acc3b8c2a3dc6bdb00b0df53b795592fbb9",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/PUBLIKACJA.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/URUCHOMIENIE.md",
+      "git_blob": "07e168eeba0b2661a506521da378f1db6bea19f7",
+      "bytes": 12734,
+      "sha256": "ed7699e2937fe3ca38eeb5a9cd45e1c42ac5ab706ae7fea6813871f297fb55b0",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/URUCHOMIENIE.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/audyt-6144-pelne-raporty-moon.json",
+      "git_blob": "afe1a02377abd40b59aac865a845f176328f9a94",
+      "bytes": 998,
+      "sha256": "549d6a909a074889777d9d374710f814c19f71067f9a3c73a1b6362cd388257f",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/audyt-6144-pelne-raporty-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/audyt-moon-pierwsze-1024.json",
+      "git_blob": "2c85f2d412c44bf1f4d3d9e8d779f737dc8d741d",
+      "bytes": 984,
+      "sha256": "9dcd9266ec7638e45abdbaead7fc49f2ff8f13d317d53d34beac518f7b73480d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/audyt-moon-pierwsze-1024.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/audyt-pierwszych-2048-moon.json",
+      "git_blob": "d3f48691e1aae8226997d6445e061768fc6a3558",
+      "bytes": 1246,
+      "sha256": "a5d8557b11e6afc043e1b66eb3e69e1be2e10bb6185515ede303e9a5cfe7bf96",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/audyt-pierwszych-2048-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/audyt_moon.py",
+      "git_blob": "ff2d5989e7fadba78122edcfacb129ddbc3974dc",
+      "bytes": 15050,
+      "sha256": "ca96d9da38e23c75c4f5c3a5ec1cae5372e4e17dfe67ae64c71501f73871ce95",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/audyt_moon.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/audyt_zatrzymanej_kohorty.py",
+      "git_blob": "5a6e591c32f70995f2e50115462aa3692fe2687f",
+      "bytes": 6063,
+      "sha256": "2d6ca6363e0790f4758dec8587d2f3647450923715cebdee79f206e0a5876341",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/audyt_zatrzymanej_kohorty.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/baseline-moon.json",
+      "git_blob": "35b3ccac53191c3a46261dcaf2b7d05b9f26fd87",
+      "bytes": 952,
+      "sha256": "ff58f6194e5d6f93bdfc84a7d67fed9cbd5112e308691fefea62b0c30a1a8a8d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/baseline-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/eksport-kodek-moon.json",
+      "git_blob": "7bed1ed5248fdeeddfbbb1052ee5c5b6277f2088",
+      "bytes": 1363,
+      "sha256": "5b53b3481ed0fb1da8904273f390a480935d744e439509d9710c4542af63bd04",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/eksport-kodek-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/eksport_pierwszej_kohorty.py",
+      "git_blob": "dff3e6549746f693fcc54bb8d8cb5c771f2fec6b",
+      "bytes": 5597,
+      "sha256": "100d2ea5f75ba7a0ce7ed0cedd41b92ce726e00ab1e544e434a40c4f17e503c8",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/eksport_pierwszej_kohorty.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/.gitattributes",
+      "git_blob": "8cb79b4f1cade8e7f1ebd842822ccb43bf4a0215",
+      "bytes": 124,
+      "sha256": "ce74d66c8d752fc5d347afe29509c3251620897507d29fde60d714d0fbd0dbe0",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/.gitattributes",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/Archive.cs",
+      "git_blob": "5f9d2ede41057c12e77f7cbeb3921cb9082e8b0c",
+      "bytes": 4627,
+      "sha256": "99ae3aad152bb7547866a39d0273b5a58c0148b689b603d274230eff3e957118",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/Archive.cs",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/Generate.cs",
+      "git_blob": "8739f45b77c258f49116e881692d48ebeb494fc8",
+      "bytes": 3815,
+      "sha256": "a86527574de8f5d7e93320fb7545702d011eb4a75c9fb5b9dc8c1021f73203a5",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/Generate.cs",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/README.md",
+      "git_blob": "1e75e83f604398d50687f481df46dc147107ee8c",
+      "bytes": 4441,
+      "sha256": "72e5d100ee982442fb098a4349ac55ea2e1d36d1f7a02e1383239aaddc532438",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/README.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/SHA256SUMS.txt",
+      "git_blob": "7d7e5580b3d527dacb2416d502cfaa134d11e4c4",
+      "bytes": 14800,
+      "sha256": "9252003c7d694e35e1efd454fac116d7aec879945ac01d6031bf2d664979d24f",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/SHA256SUMS.txt",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/Verify.cs",
+      "git_blob": "22cfc2c054cf4035409ea6ecc468e3a592b6f23c",
+      "bytes": 3476,
+      "sha256": "901ff49ad43fc3fc9c199ac9d4d372312370f685a2542c7b0027609876e07828",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/Verify.cs",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/archiwum-moon.json",
+      "git_blob": "320cb4dd22ed2089230815a325ebdd9a285097fd",
+      "bytes": 1324,
+      "sha256": "eb8600623e413f46d81b546a19c75be430f8bd54c6318e84ac495560e7da500e",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/archiwum-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/generation.log",
+      "git_blob": "069ed6f66fe47dc40a43ee2813124b7d65db6253",
+      "bytes": 9378,
+      "sha256": "90cfda44cee6bba40dbffd002b69c66984a9910387249a4dd65e794bcf235441",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/generation.log",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/inputs.delta",
+      "git_blob": "c17b17854ea847b32fb1143e31fce05e05e093d7",
+      "bytes": 56,
+      "sha256": "4ca16c876e6e9775b9fa3483456a76429ac58b61785a67cdde568d21f5e35905",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/inputs.delta",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/pack.log",
+      "git_blob": "a82672fec8d7a5bc8dcc451ba0f2390ee4d38e95",
+      "bytes": 205,
+      "sha256": "07750ef2d7e75175a0dd975e91632b4d08444c1fc27e3bdf5a59081b73f86dd8",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/pack.log",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/unpack.log",
+      "git_blob": "f6743cf727695193a27c008d0046c069ff209450",
+      "bytes": 205,
+      "sha256": "c7b7e3d0f129a23404f11b1566672e2041dbe539c95958fd8599db90f43b3889",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/unpack.log",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/verification.log",
+      "git_blob": "548b8e6f66a49fefec62ca05d4e35d2ec62f5a73",
+      "bytes": 10425,
+      "sha256": "8ba83763398230d6dbdf9ee6629fb67390b97cc06e8873c2b89f2cb34df48288",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/verification.log",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/wejscia-2mld.zip",
+      "git_blob": "f42d0f0538b73a903da7a7dbe9352c81a55c7eaa",
+      "bytes": 22278,
+      "sha256": "3240afd957cda585105b92ed2df48c186b0c87b4cce2f08c8174b6f6cb87165e",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/wejscia-2mld.zip",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/generator/wynik-moon.json",
+      "git_blob": "a119b483e871638ab8cabcc104417d27af264c4a",
+      "bytes": 2521,
+      "sha256": "5ad4c59e8d499994136b3887ea6abd3ae894b59fbe531bf223505cce66514f86",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/generator/wynik-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/historia/audyt_moon-v2.py",
+      "git_blob": "4ec15f007ee04b8bb70663c7f30d5da3e4ccaf39",
+      "bytes": 15281,
+      "sha256": "a3249ef91d5b6f2bdb671f0372f8a7cc251cd65d3157a5fb39537a17a256e88d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/historia/audyt_moon-v2.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/historia/audyt_moon.py",
+      "git_blob": "754deb8d572cd62e3b5880ce9890b0bb0b47ff76",
+      "bytes": 12469,
+      "sha256": "5a364edc5e8e1fc56e3fc785fa53c68a23972a91fcc0df2d26bba8273b8de480",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/historia/audyt_moon.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/historia/pakuj_wyniki-v2.py",
+      "git_blob": "15c884fe5e6dd4a9dd7b31bf2ea37c6f1fa5e937",
+      "bytes": 13550,
+      "sha256": "f6eee6f07321b4ec77abcc02bd7ba6885321a66db064252c3ee28b092c6eef61",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/historia/pakuj_wyniki-v2.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kohorta-v3-po-stop.json",
+      "git_blob": "ab88cb0aaf018542c41eecc74b8423ccf451b93e",
+      "bytes": 3793,
+      "sha256": "e27564e278cdb1d999d8c3bdce98bda113ea2e537a5d09d14a9d6b01e2078f21",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kohorta-v3-po-stop.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/.gitattributes",
+      "git_blob": "e5d2cd2c8a52600604e23d18eb2797530e59a401",
+      "bytes": 83,
+      "sha256": "c04d617d6cce7ee4090030a03f38dcaa0d1d877ae19cb4bc13e64222a746460d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/.gitattributes",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/Audyt.py",
+      "git_blob": "aed1fa60dade91ba6fe207ab4915f781a336a474",
+      "bytes": 7493,
+      "sha256": "4808e1548fb69ab1d52369f00877fb17e9628862d8fd7afa2063a7f48194d671",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/Audyt.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/Compare.cs",
+      "git_blob": "110e5f5a6cd72eaa7f22da3551d66aa6652e2e6e",
+      "bytes": 8343,
+      "sha256": "727b7d7b3c949e8a6974f732ed1081fd904a3b20bf713bf5755c2fbaf984fcbd",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/Compare.cs",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/README.md",
+      "git_blob": "3ce9b60a0c1e01b70b9a1b3fe07d0ec1d91ccd1f",
+      "bytes": 5419,
+      "sha256": "4b99f69272fcf1ff765f8e036a6d2cf7fb0852de5a2cdecb1c80f2aa77ae5640",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/README.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/Roznicowy.py",
+      "git_blob": "790a59444248356dcb24e4c3433902d18ebd9c2a",
+      "bytes": 3160,
+      "sha256": "c9ac05afebed0feb30a1835ea2e11a32b4e3a4e37a22936151d91e729728eabf",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/Roznicowy.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/Rozpakuj.py",
+      "git_blob": "b03ff0f2fea3200a4ad682b33380105a6fb9cabe",
+      "bytes": 2125,
+      "sha256": "ba5675737fe4e6d18be04743352d33ec7fc340591ab7f531021f4430b89bab9f",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/Rozpakuj.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/ZgodnoscWejsc.py",
+      "git_blob": "3bf5edc86c255680bd799ed0dc02d5f44b00717c",
+      "bytes": 2903,
+      "sha256": "7f27bd43c063e7b47eb922184d47f2fbeb1a4faaa2e4bf21410401c3bcb6b6b8",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/ZgodnoscWejsc.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/audyt.json",
+      "git_blob": "86a0239c73b4dde6846c21721c755bb1a739383b",
+      "bytes": 2449,
+      "sha256": "fcb6589c6f1bdb65ce31aad8e9938c0b95c7d2334a8da9f32783e2a3623c7a18",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/audyt.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/differential.json",
+      "git_blob": "6941f0c0ccbdfd103b0b9f0e6f3c8ce6088d39f1",
+      "bytes": 712,
+      "sha256": "c6a35894c2b8b9518d76bd747704cb5e71bd7e5aa5e7d87bcbe2b71fe147a240",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/differential.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/maski-2mld.zip",
+      "git_blob": "f8396b09f221ace307a3a2e98c15060e45acd5b2",
+      "bytes": 11093,
+      "sha256": "2d03e0d323b2458c30bf60a87aec09e157b75f76f6d4653a6d81045625ba8a56",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/maski-2mld.zip",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/masks.tsv",
+      "git_blob": "e26951830e90e7692983e1fac43a2f1192427741",
+      "bytes": 59600,
+      "sha256": "58c92e2e0de626f44d595c620786107ee49016eb5f1a2191f18a94a5103065f3",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/masks.tsv",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/pomiar.log",
+      "git_blob": "90b0e2db5a7ae062b834e59de477d785bf36750b",
+      "bytes": 59726,
+      "sha256": "625164b0e49c44a9be5e12adcdb0510342fd552b2256ffacef48a7404caab878",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/pomiar.log",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/weryfikacja-zip.json",
+      "git_blob": "2608fc25fc8cac6de5605996d0c1ebf443c0cfbb",
+      "bytes": 122,
+      "sha256": "a9dca98cec589c1ad19fc45aa93126b68d0d373036791cb8d98dbc4bd03daa29",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/weryfikacja-zip.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/komparator/zgodnosc.json",
+      "git_blob": "077e2996b10647cfb22a1a8aace101db4e6cabaf",
+      "bytes": 570,
+      "sha256": "eda836a029c213fcf1361dbcf973558767332be1d270f8e6c3be85e8959124d5",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/komparator/zgodnosc.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kompresja-pokwitowan/.gitattributes",
+      "git_blob": "c26b5b01bda0b4051559d49335fcaca5efa8afc3",
+      "bytes": 42,
+      "sha256": "4d97596552c8bf7cb7e1bf5cbd23c8d24701c0d10e37047e119a8c44ad7aaae6",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kompresja-pokwitowan/.gitattributes",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kompresja-pokwitowan/README.md",
+      "git_blob": "30f5ba4d5cdae864fd8427bfb19a7a19153fc70a",
+      "bytes": 4712,
+      "sha256": "31e9ae4ae3cae01bd7ac290bd6ef819bc7a4453eb8248f165f8d24c424a35ae7",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kompresja-pokwitowan/README.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kompresja-pokwitowan/kodek.py",
+      "git_blob": "19d9b3c8b4a91169e885bdd55eafc54ed3b8dc92",
+      "bytes": 7844,
+      "sha256": "472ce0fd3cabcd073e238615ca392fafc33d28e8f20d03dea7f988502c0a4ffb",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kompresja-pokwitowan/kodek.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kompresja-pokwitowan/pilot-1024.zip",
+      "git_blob": "425902bb36ee2cc4add8f299628a31c28ce4a604",
+      "bytes": 467505,
+      "sha256": "84a6454bb344f4b92ad5250391b6359d41096fac70c298865857ef9ff82081e6",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kompresja-pokwitowan/pilot-1024.zip",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kompresja-pokwitowan/regresja-moon.json",
+      "git_blob": "afc3f662b80a551e29ef5455b20cd96df9834d59",
+      "bytes": 162,
+      "sha256": "e4ce26ccccc3c2f1567fc11cc11acb70481ad72acea92bd9650d759b1ce6839c",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kompresja-pokwitowan/regresja-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kompresja-pokwitowan/regresja.py",
+      "git_blob": "bf3bdf6a5ec4129a9bbf1e487f63d4a597e3828d",
+      "bytes": 1488,
+      "sha256": "ee139339116d86313ed242de16618ece55dfa2c730e3b8895d40a5938a633261",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kompresja-pokwitowan/regresja.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kompresja-pokwitowan/wynik-moon.json",
+      "git_blob": "9f182dce061a1d45d0fc586c986eaaa08eb16849",
+      "bytes": 4004,
+      "sha256": "13c553f1dc608f189c1c34088a0b7f9ec2e5fb3f009b8dd50c11d30d93b5614d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kompresja-pokwitowan/wynik-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kompresja-pokwitowan/zmierz.py",
+      "git_blob": "5408da738eee9c39483724dbd3d3b12ac91990b2",
+      "bytes": 4949,
+      "sha256": "a5374a4fd5b13be450dced0d46520b7f9f9f5170bea527bb15f5c43b58b04609",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kompresja-pokwitowan/zmierz.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/kontrole_audytu.py",
+      "git_blob": "863110f6797709b2b9bf6b7db9395e7be412d995",
+      "bytes": 3702,
+      "sha256": "bbf208b855c5d2389d9fafe1e1cdef9d0c624d099f73d712220c955d458f2693",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kontrole_audytu.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/odczyt_raportow.py",
+      "git_blob": "5d60e5bb550436dad7d885d90ae2da2ed970850e",
+      "bytes": 1561,
+      "sha256": "b60a6a2d109a1999550c2549187e41379f21dd0970e40613c5ec3d8175e00ebb",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/odczyt_raportow.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pakuj_wyniki.py",
+      "git_blob": "f36df610dc08851fed4bfa7c59316cc04e2b06d0",
+      "bytes": 16282,
+      "sha256": "2e52049f2196882ffe1f095ccbfa1e508a0ca780757b08ce817fd015852fcdbe",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pakuj_wyniki.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pierwsza-kohorta-po-stop.json",
+      "git_blob": "d6bf03da0bc4647c779046691bdc90472c445723",
+      "bytes": 2898,
+      "sha256": "5c074cf1d2868320a0d70723eb5660e85e1223dc82bdfae9b2a92f4f1f230a7d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pierwsza-kohorta-po-stop.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pierwsze-3072-pelne-dowody.json",
+      "git_blob": "6b2dedecbf7d9a2272471eddacf92128bd26f529",
+      "bytes": 1050,
+      "sha256": "5d2b580ae64751d07f2466419526ab82c37c9e56a35e3fc8156b9a3fb8aabfed",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pierwsze-3072-pelne-dowody.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-dysk-moon/README.md",
+      "git_blob": "612a6f3edb9e1c87dcef3710711aae242e969392",
+      "bytes": 4312,
+      "sha256": "965a1c02f6e0a9003bb45c39d0b83a4d8c633a531874b1166f8cd6dbfa0c2b89",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-dysk-moon/README.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-dysk-moon/SHA256SUMS.txt",
+      "git_blob": "934e92af0f106097c167d255ab47eb1ec1c5015e",
+      "bytes": 499,
+      "sha256": "6d2ef6b1c62695a45de062e49bb147ec6801ef12fe4467ff1dc285741c24ad73",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-dysk-moon/SHA256SUMS.txt",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-dysk-moon/kontrola-64-audyt.json",
+      "git_blob": "d0cc8d264b350b1aecf71a87ff0f8f20b23bcb5c",
+      "bytes": 1380,
+      "sha256": "9e79b65539f92d0c8a7b7a3aacc9608c08a05f4a17fa5d3fbc6468d7370970c8",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-dysk-moon/kontrola-64-audyt.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-dysk-moon/pilot.py",
+      "git_blob": "15d3b21775c5d2935990b4e742491ae580c4581c",
+      "bytes": 12662,
+      "sha256": "471c9ad2e2fb582c96fd0b038c4b966ceb594aac144afe8c953aaa798b28ab29",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-dysk-moon/pilot.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-dysk-moon/wyniki-moon.json",
+      "git_blob": "41fd670dad5229499f54c15cb99e5dbcd6e38b07",
+      "bytes": 5008,
+      "sha256": "4e0a5e5723505ae4024da11b11b996214de4d577fae59f5458f3408a4c85ffaf",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-dysk-moon/wyniki-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-kodek-1024-moon.json",
+      "git_blob": "3f588ec1b690ff64bb516516780fda329aab9cb9",
+      "bytes": 2703,
+      "sha256": "9322d4e347c0ea95202b7b3f12fdaf7cb0c6380ac85fd2efe804f0697ab167d6",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-kodek-1024-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-kontrole-audytu-v1.json",
+      "git_blob": "7f63c77c0727c63bb2b79083f949c80706eec314",
+      "bytes": 946,
+      "sha256": "2c7777334d13a6b4e0628612bd270bec2cb072d7354ff14aee719106ac08d195",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-kontrole-audytu-v1.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-moon-v1.json",
+      "git_blob": "8b0ffa0a2da0a411109868999d86b8089e9a62f9",
+      "bytes": 1147,
+      "sha256": "374318d021019012effffc2368ae83ed287ff46d7b2737d2ff800ca4d110d02f",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-moon-v1.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-moon-v2.json",
+      "git_blob": "233321be6f7de6dceaa7d4b6b786790e83813f19",
+      "bytes": 1848,
+      "sha256": "776c5de1966a1603f087bbd90ef5caf5f7bc1b4faff9cc27d4241f5c4d5b7de0",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-moon-v2.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-retencja-moon.json",
+      "git_blob": "6b0f37bb69a6bf5dedef3014d6f011e5807c67e9",
+      "bytes": 3879,
+      "sha256": "058753ceab08a229dc3e95ac45333a50daf81031230159f3c21534ecc6000201",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-retencja-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/pilot-wszystkie-1024-moon.json",
+      "git_blob": "18ef54e711930c10a1d57264a7c00088c95d9db6",
+      "bytes": 2394,
+      "sha256": "7861fc6ef4dc7fe6ca994c1189d0382bb17b17083c691f2ec3b7fcaa0c278dcb",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pilot-wszystkie-1024-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/poczatek-pelna-retencja-moon.json",
+      "git_blob": "2428148b1db585c395ae1bf7b72314c83532bd26",
+      "bytes": 2896,
+      "sha256": "57830172c1119b8a47d2f5f9e081c9005f3ba4515f11145c33084a4dc6f834f1",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/poczatek-pelna-retencja-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/proba_archiwum.py",
+      "git_blob": "bf80192e530d923701fb35da18ba2a9293b4b55e",
+      "bytes": 7508,
+      "sha256": "94d94d54a8913962a963e835bbce4e884a090767966619e28e5f92e1df3e795d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/proba_archiwum.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/regresja/README.md",
+      "git_blob": "75d7864dd67dcf2b1b91fd6d3c17deea2e2727fc",
+      "bytes": 4929,
+      "sha256": "b50adf0ee1f327853911dfc046ac2952621d9829c11d4b9d39266837db319e62",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/regresja/README.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/regresja/auth-24e8.py.txt",
+      "git_blob": "f242bf538fc8260ce0c9637bab53edb41b568f3a",
+      "bytes": 6808,
+      "sha256": "24e8a807da35afeefe4c7a317c5a1b99753557cae9eb5a1d69fa8877bb81f79d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/regresja/auth-24e8.py.txt",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/regresja/pelna-regresja.json",
+      "git_blob": "450f3257255a4533615a509d4588f85a8bf304a0",
+      "bytes": 14807,
+      "sha256": "abc6b50d0f9e434bf6bd4e2a639f460be89ca6df84341fe6c232a422ef107440",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/regresja/pelna-regresja.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/regresja/regresje-bazowe.json",
+      "git_blob": "28e36ea44b92d9f3737c420865794438859c3170",
+      "bytes": 3221,
+      "sha256": "b55e54f1c3628b70bbc153d4b3d34fc3f2e7c57993c6455b8f8b91633230e7da",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/regresja/regresje-bazowe.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/regresja/uprawnienia-przed-po.json",
+      "git_blob": "022c22f093de52cbe2a7f7994bd9e546d9a54ba8",
+      "bytes": 3612,
+      "sha256": "1759f358306cfdd73e968a9e8e81c1b9f27a6d200f1d6161344c7980b11e3ab5",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/regresja/uprawnienia-przed-po.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/retencja-1024-moon.json",
+      "git_blob": "da5b26961f61c55dfb357e9f8c01577bfd82d276",
+      "bytes": 1454,
+      "sha256": "cfff5e02277cb00bc2664db09ae83c6a244caa4af43e42762cf2b277a17a6a2e",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/retencja-1024-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/source-moon-m7-v3.zip",
+      "git_blob": "687695d5b36e2bfb76712b622a1bcd41028365f9",
+      "bytes": 283416,
+      "sha256": "60a6802c60d516359567df100b09d38ad40712408cc2c430f4ecbeda71810858",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/source-moon-m7-v3.zip",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/source-moon-m7.zip",
+      "git_blob": "47b82b3a6e717f7977887723817a89c0a8a32aeb",
+      "bytes": 264211,
+      "sha256": "ec74ecf6ec4f8443f9afba8d90945b5d68bb9e73b2e49d233591daaae5f30c79",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/source-moon-m7.zip",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/start-moon.json",
+      "git_blob": "f22127de88a1acce2eeb5b524ba44cb8e75377eb",
+      "bytes": 1719,
+      "sha256": "b203791f7d0a0aa5ab2e4431b6a1cadcd688d149712d9120f55b4e3e97f725c8",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/start-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/test-archiwum-moon.json",
+      "git_blob": "ef1031e781cd0bb57dfdaab4f4c2b44814fca4ea",
+      "bytes": 2767,
+      "sha256": "c19b2930d8dcd487f50cf01ae0ad1e0184f5f6dd053562bfb84f8012079bb794",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/test-archiwum-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/zadanie-moon-v3.json",
+      "git_blob": "61b860204d02561e2fdfc3c59ee3e53613d20bd8",
+      "bytes": 392,
+      "sha256": "b579bfd557e89de36a45e2895d1ae54890e76c8fbaa73dfc8e0ff23bf30cac50",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/zadanie-moon-v3.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/zadanie-moon.json",
+      "git_blob": "0ca0316e3620c59f44b9d57a75aa7eb6c3bfd5d7",
+      "bytes": 382,
+      "sha256": "2ebefbb9388901ea61f325641c82184356e0c6b64bdc7e323499e87b56f62265",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/zadanie-moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/zamrozone/kampania_pelna-v1.py.gz",
+      "git_blob": "0631c9e06ec9f3a98a62b387df014ff0e1f48c51",
+      "bytes": 7786,
+      "sha256": "eda21af3ebddf44adedb22a957e77edae506581fb5dec4b0b96921378f1607ef",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/zamrozone/kampania_pelna-v1.py.gz",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/pelna-2mld/zamrozone/kampania_pelna-v2.py.gz",
+      "git_blob": "8b7f40f21879d36657ddbf71de94a1d650b6b3a5",
+      "bytes": 9022,
+      "sha256": "3a3bad14e2d2942daf1690d15ad84ca3cc9ea7310fcceee402f0b2f86f1e5c6c",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/zamrozone/kampania_pelna-v2.py.gz",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/DANE-I-ODTWORZENIE.md",
+      "git_blob": "c4bdc4d74670afabdbb1cc52d3b78405dee80973",
+      "bytes": 7998,
+      "sha256": "a1492b0a479f70123b95a2c49d88ef2cf52be4cd29cc3317d3fc7e976c4ee812",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/DANE-I-ODTWORZENIE.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/MATERIALY.md",
+      "git_blob": "b207f8f96dd6d4cffa052144a3b0b69ce990042d",
+      "bytes": 7699,
+      "sha256": "646d16571732b3ae339db2da9c832c11a64466643e9f3e5928a2abadac7f7bdd",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/MATERIALY.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/NOTY-WYDANIA.md",
+      "git_blob": "020f35cfea22b450a4258a464f374502a48aac43",
+      "bytes": 3305,
+      "sha256": "1c8471c93f0a47d6fc48e05d969dceb45a5e256f0b7a08fdaeaefcd0ca9a73ef",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/NOTY-WYDANIA.md",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/archiwizuj_materialy.py",
+      "git_blob": "d2967461c980d6f8382b1ae78f275a0532a71c4f",
+      "bytes": 16827,
+      "sha256": "d1967620bec94a22fbaa0c3a66a7e7843cc76b8ef7d99ed3bde64ff9a5a8929e",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/archiwizuj_materialy.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/audyt-archiwum-Moon.json",
+      "git_blob": "14ce6712aa6077e7af3ef381de7a8641f476aaa2",
+      "bytes": 1770,
+      "sha256": "1aaa22cc2917eb2ecbf9aa85b6fdafdf2350c48f2c5e31ed7ef1946c85c0b2db",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/audyt-archiwum-Moon.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/materialy-uzupelniajace.json",
+      "git_blob": "a5a21f803a0d38a9cf31935c357a3a46e6b2b1e9",
+      "bytes": 31124,
+      "sha256": "0b8ea5882dd319eec9a1e9b63d949e8e522c0150be5d175be664ddcfb480e240",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/materialy-uzupelniajace.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/moon-m7-transport.json",
+      "git_blob": "9d140ec804994a5d3cae3b288332c40153470e71",
+      "bytes": 6871,
+      "sha256": "e927dbeee4e613fce48353dd8eeb2f89e66fd9a883eac23e026bad9835fb9cf9",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/moon-m7-transport.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/odczyt-aktywow-github.json",
+      "git_blob": "8bc8c4d0913dfd87a7fbf2065d0afc8afea87ba5",
+      "bytes": 4640,
+      "sha256": "144c7b52de44a637de711795c9f8363ee3a7fe7a3f7ec00b4367b51d80e32b2d",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/odczyt-aktywow-github.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/pakuj_transport.py",
+      "git_blob": "e909aa6f337583bc3acfd298666c0928bb0718b4",
+      "bytes": 5166,
+      "sha256": "91ce38bb70ee05f571442cfb493b28845ce58b9e762564f4eb84a1c7c2cfcd35",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/pakuj_transport.py",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/przeglad-zakresu.json",
+      "git_blob": "16eb448a01fad35770f1767f1941b364be6d58ec",
+      "bytes": 5906,
+      "sha256": "9c80d685c56df5c622c571d7daeeb941ed05e1ea7cec91bccb72e74a10fa760e",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/przeglad-zakresu.json",
+      "status": "DOWNLOAD_VERIFIED"
+    },
+    {
+      "path": "walidacja/wydanie-20261129/sprawdz_materialy.py",
+      "git_blob": "1951c700cb1d14991885f9dc9bdcbbce3f805ce7",
+      "bytes": 6537,
+      "sha256": "85235d5d6041d86583afa424d9df802beea93af1e33c16d92ff70c2a8c4f2fc9",
+      "raw_url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/wydanie-20261129/sprawdz_materialy.py",
+      "status": "DOWNLOAD_VERIFIED"
+    }
+  ],
+  "verified_utc": "2026-12-03T11:35:47.324793+00:00",
+  "status": "DOWNLOAD_VERIFIED"
+}

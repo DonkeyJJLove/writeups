@@ -30,5 +30,10 @@
     }
   ],
   "publication": "https://github.com/DonkeyJJLove/writeups/tree/master/artykuły/meta-bom-archiwum-20261203",
-  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip"
+  "package_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip",
+  "source_supplement": {
+    "catalog": "https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/receipts/20261203-v1/CANONICAL_MOON_FILES.json",
+    "scope": "Archiwum robocze MOON, obserwowane kampanie zakończone STOP, pełne ścieżki M7 w pomiarze godzinnym i osobna kampania komparatora.",
+    "owner_commit": "ddb21ae2afa7d5e68ef5b4dc46860e09307adb73"
+  }
 }

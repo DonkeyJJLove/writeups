@@ -1,0 +1,136 @@
+{
+  "platform": "Railway",
+  "live_url": "https://preview-dcfc7772539816cf.up.railway.app/archiwum-badan.html",
+  "previous": [
+    "existing VM and publication lock",
+    "verified base release and public content hashes"
+  ],
+  "deployment": {
+    "status": "PASS",
+    "commit": "88ed6c5fc8f9be5d8d7f34c9a283cea131f1b89b",
+    "previous": "ddb21ae2afa7d5e6",
+    "active": "88ed6c5fc8f9be5d",
+    "previous_release_available": true,
+    "service_running": true,
+    "restart_performed": true,
+    "endpoint_checks": {
+      "8079": "PASS",
+      "8080": "PASS"
+    },
+    "static_sha256": {
+      "portal/static/archiwum-badan.html": "c82f3cd0f33380f413f62923dd065cdd58d89c4ddb027c1493e41ed980c93c11",
+      "portal/static/incydenty.html": "905aa792ac98f95fa225e9cb5503f7339b7be52688922802a1e8dc72d28d5bf5",
+      "portal/static/archiwum-badan.json": "8a4ebae8303d6cdb30ecdc33cc5ea2fbeb9fe0650fa44e774511a977b22f75c0",
+      "portal/static/archiwum-badan.css": "b1b131eac46d59c8d2e40094ba3060650bd8db97dc8ebd4e9690445382b3a095",
+      "portal/static/archiwum-badan.js": "26f406f8d134d3e04366d707bd96edc3232f3548371a50261182f12e7a890432",
+      "portal/static/index.html": "e64dbb8a0f44ee9daceda1a9eb6631759c2bc7fd34d82a2476d2a137af39288b"
+    },
+    "experiment_records": 70,
+    "utc": "2026-12-03T11:29:24.533264+00:00"
+  },
+  "public_https_from_moon": {
+    "origin": "https://preview-dcfc7772539816cf.up.railway.app",
+    "utc": "2026-12-03T11:30:19.248956+00:00",
+    "health": {
+      "status": 200,
+      "ok": true
+    },
+    "static_responses": [
+      {
+        "path": "/archiwum-badan.html",
+        "http_status": 200,
+        "bytes": 8533,
+        "sha256": "c82f3cd0f33380f413f62923dd065cdd58d89c4ddb027c1493e41ed980c93c11"
+      },
+      {
+        "path": "/incydenty.html",
+        "http_status": 200,
+        "bytes": 11920,
+        "sha256": "905aa792ac98f95fa225e9cb5503f7339b7be52688922802a1e8dc72d28d5bf5"
+      },
+      {
+        "path": "/archiwum-badan.json",
+        "http_status": 200,
+        "bytes": 54938,
+        "sha256": "8a4ebae8303d6cdb30ecdc33cc5ea2fbeb9fe0650fa44e774511a977b22f75c0"
+      },
+      {
+        "path": "/archiwum-badan.css",
+        "http_status": 200,
+        "bytes": 915,
+        "sha256": "b1b131eac46d59c8d2e40094ba3060650bd8db97dc8ebd4e9690445382b3a095"
+      },
+      {
+        "path": "/archiwum-badan.js",
+        "http_status": 200,
+        "bytes": 2004,
+        "sha256": "26f406f8d134d3e04366d707bd96edc3232f3548371a50261182f12e7a890432"
+      },
+      {
+        "path": "/",
+        "http_status": 200,
+        "bytes": 10854,
+        "sha256": "e64dbb8a0f44ee9daceda1a9eb6631759c2bc7fd34d82a2476d2a137af39288b"
+      }
+    ],
+    "records": 70,
+    "status": "PASS"
+  },
+  "public_https_independent": {
+    "origin": "https://preview-dcfc7772539816cf.up.railway.app",
+    "utc": "2026-12-03T11:30:29.994034+00:00",
+    "health": {
+      "status": 200,
+      "ok": true
+    },
+    "static_responses": [
+      {
+        "path": "/archiwum-badan.html",
+        "http_status": 200,
+        "bytes": 8533,
+        "sha256": "c82f3cd0f33380f413f62923dd065cdd58d89c4ddb027c1493e41ed980c93c11"
+      },
+      {
+        "path": "/incydenty.html",
+        "http_status": 200,
+        "bytes": 11920,
+        "sha256": "905aa792ac98f95fa225e9cb5503f7339b7be52688922802a1e8dc72d28d5bf5"
+      },
+      {
+        "path": "/archiwum-badan.json",
+        "http_status": 200,
+        "bytes": 54938,
+        "sha256": "8a4ebae8303d6cdb30ecdc33cc5ea2fbeb9fe0650fa44e774511a977b22f75c0"
+      },
+      {
+        "path": "/archiwum-badan.css",
+        "http_status": 200,
+        "bytes": 915,
+        "sha256": "b1b131eac46d59c8d2e40094ba3060650bd8db97dc8ebd4e9690445382b3a095"
+      },
+      {
+        "path": "/archiwum-badan.js",
+        "http_status": 200,
+        "bytes": 2004,
+        "sha256": "26f406f8d134d3e04366d707bd96edc3232f3548371a50261182f12e7a890432"
+      },
+      {
+        "path": "/",
+        "http_status": 200,
+        "bytes": 10854,
+        "sha256": "e64dbb8a0f44ee9daceda1a9eb6631759c2bc7fd34d82a2476d2a137af39288b"
+      }
+    ],
+    "records": 70,
+    "status": "PASS"
+  },
+  "public_chrome_on_moon": {
+    "origin": "https://preview-dcfc7772539816cf.up.railway.app",
+    "records_selected": 70,
+    "mobile_width": 375,
+    "direct_experiment": "MIR-XXIV",
+    "model_opened": "/relacje.html",
+    "browser_errors": [],
+    "status": "PASS"
+  }
+}

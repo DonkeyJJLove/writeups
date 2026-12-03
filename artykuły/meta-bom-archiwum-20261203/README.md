@@ -15,3 +15,5 @@ Porównanie wersji wymaga najpierw ustalenia, czy dostały to samo zadanie. Po p
 ## Materiały i ograniczenia
 
 [Katalog badań](../../badania/meta-bom/stages/20261203/) · [Archiwum zbiorcze ZIP](https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_MASTER_RESEARCH_20261203_v1.zip) · [Pakiety poszczególnych wątków](../../badania/meta-bom/stages/20261203/packages/PACKAGES_INDEX.json) · [Rejestr twierdzeń](../../badania/meta-bom/stages/20261203/CLAIMS_REGISTER.json) · [Rejestr dowodów](../../badania/meta-bom/stages/20261203/EVIDENCE_REGISTER.json) · [Spis źródeł i danych surowych](../../badania/meta-bom/stages/20261203/MANIFEST.json) · [Procedury i ograniczenia reprodukcji](../../badania/meta-bom/stages/20261203/REPRODUCIBILITY.md) · [Kontrprzykłady](../../badania/meta-bom/stages/20261203/counterexamples/REGISTER.json) · [Luki w materiale](../../badania/meta-bom/stages/20261203/MISSING_ARTIFACTS.json).
+
+[Pokwitowania pobrania i dodatkowe materiały z kampanii MOON](../../badania/meta-bom/receipts/20261203-v1/README.md)

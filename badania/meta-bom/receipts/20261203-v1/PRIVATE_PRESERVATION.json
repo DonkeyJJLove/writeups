@@ -1,0 +1,476 @@
+{
+  "stage": "20261203",
+  "operator_host": "MOON",
+  "scope": "Private byte-preserving campaign and application collections. Record-to-source mappings stay in the local owner indexes.",
+  "method": "SHA-256 of source bytes, content deduplication within each collection, CRC-checked physical ZIP extraction and SHA-256 of restored bytes. Exact duplicates of verified historical release assets may retain their immutable original URL. Restricted credentials remain with their original file owner.",
+  "total_source_paths": 8563,
+  "total_path_bytes_before_deduplication": 86970416056,
+  "total_object_payload_bytes_copied": 65750389985,
+  "total_data_volumes": 29,
+  "collection_indexes": 2,
+  "source_paths_retained_only_by_owner": 142,
+  "source_enumeration_failures": 0,
+  "duplicate_scope": "within each of the two collections only",
+  "campaign_storage": {
+    "started_utc": "2026-12-03T11:25:17.599228+00:00",
+    "ended_utc": "2026-12-03T11:34:02.917367+00:00",
+    "files_indexed": 7531,
+    "source_bytes": 86898547549,
+    "unique_hashes": 2504,
+    "unique_physically_copied_objects": 2485,
+    "unique_bytes_physically_copied": 65683367757,
+    "files_linked_to_verified_public_assets": 17,
+    "source_only_restricted": 131,
+    "unreadable_sources": 0,
+    "families": {
+      "M7-HOUR": {
+        "source_files": 3118,
+        "source_bytes": 60430267231
+      },
+      "M7-COHORT": {
+        "source_files": 2134,
+        "source_bytes": 297927035
+      },
+      "M7-FULL-EVIDENCE": {
+        "source_files": 1696,
+        "source_bytes": 168157325
+      },
+      "PORTAL-EVIDENCE": {
+        "source_files": 5,
+        "source_bytes": 27643
+      },
+      "PORTAL-CATALOG": {
+        "source_files": 43,
+        "source_bytes": 1075468
+      },
+      "PORTAL-RELEASES": {
+        "source_files": 111,
+        "source_bytes": 978004
+      },
+      "M7-GENERATED-INPUTS": {
+        "source_files": 424,
+        "source_bytes": 26000114843
+      }
+    },
+    "volumes": [
+      {
+        "name": "META_BOM_MOON_20261203_001.zip",
+        "package_id": "MOON-20261203-001",
+        "size": 107255389,
+        "sha256_before": "f0a3a187e7f74182c1c321ffbae143da840ee4ceeaad2d478e851090da6670d7",
+        "sha256_after": "f0a3a187e7f74182c1c321ffbae143da840ee4ceeaad2d478e851090da6670d7",
+        "objects": 813,
+        "started_utc": "2026-12-03T11:26:22.122598+00:00",
+        "ended_utc": "2026-12-03T11:26:25.342024+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_002.zip",
+        "package_id": "MOON-20261203-002",
+        "size": 9372963389,
+        "sha256_before": "fd459a639530bf9e6a99240074fd0dd43bfb0a67b4f8e830f2c34346d2dfcbe7",
+        "sha256_after": "fd459a639530bf9e6a99240074fd0dd43bfb0a67b4f8e830f2c34346d2dfcbe7",
+        "objects": 1,
+        "started_utc": "2026-12-03T11:26:25.343028+00:00",
+        "ended_utc": "2026-12-03T11:26:56.635443+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_003.zip",
+        "package_id": "MOON-20261203-003",
+        "size": 2603725373,
+        "sha256_before": "2496dde96966b4bf47c8d82022b01be3c37719c114ce6b608f516512154fd856",
+        "sha256_after": "2496dde96966b4bf47c8d82022b01be3c37719c114ce6b608f516512154fd856",
+        "objects": 1,
+        "started_utc": "2026-12-03T11:26:56.644295+00:00",
+        "ended_utc": "2026-12-03T11:27:05.228558+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_004.zip",
+        "package_id": "MOON-20261203-004",
+        "size": 1470667720,
+        "sha256_before": "def565ac6a99ce6f873806192bf2a37f293c68ed013c89417db4c29e0e89deff",
+        "sha256_after": "def565ac6a99ce6f873806192bf2a37f293c68ed013c89417db4c29e0e89deff",
+        "objects": 74,
+        "started_utc": "2026-12-03T11:27:05.229565+00:00",
+        "ended_utc": "2026-12-03T11:27:10.438300+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_005.zip",
+        "package_id": "MOON-20261203-005",
+        "size": 9372910141,
+        "sha256_before": "7c6dd60f9c66200a5bdfd37510448dfbb88a90f33002ccac161342e820ebc9c5",
+        "sha256_after": "7c6dd60f9c66200a5bdfd37510448dfbb88a90f33002ccac161342e820ebc9c5",
+        "objects": 1,
+        "started_utc": "2026-12-03T11:27:10.438807+00:00",
+        "ended_utc": "2026-12-03T11:27:45.252327+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_006.zip",
+        "package_id": "MOON-20261203-006",
+        "size": 43540136,
+        "sha256_before": "26d82f331709153b7deb2891e65914fe95a218a2c61d4b298b5d12dcfd952ab6",
+        "sha256_after": "26d82f331709153b7deb2891e65914fe95a218a2c61d4b298b5d12dcfd952ab6",
+        "objects": 40,
+        "started_utc": "2026-12-03T11:27:45.260836+00:00",
+        "ended_utc": "2026-12-03T11:27:45.547168+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_007.zip",
+        "package_id": "MOON-20261203-007",
+        "size": 2601230909,
+        "sha256_before": "07d66639ae7c975ea0e2133e97104a48957874806ffb59c2d29d655713d280f8",
+        "sha256_after": "07d66639ae7c975ea0e2133e97104a48957874806ffb59c2d29d655713d280f8",
+        "objects": 1,
+        "started_utc": "2026-12-03T11:27:45.548168+00:00",
+        "ended_utc": "2026-12-03T11:27:54.588452+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_008.zip",
+        "package_id": "MOON-20261203-008",
+        "size": 1768490346,
+        "sha256_before": "35f528a19d8614d08454f4d32b259a8eb29832fe21b82b96f9c271d3b4ba5ae0",
+        "sha256_after": "35f528a19d8614d08454f4d32b259a8eb29832fe21b82b96f9c271d3b4ba5ae0",
+        "objects": 510,
+        "started_utc": "2026-12-03T11:27:54.589451+00:00",
+        "ended_utc": "2026-12-03T11:28:02.183353+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_009.zip",
+        "package_id": "MOON-20261203-009",
+        "size": 1879050556,
+        "sha256_before": "d17fc32d8829ac60492eaacbebddb5aa2f266e3b56f11fa20626a58bc75e15fd",
+        "sha256_after": "d17fc32d8829ac60492eaacbebddb5aa2f266e3b56f11fa20626a58bc75e15fd",
+        "objects": 7,
+        "started_utc": "2026-12-03T11:28:02.184354+00:00",
+        "ended_utc": "2026-12-03T11:28:08.002936+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_010.zip",
+        "package_id": "MOON-20261203-010",
+        "size": 1879050556,
+        "sha256_before": "6860cc50c5368fb554067f9082ee7284ca493f5d5c0493e194fce9d9f37318a2",
+        "sha256_after": "6860cc50c5368fb554067f9082ee7284ca493f5d5c0493e194fce9d9f37318a2",
+        "objects": 7,
+        "started_utc": "2026-12-03T11:28:08.003937+00:00",
+        "ended_utc": "2026-12-03T11:28:15.598390+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_011.zip",
+        "package_id": "MOON-20261203-011",
+        "size": 1879050556,
+        "sha256_before": "b08530419eac7fdca36b64a1ecb109cc06d0d5d6ab74af9c76b15d4c3c212bb4",
+        "sha256_after": "b08530419eac7fdca36b64a1ecb109cc06d0d5d6ab74af9c76b15d4c3c212bb4",
+        "objects": 7,
+        "started_utc": "2026-12-03T11:28:15.599893+00:00",
+        "ended_utc": "2026-12-03T11:28:21.528777+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_012.zip",
+        "package_id": "MOON-20261203-012",
+        "size": 1879050556,
+        "sha256_before": "38737ab1cd9a717449e48ff099b4573f3ac54595acb3a5c989813a15a28958d3",
+        "sha256_after": "38737ab1cd9a717449e48ff099b4573f3ac54595acb3a5c989813a15a28958d3",
+        "objects": 7,
+        "started_utc": "2026-12-03T11:28:21.528777+00:00",
+        "ended_utc": "2026-12-03T11:28:27.378227+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_013.zip",
+        "package_id": "MOON-20261203-013",
+        "size": 1856772412,
+        "sha256_before": "c9d7ce3fb43f9e1e3f4fbe4bbc9c0cbc9beccb2b473f18332359033dbf3a8de7",
+        "sha256_after": "c9d7ce3fb43f9e1e3f4fbe4bbc9c0cbc9beccb2b473f18332359033dbf3a8de7",
+        "objects": 7,
+        "started_utc": "2026-12-03T11:28:27.378731+00:00",
+        "ended_utc": "2026-12-03T11:28:33.042486+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_014.zip",
+        "package_id": "MOON-20261203-014",
+        "size": 1798420796,
+        "sha256_before": "62de86f20b1c182a6c5c5f085c4496ac6531c9e6efd6070016f6bec3e5c2df84",
+        "sha256_after": "62de86f20b1c182a6c5c5f085c4496ac6531c9e6efd6070016f6bec3e5c2df84",
+        "objects": 7,
+        "started_utc": "2026-12-03T11:28:33.042486+00:00",
+        "ended_utc": "2026-12-03T11:28:38.472725+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_015.zip",
+        "package_id": "MOON-20261203-015",
+        "size": 1951838082,
+        "sha256_before": "00c183391c851c4a0ceb4bde6dc8d79c566c1b1053cfac90955ac9127bff0303",
+        "sha256_after": "00c183391c851c4a0ceb4bde6dc8d79c566c1b1053cfac90955ac9127bff0303",
+        "objects": 614,
+        "started_utc": "2026-12-03T11:32:34.332646+00:00",
+        "ended_utc": "2026-12-03T11:32:42.440272+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_016.zip",
+        "package_id": "MOON-20261203-016",
+        "size": 1950010729,
+        "sha256_before": "a8c17d0d0720c260bd8461d9a11445c51bb68089703cf8492eed6ea94c4ca269",
+        "sha256_after": "a8c17d0d0720c260bd8461d9a11445c51bb68089703cf8492eed6ea94c4ca269",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:32:42.441270+00:00",
+        "ended_utc": "2026-12-03T11:32:48.562541+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_017.zip",
+        "package_id": "MOON-20261203-017",
+        "size": 1950010729,
+        "sha256_before": "a6c92bc1cf100853806b75ceb17abc196b773e2bbec97b4f4318edd21500e6ec",
+        "sha256_after": "a6c92bc1cf100853806b75ceb17abc196b773e2bbec97b4f4318edd21500e6ec",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:32:48.563542+00:00",
+        "ended_utc": "2026-12-03T11:32:54.691774+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_018.zip",
+        "package_id": "MOON-20261203-018",
+        "size": 1950010729,
+        "sha256_before": "c2a0eb5236d15080f9d22bb3ab7b77395125ae5f274ab69c7faadfe870fd1032",
+        "sha256_after": "c2a0eb5236d15080f9d22bb3ab7b77395125ae5f274ab69c7faadfe870fd1032",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:32:54.692775+00:00",
+        "ended_utc": "2026-12-03T11:33:00.688662+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_019.zip",
+        "package_id": "MOON-20261203-019",
+        "size": 1950010729,
+        "sha256_before": "6d814febd5639dc29613fab19dcf95cb43b99c999ec0bf1e490f67884db4a6d8",
+        "sha256_after": "6d814febd5639dc29613fab19dcf95cb43b99c999ec0bf1e490f67884db4a6d8",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:00.688662+00:00",
+        "ended_utc": "2026-12-03T11:33:06.933598+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_020.zip",
+        "package_id": "MOON-20261203-020",
+        "size": 1950010729,
+        "sha256_before": "254cf4ce65aceb9903a7a243abea229efde291541de0e11e6dc65d37eadc8f56",
+        "sha256_after": "254cf4ce65aceb9903a7a243abea229efde291541de0e11e6dc65d37eadc8f56",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:06.933598+00:00",
+        "ended_utc": "2026-12-03T11:33:13.016181+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_021.zip",
+        "package_id": "MOON-20261203-021",
+        "size": 1950010729,
+        "sha256_before": "7f5f2159b87c1b7933dbbb42e3fb888f444f81727af5a892bd1eb3021ab8588d",
+        "sha256_after": "7f5f2159b87c1b7933dbbb42e3fb888f444f81727af5a892bd1eb3021ab8588d",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:13.017182+00:00",
+        "ended_utc": "2026-12-03T11:33:19.396247+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_022.zip",
+        "package_id": "MOON-20261203-022",
+        "size": 1950010729,
+        "sha256_before": "4a1e9ef685c44ac5fbfbd26120f63a031e6381e09b3deb53b5893123822f0a4b",
+        "sha256_after": "4a1e9ef685c44ac5fbfbd26120f63a031e6381e09b3deb53b5893123822f0a4b",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:19.397248+00:00",
+        "ended_utc": "2026-12-03T11:33:25.397308+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_023.zip",
+        "package_id": "MOON-20261203-023",
+        "size": 1950010729,
+        "sha256_before": "3a9032ba4fbc47afe02eab43fcbe003d71ee0840f403589c753f9528cc9de60f",
+        "sha256_after": "3a9032ba4fbc47afe02eab43fcbe003d71ee0840f403589c753f9528cc9de60f",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:25.398315+00:00",
+        "ended_utc": "2026-12-03T11:33:31.573519+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_024.zip",
+        "package_id": "MOON-20261203-024",
+        "size": 1950010729,
+        "sha256_before": "a9a080acdadd1b5411a3739faf8419c04250debfb3cf34e1759577bc63e39273",
+        "sha256_after": "a9a080acdadd1b5411a3739faf8419c04250debfb3cf34e1759577bc63e39273",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:31.573519+00:00",
+        "ended_utc": "2026-12-03T11:33:38.007393+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_025.zip",
+        "package_id": "MOON-20261203-025",
+        "size": 1950010729,
+        "sha256_before": "e0569c6b6f5210cf7b4798c5490f6764e5ae944c77678a6a1487d3c95555e9e1",
+        "sha256_after": "e0569c6b6f5210cf7b4798c5490f6764e5ae944c77678a6a1487d3c95555e9e1",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:38.008392+00:00",
+        "ended_utc": "2026-12-03T11:33:44.616726+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_026.zip",
+        "package_id": "MOON-20261203-026",
+        "size": 1950010729,
+        "sha256_before": "e197e568ef8b916d8247fed85e470875e68e934c84e25dd7fb8cb06520e414e0",
+        "sha256_after": "e197e568ef8b916d8247fed85e470875e68e934c84e25dd7fb8cb06520e414e0",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:44.617887+00:00",
+        "ended_utc": "2026-12-03T11:33:50.726791+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_027.zip",
+        "package_id": "MOON-20261203-027",
+        "size": 1950010729,
+        "sha256_before": "7220bf7e5b6c3cc99a806c4afe6d057e122797b6e3f06290df74c051856d2d13",
+        "sha256_after": "7220bf7e5b6c3cc99a806c4afe6d057e122797b6e3f06290df74c051856d2d13",
+        "objects": 30,
+        "started_utc": "2026-12-03T11:33:50.727793+00:00",
+        "ended_utc": "2026-12-03T11:33:56.982182+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      },
+      {
+        "name": "META_BOM_MOON_20261203_028.zip",
+        "package_id": "MOON-20261203-028",
+        "size": 1820010022,
+        "sha256_before": "85027a18f4dfbb3cb9dd8929b9997757c2f26bd001d5c9fba7d8b5ea32ea4154",
+        "sha256_after": "85027a18f4dfbb3cb9dd8929b9997757c2f26bd001d5c9fba7d8b5ea32ea4154",
+        "objects": 28,
+        "started_utc": "2026-12-03T11:33:56.983184+00:00",
+        "ended_utc": "2026-12-03T11:34:02.820214+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      }
+    ],
+    "control_package": {
+      "name": "META_BOM_PRIVATE_MOON_20261203_INDEX.zip",
+      "size": 373708,
+      "sha256_before": "87cb478a36455da7823092ac5691b4df2a66da792c3b7dac8c78369331719ab0",
+      "sha256_after": "87cb478a36455da7823092ac5691b4df2a66da792c3b7dac8c78369331719ab0",
+      "crc_sha_physical_extraction": "PASS"
+    },
+    "status": "INTEGRITY_VERIFIED"
+  },
+  "operator_research_storage": {
+    "started_utc": "2026-12-03T11:30:35.057042+00:00",
+    "ended_utc": "2026-12-03T11:30:43.908771+00:00",
+    "files_indexed": 1032,
+    "source_bytes": 71868507,
+    "unique_hashes": 931,
+    "unique_physically_copied_objects": 919,
+    "unique_bytes_physically_copied": 67022228,
+    "files_linked_to_verified_public_assets": 1,
+    "source_only_restricted": 11,
+    "unreadable_sources": 0,
+    "families": {
+      "zachowane obserwacje modelu": {
+        "source_files": 3,
+        "source_bytes": 32430
+      },
+      "kontrola uprawnienia do prowizji": {
+        "source_files": 10,
+        "source_bytes": 21121
+      },
+      "próby przenoszenia stanowiska": {
+        "source_files": 215,
+        "source_bytes": 9111648
+      },
+      "katalog i weryfikacja QHMS": {
+        "source_files": 782,
+        "source_bytes": 62611993
+      },
+      "druga wersja kontroli prowizji": {
+        "source_files": 12,
+        "source_bytes": 38855
+      },
+      "przenośny punkt kontrolny świadka": {
+        "source_files": 10,
+        "source_bytes": 52460
+      },
+      "notatki pomocnicze z prób modelu": {
+        "source_files": 0,
+        "source_bytes": 0
+      }
+    },
+    "volumes": [
+      {
+        "name": "META_BOM_MOON_RUNS_20261203_001.zip",
+        "package_id": "MOON-RUNS-20261203-001",
+        "size": 67311966,
+        "sha256_before": "8dce556721719237d793f9dfbe37352e047113f5aa7cd2e1eeeb353f7caaf3db",
+        "sha256_after": "8dce556721719237d793f9dfbe37352e047113f5aa7cd2e1eeeb353f7caaf3db",
+        "objects": 919,
+        "started_utc": "2026-12-03T11:30:41.315496+00:00",
+        "ended_utc": "2026-12-03T11:30:43.863380+00:00",
+        "crc_sha_physical_extraction": "PASS",
+        "status": "INTEGRITY_VERIFIED"
+      }
+    ],
+    "control_package": {
+      "name": "META_BOM_PRIVATE_MOON_RUNS_20261203_INDEX.zip",
+      "size": 59310,
+      "sha256_before": "0bc97ef62fa49dd9fd53ef252d12177d724551259db3d18fed8d042af814edab",
+      "sha256_after": "0bc97ef62fa49dd9fd53ef252d12177d724551259db3d18fed8d042af814edab",
+      "crc_sha_physical_extraction": "PASS"
+    },
+    "status": "INTEGRITY_VERIFIED"
+  },
+  "first_private_archive": {
+    "name": "META_BOM_PRIVATE_20261203_v1.zip",
+    "size": 12357828,
+    "source": "validated private consolidation staging",
+    "destination": "owner-only Windows MOON project workspace",
+    "verified_at": "2026-12-03T11:06:30.6851527Z",
+    "sha256_before": "b8e2c81f250c50114393be70d7f4376398b95a6594cba8f6be5612b20e97245e",
+    "sha256_after": "b8e2c81f250c50114393be70d7f4376398b95a6594cba8f6be5612b20e97245e",
+    "status": "INTEGRITY_VERIFIED"
+  }
+}
