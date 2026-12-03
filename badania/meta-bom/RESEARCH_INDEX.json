@@ -8,5 +8,17 @@
       "release": "https://github.com/DonkeyJJLove/writeups/releases/tag/meta-bom-20261203-v1",
       "manifest": "stages/20261203/MANIFEST.json"
     }
+  ],
+  "catalog": "README.md",
+  "illustrated_packages": "../../artykuły/meta-bom-pakiety-20261203/README.md",
+  "publications": "PUBLIKACJE.json",
+  "handoff": "RAPORT_DLA_PROMPTU_23.md",
+  "validations": [
+    {
+      "id": "M7-ANCHOR-20261203",
+      "path": "walidacje/20261203-m7/README.md",
+      "tested_sources": "walidacje/20261203-m7/WYNIKI.json",
+      "named_runs": "walidacje/20261203-m7/METODY-TESTOW.json"
+    }
   ]
 }

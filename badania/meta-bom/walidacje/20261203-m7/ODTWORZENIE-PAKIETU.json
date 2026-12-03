@@ -1,0 +1,15 @@
+{
+  "package_id": "PKG-M7-ANCHOR-20261203",
+  "file": "pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip",
+  "sha256": "9a4a1e28ba6f1ca3de8af4e17015253a199abca32aa5260c891c2fee3ba3f0ba",
+  "bytes": 94298,
+  "members": 38,
+  "source_references": 30,
+  "unique_source_blobs": 19,
+  "reproduction": "PASS",
+  "zip_crc": "PASS",
+  "method": "unpacked into an empty directory, all member SHA256 and names checked, actual isolated source replay",
+  "new_regressions_passed": 13,
+  "baseline_fee_classifications_reproduced": 5,
+  "checked_utc": "2026-12-03T13:21:46.320903+00:00"
+}

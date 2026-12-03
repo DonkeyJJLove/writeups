@@ -4,6 +4,10 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+## Dwanaście pakietów badań Meta-BOM
+
+[Ilustrowane artykuły i odsyłacze do każdego ZIP](./meta-bom-pakiety-20261203/) · [Koncepcja procesu i każde doświadczenie](../badania/meta-bom/).
+
 ## Od trzech zgodnych luster do jednego zapisu w księdze
 
 Jak wynik MIR-CYC doprowadził do sprawdzania generacji mandatu i podpisu prowizji przy księgowaniu. [Artykuł, grafy i wykresy](./m7-od-luster-do-ksiegi/) · [Dane z obu systemów](../badania/meta-bom/walidacje/20261203-m7/).

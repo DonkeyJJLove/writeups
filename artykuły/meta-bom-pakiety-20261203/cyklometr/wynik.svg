@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="290.16pt" viewBox="0 0 792 290.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Naruszenie uprawnienia lub limitu w czterech wariantach</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Naruszenie uprawnienia lub limitu w czterech wariantach</dc:title>
+    <dc:description>Liczba przypadków wskazanych przez odczyt sprzętowy. Po 72 przypadki w każdym wariancie.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 290.16
+L 792 290.16
+L 792 0
+L 0 0
+z
+" style="fill: #faf9f4"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 277.2 255.6
+L 712.8 255.6
+L 712.8 70.56
+L 277.2 70.56
+z
+" style="fill: #faf9f4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 277.2 88.6014
+L 634.24918 88.6014
+L 634.24918 108.0306
+L 277.2 108.0306
+z
+" clip-path="url(#paebda45692)" style="fill: #087264"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 277.2 134.8614
+L 481.228103 134.8614
+L 481.228103 154.2906
+L 277.2 154.2906
+z
+" clip-path="url(#paebda45692)" style="fill: #315e86"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 277.2 181.1214
+L 481.228103 181.1214
+L 481.228103 200.5506
+L 277.2 200.5506
+z
+" clip-path="url(#paebda45692)" style="fill: #a54827"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 277.2 227.3814
+L 328.207026 227.3814
+L 328.207026 246.8106
+L 277.2 246.8106
+z
+" clip-path="url(#paebda45692)" style="fill: #59746d"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="102.30518" transform="rotate(-0 273.7 102.30518)">R</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="148.56518" transform="rotate(-0 273.7 148.56518)">H</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9"/>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="194.82518" transform="rotate(-0 273.7 194.82518)">HC</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10"/>
+     <g id="text_4">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="241.08518" transform="rotate(-0 273.7 241.08518)">J</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 277.2 255.6
+L 277.2 70.56
+" clip-path="url(#paebda45692)" style="fill: none; stroke: #dce4df; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="643.17541" y="101.62725" transform="rotate(-0 643.17541 101.62725)">42</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="490.154333" y="147.88725" transform="rotate(-0 490.154333 147.88725)">24</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="490.154333" y="194.14725" transform="rotate(-0 490.154333 194.14725)">24</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="337.133255" y="240.40725" transform="rotate(-0 337.133255 240.40725)">6</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="27.72" y="30.957187" transform="rotate(-0 27.72 30.957187)">Naruszenie uprawnienia lub limitu w czterech wariantach</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #47616a" x="27.72" y="54.878281" transform="rotate(-0 27.72 54.878281)">Liczba przypadków wskazanych przez odczyt sprzętowy. Po 72 przypadki w każdym wariancie.</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #47616a" x="27.72" y="279.397969" transform="rotate(-0 27.72 279.397969)">CYC-GPU · hardware_summary.json · arms.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paebda45692">
+   <rect x="277.2" y="70.56" width="435.6" height="185.04"/>
+  </clipPath>
+ </defs>
+</svg>

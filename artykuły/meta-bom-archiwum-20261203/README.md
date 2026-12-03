@@ -1,5 +1,12 @@
 # Co zostaje z eksperymentu, gdy obserwator sam zmienia wynik?
 
+**[Ilustrowane artykuły dla każdego z dwunastu pakietów](../meta-bom-pakiety-20261203/)** · [Formalizacja badań i spis prób](../../badania/meta-bom/).
+
+Pakiet zbiorczy pozwala wybrać doświadczenie i odtworzyć pierwotne nazwy z obiektów zapisanych pod SHA-256. Zarejestrowano 153 pozycje źródłowe i 147 różnych skrótów. Przy weryfikacji trzeba odróżnić odzyskanie identycznych bajtów od ponownego wykonania programu. Poniższa ilustracja pokazuje status wszystkich 70 pozycji wydania w przyjętym zakresie. Późniejsze testy księgi i prowizji mają [własny artykuł i pokwitowania](../m7-od-luster-do-ksiegi/).
+
+![Siedemdziesiąt zapisów archiwum. Odtworzone 24, częściowo odtworzone 3, ponownie przeliczony 1, zachowane bez wykonania 42.](wynik.svg)
+
+
 W pierwszym doświadczeniu znamy każdą z 1344 par złożonych z operatora i stanu początkowego. Po pięciu pełnych obserwacjach potrafimy je rozdzielić na 764 klasy. Dwie różne pary mogą pozostawić ten sam ślad. Przy projektowaniu kontroli znaczenie ma wtedy to, czy obie prowadzą do tej samej decyzji o działaniu. Pełny wynik enumeracji został ponownie uzyskany z kodu. [C01](../../badania/meta-bom/stages/20261203/experiments/MIR-I/)
 
 W modelu cyklometru trzy zgodne obserwacje mogą odziedziczyć jeden nieaktualny stan. Zmieniając nazwy elementów, można zachować relacje pomiędzy odbiciami i wciąż odnosić je do niewłaściwego obiektu. Gdy układ miał świeżą, niezależną kotwicę, we wszystkich 216 wariantach głosowanie wydało błędną zgodę, a bramka odmówiła. W osobnej kontroli fałszywa kotwica podawała aktualną epokę. Wszystkie 216 błędnych zgód przeszło także przez bramkę. To ograniczenie dotyczy źródła wiedzy, na którym oparto decyzję. [C02 i C03](../../badania/meta-bom/stages/20261203/experiments/MIR-CYC/)

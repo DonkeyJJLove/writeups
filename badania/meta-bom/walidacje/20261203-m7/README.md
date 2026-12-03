@@ -14,6 +14,8 @@ W silniku transakcyjnym wykorzystaliśmy istniejący profil z osobno przypisanym
 
 Pierwszy przebieg na Linuksie zatrzymał osiem testów przy zbyt małej ilości wolnego miejsca w katalogu tymczasowym. Ten sam objaw wystąpił w poprzedniej rewizji. Po wskazaniu woluminu spełniającego wymagany próg 12 GiB wszystkie 139 testów przeszło. Wyniki w tabeli dotyczą testów oprogramowania w izolowanych księgach. Prawdziwość danych podanych przez poprawnie skonfigurowane źródło pozostaje założeniem. Osobnych badań wymagają przejęcie klucza wystawcy oraz przywrócenie całej infrastruktury do starszego, wewnętrznie zgodnego stanu.
 
+![Wycofanie pierwszego wpisu po odmowie prowizji i odczyt po transakcji](../../../../artykuły/m7-od-luster-do-ksiegi/figury/03-atomowosc-ksiegowania.svg)
+
 ## Odtworzenie
 
 Pobierz dokładne rewizje podane w wynikach. W repozytorium transakcyjnym zainstaluj zależności z pliku `transakcje/requirements.txt`. Uruchom zestawy z katalogów wskazanych w rejestrze. Dla pełnego zestawu transakcyjnego ustaw katalog tymczasowy na woluminie z co najmniej 12 GiB wolnego miejsca oraz zapasem na dane próby. Przeliczenie historycznych kampanii wielkoskalowych pozostaje odrębnym doświadczeniem.
@@ -25,3 +27,26 @@ Pobierz dokładne rewizje podane w wynikach. W repozytorium transakcyjnym zainst
 Po aktualizacji obu repozytoriów na Windows MOON bezpośrednio z kopii roboczych przeszły pełne zestawy księgi (20/20), transakcji (139/139) i portalu (41/41). Odrębne powtórzenie na Linuksie przeciwko starej i nowej rewizji zapisało wynik każdej z pięciu metod testujących prowizję. [Odczyt rewizji i pełny przebieg Windows](MOON-kopie-robocze.json) · [Wyniki każdej metody na dwóch rewizjach](KONTROLE-POROWNAWCZE.json).
 
 [Od trzech zgodnych luster do jednego zapisu w księdze. Artykuł, grafy i wykresy](../../../../artykuły/m7-od-luster-do-ksiegi/)
+
+## Osobne writeupy prób M7
+
+[Centralna koncepcja i formalizacja](../../README.md) · [Rejestr dowodowy](../../PUBLIKACJE.json) · [Pełny imienny wykaz 200 metod](METODY-TESTOW.json).
+
+- [Niezgodna polityka lub źródło](proby/ksiega-enrollment-matches-independent-owner-profile-and-rolls-back.md)
+- [Oczekujący mandat w starej bazie](proby/ksiega-historical-pending-mandate-requires-fresh-enrollment.md)
+- [Przywrócenie starego schematu przy otwartym połączeniu](proby/ksiega-open-writer-detects-restore-of-pre-migration-schema.md)
+- [Współdzielona baza w pamięci](proby/ksiega-open-writer-needs-initialized-shared-memory.md)
+- [Powrót A → B → A](proby/ksiega-owner-anchor-rotation-back-requires-new-grant.md)
+- [Ponowienie po zaksięgowaniu](proby/ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment.md)
+- [Rotacja źródła w tej samej epoce](proby/ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write.md)
+- [Obca baza o zgodnym numerze wersji](proby/ksiega-unrelated-resource-cannot-supply-a-writer.md)
+- [Właściwy wystawca i aktualna epoka](proby/prowizja-current-mandate-requires-matching-issuer-and-epoch.md)
+- [Wycofanie pierwszego wpisu po odmowie prowizji](proby/prowizja-fee-verification-failure-rolls-back-first-posting.md)
+- [Obcy podpis podczas decyzji o zapisie](proby/prowizja-negative-verification-at-posting-holds-both-balances-unchanged.md)
+- [Podpis sprawdzony przy księgowaniu](proby/prowizja-posting-rechecks-the-enrolled-authority-and-exact-case.md)
+- [Weryfikator w ograniczonym połączeniu](proby/prowizja-scoped-writer-registers-the-same-signature-verifier.md)
+- [Osiem testów i próg wolnego miejsca](proby/prog-dysku.md)
+
+## Pakiet do niezależnego odtworzenia
+
+[Pobierz ZIP z kodem, wynikami i surowymi logami](pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip) · [Odbiór po rozpakowaniu, rozmiar i SHA-256](ODTWORZENIE-PAKIETU.json). W pustym katalogu odtworzono 13 nowych regresji i pięć klasyfikacji wersji bazowej.

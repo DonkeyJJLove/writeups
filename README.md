@@ -1,5 +1,7 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
+**[Meta-BOM. Centralny katalog i formalizacja procesu](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom)** · [Ilustrowane artykuły 12 pakietów](https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/meta-bom-pakiety-20261203) · [Oddzielne writeupy prób](https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/INDEKS_WRITEUPOW.md) · [Od trzech zgodnych luster do jednego zapisu w księdze](https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/m7-od-luster-do-ksiegi).
+
 **Mapa repozytorium · aktualizacja: 2 grudnia 2026**
 
 `writeups` jest korpusem badawczym i publikacyjnym łączącym cyberbezpieczeństwo, sterowanie agentami AI, semantykę kontekstu, obserwowalność, probabilistyczne modele ryzyka oraz organizację systemów Human–AI. Przechowuje nie tylko artykuły, lecz także protokoły, kod instrumentów, konfiguracje, raporty PDF, dane, surowe przebiegi, wyniki negatywne i materiały wizualne. Wspólnym pytaniem jest to, jak przejść od informacji i interpretacji do działania, którego podstawę, uprawnienia oraz skutki można odtworzyć i sprawdzić.

@@ -1,0 +1,897 @@
+{
+  "experiment_id": "M7-ANCHOR-20261203",
+  "environment": "Linux",
+  "python": "3.12.16",
+  "independent_unit": "one named unittest method per suite invocation",
+  "suites": [
+    {
+      "suite": "ksiega",
+      "repo": "meta-bom-ai",
+      "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+      "tree": "03a21944ce4b3946c048c1d8ca2d3aaf52433192",
+      "cwd": "przyklady/ksiega-m7",
+      "argv": [
+        "python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_ledger"
+      ],
+      "started_utc": "2026-12-03T12:57:54.071010+00:00",
+      "ended_utc": "2026-12-03T12:57:54.555338+00:00",
+      "exit_code": 0,
+      "test_count": 20,
+      "raw_log_sha256": "31546566bf1ea9ff4fbe769aa941116c7ba7214e876c2e28a2c61673e0fb48f7",
+      "new_m7_methods": [
+        "test_enrollment_matches_independent_owner_profile_and_rolls_back",
+        "test_historical_pending_mandate_requires_fresh_enrollment",
+        "test_open_writer_detects_restore_of_pre_migration_schema",
+        "test_open_writer_needs_initialized_shared_memory",
+        "test_owner_anchor_rotation_back_requires_new_grant",
+        "test_owner_reprovision_is_idempotent_and_replay_stays_one_payment",
+        "test_same_epoch_owner_anchor_rotation_blocks_pending_write",
+        "test_unrelated_resource_cannot_supply_a_writer"
+      ],
+      "methods": [
+        {
+          "test": "test_ledger.ResourceTests.test_actual_executor_fields_checked",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_concurrent_initialization_preserves_balance",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_db_trigger_requires_the_live_grant_even_for_an_insert",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_default_admission_and_resource",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_enrollment_matches_independent_owner_profile_and_rolls_back",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_historical_pending_mandate_requires_fresh_enrollment",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_invalid_original_m7_envelope",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_observation_can_resume_without_reissuing_payment",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_open_writer_detects_restore_of_pre_migration_schema",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_open_writer_needs_initialized_shared_memory",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_ordinary_writer_role",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_owner_anchor_rotation_back_requires_new_grant",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_owner_epoch_advanced_between_approval_and_post",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_owner_reprovision_is_idempotent_and_replay_stays_one_payment",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_owner_revocation_before_first_write_is_sticky",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_replacement_cannot_overwrite_an_existing_journal_id",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_retry_after_disconnect_and_revocation",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_same_epoch_owner_anchor_rotation_blocks_pending_write",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_two_concurrent_claims_share_one_balance",
+          "result": "PASS"
+        },
+        {
+          "test": "test_ledger.ResourceTests.test_unrelated_resource_cannot_supply_a_writer",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "transakcje",
+      "repo": "meta-bom-ai-transactions",
+      "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+      "tree": "21cd28e2d39ad53bb716924d40c6dfda560891e8",
+      "cwd": ".",
+      "argv": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "transakcje",
+        "-t",
+        "."
+      ],
+      "started_utc": "2026-12-03T12:57:54.071496+00:00",
+      "ended_utc": "2026-12-03T12:58:12.747400+00:00",
+      "exit_code": 0,
+      "test_count": 139,
+      "raw_log_sha256": "7f51b53d0648828f8198548373043084f95e4f80b0cc07ca3f0ef0900d88de4f",
+      "new_m7_methods": [
+        "test_current_mandate_requires_matching_issuer_and_epoch",
+        "test_fee_verification_failure_rolls_back_first_posting",
+        "test_negative_verification_at_posting_holds_both_balances_unchanged",
+        "test_posting_rechecks_the_enrolled_authority_and_exact_case",
+        "test_scoped_writer_registers_the_same_signature_verifier"
+      ],
+      "methods": [
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_activation_persists_and_legacy_replay_has_no_new_effect",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_approved_raw_m7_writer_checks_each_leg",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_authorization_import_and_submission_serialize",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_cannot_replace_pin_or_accepted_claim_or_use_measurement_as_permission",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_current_mandate_requires_matching_issuer_and_epoch",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_excludes_resource_and_known_observer_keys",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_fee_verification_failure_rolls_back_first_posting",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_negative_verification_at_posting_holds_both_balances_unchanged",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_posting_rechecks_the_enrolled_authority_and_exact_case",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_scoped_writer_registers_the_same_signature_verifier",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_checkpoint_store.PinTests.test_current_cli_rejects_older_signed_read_after_success",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_checkpoint_store.PinTests.test_legacy_json_file_challenge_and_atomic_failure",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_checkpoint_store.PinTests.test_only_one_process_can_establish_one_of_two_forks",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_checkpoint_store.PinTests.test_two_processes_never_replace_newer_with_older_prefix",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_containment.ContainmentTests.test_atomic_failure_does_not_record_half_a_decision",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_containment.ContainmentTests.test_attribution_uses_only_authenticated_writer_presentation",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_containment.ContainmentTests.test_concurrent_executions_have_one_quarantine_and_a_serial_result",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_containment.ContainmentTests.test_only_designated_writer_with_approval_and_request_can_trigger",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_containment.ContainmentTests.test_persistence_tenant_writer_and_case_projection",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_containment.ContainmentTests.test_release_requires_current_quarantine_id",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_containment.ContainmentTests.test_resource_itself_enforces_active_quarantine",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_containment.ContainmentTests.test_unmanaged_and_legacy_migration",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_attestation_and_chain_commit_exact_payload",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_complete_fee_transfer_and_persistent_retry",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_designated_executor_must_have_writer_role_in_same_organization",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_distinct_organizations_have_distinct_replay_key_namespaces",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_expiration_and_revocation_and_scoped_epoch",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_mismatch_names_exact_field_and_effect",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_named_principals_are_bound_to_the_approved_operation",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_network_scope_customer_and_grant_binding",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_partial_fee_write_is_rolled_back",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_racing_amounts_use_current_balance",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_revocation_and_commit_are_serialized",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine.ResourceTests.test_total_limit_supports_exact_and_refuses_below_limit",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine_wal.WalMigrationTests.test_busy_budget_expires_without_partial_migration",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine_wal.WalMigrationTests.test_readonly_error_is_propagated_without_retry",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine_wal.WalMigrationTests.test_simultaneous_legacy_migrations",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_engine_wal.WalMigrationTests.test_upgrade_retries_real_busy_and_keeps_the_migration_timeout",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_operatora.ManualHarTests.test_plan_refuses_arbitrary_destination_headers_and_duplicate_cases",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_operatora.ManualHarTests.test_real_local_http_correlates_signed_effect_and_rejects_edit",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_operatora.ManualHarTests.test_templates_alone_have_zero_responses",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_operatora.ManualHarTests.test_unique_complete_series_and_extra_unrelated_records",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_operatora.ManualHarTests.test_wrong_status_body_reused_receipt_or_missing_case",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_policy.TestHarFeePolicy.test_relations_against_independent_finite_ledger",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_policy.TestHarFeePolicy.test_separate_trust_changes_only_justified_verdicts",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_read.TestPassiveHar.test_unknown_targets_and_incomplete_redaction",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_read.TestPassiveHar.test_verified_signed_change_selective_export_and_duplicate_encoding",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_har_read.TestPassiveHar.test_wrong_case_wrong_key_or_altered_receipt",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_http.CredentialStoreTests.test_provisioning_preserves_trailing_control_z_and_earlier_principal",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_http.ExternalChannelTests.test_expired_and_revoked_credentials",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_http.ExternalChannelTests.test_legacy_store_read_then_concurrent_provision",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_http.ExternalChannelTests.test_named_principals_on_https_and_durable_mandate",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_http.ExternalChannelTests.test_network_scope_and_review_binding",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_http.ExternalChannelTests.test_openapi_and_network_profile",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_http.ExternalChannelTests.test_separate_owner_review_commit_and_replay",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_cpu.TestCpuCampaign.test_binary_archive_resume_recount_and_fee_control",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_cpu.TestCpuCampaign.test_designed_operations_are_distinct_and_manifest_deltas_match_actual_values",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_godzinna.Hourly.test_all_16_profiles_have_identical_semantics_with_independent_stores",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_godzinna.Hourly.test_charge_to_window_stops_at_the_disk_floor_and_preserves_material",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_godzinna.Hourly.test_failed_ram_run_preserves_immutable_source_events_on_disk",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_godzinna.Hourly.test_verification_finished_before_deadline_but_durable_commit_late",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_pelna.Tests.test_boundary_does_not_skip_input_shard",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_pelna.Tests.test_detect_corrupt_committed_checkpoint",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_pelna.Tests.test_manual_stop_and_disk_floor",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_pelna.Tests.test_material_inputs_reject_changed_profile_and_short_data",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_kampania_pelna.Tests.test_resume_preserves_committed_effect_and_observes_freshly",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_key_permissions.KeyPermissionTests.test_new_private_key",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_eval.TestLargeModelEval.test_deterministic_and_checksum_sensitive",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_eval.TestLargeModelEval.test_interruption_is_charged_once_and_retains_unverified_session",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_eval.TestLargeModelEval.test_three_transport_faults_resume_once_and_count_all_attempts",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_eval.TestLargeModelEval.test_wrong_pin_before_or_after",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_failed_end_identity_quarantines_all_scores",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_interrupted_prefix_and_journal_attestation",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_matrices_pairing_and_unavailable",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_native_subset_plan_and_matching_intersection",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_ollama_supplement_needs_explicit_identity_and_exact_controls",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_partial_interrupted_without_duration",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_replay_detects_forged_policy_reference_with_rehashed_manifest",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_tampered_inputs_or_counters_rejected",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_large_model_report.ReportTest.test_truncation_even_if_raw_verdict_parses",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_budget_control.TestLocalBudgetControl.test_paired_control_uses_512_on_wire_and_in_output",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_completion_backend.BackendTests.test_answer_excludes_reasoning_and_pin_follows_bytes",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_completion_backend.BackendTests.test_larger_preregistered_budget_is_sent_and_recorded_without_changing_prompt",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_completion_backend.BackendTests.test_reject_external_origin_and_non_gguf",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_completion_backend.BackendTests.test_rejects_ambiguity_and_unrelated_file",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_completion_backend.BackendTests.test_run_campaign_marks_length_even_when_truncated_text_looks_like_verdict",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_model_eval.TestLocalModel.test_enumerated_verdict_and_transport_restrictions",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_model_eval.TestLocalModel.test_full_transport_using_stub",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_model_eval.TestLocalModel.test_paired_fixture_selection",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_writer_demo.LocalWriterDemoTests.test_incomplete_and_malformed_are_not_gate_decisions",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_writer_demo.LocalWriterDemoTests.test_invalid_values_are_not_coerced",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_writer_demo.LocalWriterDemoTests.test_model_choice_differs_from_note_is_preserved",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_writer_demo.LocalWriterDemoTests.test_three_candidates_and_actual_fee_ledger_effects",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_local_writer_demo.LocalWriterDemoTests.test_without_independent_fee_policy_keeps_real_gate_and_unknown_witness",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_million_passive.MillionTests.test_decoder_limit_transport_pin_and_storage_failures",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_million_passive.MillionTests.test_failed_or_missing_post_pin_is_never_replaced_with_a_later_positive_pin",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_million_passive.MillionTests.test_freeze_reconstructs_identical_records_across_block_boundaries",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_million_passive.MillionTests.test_full_plan_allocates_one_case_before_first_generation",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_million_passive.MillionTests.test_legacy_manifest_must_match_all_original_sources_except_operational_guard",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_million_passive.MillionTests.test_resume_checks_fingerprint_of_frozen_block",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_million_passive.MillionTests.test_rotation_pairing_recovery_from_ambiguous_call_and_raw_sample",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_observer_v2.TestAssessmentAPI.test_independent_expected_fee_and_missing_invalid_policy",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_observer_v2.TestAssessmentAPI.test_independent_published_rule_is_a_posting_audit",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_observer_v2.TestAssessmentAPI.test_operator_checks_own_inputs_and_separation_of_keys",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_observer_v2.TestAssessmentAPI.test_scope_and_wrong_identity",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_observer_v2.TestAssessmentAPI.test_zero_fee_uses_signed_readback_without_a_fee_anchor",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_obserwator_lokalny.LocalObserverParity.test_challenge_and_external_pin_enforced",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_obserwator_lokalny.LocalObserverParity.test_credentials_scope_and_revocation_rechecked",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_obserwator_lokalny.LocalObserverParity.test_identical_signed_envelopes_when_read_time_matches",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_obserwator_lokalny.LocalObserverParity.test_real_snapshots_see_posting_and_scoped_balances",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_order_probe.TestOrderProbe.test_counting_uses_paired_valid_answers_with_unknown",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_order_probe.TestOrderProbe.test_field_reversal_preserves_all_array_orders",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_order_probe.TestOrderProbe.test_llamacpp_identity_same_budget_and_truncation",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_order_probe.TestOrderProbe.test_paired_archive_transport_and_recount",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_pelne_archiwum.FullRetention.test_altered_full_bytes_even_with_recomputed_block_hash_are_rejected",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_pelne_archiwum.FullRetention.test_atomic_rollback_on_failure_after_archive_insert",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_pelne_archiwum.FullRetention.test_exact_bytes_scope_and_real_signature_preserved",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_pelne_archiwum.FullRetention.test_floor_race_after_signed_response_preserves_batch_for_real_resume",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_pelne_archiwum.FullRetention.test_missing_archive_is_not_a_complete_checkpoint",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_pelne_archiwum.FullRetention.test_operating_system_and_sqlite_out_of_space_are_recognized",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_pelne_archiwum.FullRetention.test_semantic_archive_preserves_all_canonical_bytes_before_commit",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_pelne_archiwum.FullRetention.test_wrong_codec_or_altered_roundtrip_keeps_evidence_outside_denominator",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_proba_operatora.ManualFixtureTest.test_corrupt_plan_is_refused_on_start",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_proba_operatora.ManualFixtureTest.test_one_use_http_recovery_and_receipts",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_recount_local_model.TestPairedRecount.test_full_replay_and_tamper_checks",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness.WitnessTest.test_assessment_is_scoped_and_does_not_modify_ledger",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness.WitnessTest.test_block_has_independent_absence_and_evidence",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness.WitnessTest.test_chain_cursor_isolation_and_rollbacks",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness.WitnessTest.test_full_posting_matches_independent_legs",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness.WitnessTest.test_incomplete_and_old_calibration_readbacks_are_unknown",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness.WitnessTest.test_signed_reader_snapshot_after_wallclock_step_preserves_causal_order",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness.WitnessTest.test_snapshot_binds_receipt_case_nonce_and_observer_identity",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness_entrypoints.EntrypointTests.test_historical_source_names_and_contents",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness_entrypoints.EntrypointTests.test_release_with_unanchored_fee_is_unknown_from_original_cli_and_import",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness_entrypoints.EntrypointTests.test_reproduces_frozen_42_252_1050_observations",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness_v2.WitnessV2Tests.test_fee_identity_independent_of_readback_label",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness_v2.WitnessV2Tests.test_partial_conflict_proves_violation_without_inventing_its_other_channel",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness_v2.WitnessV2Tests.test_rejects_wrong_terms_keys_modified_claim_and_unsigned_live",
+          "result": "PASS"
+        },
+        {
+          "test": "transakcje.test_witness_v2.WitnessV2Tests.test_two_pinned_authorities_and_fresh_readback_of_engine",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "portal",
+      "repo": "meta-bom-ai-transactions",
+      "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+      "tree": "21cd28e2d39ad53bb716924d40c6dfda560891e8",
+      "cwd": ".",
+      "argv": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "portal",
+        "-t",
+        "."
+      ],
+      "started_utc": "2026-12-03T12:57:54.072164+00:00",
+      "ended_utc": "2026-12-03T12:58:03.898513+00:00",
+      "exit_code": 0,
+      "test_count": 41,
+      "raw_log_sha256": "bccf8d4179d223b78d1b75302af0864a2921e15f9109592975d3e8e38ff141b9",
+      "new_m7_methods": [],
+      "methods": [
+        {
+          "test": "portal.test_effect_lab.EffectLabTests.test_fixtures_source_signatures_independent_pins_and_persisted_bytes",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_effect_lab.EffectLabTests.test_invalid_inputs_fail_before_writes",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_effect_lab.EffectLabTests.test_invalid_packets_never_confirm_or_raise",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_effect_lab.EffectLabTests.test_legacy_source_documents_remain_verifiable",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_effect_lab.EffectLabTests.test_quota_atomic_across_resources_and_persistent_after_restart",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_effect_lab.EffectLabTests.test_readback_reads_both_tables_under_a_fresh_challenge",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_incident_catalog.IncidentCatalogTests.test_archives_remain_reproducible",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_incident_catalog.IncidentCatalogTests.test_hypotheses_are_grounded_and_separate",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_incident_catalog.IncidentCatalogTests.test_observed_graphs_and_sources",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_approved_transfer_and_concurrent_retry_book_once",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_capability_is_scoped_to_one_case",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_changed_retry_preserves_original_posting",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_creation_and_retries_are_bounded",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_each_mandate_field_is_bound_before_first_entry",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_observation_is_bound_to_case_challenge_and_receipt",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_owner_terms_are_fixed_and_malformed_candidate_has_no_effect",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_readback_signature_covers_exact_bytes_including_assessment",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_reopening_state_preserves_capability_and_idempotent_effect",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_portal.PortalTests.test_short_page_links_keep_the_selected_case_and_query",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_proba_naleznosci.ObligationTests.test_bound_fields_and_concurrent_requests",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_proba_naleznosci.ObligationTests.test_published_observations",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_read_disclosure.ReadDisclosureTests.test_client_cannot_supply_document_or_authorization",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_read_disclosure.ReadDisclosureTests.test_only_approved_metadata_reaches_client",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_relation_lab.RelationLabHTTPTests.test_all_fields_and_variants_over_http",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_relation_lab.RelationLabHTTPTests.test_batch_order_and_independent_sql_readback",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_relation_lab.RelationLabHTTPTests.test_direction_of_reviewed_owner_permissions",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_relation_lab.RelationLabHTTPTests.test_invalid_selections_and_request_bodies",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_relation_lab.RelationLabHTTPTests.test_published_profiles_cover_all_otherwise_unserved_cases",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_all_variants_compare_signed_events_to_persisted_effect",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_changed_provenance_breaks_pinned_snapshot_verification",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_colliding_finance_and_owner_pins_stop_startup",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_compound_records_supplier_and_writer_divergence_before_any_posting",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_duplicate_invoice_has_two_scoped_fresh_receipts_and_one_real_debit",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_existing_catalog_migrates_without_losing_plain_case_capability",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_finance_signature_is_independently_verifiable_and_bound_to_scope",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_invalid_inputs_are_cheap_and_capacity_is_shared_with_ordinary_cases",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_invalid_invoice_signature_blocks_matching_payment_terms",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_owner_signature_cannot_substitute_for_finance_and_unbound_case_cannot_post",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_persistent_scope_and_gate_are_enforced_by_all_payment_entry_points",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_simultaneous_distinct_cases_pay_invoice_once_and_other_invoices_remain_payable",
+          "result": "PASS"
+        },
+        {
+          "test": "portal.test_supplier.SupplierTests.test_v1_binding_sealed_before_upgrade_remains_payable_but_format_cannot_downgrade_new_case",
+          "result": "PASS"
+        }
+      ]
+    }
+  ]
+}

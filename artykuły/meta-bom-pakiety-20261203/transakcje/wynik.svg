@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="255.6pt" viewBox="0 0 792 255.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Co stało się z dokonanymi niedozwolonymi zapisami?</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Co stało się z dokonanymi niedozwolonymi zapisami?</dc:title>
+    <dc:description>Jednostka to dokonany niedozwolony zapis. Mianownik obu kategorii wynosi 161 500.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 255.6
+L 792 255.6
+L 792 0
+L 0 0
+z
+" style="fill: #faf9f4"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 277.2 221.04
+L 712.8 221.04
+L 712.8 70.56
+L 277.2 70.56
+z
+" style="fill: #faf9f4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 277.2 99.9036
+L 634.24918 99.9036
+L 634.24918 131.5044
+L 277.2 131.5044
+z
+" clip-path="url(#p14d9ecad69)" style="fill: #087264"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 277.2 175.1436
+L 614.891092 175.1436
+L 614.891092 206.7444
+L 277.2 206.7444
+z
+" clip-path="url(#p14d9ecad69)" style="fill: #315e86"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="119.69318" transform="rotate(-0 273.7 119.69318)">Wykryte po zapisie</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="194.93318" transform="rotate(-0 273.7 194.93318)">Nierozpoznane w oknie audytu</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path d="M 277.2 221.04
+L 277.2 70.56
+" clip-path="url(#p14d9ecad69)" style="fill: none; stroke: #dce4df; stroke-linecap: square"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="643.17541" y="119.01525" transform="rotate(-0 643.17541 119.01525)">83 000</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="623.817322" y="194.25525" transform="rotate(-0 623.817322 194.25525)">78 500</text>
+   </g>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="27.72" y="30.957188" transform="rotate(-0 27.72 30.957188)">Co stało się z dokonanymi niedozwolonymi zapisami?</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #47616a" x="27.72" y="54.438281" transform="rotate(-0 27.72 54.438281)">Jednostka to dokonany niedozwolony zapis. Mianownik obu kategorii wynosi 161 500.</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #47616a" x="27.72" y="245.088281" transform="rotate(-0 27.72 245.088281)">TX-1M · audit-1m.json · overall.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p14d9ecad69">
+   <rect x="277.2" y="70.56" width="435.6" height="150.48"/>
+  </clipPath>
+ </defs>
+</svg>

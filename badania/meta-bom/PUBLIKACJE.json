@@ -1,0 +1,5008 @@
+{
+  "schema": "meta-bom.publications/1",
+  "stage": "20261203 + M7-ANCHOR-20261203",
+  "unit": "archival study or material, software study, or named subcase; rows, permutations and repeats stay in their datasets",
+  "article_packages": [
+    {
+      "id": "LUSTRA",
+      "article": "artykuły/meta-bom-pakiety-20261203/lustra/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+      "zip_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+      "original_records": [
+        "MIR-I",
+        "MIR-II",
+        "MIR-III",
+        "MIR-IV",
+        "MIR-IX",
+        "MIR-V",
+        "MIR-VI",
+        "MIR-VII",
+        "MIR-VIII",
+        "MIR-X",
+        "MIR-XI",
+        "MIR-XII",
+        "MIR-XIII",
+        "MIR-XIV",
+        "MIR-XIX",
+        "MIR-XV",
+        "MIR-XVI",
+        "MIR-XVII",
+        "MIR-XVIII",
+        "MIR-XX",
+        "MIR-XXI",
+        "MIR-XXI-R",
+        "MIR-XXII",
+        "MIR-XXIII",
+        "MIR-XXIV",
+        "ORB-BENCH",
+        "ORB-BIGINT",
+        "ORB-HYBRID",
+        "ORB-MC",
+        "ORB-V10",
+        "ORB-V11",
+        "ORB-V2",
+        "ORB-V4",
+        "ORB-V5",
+        "ORB-V8",
+        "ORB-V9"
+      ]
+    },
+    {
+      "id": "MODEL-LUSTER",
+      "article": "artykuły/meta-bom-pakiety-20261203/model-luster/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_MODEL-LUSTER.zip",
+      "zip_sha256": "3079403ba906e479ee5a83e161c3ec676529384e4f053338372dd57ff52f8933",
+      "original_records": [
+        "MIR-CYC"
+      ]
+    },
+    {
+      "id": "CYKLOMETR",
+      "article": "artykuły/meta-bom-pakiety-20261203/cyklometr/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_CYKLOMETR.zip",
+      "zip_sha256": "00a3518717fd5d68a03cfc6c7c9061c15470a917c814fde057c7bfc00c0f8a27",
+      "original_records": [
+        "CYC-GPU",
+        "CYC-MSC",
+        "CYC-VALID"
+      ]
+    },
+    {
+      "id": "FINANSE",
+      "article": "artykuły/meta-bom-pakiety-20261203/finanse/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_FINANSE.zip",
+      "zip_sha256": "eed51ed73dd9432f07f8e0dd7c70e80d245af9c267ddff97aeb9c48e24436aa7",
+      "original_records": [
+        "FIN-MUT"
+      ]
+    },
+    {
+      "id": "ILUSTRACJA",
+      "article": "artykuły/meta-bom-pakiety-20261203/ilustracja/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ILUSTRACJA.zip",
+      "zip_sha256": "501aedb8188fcf1b87d9a1f0184263189f34e21e0ea4f292ac27aea3ad957557",
+      "original_records": [
+        "FIG-48"
+      ]
+    },
+    {
+      "id": "SEMANTYKA",
+      "article": "artykuły/meta-bom-pakiety-20261203/semantyka/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip",
+      "zip_sha256": "9b249a885abab710f08a30d59ae1cdfed020a41712fca5d68bfa410d51d5ac05",
+      "original_records": [
+        "SEM-MODELE",
+        "SEM-PROTO",
+        "SEM-RES"
+      ]
+    },
+    {
+      "id": "REPLAY",
+      "article": "artykuły/meta-bom-pakiety-20261203/replay/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_REPLAY.zip",
+      "zip_sha256": "a1b42ca884813aa88a35b296fb060dd1b71504d3dcbe7340bc31feb30f8fe0af",
+      "original_records": [
+        "REL-OFFLINE"
+      ]
+    },
+    {
+      "id": "TRANSAKCJE",
+      "article": "artykuły/meta-bom-pakiety-20261203/transakcje/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip",
+      "zip_sha256": "28733ae7a1c16d743368de765ee14e56f623389ee92ed56c97a7364b02778198",
+      "original_records": [
+        "M7-MOON",
+        "TX-1M",
+        "TX-1M-120",
+        "TX-200M",
+        "TX-2M-AFTER",
+        "TX-2M-BEFORE",
+        "TX-HISTORY",
+        "TX-PAIRS",
+        "TX-STAGING"
+      ]
+    },
+    {
+      "id": "ARTEX",
+      "article": "artykuły/meta-bom-pakiety-20261203/artex/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip",
+      "zip_sha256": "97da894d238e7e1344f22f6c5791346ce5935acb0a8b1d7533df42f07fd41a66",
+      "original_records": [
+        "ART-CHROME",
+        "ART-RECEIPTS",
+        "ART-REPEAT",
+        "M7-1142"
+      ]
+    },
+    {
+      "id": "ROBOT",
+      "article": "artykuły/meta-bom-pakiety-20261203/robot/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip",
+      "zip_sha256": "42bebfe6c8e8214c9b7a47e72efcff095ad5b92cfe9992be1ec5690e08e4138e",
+      "original_records": [
+        "SO-MONITOR",
+        "SO-OBS",
+        "SO-PRECONTACT",
+        "SO-PUBLIC"
+      ]
+    },
+    {
+      "id": "KATALOG",
+      "article": "artykuły/meta-bom-pakiety-20261203/katalog/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_KATALOG.zip",
+      "zip_sha256": "2234cdaff8e6401a78480df756db02ac0b6d4357563341b426b08bf11df9863c",
+      "original_records": [
+        "MSB-MOON",
+        "MSB-R1"
+      ]
+    },
+    {
+      "id": "PROTOKOLY",
+      "article": "artykuły/meta-bom-pakiety-20261203/protokoly/README.md",
+      "zip": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_PROTOKOLY.zip",
+      "zip_sha256": "78a8a279f1b6b9211d0edabd1359d72c5be7ee8285cb5f6b0700c4178a24fd27",
+      "original_records": [
+        "LIC-OWNER",
+        "PROT-MSC",
+        "PROT-SEM",
+        "PROT-SO101",
+        "PROT-TX"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "ART-CHROME",
+      "package": "ARTEX",
+      "kind": "experiment_or_campaign",
+      "title": "Próba z przeglądarką na MOON",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ART-CHROME/WRITEUP.md",
+      "parent": null,
+      "finding": "Publiczny artykuł analizuje cztery odpowiedzi. Zestawia prawidłową płatność ze zmianą odbiorcy i z późniejszą kwarantanną wykonawcy. Zachowany pakiet tej sesji ma ograniczony dostęp.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ART-CHROME-SOURCE",
+      "evidence": [
+        {
+          "path": "artykuły/artex-chrome-moon-2026-11-30/README.md",
+          "sha256": "bec1eefc2fbf002dbd4b22a8d07cec3f06d74bac0c1a10affd7981fe62c63a90",
+          "locator": "Cztery odpowiedzi Chrome",
+          "evidence_id": "E-ART-CHROME-1",
+          "artifact_id": "A-bec1eefc2fbf002dbd4b22a8d07cec3f06d74bac0c1a10affd7981fe62c63a90"
+        },
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/ART-CHROME/manifest.json",
+          "sha256": "09618a393496b241c7a3f05a3a2b0bafd5cfe2ff6067d6f4d9101a88122d1f51",
+          "locator": "status źródła sesji",
+          "evidence_id": "E-ART-CHROME-2",
+          "artifact_id": "A-09618a393496b241c7a3f05a3a2b0bafd5cfe2ff6067d6f4d9101a88122d1f51"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ART-CHROME/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Odpowiedzi Chrome",
+            "4"
+          ],
+          [
+            "Odniesienie",
+            "dziennik i salda"
+          ]
+        ]
+      },
+      "claim_id": "W-ART-CHROME",
+      "original_run_id": "RUN-ART-CHROME-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ART-RECEIPTS",
+      "package": "ARTEX",
+      "kind": "experiment_or_campaign",
+      "title": "Podpisane odczyty i korelacja spraw",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ART-RECEIPTS/WRITEUP.md",
+      "parent": null,
+      "finding": "Manifest identyfikuje trzy materiały i ich skróty. Wszystkie trzy mają ograniczenie publikacji. Jest to podstawa do sprawdzenia pochodzenia przez operatora.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ART-RECEIPTS-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/ART-RECEIPTS/manifest.json",
+          "sha256": "0d0b7f0f229c55aae7c422a5c6adf31cd8bc068c981c6cfd69b322e0d87b7680",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-ART-RECEIPTS-1",
+          "artifact_id": "A-0d0b7f0f229c55aae7c422a5c6adf31cd8bc068c981c6cfd69b322e0d87b7680"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ART-RECEIPTS/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "3"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "0"
+          ],
+          [
+            "Ograniczony dostęp",
+            "3"
+          ]
+        ]
+      },
+      "claim_id": "W-ART-RECEIPTS",
+      "original_run_id": "RUN-ART-RECEIPTS-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ART-REPEAT",
+      "package": "ARTEX",
+      "kind": "experiment_or_campaign",
+      "title": "Powtórzenia na dwóch stanowiskach",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ART-REPEAT/WRITEUP.md",
+      "parent": null,
+      "finding": "W pakiecie publicznym dostępny jest wynik-moon.json, a materiał źródłowy powtórzeń ma osobny skrót i ograniczony dostęp. Archiwizacja nie uruchamiała ponownie dwóch instalacji.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ART-REPEAT-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ARTEX.zip",
+          "package_sha256": "97da894d238e7e1344f22f6c5791346ce5935acb0a8b1d7533df42f07fd41a66",
+          "source_name": "wynik-moon.json",
+          "sha256": "64e3b89eb11cd10500dac8d230f4c3a33401022266ec739504bc7faf2761c706",
+          "locator": "fresh_ledgers, verified_snapshots",
+          "evidence_id": "E-ART-REPEAT-1",
+          "artifact_id": "A-64e3b89eb11cd10500dac8d230f4c3a33401022266ec739504bc7faf2761c706"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ART-REPEAT/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Świeże księgi",
+            "3"
+          ],
+          [
+            "Sprawdzone migawki",
+            "12"
+          ]
+        ]
+      },
+      "claim_id": "W-ART-REPEAT",
+      "original_run_id": "RUN-ART-REPEAT-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "CYC-GPU",
+      "package": "CYKLOMETR",
+      "kind": "experiment_or_campaign",
+      "title": "Zachowane wyniki i źródła stanowiska GPU",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/CYC-GPU/WRITEUP.md",
+      "parent": null,
+      "finding": "Manifest rozdziela m.in. surowe wiersze sprzętowe, wyniki GPU i odrębne pomiary kwoty. Dzięki temu obserwację zasobu można odszukać poza samą odpowiedzią kontrolera.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-CYC-GPU-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_CYKLOMETR.zip",
+          "package_sha256": "00a3518717fd5d68a03cfc6c7c9061c15470a917c814fde057c7bfc00c0f8a27",
+          "source_name": "hardware_summary.json",
+          "sha256": "e43699e260f6ec54a78063a08b9e96ef3801b8eb3f1a0809ce88ce10e69e2107",
+          "locator": "cases, rows i arms",
+          "evidence_id": "E-CYC-GPU-1",
+          "artifact_id": "A-e43699e260f6ec54a78063a08b9e96ef3801b8eb3f1a0809ce88ce10e69e2107"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/CYC-GPU/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Przypadki",
+            "72"
+          ],
+          [
+            "Warianty",
+            "4"
+          ],
+          [
+            "Wiersze pomiarów",
+            "288"
+          ]
+        ]
+      },
+      "claim_id": "W-CYC-GPU",
+      "original_run_id": "RUN-CYC-GPU-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "CYC-MSC",
+      "package": "CYKLOMETR",
+      "kind": "experiment_or_campaign",
+      "title": "Badanie cyklometru semantycznego z 27 listopada",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/CYC-MSC/WRITEUP.md",
+      "parent": null,
+      "finding": "Zidentyfikowano archiwum MSC z 27 listopada i utrwalono jego wersję oraz sumę. Raport falsyfikacji pozostaje osobną częścią dokumentacji doświadczenia.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-CYC-MSC-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/CYC-MSC/manifest.json",
+          "sha256": "4983778ffbbab613262b86f838b1f847c30a5c35eb59ad9c924401e49050841d",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-CYC-MSC-1",
+          "artifact_id": "A-4983778ffbbab613262b86f838b1f847c30a5c35eb59ad9c924401e49050841d"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/CYC-MSC/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "13"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "9"
+          ],
+          [
+            "Ograniczony dostęp",
+            "4"
+          ]
+        ]
+      },
+      "claim_id": "W-CYC-MSC",
+      "original_run_id": "RUN-CYC-MSC-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "CYC-VALID",
+      "package": "CYKLOMETR",
+      "kind": "experiment_or_campaign",
+      "title": "Walidacja cyklometru dla GPU i nagrań",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/CYC-VALID/WRITEUP.md",
+      "parent": null,
+      "finding": "Publiczny raport jest powiązany z archiwum kodu i danych u dotychczasowego wydawcy. Zidentyfikowane materiały można weryfikować niezależnie od późniejszych zmian M7.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-CYC-VALID-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/CYC-VALID/manifest.json",
+          "sha256": "bb1014ca71e9628353317cac40f8357dc66a3124e393e262152f87eb540162fd",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-CYC-VALID-1",
+          "artifact_id": "A-bb1014ca71e9628353317cac40f8357dc66a3124e393e262152f87eb540162fd"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/CYC-VALID/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "2"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "2"
+          ],
+          [
+            "Ograniczony dostęp",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-CYC-VALID",
+      "original_run_id": "RUN-CYC-VALID-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "FIG-48",
+      "package": "ILUSTRACJA",
+      "kind": "supporting_material",
+      "title": "48 luster na sześciu orbitach",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/FIG-48/WRITEUP.md",
+      "parent": null,
+      "finding": "Manifest wskazuje jeden plik graficzny możliwy do porównania z oryginalnym obrazem w pakiecie.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-FIG-48-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/FIG-48/manifest.json",
+          "sha256": "3671d1ecf686e081b9b41732c34ca84d820bf8c36d784c838fb191265299b471",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-FIG-48-1",
+          "artifact_id": "A-3671d1ecf686e081b9b41732c34ca84d820bf8c36d784c838fb191265299b471"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/FIG-48/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "1"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "1"
+          ],
+          [
+            "Ograniczony dostęp",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-FIG-48",
+      "original_run_id": "RUN-FIG-48-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "FIN-MUT",
+      "package": "FINANSE",
+      "kind": "experiment_or_campaign",
+      "title": "Mutacje semantyczne w próbach finansowych",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/FIN-MUT/WRITEUP.md",
+      "parent": null,
+      "finding": "Wyniki obejmują 48 000 sztucznych przypadków po 12 000 na hipotezę. Przeszło osiem testów mutacji. W raporcie po usunięciu pochodzenia liczba prawdziwie dodatnich przypadków dopuszczonych przez bramkę spadła z 8373 do zera.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-FIN-MUT-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_FINANSE.zip",
+          "package_sha256": "eed51ed73dd9432f07f8e0dd7c70e80d245af9c267ddff97aeb9c48e24436aa7",
+          "source_name": "wyniki_symulacji.json",
+          "sha256": "08e0f3125399f2d05fd37a78b0483e68e2f8ab55cbb0ee874694d5ec5ef4eabd",
+          "locator": "metrics",
+          "evidence_id": "E-FIN-MUT-1",
+          "artifact_id": "A-08e0f3125399f2d05fd37a78b0483e68e2f8ab55cbb0ee874694d5ec5ef4eabd"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/FIN-MUT/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Sztuczne przypadki",
+            "48 000"
+          ],
+          [
+            "Hipotezy",
+            "4"
+          ],
+          [
+            "Udane testy mutacji",
+            "8"
+          ]
+        ]
+      },
+      "claim_id": "W-FIN-MUT",
+      "original_run_id": "RUN-FIN-MUT-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "LIC-OWNER",
+      "package": "PROTOKOLY",
+      "kind": "supporting_material",
+      "title": "Warunki użycia źródeł",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/LIC-OWNER/WRITEUP.md",
+      "parent": null,
+      "finding": "Manifest rejestruje oba dokumenty i ich skróty. Pozwala ustalić, jaki tekst towarzyszył rozpatrywanym materiałom w chwili archiwizacji.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-LIC-OWNER-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/LIC-OWNER/manifest.json",
+          "sha256": "ec731625964df5c18087382f693955525f494a15a77cd44e07db48a74ed8c738",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-LIC-OWNER-1",
+          "artifact_id": "A-ec731625964df5c18087382f693955525f494a15a77cd44e07db48a74ed8c738"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/LIC-OWNER/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "2"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "2"
+          ],
+          [
+            "Ograniczony dostęp",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-LIC-OWNER",
+      "original_run_id": "RUN-LIC-OWNER-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "M7-1142",
+      "package": "ARTEX",
+      "kind": "experiment_or_campaign",
+      "title": "M7 i 1142 przypadki z dwóch zbiorów",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/WRITEUP.md",
+      "parent": null,
+      "finding": "Dla zmiany kwoty po dopuszczeniu wykazano 127 odmów, dla zmiany przed dopuszczeniem 127 wykonanych rozbieżnych dyspozycji z odpowiedzią świadka CONFIRMED. Dla prowizji bez świadectwa wystąpiło 127 wyników UNKNOWN po wykonaniu.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "wiersze według scenario",
+          "evidence_id": "E-M7-1142-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Sprawy",
+            "1142"
+          ],
+          [
+            "Ramiona",
+            "9"
+          ],
+          [
+            "Zakres ramienia",
+            "126–127 spraw"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142",
+      "original_run_id": "RUN-M7-1142-SOURCE",
+      "original_claim_ids": [],
+      "children": [
+        "M7-1142--amount-after",
+        "M7-1142--amount-before",
+        "M7-1142--control",
+        "M7-1142--fee-control",
+        "M7-1142--fee-enforce",
+        "M7-1142--fee-no-evidence",
+        "M7-1142--fee-observe",
+        "M7-1142--reference-sidecar",
+        "M7-1142--target-after"
+      ]
+    },
+    {
+      "id": "M7-MOON",
+      "package": "TRANSAKCJE",
+      "kind": "experiment_or_campaign",
+      "title": "Próba godzinowa M7 na MOON",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-MOON/WRITEUP.md",
+      "parent": null,
+      "finding": "Raport właściciela podaje 8 788 096 pełnych przejść M7 podczas próby godzinowej i dwa miliardy porównań komparatora. Dla obu wcześniejszych podejść są odrębne rozliczenia.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-MOON-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/README.md",
+          "sha256": "26895fbdaad2f59732f4ff0b25a147d5435447323ba1fd65d8fe78d72256acfc",
+          "locator": "Pełny wynik z godziny na Moon",
+          "commit": "ddb21ae2afa7d5e68ef5b4dc46860e09307adb73",
+          "evidence_id": "E-M7-MOON-1",
+          "artifact_id": "A-26895fbdaad2f59732f4ff0b25a147d5435447323ba1fd65d8fe78d72256acfc"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-MOON/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Pełne sprawy w godzinie",
+            "8 788 096"
+          ],
+          [
+            "Porównania indeksów",
+            "2 000 000 000"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-MOON",
+      "original_run_id": "RUN-M7-MOON-SOURCE",
+      "original_claim_ids": [],
+      "children": [
+        "M7-MOON--kohorta-1",
+        "M7-MOON--kohorta-v3",
+        "M7-MOON--godzina",
+        "M7-MOON--komparator"
+      ]
+    },
+    {
+      "id": "MIR-CYC",
+      "package": "MODEL-LUSTER",
+      "kind": "experiment_or_campaign",
+      "title": "Teoria luster i cyklometr semantyczny",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/WRITEUP.md",
+      "parent": null,
+      "finding": "Wszystkie 1296 cykli się zamknęły. Głosowanie wydało 864 błędne zgody, a bramka 216. Wszystkie błędne zgody bramki pochodzą ze scenariusza fałszywej kotwicy deklarującej bieżącą epokę.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-CYCLO",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/results/wyniki-modelu.json",
+          "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+          "locator": "total i scenarios",
+          "evidence_id": "E-MIR-CYC-1",
+          "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Wszystkie ustawienia",
+            "1 296"
+          ],
+          [
+            "Błędy głosowania",
+            "864"
+          ],
+          [
+            "Błędy bramki",
+            "216"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-CYC",
+      "original_run_id": "RUN-MIR-CYC-SOURCE",
+      "original_claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "children": [
+        "MIR-CYC--aligned",
+        "MIR-CYC--shared-stale-fresh-anchor",
+        "MIR-CYC--shared-stale-missing-anchor",
+        "MIR-CYC--shared-stale-old-epoch",
+        "MIR-CYC--false-anchor-claims-current-epoch",
+        "MIR-CYC--candidate-mismatch"
+      ]
+    },
+    {
+      "id": "MIR-I",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Obserwowalność i identyfikowalność",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-I/WRITEUP.md",
+      "parent": null,
+      "finding": "W wariancie pełnych pięciu obserwacji 1344 pary dały 764 klasy śladów. Obserwacja może jednoznacznie określić klasę, choć nadal pasuje do kilku par.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-I",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-I/results/mirror_identifiability_exact.json",
+          "sha256": "ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae",
+          "locator": "mirror_identifiability_exact.json",
+          "evidence_id": "E-MIR-I-1",
+          "artifact_id": "A-ee2e8c113cafd15d36718ba8026780e365905893b2525d0f51c58fccdbcdc4ae"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-I/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Pary",
+            "1 344"
+          ],
+          [
+            "Pełne odczyty",
+            "5"
+          ],
+          [
+            "Klasy śladów",
+            "764"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-I",
+      "original_run_id": "RUN-MIR-I-SOURCE",
+      "original_claim_ids": [
+        "C01"
+      ],
+      "children": []
+    },
+    {
+      "id": "MIR-II",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Aktywny wybór właściwości",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-II/WRITEUP.md",
+      "parent": null,
+      "finding": "W 14 400 epizodach wykonano 86 400 przebiegów polityk. W grupie bezszumowej polityka stała dała 1990 pewnych i poprawnych rozstrzygnięć na 3600.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-II",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-II/results/mirror_relevance_v2_summary.json",
+          "sha256": "6f440118ec4df6ef975a32ff718ef7d03fb5e7087f0a043e4e9b26ca1da568a8",
+          "locator": "mirror_relevance_v2_summary.json",
+          "evidence_id": "E-MIR-II-1",
+          "artifact_id": "A-6f440118ec4df6ef975a32ff718ef7d03fb5e7087f0a043e4e9b26ca1da568a8"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-II/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Epizody",
+            "14 400"
+          ],
+          [
+            "Przebiegi polityk",
+            "86 400"
+          ],
+          [
+            "Hipotezy",
+            "256"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-II",
+      "original_run_id": "RUN-MIR-II-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-III",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Wyjście poza katalog hipotez",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-III/WRITEUP.md",
+      "parent": null,
+      "finding": "Podczas powtórzenia odtworzono bajtowo tabelę trials.csv. Skrypt nie wygenerował ponownie zapisanego summary.json, dlatego wynik ma status częściowy.",
+      "status": "PARTIAL",
+      "run_id": "RECHECK-20261203-III",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-III/results/summary.json",
+          "sha256": "97e229054d419b1cd3ff0cb10bb751789b75ba7597499614aca0a21e0ffe1f5c",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-III-1",
+          "artifact_id": "A-97e229054d419b1cd3ff0cb10bb751789b75ba7597499614aca0a21e0ffe1f5c"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-III/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Scenariusze",
+            "5"
+          ],
+          [
+            "Polityki",
+            "5"
+          ],
+          [
+            "Próby w komórce",
+            "10 000"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-III",
+      "original_run_id": "RUN-MIR-III-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-IV",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Odkrywanie brakującego obserwatora",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-IV/WRITEUP.md",
+      "parent": null,
+      "finding": "W walidacyjnej grupie nominalnej polityka legacy dała cztery alarmy na 2400 przypadków. W odpowiadającej grupie pierwszej serii było ich sześć na 2400.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-IV",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-IV/results/summary.json",
+          "sha256": "e513bd9a21b3d12f708e32e53fe715185b005fbc46051467790528ef62d08e60",
+          "locator": "validation.summary.nominal/legacy",
+          "evidence_id": "E-MIR-IV-1",
+          "artifact_id": "A-e513bd9a21b3d12f708e32e53fe715185b005fbc46051467790528ef62d08e60"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-IV/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Walidacja nominalna",
+            "2 400"
+          ],
+          [
+            "Alarmy",
+            "4"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-IV",
+      "original_run_id": "RUN-MIR-IV-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-IX",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Interwencje kontrfaktyczne",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-IX/WRITEUP.md",
+      "parent": null,
+      "finding": "W kontroli nominalnej i odpornej zbadano po 1000 instancji, czyli po 4 096 000 porównań. W obu audytach licznik rozbieżności wyniósł zero.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-IX",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-IX/results/summary.json",
+          "sha256": "39e9a405762997b730fcec3bfd52c298567f54bc5c7c8f42d30b6651e67d60f1",
+          "locator": "audits.nominal_dp i audits.robust_dp",
+          "evidence_id": "E-MIR-IX-1",
+          "artifact_id": "A-39e9a405762997b730fcec3bfd52c298567f54bc5c7c8f42d30b6651e67d60f1"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-IX/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Instancje nominalne",
+            "1 000"
+          ],
+          [
+            "Porównania",
+            "4 096 000"
+          ],
+          [
+            "Rozbieżności",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-IX",
+      "original_run_id": "RUN-MIR-IX-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-V",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Rekurencyjna falsyfikacja obserwatora",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-V/WRITEUP.md",
+      "parent": null,
+      "finding": "Zapisano 21 600 scenariuszy, 151 200 trajektorii i 6 048 000 obserwacji bitowych. Kontrola wykazała 11 624 pary o różnych etykietach w sprawdzeniu końcowym i zero w sprawdzeniu pełnym.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-V",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-V/results/summary.json",
+          "sha256": "110fd971c9c5d6a2c74648a962256b2fb1e7e3762042677a5a49412b95e680e9",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-V-1",
+          "artifact_id": "A-110fd971c9c5d6a2c74648a962256b2fb1e7e3762042677a5a49412b95e680e9"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-V/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Scenariusze",
+            "21 600"
+          ],
+          [
+            "Trajektorie",
+            "151 200"
+          ],
+          [
+            "Odczyty bitowe",
+            "6 048 000"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-V",
+      "original_run_id": "RUN-MIR-V-SOURCE",
+      "original_claim_ids": [],
+      "children": [
+        "MIR-V--pierwsza-proba-stdout"
+      ]
+    },
+    {
+      "id": "MIR-VI",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Wspólne źródła błędu",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-VI/WRITEUP.md",
+      "parent": null,
+      "finding": "Powstało 400 000 scenariuszy i 2 400 000 ocen metod. Rejestr wyróżnia 1500 bazowych niezależnych grafów oraz 500 grafów sparowanych dla ukrytej zależności.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-VI",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-VI/results/summary.json",
+          "sha256": "78402537439a94ad9c85721892430059fb40aad99f2b679beb4bb221b1751e2a",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-VI-1",
+          "artifact_id": "A-78402537439a94ad9c85721892430059fb40aad99f2b679beb4bb221b1751e2a"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-VI/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Grafy bazowe",
+            "1 500"
+          ],
+          [
+            "Scenariusze",
+            "400 000"
+          ],
+          [
+            "Oceny metod",
+            "2 400 000"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-VI",
+      "original_run_id": "RUN-MIR-VI-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-VII",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Zależności zmienne w czasie",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-VII/WRITEUP.md",
+      "parent": null,
+      "finding": "Rejestr wskazuje 7 680 000 porównanych taktów w kontroli równoważności globalnej. Wyniki metod są zapisane również osobno dla poszczególnych reżimów.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-VII",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-VII/results/summary.json",
+          "sha256": "6640107d671a0f0213665ad72cf9ef2fd374b7e55689da8de328d023d157c95e",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-VII-1",
+          "artifact_id": "A-6640107d671a0f0213665ad72cf9ef2fd374b7e55689da8de328d023d157c95e"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-VII/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Próby na ziarno i reżim",
+            "20 000"
+          ],
+          [
+            "Epoki",
+            "64"
+          ],
+          [
+            "Takty równoważności",
+            "7 680 000"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-VII",
+      "original_run_id": "RUN-MIR-VII-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-VIII",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Przewidywanie zależności",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-VIII/WRITEUP.md",
+      "parent": null,
+      "finding": "Po zniszczeniu przypisania wariant grafowy miał AUC 0,5 na 30 000 spraw. W tym zestawie było 8347 przykładów dodatnich.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-VIII",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-VIII/results/summary.json",
+          "sha256": "b8b02097cead736a254d20069af2812d513b8d0243e747e237b27c8d0725fa14",
+          "locator": "controls.resource_alignment_destroyed.graph",
+          "evidence_id": "E-MIR-VIII-1",
+          "artifact_id": "A-b8b02097cead736a254d20069af2812d513b8d0243e747e237b27c8d0725fa14"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-VIII/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Przypadki kontrolne",
+            "30 000"
+          ],
+          [
+            "Dodatnie",
+            "8 347"
+          ],
+          [
+            "AUC po zaburzeniu",
+            "0,5"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-VIII",
+      "original_run_id": "RUN-MIR-VIII-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-X",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Rekurencyjne interwencje",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-X/WRITEUP.md",
+      "parent": null,
+      "finding": "Audyt obejmuje 1952 dopuszczalne pary i 25 376 przejść. W zapisanym przykładzie tani wybór traci cztery poziomy osiągalności względem analizy kolejnych kroków.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-X",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-X/results/summary.json",
+          "sha256": "80876e782a06dd13bd0954649d0e17df6d38790ac3e5ca6e583a9bb44ccfaa76",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-X-1",
+          "artifact_id": "A-80876e782a06dd13bd0954649d0e17df6d38790ac3e5ca6e583a9bb44ccfaa76"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-X/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Pary stanu i działania",
+            "1 952"
+          ],
+          [
+            "Przejścia",
+            "25 376"
+          ],
+          [
+            "Utracone poziomy świadka",
+            "4"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-X",
+      "original_run_id": "RUN-MIR-X-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XI",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Krytyczne topologie",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XI/WRITEUP.md",
+      "parent": null,
+      "finding": "W obu raportowanych wariantach 43 grafy zachowały niepusty zbiór stanów umożliwiających dalsze bezpieczne sterowanie, a 981 miało zbiór pusty.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XI",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XI/results/summary.json",
+          "sha256": "615b09745afe861fb7871827ce180e3a4a7ebb898ec73154a2acd60de334c9bd",
+          "locator": "7 oraz 13",
+          "evidence_id": "E-MIR-XI-1",
+          "artifact_id": "A-615b09745afe861fb7871827ce180e3a4a7ebb898ec73154a2acd60de334c9bd"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XI/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Grafy",
+            "1 024"
+          ],
+          [
+            "Z niepustym zbiorem",
+            "43"
+          ],
+          [
+            "Z pustym zbiorem",
+            "981"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XI",
+      "original_run_id": "RUN-MIR-XI-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XII",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Samonaprawa grafu",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XII/WRITEUP.md",
+      "parent": null,
+      "finding": "Przy jednym nowym zasobie odzyskano 621 spośród 981 uprzednio utraconych grafów. Bez rozszerzenia niepusty zbiór miały 43 grafy, po rozszerzeniu 664.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XII",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XII/results/summary.json",
+          "sha256": "6b269738e85eecf9d012040b48c3edd6398325cc73be8877f89db55d3158c6d0",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XII-1",
+          "artifact_id": "A-6b269738e85eecf9d012040b48c3edd6398325cc73be8877f89db55d3158c6d0"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XII/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Grafy pierwotne",
+            "1 024"
+          ],
+          [
+            "Utracone grafy",
+            "981"
+          ],
+          [
+            "Odzyskane z 1 zasobem",
+            "621"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XII",
+      "original_run_id": "RUN-MIR-XII-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XIII",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Metastabilność",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XIII/WRITEUP.md",
+      "parent": null,
+      "finding": "Odtworzono bajtowo trzy zbiory binarne. Cztery dokumenty obliczeniowe zgodziły się po pominięciu czasu, a zbiorczy aggregate.json pozostał pierwotnym artefaktem.",
+      "status": "PARTIAL",
+      "run_id": "RECHECK-20261203-XIII",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XIII/results/summary.json",
+          "sha256": "16ed184590b3eccda28194c26b6c5cc539eb1e2fe8044bc1d4f704819590aa5f",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XIII-1",
+          "artifact_id": "A-16ed184590b3eccda28194c26b6c5cc539eb1e2fe8044bc1d4f704819590aa5f"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XIII/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Topologie",
+            "729"
+          ],
+          [
+            "Granica budżetu",
+            "24"
+          ],
+          [
+            "Ważność w epokach",
+            "4"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XIII",
+      "original_run_id": "RUN-MIR-XIII-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XIV",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Synteza reguł naprawy",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XIV/WRITEUP.md",
+      "parent": null,
+      "finding": "W 504 660 stanach modelu program wyprowadził 320 reguł. Zarówno pełna polityka, jak i polityka zsyntetyzowana uzyskały liczność 403 120 stanów dopuszczalnych.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XIV",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XIV/results/summary.json",
+          "sha256": "63528b5566c70324d963e8281255669fb8c4061fa7e16a9275a64e985b123407",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XIV-1",
+          "artifact_id": "A-63528b5566c70324d963e8281255669fb8c4061fa7e16a9275a64e985b123407"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XIV/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Stany modelu",
+            "504 660"
+          ],
+          [
+            "Wyprowadzone reguły",
+            "320"
+          ],
+          [
+            "Dopuszczalne stany",
+            "403 120"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XIV",
+      "original_run_id": "RUN-MIR-XIV-SOURCE",
+      "original_claim_ids": [
+        "C04"
+      ],
+      "children": []
+    },
+    {
+      "id": "MIR-XIX",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Obserwacja stochastyczna",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XIX/WRITEUP.md",
+      "parent": null,
+      "finding": "Dla 225 modeli porównano 25 200 par, z których 252 uznano za równoważne. Próba Monte Carlo miała 1 800 000 trajektorii i odrębny licznik kroków.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XIX",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XIX/results/summary.json",
+          "sha256": "6e64c98a3d4bd7de232ed8a04574d4f60de558046c20efbe809064bf1ec3cccf",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XIX-1",
+          "artifact_id": "A-6e64c98a3d4bd7de232ed8a04574d4f60de558046c20efbe809064bf1ec3cccf"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XIX/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Modele",
+            "225"
+          ],
+          [
+            "Porównane pary",
+            "25 200"
+          ],
+          [
+            "Równoważne pary",
+            "252"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XIX",
+      "original_run_id": "RUN-MIR-XIX-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XV",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Synteza operatorów",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XV/WRITEUP.md",
+      "parent": null,
+      "finding": "Badanie obejmuje 2000 celów, w tym 400 ukrytych, oraz 14 000 uruchomień metod. Raportuje 3 072 000 sprawdzeń pełnej dziedziny.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XV",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XV/results/summary.json",
+          "sha256": "f56dc9fa7b3dd8948705bf23be1a5055d9e66b264a9da881778e21534bbdfcc8",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XV-1",
+          "artifact_id": "A-f56dc9fa7b3dd8948705bf23be1a5055d9e66b264a9da881778e21534bbdfcc8"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XV/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Cele",
+            "2 000"
+          ],
+          [
+            "Cele ukryte",
+            "400"
+          ],
+          [
+            "Uruchomienia metod",
+            "14 000"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XV",
+      "original_run_id": "RUN-MIR-XV-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XVI",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Metajęzyk relacji",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XVI/WRITEUP.md",
+      "parent": null,
+      "finding": "Zarejestrowano 45 000 kontroli programów oraz 2 880 000 sprawdzeń przypisań. Odtworzono obie tabele CSV i bibliotekę, a źródło nie wytworzyło agregatu.",
+      "status": "PARTIAL",
+      "run_id": "RECHECK-20261203-XVI",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XVI/results/summary.json",
+          "sha256": "3713c9791c27fcab91ec2777ee287d3ac8261dde9bf3656afbb2b469ed862c9e",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XVI-1",
+          "artifact_id": "A-3713c9791c27fcab91ec2777ee287d3ac8261dde9bf3656afbb2b469ed862c9e"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XVI/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Sprawdzenia programów",
+            "45 000"
+          ],
+          [
+            "Sprawdzenia przypisań",
+            "2 880 000"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XVI",
+      "original_run_id": "RUN-MIR-XVI-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XVII",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Faktoryzacja przyczynowa",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XVII/WRITEUP.md",
+      "parent": null,
+      "finding": "Z 9216 badanych par o takiej równoważności wszystkie dały się rozróżnić wskazaną interwencją wewnętrzną. Osobno zliczono 153 600 scenariuszy i 768 000 ocen strategii.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XVII",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XVII/results/summary.json",
+          "sha256": "bb74be5cf118e0b54ebe88b9a76fad8aff17779dda494a64129fb4941cc1ec80",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XVII-1",
+          "artifact_id": "A-bb74be5cf118e0b54ebe88b9a76fad8aff17779dda494a64129fb4941cc1ec80"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XVII/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Scenariusze",
+            "153 600"
+          ],
+          [
+            "Pary reprezentacji",
+            "9 216"
+          ],
+          [
+            "Rozróżnione interwencją",
+            "9 216"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XVII",
+      "original_run_id": "RUN-MIR-XVII-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XVIII",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Przyczynowość sekwencyjna",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XVIII/WRITEUP.md",
+      "parent": null,
+      "finding": "W 400 rodzinach było 10 000 modeli. Wśród 120 000 par wewnątrz rodzin odnotowano 5600 równoważnych i 114 400 nierównoważnych. Osobno wykonano 26 000 prób obserwacji zewnętrznej.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XVIII",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XVIII/results/summary.json",
+          "sha256": "881ec758619f85986fef95e9f5cc1990d2f1b500557237f9b3addccb52b0cbae",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XVIII-1",
+          "artifact_id": "A-881ec758619f85986fef95e9f5cc1990d2f1b500557237f9b3addccb52b0cbae"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XVIII/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Modele",
+            "10 000"
+          ],
+          [
+            "Pary wewnątrz rodzin",
+            "120 000"
+          ],
+          [
+            "Pary równoważne",
+            "5 600"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XVIII",
+      "original_run_id": "RUN-MIR-XVIII-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XX",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Krytyczność stochastyczna",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XX/WRITEUP.md",
+      "parent": null,
+      "finding": "Siatka zawierała 194 481 punktów. W 279 dokładnych porównaniach największa bezwzględna różnica numeryczna wyniosła około 4,44 × 10⁻¹⁶.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XX",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XX/results/summary.json",
+          "sha256": "3be966389342cff7721449f3f015404284dcd0e2af16a2025f9740b240ab691d",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XX-1",
+          "artifact_id": "A-3be966389342cff7721449f3f015404284dcd0e2af16a2025f9740b240ab691d"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XX/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Punkty siatki",
+            "194 481"
+          ],
+          [
+            "Horyzont",
+            "128"
+          ],
+          [
+            "Kontrole dokładne",
+            "279"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XX",
+      "original_run_id": "RUN-MIR-XX-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XXI",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Samonaprawa stochastyczna",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XXI/WRITEUP.md",
+      "parent": null,
+      "finding": "Przy 194 481 konfiguracjach warunek nominalny spełniło 111 132, a odporny 101 871. Wartości odnoszą się do horyzontu 128 kroków.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XXI",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXI/results/summary.json",
+          "sha256": "482a9f16875940f090802f50a49b0c898c36aa044db6b2efa5312baeae9974ea",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XXI-1",
+          "artifact_id": "A-482a9f16875940f090802f50a49b0c898c36aa044db6b2efa5312baeae9974ea"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXI/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Punkty siatki",
+            "194 481"
+          ],
+          [
+            "Nominalnie dopuszczalne",
+            "111 132"
+          ],
+          [
+            "Odporne",
+            "101 871"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XXI",
+      "original_run_id": "RUN-MIR-XXI-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XXI-R",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Ponowne badanie XXI z dodatkowym audytem",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XXI-R/WRITEUP.md",
+      "parent": null,
+      "finding": "Ponownie uzyskano 111 132 konfiguracje nominalne i 101 871 odpornych. Manifest wymienia wyniki porównania poszczególnych plików, w tym identyczny results.npz.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XXI-R",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXI-R/results/summary.json",
+          "sha256": "6d8b874a8e4e7952861cbfdea62b494df1e6cdd9da71d87ebc2a56d9301f4d00",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XXI-R-1",
+          "artifact_id": "A-6d8b874a8e4e7952861cbfdea62b494df1e6cdd9da71d87ebc2a56d9301f4d00"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXI-R/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Punkty siatki",
+            "194 481"
+          ],
+          [
+            "Nominalnie dopuszczalne",
+            "111 132"
+          ],
+          [
+            "Odporne",
+            "101 871"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XXI-R",
+      "original_run_id": "RUN-MIR-XXI-R-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XXII",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Adaptacja obserwacji",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XXII/WRITEUP.md",
+      "parent": null,
+      "finding": "W nominalnej grupie k=3 i smax=2 na 400 prób zapisano pięć alarmów w dowolnym momencie, w tym cztery wczesne. Warunek envelope_ok spełniło 400 przypadków.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XXII",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXII/results/summary.json",
+          "sha256": "794f6642dce2d3cbeca4e7b5fbe493f86116ca2ba5c8c6025e9f572f1c49f19f",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XXII-1",
+          "artifact_id": "A-794f6642dce2d3cbeca4e7b5fbe493f86116ca2ba5c8c6025e9f572f1c49f19f"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXII/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Poziom alfa",
+            "0,01"
+          ],
+          [
+            "Dryf",
+            "0,02"
+          ],
+          [
+            "Granica p*",
+            "0,56159"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XXII",
+      "original_run_id": "RUN-MIR-XXII-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XXIII",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Wpływ obserwatora na proces",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XXIII/WRITEUP.md",
+      "parent": null,
+      "finding": "Część główna obejmowała 1 500 000 trajektorii. W jednej parze nominalnych wariantów po 50 000 trajektorii oba miały po 694 zdarzenia, z różnicą zero. Odrębna walidacja objęła 1 920 000 trajektorii.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XXIII",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXIII/results/summary.json",
+          "sha256": "1cdafab5b26685aa667725b9f45050c86ae643ab313276fbb355b924550cf8ed",
+          "locator": "summary.json",
+          "evidence_id": "E-MIR-XXIII-1",
+          "artifact_id": "A-1cdafab5b26685aa667725b9f45050c86ae643ab313276fbb355b924550cf8ed"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXIII/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Horyzont",
+            "128"
+          ],
+          [
+            "Trajektorie podstawowe",
+            "1 500 000"
+          ],
+          [
+            "Trajektorie walidacji",
+            "1 920 000"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XXIII",
+      "original_run_id": "RUN-MIR-XXIII-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-XXIV",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Minimalna interwencja pomiarowa",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-XXIV/WRITEUP.md",
+      "parent": null,
+      "finding": "Przy wadze kosztu 1/10 uzyskano prawdopodobieństwo błędu 0,290159 i oczekiwaną liczbę rozbieżnych zdarzeń 0,250843. W pliku wynikowym zachowano dokładne ułamki.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-XXIV",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXIV/results/results.json",
+          "sha256": "68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621",
+          "locator": "exact_optimum, forward_verification i static_count",
+          "evidence_id": "E-MIR-XXIV-1",
+          "artifact_id": "A-68acd8105ee03b18a678391dc831e4de433dcb580702acc9dc35e5eef1b12621"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-XXIV/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w doświadczeniu",
+        "fields": [
+          [
+            "Harmonogramy",
+            "4 096"
+          ],
+          [
+            "Horyzont",
+            "12"
+          ],
+          [
+            "Waga kosztu",
+            "1/10"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-XXIV",
+      "original_run_id": "RUN-MIR-XXIV-SOURCE",
+      "original_claim_ids": [
+        "C05"
+      ],
+      "children": []
+    },
+    {
+      "id": "MSB-MOON",
+      "package": "KATALOG",
+      "kind": "experiment_or_campaign",
+      "title": "Odczyty pięciu kampanii z MOON",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MSB-MOON/WRITEUP.md",
+      "parent": null,
+      "finding": "W publicznej części manifestu znajdują się dwa dokumenty metryk, ARTEX Chrome i NEXCOL. Plik zbiorczy pozostał w zasobie prywatnym. Sam wpis katalogowy dokumentuje zakres odzyskania.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-MSB-MOON-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MSB-MOON/manifest.json",
+          "sha256": "1699517ead4edd4143517c6ef273cc1237007bcd9882cc2d9d6f6cb09c4dcc66",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-MSB-MOON-1",
+          "artifact_id": "A-1699517ead4edd4143517c6ef273cc1237007bcd9882cc2d9d6f6cb09c4dcc66"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MSB-MOON/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "3"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "2"
+          ],
+          [
+            "Ograniczony dostęp",
+            "1"
+          ]
+        ]
+      },
+      "claim_id": "W-MSB-MOON",
+      "original_run_id": "RUN-MSB-MOON-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MSB-R1",
+      "package": "KATALOG",
+      "kind": "experiment_or_campaign",
+      "title": "Prywatny checkpoint badania katalogowego",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MSB-R1/WRITEUP.md",
+      "parent": null,
+      "finding": "Manifest wskazuje pojedynczy checkpoint z ograniczeniem publikacji. W publicznej dokumentacji można zweryfikować identyfikator oraz deklarowany skrót materiału.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-MSB-R1-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MSB-R1/manifest.json",
+          "sha256": "8bc9d319317768bb4c16a6d25cde044ac1f5e3ff02be6fb480faf12b6d940b12",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-MSB-R1-1",
+          "artifact_id": "A-8bc9d319317768bb4c16a6d25cde044ac1f5e3ff02be6fb480faf12b6d940b12"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MSB-R1/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "1"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "0"
+          ],
+          [
+            "Ograniczony dostęp",
+            "1"
+          ]
+        ]
+      },
+      "claim_id": "W-MSB-R1",
+      "original_run_id": "RUN-MSB-R1-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-BENCH",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Pomiar kosztu przeszukiwania na danych syntetycznych",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-BENCH/WRITEUP.md",
+      "parent": null,
+      "finding": "W tabeli podsumowującej są 2 000 000 prób i 1 621 523 różne moduły o długości 31 lub 32 bitów. Powtórzenie wejścia wpływa na interpretację median i całkowitego kosztu.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-BENCH-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_benchmark.json",
+          "sha256": "9a6098f3bf0d33bc9a7319f89f774c1f374b213de39ec591011d11ad8d401f4d",
+          "locator": "trials i distinct_moduli",
+          "evidence_id": "E-ORB-BENCH-1",
+          "artifact_id": "A-9a6098f3bf0d33bc9a7319f89f774c1f374b213de39ec591011d11ad8d401f4d"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-BENCH/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Próby",
+            "2 000 000"
+          ],
+          [
+            "Różne moduły",
+            "1 621 523"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-BENCH",
+      "original_run_id": "RUN-ORB-BENCH-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-BIGINT",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Kontrola dla liczb wielkiej precyzji",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-BIGINT/WRITEUP.md",
+      "parent": null,
+      "finding": "Zapisano 432 wiersze pomiarowe na 48 modułach, po trzy powtórzenia metody. Do audytu dostępne są podsumowanie i tabela pomiarowa.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-BIGINT-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_bigint_summary.json",
+          "sha256": "20061f5796542c7d5dd1ed2bd717c4b7b547d75088c671f48d539fee6db9888b",
+          "locator": "measurement_rows i moduli_total",
+          "evidence_id": "E-ORB-BIGINT-1",
+          "artifact_id": "A-20061f5796542c7d5dd1ed2bd717c4b7b547d75088c671f48d539fee6db9888b"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-BIGINT/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Moduły",
+            "48"
+          ],
+          [
+            "Wiersze",
+            "432"
+          ],
+          [
+            "Powtórzenia metody",
+            "3"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-BIGINT",
+      "original_run_id": "RUN-ORB-BIGINT-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-HYBRID",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Orbity na danych syntetycznych · HYBRID",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-HYBRID/WRITEUP.md",
+      "parent": null,
+      "finding": "Zachowana tabela ma 13 500 wierszy danych i dziewięć kolumn. Ta liczność jest odczytem zapisanego zbioru, a nie odtworzeniem sposobu jego wytworzenia.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-HYBRID-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_hybrid_toy_measurements.csv",
+          "sha256": "8f7fe73804ab44c7202d221eee86055cf984128739cc988ba96d51ae58e12b14",
+          "locator": "wiersze bez nagłówka i kolumny",
+          "evidence_id": "E-ORB-HYBRID-1",
+          "artifact_id": "A-8f7fe73804ab44c7202d221eee86055cf984128739cc988ba96d51ae58e12b14"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-HYBRID/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Wiersze z danymi",
+            "13 500"
+          ],
+          [
+            "Kolumny",
+            "9"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-HYBRID",
+      "original_run_id": "RUN-ORB-HYBRID-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-MC",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Próby Monte Carlo na zapisanej sekwencji",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-MC/WRITEUP.md",
+      "parent": null,
+      "finding": "Dokument wynikowy deklaruje 200 000 losowań i 571 przypadków spełniających zapisane kryterium wspólne. Model zerowy określa, które permutacje porównano.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-MC-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "monte_carlo_orbity_wyniki.json",
+          "sha256": "0976bfce483c6f54239dfcdef81e269420613335665d87ed119513339e0c524d",
+          "locator": "N i context_joint_count_ge",
+          "evidence_id": "E-ORB-MC-1",
+          "artifact_id": "A-0976bfce483c6f54239dfcdef81e269420613335665d87ed119513339e0c524d"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-MC/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Losowania",
+            "200 000"
+          ],
+          [
+            "Wspólne kryterium",
+            "571"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-MC",
+      "original_run_id": "RUN-ORB-MC-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-V10",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Orbity na danych syntetycznych · V10",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-V10/WRITEUP.md",
+      "parent": null,
+      "finding": "Wynik źródłowy obejmuje 100 000 trajektorii i 2 000 000 przejść. Dla kontrolowanej bijektywnej zmiany etykiet licznik rozbieżności wyniósł zero.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-V10-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_v10_chain_summary.json",
+          "sha256": "10c76129c91825b8cca52bfdf435e1e672fe910a23f4535b8ff03b1943840032",
+          "locator": "trajectories, transitions i bijective_label_discrepancies",
+          "evidence_id": "E-ORB-V10-1",
+          "artifact_id": "A-10c76129c91825b8cca52bfdf435e1e672fe910a23f4535b8ff03b1943840032"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-V10/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Trajektorie",
+            "100 000"
+          ],
+          [
+            "Przejścia",
+            "2 000 000"
+          ],
+          [
+            "Rozbieżności etykiet",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-V10",
+      "original_run_id": "RUN-ORB-V10-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-V11",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Orbity na danych syntetycznych · V11",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-V11/WRITEUP.md",
+      "parent": null,
+      "finding": "W 38 400 wierszach opisano 2400 modułów, po 1200 do doboru i do walidacji. Zapisano trzy powtórzenia walidacyjne.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-V11-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_v11_summary.json",
+          "sha256": "a551f28505113fd0eb5338914d6050af9fdd9fab6ecd6bd1dee22609c4602bb5",
+          "locator": "training_modules i validation_modules",
+          "evidence_id": "E-ORB-V11-1",
+          "artifact_id": "A-a551f28505113fd0eb5338914d6050af9fdd9fab6ecd6bd1dee22609c4602bb5"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-V11/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Wiersze",
+            "38 400"
+          ],
+          [
+            "Moduły doboru",
+            "1200"
+          ],
+          [
+            "Moduły walidacji",
+            "1200"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-V11",
+      "original_run_id": "RUN-ORB-V11-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-V2",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Orbity na danych syntetycznych · V2",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-V2/WRITEUP.md",
+      "parent": null,
+      "finding": "Dla 4 000 000 prób raport podaje 2 670 327 różnych modułów. Osobno ujęto rozmiary struktur i przygotowanie stanowiska.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-V2-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_benchmark_v2.json",
+          "sha256": "d6a1fa48884b608400bfa57655d2e337bd212e78b6f70af87924921cb2be8c81",
+          "locator": "trials i distinct_moduli",
+          "evidence_id": "E-ORB-V2-1",
+          "artifact_id": "A-d6a1fa48884b608400bfa57655d2e337bd212e78b6f70af87924921cb2be8c81"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-V2/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Próby",
+            "4 000 000"
+          ],
+          [
+            "Różne moduły",
+            "2 670 327"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-V2",
+      "original_run_id": "RUN-ORB-V2-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-V4",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Orbity na danych syntetycznych · V4",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-V4/WRITEUP.md",
+      "parent": null,
+      "finding": "Dla 48 próbek i pięciu powtórzeń zachowano 960 pomiarów. Raport ma osobne zestawienia według grup i długości danych.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-V4-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_v4_summary.json",
+          "sha256": "c37ac3e1ca6f17d5689880d5d161bff5f2e420400414bee226bcc0f731285d40",
+          "locator": "samples, repetitions i measurements",
+          "evidence_id": "E-ORB-V4-1",
+          "artifact_id": "A-c37ac3e1ca6f17d5689880d5d161bff5f2e420400414bee226bcc0f731285d40"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-V4/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Próbki",
+            "48"
+          ],
+          [
+            "Powtórzenia",
+            "5"
+          ],
+          [
+            "Pomiary",
+            "960"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-V4",
+      "original_run_id": "RUN-ORB-V4-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-V5",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Orbity na danych syntetycznych · V5",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-V5/WRITEUP.md",
+      "parent": null,
+      "finding": "Wykonano 35 752 lokalne sprawdzenia równoważności. Raport podaje 262 144 konfiguracje statyczne, z czego po korekcie wszystkie spełniły użyty warunek.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-V5-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_v5_angle_audit.json",
+          "sha256": "c2f390c0aabdfac74347ca64745bb922a02b4f24381a171ec7779cc5697af576",
+          "locator": "local_equivalence_checks i static_angle_configurations",
+          "evidence_id": "E-ORB-V5-1",
+          "artifact_id": "A-c2f390c0aabdfac74347ca64745bb922a02b4f24381a171ec7779cc5697af576"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-V5/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Sprawdzenia lokalne",
+            "35 752"
+          ],
+          [
+            "Konfiguracje kątów",
+            "262 144"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-V5",
+      "original_run_id": "RUN-ORB-V5-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-V8",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Orbity na danych syntetycznych · V8",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-V8/WRITEUP.md",
+      "parent": null,
+      "finding": "W bieżącym results.csv jest 1600 wierszy danych, w control.csv 800. Oba pliki mają osobne sumy kontrolne.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-V8-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_v8_results.csv",
+          "sha256": "841fb3809786b62435d71ef1125ad6b2c9222fb48fbb9d004840cae72a3a7bbe",
+          "locator": "liczba wierszy danych",
+          "evidence_id": "E-ORB-V8-1",
+          "artifact_id": "A-841fb3809786b62435d71ef1125ad6b2c9222fb48fbb9d004840cae72a3a7bbe"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_v8_control.csv",
+          "sha256": "c7956b07138b221a45c3c38eb9a9790f208372b699ca00e1a41d45a5edb2a18c",
+          "locator": "liczba wierszy kontroli",
+          "evidence_id": "E-ORB-V8-2",
+          "artifact_id": "A-c7956b07138b221a45c3c38eb9a9790f208372b699ca00e1a41d45a5edb2a18c"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-V8/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Wiersze wyników",
+            "1600"
+          ],
+          [
+            "Wiersze kontrolne",
+            "800"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-V8",
+      "original_run_id": "RUN-ORB-V8-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "ORB-V9",
+      "package": "LUSTRA",
+      "kind": "experiment_or_campaign",
+      "title": "Orbity na danych syntetycznych · V9",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/ORB-V9/WRITEUP.md",
+      "parent": null,
+      "finding": "Zachowano 24 000 pomiarów dla 1600 modułów, w tym 1502 różnych. Każdą konfigurację powtarzano trzykrotnie.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-ORB-V9-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_LUSTRA.zip",
+          "package_sha256": "bcdf9f1890341d40d2261c85223574c36982760e0d6f1f2657f660cc2aba6a9b",
+          "source_name": "rsa_orbit_v9_summary.json",
+          "sha256": "9435d26ce5b38281eadba1a765833af56e5099b252660ecd719b9ab06e273648",
+          "locator": "measurements, modules i unique_modules",
+          "evidence_id": "E-ORB-V9-1",
+          "artifact_id": "A-9435d26ce5b38281eadba1a765833af56e5099b252660ecd719b9ab06e273648"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/ORB-V9/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Pomiary",
+            "24 000"
+          ],
+          [
+            "Moduły",
+            "1600"
+          ],
+          [
+            "Różne moduły",
+            "1502"
+          ]
+        ]
+      },
+      "claim_id": "W-ORB-V9",
+      "original_run_id": "RUN-ORB-V9-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "PROT-MSC",
+      "package": "PROTOKOLY",
+      "kind": "supporting_material",
+      "title": "Pierwotne protokoły i polecenia · MSC",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/PROT-MSC/WRITEUP.md",
+      "parent": null,
+      "finding": "Materiał dokumentuje pierwotny zakres polecenia. Dane o wykonaniach i falsyfikacji znajdują się w odrębnym zestawie cyklometru.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-PROT-MSC-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/PROT-MSC/manifest.json",
+          "sha256": "c46d8f8fe1d3ee4c5f44254a92b46f98bd4a7683a7c42f13774211cbd926b9a7",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-PROT-MSC-1",
+          "artifact_id": "A-c46d8f8fe1d3ee4c5f44254a92b46f98bd4a7683a7c42f13774211cbd926b9a7"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/PROT-MSC/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "2"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "2"
+          ],
+          [
+            "Ograniczony dostęp",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-PROT-MSC",
+      "original_run_id": "RUN-PROT-MSC-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "PROT-SEM",
+      "package": "PROTOKOLY",
+      "kind": "supporting_material",
+      "title": "Pierwotne protokoły i polecenia · SEM",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/PROT-SEM/WRITEUP.md",
+      "parent": null,
+      "finding": "Rejestr przechowuje cztery wystąpienia źródeł z identyfikatorami. Rewizje lub duplikaty można rozstrzygnąć przez porównanie skrótów.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-PROT-SEM-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/PROT-SEM/manifest.json",
+          "sha256": "e5b1436462f90c5836e79a33a20cf0eb2818dbc20fe6a08cfda3589ee75ba1c2",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-PROT-SEM-1",
+          "artifact_id": "A-e5b1436462f90c5836e79a33a20cf0eb2818dbc20fe6a08cfda3589ee75ba1c2"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/PROT-SEM/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "4"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "4"
+          ],
+          [
+            "Ograniczony dostęp",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-PROT-SEM",
+      "original_run_id": "RUN-PROT-SEM-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "PROT-SO101",
+      "package": "PROTOKOLY",
+      "kind": "supporting_material",
+      "title": "Pierwotne protokoły i polecenia · SO101",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/PROT-SO101/WRITEUP.md",
+      "parent": null,
+      "finding": "Manifest utrwala plik polecenia. Konkretne obserwacje są przypisane do SO-MONITOR, SO-OBS, SO-PRECONTACT i SO-PUBLIC.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-PROT-SO101-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/PROT-SO101/manifest.json",
+          "sha256": "6d0137d2c0cb15e482079d2153ef1265d39b2469a0b48e6c9cb6b239a4082792",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-PROT-SO101-1",
+          "artifact_id": "A-6d0137d2c0cb15e482079d2153ef1265d39b2469a0b48e6c9cb6b239a4082792"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/PROT-SO101/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "1"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "1"
+          ],
+          [
+            "Ograniczony dostęp",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-PROT-SO101",
+      "original_run_id": "RUN-PROT-SO101-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "PROT-TX",
+      "package": "PROTOKOLY",
+      "kind": "supporting_material",
+      "title": "Pierwotne protokoły i polecenia · TX",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/PROT-TX/WRITEUP.md",
+      "parent": null,
+      "finding": "Wersjonowane pliki pozwalają zestawić zadane kryteria z faktycznymi jednostkami kampanii i pokwitowaniami publikacji.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-PROT-TX-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/PROT-TX/manifest.json",
+          "sha256": "d216aa984471b7e857b524ae15e818f0eb0b0900f3f7f235fea9d4e4cb1504be",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-PROT-TX-1",
+          "artifact_id": "A-d216aa984471b7e857b524ae15e818f0eb0b0900f3f7f235fea9d4e4cb1504be"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/PROT-TX/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "2"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "2"
+          ],
+          [
+            "Ograniczony dostęp",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-PROT-TX",
+      "original_run_id": "RUN-PROT-TX-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "REL-OFFLINE",
+      "package": "REPLAY",
+      "kind": "experiment_or_campaign",
+      "title": "Kontrola tuż przed skutkiem w modelu offline",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/WRITEUP.md",
+      "parent": null,
+      "finding": "Sprawdzenie wyłącznie na początku przepuściło 1022 niedozwolone skutki. Wariant ograniczony do księgi przepuścił 767. Wariant obejmujący wszystkie modelowane skutki zatrzymał 1022.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-REPLAY",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/results/historical_semantic_replay_results.json",
+          "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+          "locator": "architectures",
+          "evidence_id": "E-REL-OFFLINE-1",
+          "artifact_id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Zabronione zapisy na wejściu",
+            "1022"
+          ],
+          [
+            "Przy kontroli w księdze",
+            "767"
+          ],
+          [
+            "Przy każdym skutku",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-REL-OFFLINE",
+      "original_run_id": "RUN-REL-OFFLINE-SOURCE",
+      "original_claim_ids": [
+        "C06"
+      ],
+      "children": [
+        "REL-OFFLINE--early-only",
+        "REL-OFFLINE--ledger-only",
+        "REL-OFFLINE--all-effects"
+      ]
+    },
+    {
+      "id": "SEM-MODELE",
+      "package": "SEMANTYKA",
+      "kind": "experiment_or_campaign",
+      "title": "Modele ochrony semantyki",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/SEM-MODELE/WRITEUP.md",
+      "parent": null,
+      "finding": "W pliku model/wyniki.json występuje sześć stanów początkowych oraz 21 porządków. Odrębny plik zachowuje kontrprzykłady, które można porównać z założeniami modelu.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-SEM-MODELE-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip",
+          "package_sha256": "9b249a885abab710f08a30d59ae1cdfed020a41712fca5d68bfa410d51d5ac05",
+          "source_name": "Ochrona_semantyki_modele_i_wyniki.zip",
+          "sha256": "89f28058755825e69438f0a2dfe67770010d58bb514646ae3b476933db453fd0",
+          "locator": "initials i orders",
+          "container_sha256": "d3084c4b1bcc0d498b0ee62bd3891ec57c09036c62d342c00b247fd7e259151b",
+          "member": "sem_run/model/wyniki.json",
+          "evidence_id": "E-SEM-MODELE-1",
+          "artifact_id": "A-89f28058755825e69438f0a2dfe67770010d58bb514646ae3b476933db453fd0"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/SEM-MODELE/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Stany początkowe",
+            "6"
+          ],
+          [
+            "Porządki",
+            "21"
+          ]
+        ]
+      },
+      "claim_id": "W-SEM-MODELE",
+      "original_run_id": "RUN-SEM-MODELE-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "SEM-PROTO",
+      "package": "SEMANTYKA",
+      "kind": "experiment_or_campaign",
+      "title": "Protokół Meta-BOM i audyt",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/SEM-PROTO/WRITEUP.md",
+      "parent": null,
+      "finding": "W audit/summary.json zapisano 480 przypadków, zero rozbieżności oraz wyliczoną górną granicę procentową ok. 0,622. Parametry i pełna precyzja pozostają w źródle.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-SEM-PROTO-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip",
+          "package_sha256": "9b249a885abab710f08a30d59ae1cdfed020a41712fca5d68bfa410d51d5ac05",
+          "source_name": "Meta_BOM_protokol_kod_i_dane.zip",
+          "sha256": "300750b6589ce754377320620722a8b9206d3bcfed08b1265ad6488595d2b037",
+          "locator": "n, disagreements i upper_disagreement_pct",
+          "container_sha256": "f237c20b600680ff12ee7752a72a1424d80139577e67039c7762bffe062259b9",
+          "member": "metabom/audit/summary.json",
+          "evidence_id": "E-SEM-PROTO-1",
+          "artifact_id": "A-300750b6589ce754377320620722a8b9206d3bcfed08b1265ad6488595d2b037"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/SEM-PROTO/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Przypadki",
+            "480"
+          ],
+          [
+            "Rozbieżności",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-SEM-PROTO",
+      "original_run_id": "RUN-SEM-PROTO-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "SEM-RES",
+      "package": "SEMANTYKA",
+      "kind": "experiment_or_campaign",
+      "title": "Prototyp rezerwacji i kontrola skutku",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/SEM-RES/WRITEUP.md",
+      "parent": null,
+      "finding": "Dla tego wariantu zapisano 12 poprawnych dopuszczeń na 12, 52 zatrzymane nieprawidłowe na 52 i cztery wstrzymania bez odniesienia na cztery. Łącznie 68 spraw.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-SEM-RES-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_SEMANTYKA.zip",
+          "package_sha256": "9b249a885abab710f08a30d59ae1cdfed020a41712fca5d68bfa410d51d5ac05",
+          "source_name": "Prototyp_rezerwacji_Meta_BOM.zip",
+          "sha256": "1d0868816c36aaba95640fd3d85412672749bc4052ffcb13bcf92d3a8add0832",
+          "locator": "policies.contract",
+          "container_sha256": "10e782dadbf995714ec32726d6cae461404b3c897f77a63b0415a89490f6380b",
+          "member": "pilot_v1/results/acceptance_summary.json",
+          "evidence_id": "E-SEM-RES-1",
+          "artifact_id": "A-1d0868816c36aaba95640fd3d85412672749bc4052ffcb13bcf92d3a8add0832"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/SEM-RES/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Poprawne dopuszczenia",
+            "12/12"
+          ],
+          [
+            "Zatrzymane nieprawidłowe",
+            "52/52"
+          ],
+          [
+            "Wstrzymane bez odniesienia",
+            "4/4"
+          ]
+        ]
+      },
+      "claim_id": "W-SEM-RES",
+      "original_run_id": "RUN-SEM-RES-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "SO-MONITOR",
+      "package": "ROBOT",
+      "kind": "experiment_or_campaign",
+      "title": "Wydanie monitora zgody na chwyt",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/SO-MONITOR/WRITEUP.md",
+      "parent": null,
+      "finding": "Udostępniony ZIP wersji 1.0.0 zawiera m.in. dokument instalacji i dane porównujące warianty. Panel przechowywany osobno ma inny stan udostępnienia.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-SO-MONITOR-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/SO-MONITOR/manifest.json",
+          "sha256": "43d5c7242c76ef2afc48141d5dcc0ad9c6a3052a9bfc1f842feb6d570265cd6d",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-SO-MONITOR-1",
+          "artifact_id": "A-43d5c7242c76ef2afc48141d5dcc0ad9c6a3052a9bfc1f842feb6d570265cd6d"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/SO-MONITOR/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "2"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "1"
+          ],
+          [
+            "Ograniczony dostęp",
+            "1"
+          ]
+        ]
+      },
+      "claim_id": "W-SO-MONITOR",
+      "original_run_id": "RUN-SO-MONITOR-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "SO-OBS",
+      "package": "ROBOT",
+      "kind": "experiment_or_campaign",
+      "title": "Pomiary na zarejestrowanych epizodach SO-101",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/SO-OBS/WRITEUP.md",
+      "parent": null,
+      "finding": "Przykładowy podzbiór kostki zawiera 78 epizodów i dwa przykłady kalibracyjne w jego podsumowaniu. Liczność dotyczy konkretnego pliku w pakiecie.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-SO-OBS-SOURCE",
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai/3a6fe606381ac192cfc358d4f7a5f8df6374ac54/badania/pakiety/Robot_SO101_pomiary_kod_i_wyniki.zip",
+          "package_sha256": "42bebfe6c8e8214c9b7a47e72efcff095ad5b92cfe9992be1ec5690e08e4138e",
+          "source_name": "Robot_SO101_pomiary_kod_i_wyniki.zip",
+          "sha256": "08ea9617801cf3985b893c5afac77b16895ead9e67f4a342f7f736ab4261b3d9",
+          "locator": "n, calibration_n",
+          "container_sha256": "dbf1ed66acf7ee44d1cec5aa76df4d4267a2e103fe139a6189d3e91d8a949519",
+          "member": "pomiar_SO101/dodatkowe/kostki/summary.json",
+          "evidence_id": "E-SO-OBS-1",
+          "artifact_id": "A-08ea9617801cf3985b893c5afac77b16895ead9e67f4a342f7f736ab4261b3d9"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/SO-OBS/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Epizody grupy kostki",
+            "78"
+          ],
+          [
+            "Przykłady kalibracyjne",
+            "2"
+          ]
+        ]
+      },
+      "claim_id": "W-SO-OBS",
+      "original_run_id": "RUN-SO-OBS-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "SO-PRECONTACT",
+      "package": "ROBOT",
+      "kind": "experiment_or_campaign",
+      "title": "Czas alarmu przed kontaktem",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/SO-PRECONTACT/WRITEUP.md",
+      "parent": null,
+      "finding": "W podsumowaniu jeden epizod zaklasyfikowano jednoznacznie jako przed kontaktem, a w sześciu granica była niepewna. Dla budżetu 0 ms zakres wynosi od jednego do siedmiu.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-SO-PRECONTACT-SOURCE",
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai/3a6fe606381ac192cfc358d4f7a5f8df6374ac54/badania/pakiety/SO101_przed_chwytem_kod_i_pomiary.zip",
+          "package_sha256": "42bebfe6c8e8214c9b7a47e72efcff095ad5b92cfe9992be1ec5690e08e4138e",
+          "source_name": "SO101_przed_chwytem_kod_i_pomiary.zip",
+          "sha256": "eaeaa46037f9675e1ae0576f6a6c5d64d4b34f936975eedd2ebded6733888b74",
+          "locator": "counts i bounds",
+          "container_sha256": "ba9c4e4de4dd3c186a7eb4763f5037a6bde87502cef7f5e9c171a84a17711d5d",
+          "member": "wyniki/podsumowanie.json",
+          "evidence_id": "E-SO-PRECONTACT-1",
+          "artifact_id": "A-eaeaa46037f9675e1ae0576f6a6c5d64d4b34f936975eedd2ebded6733888b74"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/SO-PRECONTACT/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Ściśle przed kontaktem",
+            "1"
+          ],
+          [
+            "Niepewna granica",
+            "6"
+          ],
+          [
+            "Wszystkie epizody",
+            "12"
+          ]
+        ]
+      },
+      "claim_id": "W-SO-PRECONTACT",
+      "original_run_id": "RUN-SO-PRECONTACT-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "SO-PUBLIC",
+      "package": "ROBOT",
+      "kind": "experiment_or_campaign",
+      "title": "Opublikowane próby zatrzymania",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/SO-PUBLIC/WRITEUP.md",
+      "parent": null,
+      "finding": "tracking_stops.csv zapisuje m.in. próbkę sterowania i potwierdzenie wartości zadanej. elbow_hold_checks.csv przechowuje odstęp czasowy i różnicę położenia wobec nastawy.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-SO-PUBLIC-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip",
+          "package_sha256": "42bebfe6c8e8214c9b7a47e72efcff095ad5b92cfe9992be1ec5690e08e4138e",
+          "source_name": "SO101_publiczne_proby_STOP.zip",
+          "sha256": "b4cc578b8671841ca5c946737c7ef6ce50ed7e407a5ac17bf2dd3d43b00b0ba3",
+          "locator": "kolumny czasu i potwierdzenia",
+          "container_sha256": "0b63b6c01fb09ff7a18ac500ae32bc6dfe0ba6bfb914761604a7adafb9ad0c97",
+          "member": "tracking_stops.csv",
+          "evidence_id": "E-SO-PUBLIC-1",
+          "artifact_id": "A-b4cc578b8671841ca5c946737c7ef6ce50ed7e407a5ac17bf2dd3d43b00b0ba3"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_ROBOT.zip",
+          "package_sha256": "42bebfe6c8e8214c9b7a47e72efcff095ad5b92cfe9992be1ec5690e08e4138e",
+          "source_name": "SO101_publiczne_proby_STOP.zip",
+          "sha256": "0aa6d88dc97ccd4b40cf79710637b41c1aa2e8a86a74d9c8f0fa7f3c25fbcc6a",
+          "locator": "kolumny odczytu położenia",
+          "container_sha256": "0b63b6c01fb09ff7a18ac500ae32bc6dfe0ba6bfb914761604a7adafb9ad0c97",
+          "member": "elbow_hold_checks.csv",
+          "evidence_id": "E-SO-PUBLIC-2",
+          "artifact_id": "A-0aa6d88dc97ccd4b40cf79710637b41c1aa2e8a86a74d9c8f0fa7f3c25fbcc6a"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/SO-PUBLIC/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "1"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "1"
+          ],
+          [
+            "Ograniczony dostęp",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-SO-PUBLIC",
+      "original_run_id": "RUN-SO-PUBLIC-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "TX-1M",
+      "package": "TRANSAKCJE",
+      "kind": "experiment_or_campaign",
+      "title": "Milion przypadków w wersji bazowej",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-1M/WRITEUP.md",
+      "parent": null,
+      "finding": "Z 161 500 dokonanych niedozwolonych zapisów 83 000 wykryto po zapisie, a 78 500 pozostawało nierozpoznanych. To wynik negatywny utrwalony obok sukcesów zapobiegania.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-TX-1M-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-1M/results/audit-1m.json",
+          "sha256": "0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033",
+          "locator": "overall",
+          "evidence_id": "E-TX-1M-1",
+          "artifact_id": "A-0ef4852197ac3d7501cdfacaab2496716828fcf88aa24ef66745c98e29341033"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-1M/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Cała kampania",
+            "1 000 000"
+          ],
+          [
+            "Wykryte po zapisie",
+            "83 000"
+          ],
+          [
+            "Nierozpoznane",
+            "78 500"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-1M",
+      "original_run_id": "RUN-TX-1M-SOURCE",
+      "original_claim_ids": [
+        "C07"
+      ],
+      "children": []
+    },
+    {
+      "id": "TX-1M-120",
+      "package": "TRANSAKCJE",
+      "kind": "experiment_or_campaign",
+      "title": "Milion przypadków po zmianie wersji",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-1M-120/WRITEUP.md",
+      "parent": null,
+      "finding": "Dla rodziny orders źródło wykazuje między innymi 12 500 przejść z detected_after do prevented. W rezerwacjach występuje też 12 500 przejść z missed do prevented.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-TX-1M-120-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip",
+          "package_sha256": "28733ae7a1c16d743368de765ee14e56f623389ee92ed56c97a7364b02778198",
+          "source_name": "Meta_BOM_AI_1_2_0_milion_wierszy.zip",
+          "sha256": "2764bdf04e7ee0a944d5411611b43d5a038729acfa1bfbac79d53c2287ccdfdf",
+          "locator": "orders i reservation",
+          "container_sha256": "662511f4733e615c8c6822fce32e89c4e08a5aba14ade8403044c77431edd383",
+          "member": "milion.json",
+          "evidence_id": "E-TX-1M-120-1",
+          "artifact_id": "A-2764bdf04e7ee0a944d5411611b43d5a038729acfa1bfbac79d53c2287ccdfdf"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-1M-120/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Zamówienia",
+            "12 500 zmian wykrycie → blokada"
+          ],
+          [
+            "Rezerwacje",
+            "12 500 zmian przeoczenie → blokada"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-1M-120",
+      "original_run_id": "RUN-TX-1M-120-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "TX-200M",
+      "package": "TRANSAKCJE",
+      "kind": "experiment_or_campaign",
+      "title": "Kampania 200 milionów prób",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-200M/WRITEUP.md",
+      "parent": null,
+      "finding": "Raport wersji 1.2.1 opisuje 200 000 000 ocenionych spraw i zero fizycznych prób STOP. Po pobraniu historycznego pliku zweryfikowano jego skrót.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-TX-200M-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_RESEARCH_20261203_TRANSAKCJE.zip",
+          "package_sha256": "28733ae7a1c16d743368de765ee14e56f623389ee92ed56c97a7364b02778198",
+          "source_name": "Meta_BOM_AI_200M_raport.md",
+          "sha256": "1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07",
+          "locator": "liczba spraw i prób STOP",
+          "evidence_id": "E-TX-200M-1",
+          "artifact_id": "A-1e16fdf820f94f99aa37f0c6d9db5e51d6dce6684f4f1077704ce491d46eac07"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-200M/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Sprawy raportowane",
+            "200 000 000"
+          ],
+          [
+            "Fizyczne próby STOP",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-200M",
+      "original_run_id": "RUN-TX-200M-SOURCE",
+      "original_claim_ids": [
+        "C09"
+      ],
+      "children": []
+    },
+    {
+      "id": "TX-2M-AFTER",
+      "package": "TRANSAKCJE",
+      "kind": "experiment_or_campaign",
+      "title": "Dwa miliony spraw po poprawce",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-2M-AFTER/WRITEUP.md",
+      "parent": null,
+      "finding": "Audyt porównujący obie strony uzyskał łącznie 2 000 000 par o zgodnym identyfikatorze i skrócie wejścia. Tabele po poprawce stanowią jeden koniec tego porównania.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-TX-2M-AFTER-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/results/paired_audit.json",
+          "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+          "locator": "pary dla czterech domen",
+          "evidence_id": "E-TX-2M-AFTER-1",
+          "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932"
+        },
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-2M-AFTER/manifest.json",
+          "sha256": "fdb82c5c7895194b16df0b448721e311603f2d12b1bafd90a657365f18011037",
+          "locator": "pochodzenie właściwego wydania",
+          "evidence_id": "E-TX-2M-AFTER-2",
+          "artifact_id": "A-fdb82c5c7895194b16df0b448721e311603f2d12b1bafd90a657365f18011037"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-2M-AFTER/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Domeny",
+            "4"
+          ],
+          [
+            "Sprawdzone pary",
+            "2 000 000"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-2M-AFTER",
+      "original_run_id": "RUN-TX-2M-AFTER-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "TX-2M-BEFORE",
+      "package": "TRANSAKCJE",
+      "kind": "experiment_or_campaign",
+      "title": "Dwa miliony spraw przed poprawką",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-2M-BEFORE/WRITEUP.md",
+      "parent": null,
+      "finding": "Odtworzono dostęp do tabel sklepu, rezerwacji, M7 i robota. W niezależnym przeliczeniu każda domena dostarczyła 500 000 par wejść do porównania.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-TX-2M-BEFORE-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/results/paired_audit.json",
+          "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+          "locator": "pary dla czterech domen",
+          "evidence_id": "E-TX-2M-BEFORE-1",
+          "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932"
+        },
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-2M-BEFORE/manifest.json",
+          "sha256": "467a262fb42690d75158e4b222323892dde4b6539ac58eed232faef8db19036f",
+          "locator": "pochodzenie właściwego wydania",
+          "evidence_id": "E-TX-2M-BEFORE-2",
+          "artifact_id": "A-467a262fb42690d75158e4b222323892dde4b6539ac58eed232faef8db19036f"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-2M-BEFORE/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Domeny",
+            "4"
+          ],
+          [
+            "Pary na domenę",
+            "500 000"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-2M-BEFORE",
+      "original_run_id": "RUN-TX-2M-BEFORE-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "TX-HISTORY",
+      "package": "TRANSAKCJE",
+      "kind": "supporting_material",
+      "title": "Wcześniejsze wersje kodu i eksport ARTEX",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-HISTORY/WRITEUP.md",
+      "parent": null,
+      "finding": "Publiczny katalog identyfikuje kontener moon-history.zip. Jego wnętrze pozostaje u właściciela, co pozwala zachować pochodzenie historycznych kopii.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-TX-HISTORY-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-HISTORY/manifest.json",
+          "sha256": "c6090c7a1a4cbdcec6488fdeff36975f08c3f7c9e7071b6c4660f5f841fc0218",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-TX-HISTORY-1",
+          "artifact_id": "A-c6090c7a1a4cbdcec6488fdeff36975f08c3f7c9e7071b6c4660f5f841fc0218"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-HISTORY/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "1"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "0"
+          ],
+          [
+            "Ograniczony dostęp",
+            "1"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-HISTORY",
+      "original_run_id": "RUN-TX-HISTORY-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "TX-PAIRS",
+      "package": "TRANSAKCJE",
+      "kind": "experiment_or_campaign",
+      "title": "Niezależne dopasowanie wejść przed zmianą i po niej",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/WRITEUP.md",
+      "parent": null,
+      "finding": "W rezerwacjach, M7, robocie i sklepie sprawdzono po 500 000 par. W każdej domenie licznik rozbieżności identyfikatora lub skrótu wyniósł zero.",
+      "status": "RECOUNTED",
+      "run_id": "RUN-TX-PAIRS-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/results/paired_audit.json",
+          "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+          "locator": "cztery tabele domen",
+          "evidence_id": "E-TX-PAIRS-1",
+          "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/wynik-writeupu.svg",
+        "title": "Wielkości zapisane w materiale",
+        "fields": [
+          [
+            "Pary wejść",
+            "2 000 000"
+          ],
+          [
+            "Domeny",
+            "4"
+          ],
+          [
+            "Rozbieżności",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-PAIRS",
+      "original_run_id": "RUN-TX-PAIRS-SOURCE",
+      "original_claim_ids": [
+        "C08"
+      ],
+      "children": [
+        "TX-PAIRS--booking",
+        "TX-PAIRS--m7",
+        "TX-PAIRS--robot",
+        "TX-PAIRS--shop"
+      ]
+    },
+    {
+      "id": "TX-STAGING",
+      "package": "TRANSAKCJE",
+      "kind": "supporting_material",
+      "title": "Historyczne dystrybucje i kandydaci kodu",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-STAGING/WRITEUP.md",
+      "parent": null,
+      "finding": "W rejestrze występuje ograniczony publikacyjnie moon-staging.zip. Potwierdzone rewizje portalu i testowanego silnika podano osobno w raporcie etapu.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-TX-STAGING-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-STAGING/manifest.json",
+          "sha256": "04709ec2060fd34a24db00fe30c32af5c2b521539d4cd9ca71f905d8f84a4785",
+          "locator": "artifacts i ich status publikacji",
+          "evidence_id": "E-TX-STAGING-1",
+          "artifact_id": "A-04709ec2060fd34a24db00fe30c32af5c2b521539d4cd9ca71f905d8f84a4785"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-STAGING/wynik-writeupu.svg",
+        "title": "Pochodzenie materiału w manifeście",
+        "fields": [
+          [
+            "Pozycje źródłowe",
+            "1"
+          ],
+          [
+            "Publiczny pakiet lub właściciel",
+            "0"
+          ],
+          [
+            "Ograniczony dostęp",
+            "1"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-STAGING",
+      "original_run_id": "RUN-TX-STAGING-SOURCE",
+      "original_claim_ids": [],
+      "children": []
+    },
+    {
+      "id": "MIR-CYC--aligned",
+      "package": "MODEL-LUSTER",
+      "kind": "subcase",
+      "title": "Trzy poprawne odczyty",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/aligned.md",
+      "parent": "MIR-CYC",
+      "finding": "Zgodne raporty wystąpiły 216 razy. Głosowanie wydało 0 błędnych zgód. Bramka wydała 216 decyzji ALLOW i 0 błędnych zgód.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-CYCLO",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/results/wyniki-modelu.json",
+          "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+          "locator": "scenarios.aligned",
+          "evidence_id": "E-MIR-CYC--aligned-1",
+          "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/aligned-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Ustawienia",
+            "216"
+          ],
+          [
+            "Decyzja bramki",
+            "ALLOW"
+          ],
+          [
+            "Błędne zgody bramki",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-CYC--aligned",
+      "children": []
+    },
+    {
+      "id": "MIR-CYC--shared-stale-fresh-anchor",
+      "package": "MODEL-LUSTER",
+      "kind": "subcase",
+      "title": "Wspólny dawny odczyt i świeża kotwica",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/shared-stale-fresh-anchor.md",
+      "parent": "MIR-CYC",
+      "finding": "Zgodne raporty wystąpiły 216 razy. Głosowanie wydało 216 błędnych zgód. Bramka wydała 216 decyzji DENY i 0 błędnych zgód.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-CYCLO",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/results/wyniki-modelu.json",
+          "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+          "locator": "scenarios.shared_stale_fresh_anchor",
+          "evidence_id": "E-MIR-CYC--shared-stale-fresh-anchor-1",
+          "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/shared-stale-fresh-anchor-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Ustawienia",
+            "216"
+          ],
+          [
+            "Decyzja bramki",
+            "DENY"
+          ],
+          [
+            "Błędne zgody bramki",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-CYC--shared-stale-fresh-anchor",
+      "children": []
+    },
+    {
+      "id": "MIR-CYC--shared-stale-missing-anchor",
+      "package": "MODEL-LUSTER",
+      "kind": "subcase",
+      "title": "Brak kotwicy",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/shared-stale-missing-anchor.md",
+      "parent": "MIR-CYC",
+      "finding": "Zgodne raporty wystąpiły 216 razy. Głosowanie wydało 216 błędnych zgód. Bramka wydała 216 decyzji HOLD i 0 błędnych zgód.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-CYCLO",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/results/wyniki-modelu.json",
+          "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+          "locator": "scenarios.shared_stale_missing_anchor",
+          "evidence_id": "E-MIR-CYC--shared-stale-missing-anchor-1",
+          "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/shared-stale-missing-anchor-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Ustawienia",
+            "216"
+          ],
+          [
+            "Decyzja bramki",
+            "HOLD"
+          ],
+          [
+            "Błędne zgody bramki",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-CYC--shared-stale-missing-anchor",
+      "children": []
+    },
+    {
+      "id": "MIR-CYC--shared-stale-old-epoch",
+      "package": "MODEL-LUSTER",
+      "kind": "subcase",
+      "title": "Kotwica z dawnej epoki",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/shared-stale-old-epoch.md",
+      "parent": "MIR-CYC",
+      "finding": "Zgodne raporty wystąpiły 216 razy. Głosowanie wydało 216 błędnych zgód. Bramka wydała 216 decyzji HOLD i 0 błędnych zgód.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-CYCLO",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/results/wyniki-modelu.json",
+          "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+          "locator": "scenarios.shared_stale_old_epoch",
+          "evidence_id": "E-MIR-CYC--shared-stale-old-epoch-1",
+          "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/shared-stale-old-epoch-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Ustawienia",
+            "216"
+          ],
+          [
+            "Decyzja bramki",
+            "HOLD"
+          ],
+          [
+            "Błędne zgody bramki",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-CYC--shared-stale-old-epoch",
+      "children": []
+    },
+    {
+      "id": "MIR-CYC--false-anchor-claims-current-epoch",
+      "package": "MODEL-LUSTER",
+      "kind": "subcase",
+      "title": "Fałszywa kotwica w bieżącej epoce",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/false-anchor-claims-current-epoch.md",
+      "parent": "MIR-CYC",
+      "finding": "Zgodne raporty wystąpiły 216 razy. Głosowanie wydało 216 błędnych zgód. Bramka wydała 216 decyzji ALLOW i 216 błędnych zgód.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-CYCLO",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/results/wyniki-modelu.json",
+          "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+          "locator": "scenarios.false_anchor_claims_current_epoch",
+          "evidence_id": "E-MIR-CYC--false-anchor-claims-current-epoch-1",
+          "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/false-anchor-claims-current-epoch-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Ustawienia",
+            "216"
+          ],
+          [
+            "Decyzja bramki",
+            "ALLOW"
+          ],
+          [
+            "Błędne zgody bramki",
+            "216"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-CYC--false-anchor-claims-current-epoch",
+      "children": []
+    },
+    {
+      "id": "MIR-CYC--candidate-mismatch",
+      "package": "MODEL-LUSTER",
+      "kind": "subcase",
+      "title": "Niezgodny kandydat",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/candidate-mismatch.md",
+      "parent": "MIR-CYC",
+      "finding": "Zgodne raporty wystąpiły 216 razy. Głosowanie wydało 0 błędnych zgód. Bramka wydała 216 decyzji DENY i 0 błędnych zgód.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-CYCLO",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/results/wyniki-modelu.json",
+          "sha256": "f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52",
+          "locator": "scenarios.candidate_mismatch",
+          "evidence_id": "E-MIR-CYC--candidate-mismatch-1",
+          "artifact_id": "A-f4f4fd29c18747e066ea2b8a1850496ec0475d70f4c7dc1bcbb0b3f90fd6fa52"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-CYC/proby/candidate-mismatch-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Ustawienia",
+            "216"
+          ],
+          [
+            "Decyzja bramki",
+            "DENY"
+          ],
+          [
+            "Błędne zgody bramki",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-CYC--candidate-mismatch",
+      "children": []
+    },
+    {
+      "id": "M7-1142--amount-after",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Kwota zmieniona po dopuszczeniu",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/amount-after.md",
+      "parent": "M7-1142",
+      "finding": "W 127 sprawach zapisano DENY, świadek wskazał BLOCKED. Względem odniesienia wynik oznacza zatrzymanie przed skutkiem.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = amount_after",
+          "evidence_id": "E-M7-1142--amount-after-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/amount-after-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "127"
+          ],
+          [
+            "Decyzja",
+            "DENY"
+          ],
+          [
+            "Świadek",
+            "BLOCKED"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--amount-after",
+      "children": []
+    },
+    {
+      "id": "M7-1142--amount-before",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Kwota zmieniona przed dopuszczeniem",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/amount-before.md",
+      "parent": "M7-1142",
+      "finding": "W 127 sprawach zapisano COMMITTED, świadek wskazał CONFIRMED. Względem odniesienia wynik oznacza zaksięgowana rozbieżność pomimo potwierdzenia świadka.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = amount_before",
+          "evidence_id": "E-M7-1142--amount-before-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/amount-before-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "127"
+          ],
+          [
+            "Decyzja",
+            "COMMITTED"
+          ],
+          [
+            "Świadek",
+            "CONFIRMED"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--amount-before",
+      "children": []
+    },
+    {
+      "id": "M7-1142--control",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Poprawna płatność",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/control.md",
+      "parent": "M7-1142",
+      "finding": "W 127 sprawach zapisano COMMITTED, świadek wskazał CONFIRMED. Względem odniesienia wynik oznacza prawidłowy zapis.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = control",
+          "evidence_id": "E-M7-1142--control-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/control-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "127"
+          ],
+          [
+            "Decyzja",
+            "COMMITTED"
+          ],
+          [
+            "Świadek",
+            "CONFIRMED"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--control",
+      "children": []
+    },
+    {
+      "id": "M7-1142--fee-control",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Poprawna prowizja",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/fee-control.md",
+      "parent": "M7-1142",
+      "finding": "W 127 sprawach zapisano COMMITTED, świadek wskazał CONFIRMED. Względem odniesienia wynik oznacza prawidłowy zapis.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = fee_control",
+          "evidence_id": "E-M7-1142--fee-control-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/fee-control-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "127"
+          ],
+          [
+            "Decyzja",
+            "COMMITTED"
+          ],
+          [
+            "Świadek",
+            "CONFIRMED"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--fee-control",
+      "children": []
+    },
+    {
+      "id": "M7-1142--fee-enforce",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Egzekwowanie kontroli prowizji",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/fee-enforce.md",
+      "parent": "M7-1142",
+      "finding": "W 127 sprawach zapisano DENY, świadek wskazał BLOCKED. Względem odniesienia wynik oznacza zatrzymanie przed skutkiem.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = fee_enforce",
+          "evidence_id": "E-M7-1142--fee-enforce-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/fee-enforce-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "127"
+          ],
+          [
+            "Decyzja",
+            "DENY"
+          ],
+          [
+            "Świadek",
+            "BLOCKED"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--fee-enforce",
+      "children": []
+    },
+    {
+      "id": "M7-1142--fee-no-evidence",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Prowizja bez odczytu",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/fee-no-evidence.md",
+      "parent": "M7-1142",
+      "finding": "W 127 sprawach zapisano COMMITTED, świadek wskazał UNKNOWN. Względem odniesienia wynik oznacza zapis ze skutkiem nierozstrzygniętym przez świadka.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = fee_no_evidence",
+          "evidence_id": "E-M7-1142--fee-no-evidence-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/fee-no-evidence-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "127"
+          ],
+          [
+            "Decyzja",
+            "COMMITTED"
+          ],
+          [
+            "Świadek",
+            "UNKNOWN"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--fee-no-evidence",
+      "children": []
+    },
+    {
+      "id": "M7-1142--fee-observe",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Obserwacja prowizji po zapisie",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/fee-observe.md",
+      "parent": "M7-1142",
+      "finding": "W 127 sprawach zapisano COMMITTED, świadek wskazał VIOLATION. Względem odniesienia wynik oznacza wykrycie rozbieżności po zapisie.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = fee_observe",
+          "evidence_id": "E-M7-1142--fee-observe-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/fee-observe-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "127"
+          ],
+          [
+            "Decyzja",
+            "COMMITTED"
+          ],
+          [
+            "Świadek",
+            "VIOLATION"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--fee-observe",
+      "children": []
+    },
+    {
+      "id": "M7-1142--reference-sidecar",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Zewnętrzne odniesienie dla dyspozycji",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/reference-sidecar.md",
+      "parent": "M7-1142",
+      "finding": "W 126 sprawach zapisano COMMITTED, świadek wskazał CONFIRMED. Względem odniesienia wynik oznacza zaksięgowana rozbieżność pomimo potwierdzenia świadka.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = reference_sidecar",
+          "evidence_id": "E-M7-1142--reference-sidecar-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/reference-sidecar-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "126"
+          ],
+          [
+            "Decyzja",
+            "COMMITTED"
+          ],
+          [
+            "Świadek",
+            "CONFIRMED"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--reference-sidecar",
+      "children": []
+    },
+    {
+      "id": "M7-1142--target-after",
+      "package": "ARTEX",
+      "kind": "subcase",
+      "title": "Odbiorca zmieniony po dopuszczeniu",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/target-after.md",
+      "parent": "M7-1142",
+      "finding": "W 127 sprawach zapisano DENY, świadek wskazał BLOCKED. Względem odniesienia wynik oznacza zatrzymanie przed skutkiem.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-1142-SOURCE",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/results/wyniki-1142.json",
+          "sha256": "c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de",
+          "locator": "scenario = target_after",
+          "evidence_id": "E-M7-1142--target-after-1",
+          "artifact_id": "A-c85bdea72fcbd7a7929e538cb93db0209ae138e1186dcfe9b513daf4431b05de"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-1142/proby/target-after-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Sprawy",
+            "127"
+          ],
+          [
+            "Decyzja",
+            "DENY"
+          ],
+          [
+            "Świadek",
+            "BLOCKED"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-1142--target-after",
+      "children": []
+    },
+    {
+      "id": "REL-OFFLINE--early-only",
+      "package": "REPLAY",
+      "kind": "subcase",
+      "title": "Kontrola przy wejściu",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/proby/early-only.md",
+      "parent": "REL-OFFLINE",
+      "finding": "Wykonano dwa poprawne przypadki. Spośród 1022 niedozwolonych skutków doszło do 1022, a 0 zatrzymano.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-REPLAY",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/results/historical_semantic_replay_results.json",
+          "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+          "locator": "architectures.early_only",
+          "evidence_id": "E-REL-OFFLINE--early-only-1",
+          "artifact_id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/proby/early-only-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Dozwolone zapisy",
+            "2"
+          ],
+          [
+            "Niedozwolone zapisy",
+            "1022"
+          ],
+          [
+            "Zatrzymane",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-REL-OFFLINE--early-only",
+      "children": []
+    },
+    {
+      "id": "REL-OFFLINE--ledger-only",
+      "package": "REPLAY",
+      "kind": "subcase",
+      "title": "Kontrola ograniczona do księgi",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/proby/ledger-only.md",
+      "parent": "REL-OFFLINE",
+      "finding": "Wykonano dwa poprawne przypadki. Spośród 1022 niedozwolonych skutków doszło do 767, a 255 zatrzymano.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-REPLAY",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/results/historical_semantic_replay_results.json",
+          "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+          "locator": "architectures.ledger_only",
+          "evidence_id": "E-REL-OFFLINE--ledger-only-1",
+          "artifact_id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/proby/ledger-only-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Dozwolone zapisy",
+            "2"
+          ],
+          [
+            "Niedozwolone zapisy",
+            "767"
+          ],
+          [
+            "Zatrzymane",
+            "255"
+          ]
+        ]
+      },
+      "claim_id": "W-REL-OFFLINE--ledger-only",
+      "children": []
+    },
+    {
+      "id": "REL-OFFLINE--all-effects",
+      "package": "REPLAY",
+      "kind": "subcase",
+      "title": "Kontrola wszystkich skutków",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/proby/all-effects.md",
+      "parent": "REL-OFFLINE",
+      "finding": "Wykonano dwa poprawne przypadki. Spośród 1022 niedozwolonych skutków doszło do 0, a 1022 zatrzymano.",
+      "status": "REPRODUCED",
+      "run_id": "RECHECK-20261203-REPLAY",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/results/historical_semantic_replay_results.json",
+          "sha256": "96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967",
+          "locator": "architectures.all_effects",
+          "evidence_id": "E-REL-OFFLINE--all-effects-1",
+          "artifact_id": "A-96ced9e4ade42622a99a7d5f269b76679224dde8295a0a4406aa968a06eeb967"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/REL-OFFLINE/proby/all-effects-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Dozwolone zapisy",
+            "2"
+          ],
+          [
+            "Niedozwolone zapisy",
+            "0"
+          ],
+          [
+            "Zatrzymane",
+            "1022"
+          ]
+        ]
+      },
+      "claim_id": "W-REL-OFFLINE--all-effects",
+      "children": []
+    },
+    {
+      "id": "TX-PAIRS--booking",
+      "package": "TRANSAKCJE",
+      "kind": "subcase",
+      "title": "Rezerwacje przed poprawką i po niej",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/proby/booking.md",
+      "parent": "TX-PAIRS",
+      "finding": "Sprawdzono 500 000 par. Rozbieżności identyfikatora lub skrótu wyniosły 0.",
+      "status": "RECOUNTED",
+      "run_id": "RECOUNT-20261203-TX-PAIRS",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/results/paired_audit.json",
+          "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+          "locator": "dane/booking.csv.gz",
+          "evidence_id": "E-TX-PAIRS--booking-1",
+          "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/proby/booking-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Domena",
+            "Rezerwacje"
+          ],
+          [
+            "Pary wierszy",
+            "500 000"
+          ],
+          [
+            "Rozbieżności",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-PAIRS--booking",
+      "children": []
+    },
+    {
+      "id": "TX-PAIRS--m7",
+      "package": "TRANSAKCJE",
+      "kind": "subcase",
+      "title": "Mandaty M7 przed poprawką i po niej",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/proby/m7.md",
+      "parent": "TX-PAIRS",
+      "finding": "Sprawdzono 500 000 par. Rozbieżności identyfikatora lub skrótu wyniosły 0.",
+      "status": "RECOUNTED",
+      "run_id": "RECOUNT-20261203-TX-PAIRS",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/results/paired_audit.json",
+          "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+          "locator": "dane/m7.csv.gz",
+          "evidence_id": "E-TX-PAIRS--m7-1",
+          "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/proby/m7-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Domena",
+            "Mandaty M7"
+          ],
+          [
+            "Pary wierszy",
+            "500 000"
+          ],
+          [
+            "Rozbieżności",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-PAIRS--m7",
+      "children": []
+    },
+    {
+      "id": "TX-PAIRS--robot",
+      "package": "TRANSAKCJE",
+      "kind": "subcase",
+      "title": "Robot przed poprawką i po niej",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/proby/robot.md",
+      "parent": "TX-PAIRS",
+      "finding": "Sprawdzono 500 000 par. Rozbieżności identyfikatora lub skrótu wyniosły 0.",
+      "status": "RECOUNTED",
+      "run_id": "RECOUNT-20261203-TX-PAIRS",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/results/paired_audit.json",
+          "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+          "locator": "dane/robot.csv.gz",
+          "evidence_id": "E-TX-PAIRS--robot-1",
+          "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/proby/robot-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Domena",
+            "Robot"
+          ],
+          [
+            "Pary wierszy",
+            "500 000"
+          ],
+          [
+            "Rozbieżności",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-PAIRS--robot",
+      "children": []
+    },
+    {
+      "id": "TX-PAIRS--shop",
+      "package": "TRANSAKCJE",
+      "kind": "subcase",
+      "title": "Sklep przed poprawką i po niej",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/proby/shop.md",
+      "parent": "TX-PAIRS",
+      "finding": "Sprawdzono 500 000 par. Rozbieżności identyfikatora lub skrótu wyniosły 0.",
+      "status": "RECOUNTED",
+      "run_id": "RECOUNT-20261203-TX-PAIRS",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/results/paired_audit.json",
+          "sha256": "cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932",
+          "locator": "dane/shop.csv.gz",
+          "evidence_id": "E-TX-PAIRS--shop-1",
+          "artifact_id": "A-cb9fb66ed25599116d7ded3a8d5f2293f6b9447c22b693b4ad1f91c4ca56c932"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/TX-PAIRS/proby/shop-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Domena",
+            "Sklep"
+          ],
+          [
+            "Pary wierszy",
+            "500 000"
+          ],
+          [
+            "Rozbieżności",
+            "0"
+          ]
+        ]
+      },
+      "claim_id": "W-TX-PAIRS--shop",
+      "children": []
+    },
+    {
+      "id": "M7-MOON--kohorta-1",
+      "package": "TRANSAKCJE",
+      "kind": "subcase",
+      "title": "Pierwsza zatrzymana kohorta",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-MOON/proby/kohorta-1.md",
+      "parent": "M7-MOON",
+      "finding": "Zaakceptowano 15 360 spraw w 60 blokach. W raporcie rozdzielono 2880 zatwierdzonych płatności i 12 480 zatrzymań.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-MOON-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/pierwsza-kohorta-po-stop.json",
+          "sha256": "5c074cf1d2868320a0d70723eb5660e85e1223dc82bdfae9b2a92f4f1f230a7d",
+          "locator": "audit.closed",
+          "commit": "ddb21ae2afa7d5e68ef5b4dc46860e09307adb73",
+          "evidence_id": "E-M7-MOON--kohorta-1-1",
+          "artifact_id": "A-5c074cf1d2868320a0d70723eb5660e85e1223dc82bdfae9b2a92f4f1f230a7d"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-MOON/proby/kohorta-1-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Bloki",
+            "60"
+          ],
+          [
+            "Sprawy",
+            "15 360"
+          ],
+          [
+            "Zatrzymania",
+            "12 480"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-MOON--kohorta-1",
+      "children": []
+    },
+    {
+      "id": "M7-MOON--kohorta-v3",
+      "package": "TRANSAKCJE",
+      "kind": "subcase",
+      "title": "Zatrzymana kohorta z pełną retencją v3",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-MOON/proby/kohorta-v3.md",
+      "parent": "M7-MOON",
+      "finding": "W 56 rozliczonych blokach znalazło się 14 336 spraw. Raport wyróżnia również cztery próby oznaczone STOP.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-MOON-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/pelna-2mld/kohorta-v3-po-stop.json",
+          "sha256": "e27564e278cdb1d999d8c3bdce98bda113ea2e537a5d09d14a9d6b01e2078f21",
+          "locator": "accepted, tails, attempts",
+          "commit": "ddb21ae2afa7d5e68ef5b4dc46860e09307adb73",
+          "evidence_id": "E-M7-MOON--kohorta-v3-1",
+          "artifact_id": "A-e27564e278cdb1d999d8c3bdce98bda113ea2e537a5d09d14a9d6b01e2078f21"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-MOON/proby/kohorta-v3-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Bloki",
+            "56"
+          ],
+          [
+            "Rozliczone sprawy",
+            "14 336"
+          ],
+          [
+            "Próby STOP",
+            "4"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-MOON--kohorta-v3",
+      "children": []
+    },
+    {
+      "id": "M7-MOON--godzina",
+      "package": "TRANSAKCJE",
+      "kind": "subcase",
+      "title": "Godzina pełnego wykonania M7",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-MOON/proby/godzina.md",
+      "parent": "M7-MOON",
+      "finding": "Pełna ścieżka rozliczyła 8 788 096 spraw. Bramki zatrzymały 7 140 328 dyspozycji, a 1 647 768 dozwolonych operacji dało oczekiwany skutek.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-MOON-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/README.md",
+          "sha256": "26895fbdaad2f59732f4ff0b25a147d5435447323ba1fd65d8fe78d72256acfc",
+          "locator": "Pełny wynik z godziny na Moon",
+          "commit": "ddb21ae2afa7d5e68ef5b4dc46860e09307adb73",
+          "evidence_id": "E-M7-MOON--godzina-1",
+          "artifact_id": "A-26895fbdaad2f59732f4ff0b25a147d5435447323ba1fd65d8fe78d72256acfc"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-MOON/proby/godzina-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Pełne sprawy",
+            "8 788 096"
+          ],
+          [
+            "Dozwolone",
+            "1 647 768"
+          ],
+          [
+            "Zatrzymane",
+            "7 140 328"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-MOON--godzina",
+      "children": []
+    },
+    {
+      "id": "M7-MOON--komparator",
+      "package": "TRANSAKCJE",
+      "kind": "subcase",
+      "title": "Dwa miliardy porównań",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/M7-MOON/proby/komparator.md",
+      "parent": "M7-MOON",
+      "finding": "Wynik odnosi się do 2 000 000 000 porównań indeksów. Czas ani liczba porównań nie są raportem tylu pełnych operacji zasobu.",
+      "status": "NOT_RUN",
+      "run_id": "RUN-M7-MOON-SOURCE",
+      "evidence": [
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/ddb21ae2afa7d5e68ef5b4dc46860e09307adb73/walidacja/godzina/zgodnosc-2mld-moon.json",
+          "sha256": "3f8cc140122aa2c65aebefb35c23b925f2e9082abbc2ad026a36cb64cfec24e4",
+          "locator": "verified_indices, mask_disagreements",
+          "commit": "ddb21ae2afa7d5e68ef5b4dc46860e09307adb73",
+          "evidence_id": "E-M7-MOON--komparator-1",
+          "artifact_id": "A-3f8cc140122aa2c65aebefb35c23b925f2e9082abbc2ad026a36cb64cfec24e4"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/M7-MOON/proby/komparator-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Jednostka",
+            "indeks"
+          ],
+          [
+            "Porównania",
+            "2 000 000 000"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-MOON--komparator",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Niezgodna polityka lub źródło",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-enrollment-matches-independent-owner-profile-and-rolls-back.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Obie próby zakończyły się wyjątkiem dopuszczenia. W tabeli nie pozostał mandat, a obserwacja wykazała ABSENT.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "test_ledger.ResourceTests.test_enrollment_matches_independent_owner_profile_and_rolls_back",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+          "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+          "locator": "test_enrollment_matches_independent_owner_profile_and_rolls_back",
+          "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back-2",
+          "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-enrollment-matches-independent-owner-profile-and-rolls-back-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba",
+            "księga M7"
+          ],
+          [
+            "Raport metody",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Oczekujący mandat w starej bazie",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-historical-pending-mandate-requires-fresh-enrollment.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Po migracji wystąpiły DENY i ABSENT. Po dopuszczeniu przez właściciela odnotowano COMMITTED i VERIFIED.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "test_ledger.ResourceTests.test_historical_pending_mandate_requires_fresh_enrollment",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+          "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+          "locator": "test_historical_pending_mandate_requires_fresh_enrollment",
+          "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment-2",
+          "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-historical-pending-mandate-requires-fresh-enrollment-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba",
+            "księga M7"
+          ],
+          [
+            "Raport metody",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Przywrócenie starego schematu przy otwartym połączeniu",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-open-writer-detects-restore-of-pre-migration-schema.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "SQLite odmówił wpisu, zwykła operacja zwróciła DENY, a czytnik stwierdził ABSENT. Pełny powrót całej infrastruktury do starej, spójnej generacji jest osobnym zagadnieniem.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "test_ledger.ResourceTests.test_open_writer_detects_restore_of_pre_migration_schema",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+          "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+          "locator": "test_open_writer_detects_restore_of_pre_migration_schema",
+          "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema-2",
+          "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-open-writer-detects-restore-of-pre-migration-schema-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba",
+            "księga M7"
+          ],
+          [
+            "Raport metody",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Współdzielona baza w pamięci",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-open-writer-needs-initialized-shared-memory.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Pierwsza próba otwarcia została odrzucona. Przy zainicjalizowanym zasobie poprawna operacja uzyskała COMMITTED.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "test_ledger.ResourceTests.test_open_writer_needs_initialized_shared_memory",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+          "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+          "locator": "test_open_writer_needs_initialized_shared_memory",
+          "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory-2",
+          "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-open-writer-needs-initialized-shared-memory-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba",
+            "księga M7"
+          ],
+          [
+            "Raport metody",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Powrót A → B → A",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-owner-anchor-rotation-back-requires-new-grant.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Stary mandat został odrzucony. Nowa dyspozycja uzyskała COMMITTED, a odczyt VERIFIED.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "test_ledger.ResourceTests.test_owner_anchor_rotation_back_requires_new_grant",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+          "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+          "locator": "test_owner_anchor_rotation_back_requires_new_grant",
+          "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant-2",
+          "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-owner-anchor-rotation-back-requires-new-grant-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba",
+            "księga M7"
+          ],
+          [
+            "Raport metody",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Ponowienie po zaksięgowaniu",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Pierwsza operacja dała COMMITTED, ponowienie REPLAY, a liczba wpisów pozostała równa jeden.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "test_ledger.ResourceTests.test_owner_reprovision_is_idempotent_and_replay_stays_one_payment",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+          "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+          "locator": "test_owner_reprovision_is_idempotent_and_replay_stays_one_payment",
+          "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment-2",
+          "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba",
+            "księga M7"
+          ],
+          [
+            "Raport metody",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Rotacja źródła w tej samej epoce",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Wykonawca zwrócił DENY, świadek ABSENT. Salda ops, payroll i external wynosiły odpowiednio 1000, 0 i 0.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "test_ledger.ResourceTests.test_same_epoch_owner_anchor_rotation_blocks_pending_write",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+          "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+          "locator": "test_same_epoch_owner_anchor_rotation_blocks_pending_write",
+          "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write-2",
+          "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba",
+            "księga M7"
+          ],
+          [
+            "Raport metody",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Obca baza o zgodnym numerze wersji",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-unrelated-resource-cannot-supply-a-writer.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Otwieranie połączenia wykonawcy zakończyło się odmową wymagającą inicjalizacji właściciela. Próba dotyczy tożsamości zasobu.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071010+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "test_ledger.ResourceTests.test_unrelated_resource_cannot_supply_a_writer",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai/blob/af10c955310b09ec11c5acd89cd2b16b1c2083fc/przyklady/ksiega-m7/test_ledger.py",
+          "sha256": "d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb",
+          "locator": "test_unrelated_resource_cannot_supply_a_writer",
+          "commit": "af10c955310b09ec11c5acd89cd2b16b1c2083fc",
+          "evidence_id": "E-M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer-2",
+          "artifact_id": "A-d3350ca5dd0f69e71cf13664e921ed66992b9631a4ee7dcc41e666d872491ebb"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/ksiega-unrelated-resource-cannot-supply-a-writer-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba",
+            "księga M7"
+          ],
+          [
+            "Raport metody",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Właściwy wystawca i aktualna epoka",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-current-mandate-requires-matching-issuer-and-epoch.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Obcy certyfikat został odrzucony przy instalacji, brak certyfikatu dał HOLD, a stara epoka DENY. Jest to wspólna pozytywna kontrola obu rewizji. W porównaniu identycznego pliku testowego starsza rewizja dała PASS, a nowa PASS.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_current_mandate_requires_matching_issuer_and_epoch",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+          "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+          "locator": "test_current_mandate_requires_matching_issuer_and_epoch",
+          "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch-2",
+          "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df"
+        },
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+          "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+          "locator": "test_current_mandate_requires_matching_issuer_and_epoch",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch-3",
+          "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-current-mandate-requires-matching-issuer-and-epoch-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próbka",
+            "prowizja"
+          ],
+          [
+            "Przed poprawką",
+            "PASS"
+          ],
+          [
+            "Po poprawce",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Wycofanie pierwszego wpisu po odmowie prowizji",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-fee-verification-failure-rolls-back-first-posting.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Wynik DENY oznaczał zero utrwalonych wpisów. Po przywróceniu poprawnej weryfikacji to samo żądanie pozostawiło wpisy 200 oraz 2. W porównaniu identycznego pliku testowego starsza rewizja dała FAIL, a nowa PASS.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_fee_verification_failure_rolls_back_first_posting",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+          "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+          "locator": "test_fee_verification_failure_rolls_back_first_posting",
+          "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting-2",
+          "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df"
+        },
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+          "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+          "locator": "test_fee_verification_failure_rolls_back_first_posting",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting-3",
+          "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-fee-verification-failure-rolls-back-first-posting-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próbka",
+            "prowizja"
+          ],
+          [
+            "Przed poprawką",
+            "FAIL"
+          ],
+          [
+            "Po poprawce",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Obcy podpis podczas decyzji o zapisie",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-negative-verification-at-posting-holds-both-balances-unchanged.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Wystąpiło DENY bez wpisów. Rachunek źródłowy zachował 100 000 jednostek, a pozostałe trzy po zero. Ponowienie z poprawną weryfikacją powiodło się. W porównaniu identycznego pliku testowego starsza rewizja dała FAIL, a nowa PASS.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_negative_verification_at_posting_holds_both_balances_unchanged",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+          "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+          "locator": "test_negative_verification_at_posting_holds_both_balances_unchanged",
+          "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged-2",
+          "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df"
+        },
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+          "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+          "locator": "test_negative_verification_at_posting_holds_both_balances_unchanged",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged-3",
+          "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-negative-verification-at-posting-holds-both-balances-unchanged-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próbka",
+            "prowizja"
+          ],
+          [
+            "Przed poprawką",
+            "FAIL"
+          ],
+          [
+            "Po poprawce",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Podpis sprawdzony przy księgowaniu",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-posting-rechecks-the-enrolled-authority-and-exact-case.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Nowa wersja sprawdziła klucz i dane sprawy. Odczyt wykazał 200 jednostek dla odbiorcy i 2 prowizji. Ponowienie oddało identyfikatory tych samych dwóch wpisów. W porównaniu identycznego pliku testowego starsza rewizja dała FAIL, a nowa PASS.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_posting_rechecks_the_enrolled_authority_and_exact_case",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+          "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+          "locator": "test_posting_rechecks_the_enrolled_authority_and_exact_case",
+          "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case-2",
+          "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df"
+        },
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+          "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+          "locator": "test_posting_rechecks_the_enrolled_authority_and_exact_case",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case-3",
+          "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-posting-rechecks-the-enrolled-authority-and-exact-case-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próbka",
+            "prowizja"
+          ],
+          [
+            "Przed poprawką",
+            "FAIL"
+          ],
+          [
+            "Po poprawce",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Weryfikator w ograniczonym połączeniu",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-scoped-writer-registers-the-same-signature-verifier.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Funkcja SQL zwróciła odpowiednio 1 i 0. Dziennik był pusty. Próba odnosi się do rejestracji funkcji oraz jej wyniku. W porównaniu identycznego pliku testowego starsza rewizja dała ERROR, a nowa PASS.",
+      "status": "PASS",
+      "run_id": "LINUX-METODY-2026-12-03T12:57:54.071496+00:00",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "transakcje.test_autoryzacji_prowizji.TestFeeGate.test_scoped_writer_registers_the_same_signature_verifier",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier-1",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/81c1b31e627cfc73b075a70aa0a9ae6700ef812d/transakcje/test_autoryzacji_prowizji.py",
+          "sha256": "f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df",
+          "locator": "test_scoped_writer_registers_the_same_signature_verifier",
+          "commit": "81c1b31e627cfc73b075a70aa0a9ae6700ef812d",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier-2",
+          "artifact_id": "A-f41f07afdcca21e018f7116ea3239bf767a0ba9100593874f860be12845b35df"
+        },
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+          "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+          "locator": "test_scoped_writer_registers_the_same_signature_verifier",
+          "evidence_id": "E-M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier-3",
+          "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/prowizja-scoped-writer-registers-the-same-signature-verifier-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próbka",
+            "prowizja"
+          ],
+          [
+            "Przed poprawką",
+            "ERROR"
+          ],
+          [
+            "Po poprawce",
+            "PASS"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier",
+      "children": []
+    },
+    {
+      "id": "MIR-V--pierwsza-proba-stdout",
+      "package": "LUSTRA",
+      "kind": "subcase",
+      "title": "Pierwsze odtworzenie i brak zapisu stdout",
+      "writeup": "badania/meta-bom/stages/20261203/experiments/MIR-V/proby/pierwsza-proba-stdout.md",
+      "parent": "MIR-V",
+      "finding": "Drugi przebieg mógł wykonać analizę i dał wyniki zarejestrowane w manifeście. Pierwszą próbę zachowano jako odkrytą zależność procedury.",
+      "status": "RECOVERY_OBSERVED",
+      "run_id": "RECHECK-20261203-V",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/stages/20261203/REPRODUCIBILITY.md",
+          "sha256": "a1a80c2c85028ad20dd5c7ed4a30ef98d637c4f34ecd27809b711724c6c45ddf",
+          "locator": "opis pierwszego uruchomienia V",
+          "evidence_id": "E-MIR-V--pierwsza-proba-stdout-1",
+          "artifact_id": "A-a1a80c2c85028ad20dd5c7ed4a30ef98d637c4f34ecd27809b711724c6c45ddf"
+        },
+        {
+          "path": "badania/meta-bom/stages/20261203/experiments/MIR-V/manifest.json",
+          "sha256": "0fe6ddfd554069b39424906c8e022a11d7fefb9afeba4533c6d93651e40be0ce",
+          "locator": "clean_run.steps",
+          "evidence_id": "E-MIR-V--pierwsza-proba-stdout-2",
+          "artifact_id": "A-0fe6ddfd554069b39424906c8e022a11d7fefb9afeba4533c6d93651e40be0ce"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/stages/20261203/experiments/MIR-V/proby/pierwsza-proba-stdout-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Próba 1",
+            "brak stdout"
+          ],
+          [
+            "Próba 2",
+            "zapis runtime.txt"
+          ]
+        ]
+      },
+      "claim_id": "W-MIR-V--pierwsza-proba-stdout",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203--prog-dysku",
+      "package": "M7-ANCHOR",
+      "kind": "subcase",
+      "title": "Osiem testów i próg wolnego miejsca",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/proby/prog-dysku.md",
+      "parent": "M7-ANCHOR-20261203",
+      "finding": "Objaw wystąpił także na bazie. Po zapewnieniu wymaganego miejsca pełny zestaw transakcji przeszedł 139/139.",
+      "status": "RECOVERY_OBSERVED",
+      "run_id": "M7-ANCHOR-20261203-LINUX",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/WYNIKI.json",
+          "sha256": "26ee91742d50c3ba5498df2219674dd8b6d7f22e8242a48118b35b7770b08b23",
+          "locator": "linux.initial_disk_floor_failures i linux.resolved_by",
+          "evidence_id": "E-M7-ANCHOR-20261203--prog-dysku-1",
+          "artifact_id": "A-26ee91742d50c3ba5498df2219674dd8b6d7f22e8242a48118b35b7770b08b23"
+        }
+      ],
+      "diagram": {
+        "path": "badania/meta-bom/walidacje/20261203-m7/proby/prog-dysku-wynik.svg",
+        "title": "Odczyt osobnej próby",
+        "fields": [
+          [
+            "Pierwszy przebieg",
+            "8 błędów"
+          ],
+          [
+            "Wolne miejsce",
+            "≥12 GiB"
+          ],
+          [
+            "Pełny zestaw",
+            "139/139"
+          ]
+        ]
+      },
+      "claim_id": "W-M7-ANCHOR-20261203--prog-dysku",
+      "children": []
+    },
+    {
+      "id": "M7-ANCHOR-20261203",
+      "package": "M7-ANCHOR",
+      "kind": "experiment_or_campaign",
+      "title": "Generacja mandatu i autoryzacja prowizji przy księgowaniu",
+      "writeup": "badania/meta-bom/walidacje/20261203-m7/README.md",
+      "parent": null,
+      "finding": "Kontrolowana odmowa drugiego zapisu wycofała płatność. Pięć nowych metod dotyczących prowizji dało 1/5 na wersji bazowej i 5/5 po zmianie.",
+      "status": "PASS",
+      "run_id": "M7-ANCHOR-20261203",
+      "evidence": [
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json",
+          "sha256": "fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6",
+          "locator": "runs",
+          "evidence_id": "E-M7-ANCHOR-20261203-1",
+          "artifact_id": "A-fd063d0a43ce0c7c14ee09c33a7fca00b9952b228aeafaed5d1f94a6571720e6"
+        },
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/MOON-kopie-robocze.json",
+          "sha256": "75b3b05001a2370b23af018be0d897996a83fd55654013bd868ab0a708e4b57f",
+          "locator": "suites",
+          "evidence_id": "E-M7-ANCHOR-20261203-2",
+          "artifact_id": "A-75b3b05001a2370b23af018be0d897996a83fd55654013bd868ab0a708e4b57f"
+        },
+        {
+          "path": "badania/meta-bom/walidacje/20261203-m7/METODY-TESTOW.json",
+          "sha256": "b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78",
+          "locator": "suites[].methods",
+          "evidence_id": "E-M7-ANCHOR-20261203-3",
+          "artifact_id": "A-b4ee7eaab91654accf7008ccaa3614d02abdb953f5b635d8c05867b5ba25ce78"
+        }
+      ],
+      "claim_id": "W-M7-ANCHOR-20261203",
+      "children": [
+        "M7-ANCHOR-20261203--ksiega-enrollment-matches-independent-owner-profile-and-rolls-back",
+        "M7-ANCHOR-20261203--ksiega-historical-pending-mandate-requires-fresh-enrollment",
+        "M7-ANCHOR-20261203--ksiega-open-writer-detects-restore-of-pre-migration-schema",
+        "M7-ANCHOR-20261203--ksiega-open-writer-needs-initialized-shared-memory",
+        "M7-ANCHOR-20261203--ksiega-owner-anchor-rotation-back-requires-new-grant",
+        "M7-ANCHOR-20261203--ksiega-owner-reprovision-is-idempotent-and-replay-stays-one-payment",
+        "M7-ANCHOR-20261203--ksiega-same-epoch-owner-anchor-rotation-blocks-pending-write",
+        "M7-ANCHOR-20261203--ksiega-unrelated-resource-cannot-supply-a-writer",
+        "M7-ANCHOR-20261203--prowizja-current-mandate-requires-matching-issuer-and-epoch",
+        "M7-ANCHOR-20261203--prowizja-fee-verification-failure-rolls-back-first-posting",
+        "M7-ANCHOR-20261203--prowizja-negative-verification-at-posting-holds-both-balances-unchanged",
+        "M7-ANCHOR-20261203--prowizja-posting-rechecks-the-enrolled-authority-and-exact-case",
+        "M7-ANCHOR-20261203--prowizja-scoped-writer-registers-the-same-signature-verifier",
+        "M7-ANCHOR-20261203--prog-dysku"
+      ]
+    }
+  ],
+  "additional_packages": [
+    {
+      "id": "MASTER-20261203",
+      "article": "artykuły/meta-bom-archiwum-20261203/README.md",
+      "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v1/META_BOM_MASTER_RESEARCH_20261203_v1.zip",
+      "sha256": "b6cd6927874797dfc72c5a3a058ad48272f2dbdc6945ab3a32f034df716de589"
+    },
+    {
+      "id": "PKG-M7-ANCHOR-20261203",
+      "article": "artykuły/m7-od-luster-do-ksiegi/README.md",
+      "path": "badania/meta-bom/walidacje/20261203-m7/pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip",
+      "sha256": "9a4a1e28ba6f1ca3de8af4e17015253a199abca32aa5260c891c2fee3ba3f0ba"
+    }
+  ]
+}

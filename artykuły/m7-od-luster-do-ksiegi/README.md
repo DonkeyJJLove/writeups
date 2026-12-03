@@ -2,6 +2,8 @@
 
 *Badania Meta-BOM, 3 grudnia 2026. Od modelu MIR-CYC do dwóch zmian w kodzie M7.*
 
+[Ilustrowane artykuły pakietów źródłowych](../meta-bom-pakiety-20261203/) · [Proces badawczy i indeks osobnych prób](../../badania/meta-bom/).
+
 Właściciel zatwierdza przelew. Zanim księga dostanie polecenie zapisu, właściciel zmienia źródło, któremu ufa. Numer epoki pozostaje ten sam, a wykonawca wciąż ma dawną zgodę. Czy pieniądze mogą zmienić konto? W pierwszym doświadczeniu zgoda przeszła wstępną kontrolę, po czym zmieniliśmy źródło. Księga odmówiła zapisu. Na koncie operacyjnym nadal było 1000 jednostek, a na dwóch pozostałych po zero. W drugim doświadczeniu pierwszy wpis przelewu był już widoczny wewnątrz operacji, gdy zawiodła weryfikacja prowizji. Kiedy osobny czytnik otworzył dziennik, nie znalazł żadnego z obu wpisów. Do obu prób doprowadziło wcześniejsze doświadczenie, w którym trzy lustra jednomyślnie opisywały niewłaściwy stan.
 
 ## Co pokazały trzy lustra
@@ -69,3 +71,6 @@ Granica wniosku pozostaje tam, gdzie wskazał ją cyklometr. Na badanych zasobac
 [Raport techniczny i warunki odtworzenia](../../badania/meta-bom/walidacje/20261203-m7/) · [Linux](../../badania/meta-bom/walidacje/20261203-m7/WYNIKI.json) · [Porównanie pięciu testów](../../badania/meta-bom/walidacje/20261203-m7/KONTROLE-POROWNAWCZE.json).
 
 [Windows MOON, izolowane próby kontrolne](../../badania/meta-bom/walidacje/20261203-m7/MOON.json) · [Pełny przebieg silnika](../../badania/meta-bom/walidacje/20261203-m7/MOON-transakcje.json) · [Windows MOON, pełne zestawy z kopii roboczych](../../badania/meta-bom/walidacje/20261203-m7/MOON-kopie-robocze.json) · [Skrypt generujący rysunki](rysunki.py).
+
+
+[Pakiet uzupełniający M7 z kodem, wynikami i oryginalnymi logami](../../badania/meta-bom/walidacje/20261203-m7/pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip) · [Sprawdzenie po rozpakowaniu](../../badania/meta-bom/walidacje/20261203-m7/ODTWORZENIE-PAKIETU.json).

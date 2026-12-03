@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="331.2pt" viewBox="0 0 792 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Co można stwierdzić o chwili kontaktu?</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Co można stwierdzić o chwili kontaktu?</dc:title>
+    <dc:description>Liczba epizodów według klasy obserwacji. Łącznie 12.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2
+L 792 331.2
+L 792 0
+L 0 0
+z
+" style="fill: #faf9f4"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 277.2 296.64
+L 712.8 296.64
+L 712.8 70.56
+L 277.2 70.56
+z
+" style="fill: #faf9f4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 277.2 88.19424
+L 336.708197 88.19424
+L 336.708197 107.18496
+L 277.2 107.18496
+z
+" clip-path="url(#pbf00ca5ff7)" style="fill: #087264"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 277.2 133.41024
+L 634.24918 133.41024
+L 634.24918 152.40096
+L 277.2 152.40096
+z
+" clip-path="url(#pbf00ca5ff7)" style="fill: #315e86"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 277.2 178.62624
+L 396.216393 178.62624
+L 396.216393 197.61696
+L 277.2 197.61696
+z
+" clip-path="url(#pbf00ca5ff7)" style="fill: #a54827"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 277.2 223.84224
+L 396.216393 223.84224
+L 396.216393 242.83296
+L 277.2 242.83296
+z
+" clip-path="url(#pbf00ca5ff7)" style="fill: #59746d"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 277.2 269.05824
+L 336.708197 269.05824
+L 336.708197 288.04896
+L 277.2 288.04896
+z
+" clip-path="url(#pbf00ca5ff7)" style="fill: #755769"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9"/>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="101.88878" transform="rotate(-0 273.7 101.88878)">Alarm ściśle przed kontaktem</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10"/>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="146.89478" transform="rotate(-0 273.7 146.89478)">Granica kontaktu niepewna</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11"/>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="192.11078" transform="rotate(-0 273.7 192.11078)">Brak alarmu</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+     <g id="text_4">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="237.32678" transform="rotate(-0 273.7 237.32678)">Kontakt już trwał</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13"/>
+     <g id="text_5">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="282.75278" transform="rotate(-0 273.7 282.75278)">Niewłaściwe podejście</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 277.2 296.64
+L 277.2 70.56
+" clip-path="url(#pbf00ca5ff7)" style="fill: none; stroke: #dce4df; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="345.634426" y="101.00085" transform="rotate(-0 345.634426 101.00085)">1</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="643.17541" y="146.21685" transform="rotate(-0 643.17541 146.21685)">6</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="405.142623" y="191.43285" transform="rotate(-0 405.142623 191.43285)">2</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="405.142623" y="236.64885" transform="rotate(-0 405.142623 236.64885)">2</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="345.634426" y="281.86485" transform="rotate(-0 345.634426 281.86485)">1</text>
+   </g>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="27.72" y="30.957188" transform="rotate(-0 27.72 30.957188)">Co można stwierdzić o chwili kontaktu?</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #47616a" x="27.72" y="54.878281" transform="rotate(-0 27.72 54.878281)">Liczba epizodów według klasy obserwacji. Łącznie 12.</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #47616a" x="27.72" y="320.688281" transform="rotate(-0 27.72 320.688281)">SO-PRECONTACT · wyniki/podsumowanie.json · counts.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbf00ca5ff7">
+   <rect x="277.2" y="70.56" width="435.6" height="226.08"/>
+  </clipPath>
+ </defs>
+</svg>

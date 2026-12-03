@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="255.6pt" viewBox="0 0 792 255.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Trzy poprawne zachowania prototypu rezerwacji</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Trzy poprawne zachowania prototypu rezerwacji</dc:title>
+    <dc:description>Liczba przypadków w grupie. W każdej osiągnięto oczekiwany wynik.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 255.6
+L 792 255.6
+L 792 0
+L 0 0
+z
+" style="fill: #faf9f4"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 277.2 221.04
+L 712.8 221.04
+L 712.8 70.56
+L 277.2 70.56
+z
+" style="fill: #faf9f4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 277.2 90.1224
+L 359.595965 90.1224
+L 359.595965 111.1896
+L 277.2 111.1896
+z
+" clip-path="url(#p14d9ecad69)" style="fill: #087264"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 277.2 140.2824
+L 634.24918 140.2824
+L 634.24918 161.3496
+L 277.2 161.3496
+z
+" clip-path="url(#p14d9ecad69)" style="fill: #315e86"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 277.2 190.4424
+L 304.665322 190.4424
+L 304.665322 211.5096
+L 277.2 211.5096
+z
+" clip-path="url(#p14d9ecad69)" style="fill: #a54827"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8"/>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="104.64518" transform="rotate(-0 273.7 104.64518)">Dopuszczenie poprawnej rezerwacji</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9"/>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="154.80518" transform="rotate(-0 273.7 154.80518)">Zatrzymanie nieprawidłowej</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10"/>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1c333d" x="273.7" y="204.96518" transform="rotate(-0 273.7 204.96518)">Wstrzymanie bez odniesienia</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 277.2 221.04
+L 277.2 70.56
+" clip-path="url(#p14d9ecad69)" style="fill: none; stroke: #dce4df; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="368.522194" y="103.96725" transform="rotate(-0 368.522194 103.96725)">12</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="643.17541" y="154.12725" transform="rotate(-0 643.17541 154.12725)">52</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="313.591551" y="204.28725" transform="rotate(-0 313.591551 204.28725)">4</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1c333d" x="27.72" y="30.957188" transform="rotate(-0 27.72 30.957188)">Trzy poprawne zachowania prototypu rezerwacji</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #47616a" x="27.72" y="54.878281" transform="rotate(-0 27.72 54.878281)">Liczba przypadków w grupie. W każdej osiągnięto oczekiwany wynik.</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #47616a" x="27.72" y="244.837969" transform="rotate(-0 27.72 244.837969)">SEM-RES · acceptance_summary.json · policies.contract.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p14d9ecad69">
+   <rect x="277.2" y="70.56" width="435.6" height="150.48"/>
+  </clipPath>
+ </defs>
+</svg>

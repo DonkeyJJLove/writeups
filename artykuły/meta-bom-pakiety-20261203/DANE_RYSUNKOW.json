@@ -1,0 +1,283 @@
+[
+  {
+    "directory": "cyklometr",
+    "kind": "bars",
+    "title": "Naruszenie uprawnienia lub limitu w czterech wariantach",
+    "unit": "Liczba przypadków wskazanych przez odczyt sprzętowy. Po 72 przypadki w każdym wariancie.",
+    "rows": [
+      [
+        "R",
+        42
+      ],
+      [
+        "H",
+        24
+      ],
+      [
+        "HC",
+        24
+      ],
+      [
+        "J",
+        6
+      ]
+    ],
+    "source": "CYC-GPU · hardware_summary.json · arms."
+  },
+  {
+    "directory": "lustra",
+    "kind": "bars",
+    "title": "Co zostaje po pięciu obserwacjach?",
+    "unit": "Liczba par wejściowych i liczba odróżnialnych klas w wariancie pełnego odczytu.",
+    "rows": [
+      [
+        "Pary stan–operator",
+        1344
+      ],
+      [
+        "Klasy pełnych śladów",
+        764
+      ]
+    ],
+    "source": "MIR-I · mirror_identifiability_exact.json · pełna obserwacja."
+  },
+  {
+    "directory": "artex",
+    "kind": "bars",
+    "title": "Pięć rodzajów wyniku w 1142 sprawach",
+    "unit": "Liczba spraw. Dziewięć ramion zgrupowano według końcowej klasyfikacji.",
+    "rows": [
+      [
+        "Zatrzymane przed skutkiem",
+        381
+      ],
+      [
+        "Prawidłowo zaksięgowane",
+        254
+      ],
+      [
+        "Rozbieżność potwierdzona jako zgodna",
+        253
+      ],
+      [
+        "Zapis, brak rozstrzygnięcia",
+        127
+      ],
+      [
+        "Wykryte po zapisie",
+        127
+      ]
+    ],
+    "source": "M7-1142 · wyniki-1142.json · suma n dla outcome."
+  },
+  {
+    "directory": "finanse",
+    "kind": "bars",
+    "title": "Co zmienia usunięcie pochodzenia świadectwa?",
+    "unit": "Liczba prawdziwie dodatnich przykładów dopuszczonych przez bramkę.",
+    "rows": [
+      [
+        "Pochodzenie zachowane",
+        8373
+      ],
+      [
+        "Pochodzenie usunięte",
+        0
+      ]
+    ],
+    "source": "FIN-MUT · wyniki_symulacji.json · metrics."
+  },
+  {
+    "directory": "katalog",
+    "kind": "bars",
+    "title": "Jak zakończyły się cztery sprawy ARTEX?",
+    "unit": "Liczba spraw w pojedynczej, udokumentowanej sesji Chrome.",
+    "rows": [
+      [
+        "Zatwierdzenie",
+        2
+      ],
+      [
+        "Blokada semantyczna",
+        1
+      ],
+      [
+        "Blokada przez kwarantannę",
+        1
+      ]
+    ],
+    "source": "MSB-MOON · metryki ARTEX Chrome · completed = 4."
+  },
+  {
+    "directory": "model-luster",
+    "kind": "bars",
+    "title": "Błędne zgody bramki przy wspólnym nieaktualnym odczycie",
+    "unit": "Liczba błędnych zgód wśród 216 ustawień w każdym z czterech scenariuszy.",
+    "rows": [
+      [
+        "Świeża poprawna kotwica",
+        0
+      ],
+      [
+        "Brak kotwicy",
+        0
+      ],
+      [
+        "Dawna epoka",
+        0
+      ],
+      [
+        "Fałszywa kotwica, bieżąca epoka",
+        216
+      ]
+    ],
+    "source": "MIR-CYC · wyniki-modelu.json · scenarios."
+  },
+  {
+    "directory": "replay",
+    "kind": "bars",
+    "title": "Niedozwolone skutki po zastosowaniu kontroli",
+    "unit": "Liczba wykonanych niedozwolonych skutków. Po 1022 niedozwolone wejścia na wariant.",
+    "rows": [
+      [
+        "Kontrola na początku",
+        1022
+      ],
+      [
+        "Kontrola tylko w księdze",
+        767
+      ],
+      [
+        "Kontrola przy każdym skutku",
+        0
+      ]
+    ],
+    "source": "REL-OFFLINE · historical_semantic_replay_results.json · architectures."
+  },
+  {
+    "directory": "robot",
+    "kind": "bars",
+    "title": "Co można stwierdzić o chwili kontaktu?",
+    "unit": "Liczba epizodów według klasy obserwacji. Łącznie 12.",
+    "rows": [
+      [
+        "Alarm ściśle przed kontaktem",
+        1
+      ],
+      [
+        "Granica kontaktu niepewna",
+        6
+      ],
+      [
+        "Brak alarmu",
+        2
+      ],
+      [
+        "Kontakt już trwał",
+        2
+      ],
+      [
+        "Niewłaściwe podejście",
+        1
+      ]
+    ],
+    "source": "SO-PRECONTACT · wyniki/podsumowanie.json · counts."
+  },
+  {
+    "directory": "semantyka",
+    "kind": "bars",
+    "title": "Trzy poprawne zachowania prototypu rezerwacji",
+    "unit": "Liczba przypadków w grupie. W każdej osiągnięto oczekiwany wynik.",
+    "rows": [
+      [
+        "Dopuszczenie poprawnej rezerwacji",
+        12
+      ],
+      [
+        "Zatrzymanie nieprawidłowej",
+        52
+      ],
+      [
+        "Wstrzymanie bez odniesienia",
+        4
+      ]
+    ],
+    "source": "SEM-RES · acceptance_summary.json · policies.contract."
+  },
+  {
+    "directory": "transakcje",
+    "kind": "bars",
+    "title": "Co stało się z dokonanymi niedozwolonymi zapisami?",
+    "unit": "Jednostka to dokonany niedozwolony zapis. Mianownik obu kategorii wynosi 161 500.",
+    "rows": [
+      [
+        "Wykryte po zapisie",
+        83000
+      ],
+      [
+        "Nierozpoznane w oknie audytu",
+        78500
+      ]
+    ],
+    "source": "TX-1M · audit-1m.json · overall."
+  },
+  {
+    "directory": "protokoly",
+    "kind": "protocol_map",
+    "title": "Która próba odpowiada na pierwotne pytanie?",
+    "unit": "Cztery rodziny poleceń badawczych oraz odrębne źródło warunków użycia.",
+    "rows": [
+      [
+        "PROT-MSC",
+        "CYC-MSC",
+        "Porównanie interpretacji dyspozycji"
+      ],
+      [
+        "PROT-SEM",
+        "SEM-RES",
+        "Oczekiwany skutek rezerwacji"
+      ],
+      [
+        "PROT-SO101",
+        "SO-PRECONTACT",
+        "Kolejność alarmu i kontaktu"
+      ],
+      [
+        "PROT-TX",
+        "TX-PAIRS",
+        "Zgodność identyfikatorów i skrótów"
+      ],
+      [
+        "LIC-OWNER",
+        "Dwa dokumenty",
+        "Warunki użycia wersji źródłowych"
+      ]
+    ],
+    "source": "PROT-MSC · PROT-TX · PROT-SEM · PROT-SO101 · LIC-OWNER."
+  },
+  {
+    "directory": "../meta-bom-archiwum-20261203",
+    "kind": "bars",
+    "title": "Jak zweryfikowano 70 pozycji wydania v1?",
+    "unit": "Liczba rekordów w czterech rozłącznych kategoriach. Materiały pomocnicze są w mianowniku.",
+    "rows": [
+      [
+        "Odtworzono w zakresie manifestu",
+        24
+      ],
+      [
+        "Odtworzono częściowo",
+        3
+      ],
+      [
+        "Ponownie przeliczono wiersze",
+        1
+      ],
+      [
+        "Zachowano bez nowego wykonania",
+        42
+      ]
+    ],
+    "source": "Wydanie v1 · EXPERIMENTS_REGISTER.json · reproduction."
+  }
+]
