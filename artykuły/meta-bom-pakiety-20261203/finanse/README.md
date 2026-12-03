@@ -2,6 +2,8 @@
 
 *Pakiet FINANSE · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/FINANSE/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Czy zapis świadczy o określonym przebiegu sprawy, czy jedynie pasuje do kilku możliwych interpretacji? W tej symulacji cztery konkurencyjne hipotezy otrzymały po 12 000 sztucznych przykładów. Zmiana kontekstu lub usunięcie informacji o pochodzeniu materiału pozwala sprawdzić, od czego rzeczywiście zależy decyzja. Autor zachował rozkłady, ziarno, generator oraz tabelę prób mutacyjnych.
 
 W 48 000 przykładów osobno oceniano klasyfikację przypadku i warunek wykorzystania go jako świadectwa. Przed usunięciem informacji o pochodzeniu bramka dopuściła 8373 przypadki prawdziwie dodatnie w przyjętym modelu. Po usunięciu pochodzenia licznik spadł do zera. Przeszło osiem testów mutacji. Wykres zestawia te dwa odczyty tego samego licznika. Liczba dopuszczeń nie określa samodzielnie czułości bez mianownika klasy.

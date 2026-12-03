@@ -2,6 +2,8 @@
 
 *Pakiet ARTEX · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/ARTEX/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Cztery odpowiedzi widoczne w przeglądarce dokumentują to, co aplikacja przekazała operatorowi. Aby ustalić, co zrobiła z zasobem, w ARTEX zestawiono je z mandatami, pokwitowaniami i saldami odpowiednich spraw. Osobny materiał dokumentuje powtórzenia na kolejnych księgach. Część źródeł sesji ma ograniczony dostęp, a zachowane publiczne zestawienia określają, jakie wnioski da się sprawdzić bez nich.
 
 Szersza próba ma 1142 sprawy rozłożone na dziewięć ramion. Za odpowiedzią COMMITTED mogą stać zarówno prawidłowy skutek, jak i rozbieżność względem pierwotnego odniesienia. W ramieniu kwoty zmienionej przed dopuszczeniem świadek potwierdził 127 spraw, mimo że skutek odbiegał od wzorca. W ramieniu bez świadectwa prowizji zaksięgowano 127 operacji z wynikiem UNKNOWN. Wykres grupuje sprawy według skutku, a niżej każda odmiana ma własny opis.

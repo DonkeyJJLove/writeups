@@ -2,6 +2,8 @@
 
 *Pakiet TRANSAKCJE · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/TRANSAKCJE/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Najtrudniejsze pytanie brzmi, ile niedozwolonych skutków zaszło pomimo kontroli i ile z nich pozostało nierozpoznanych. W bazowej kampanii miliona przypadków zapisano zarówno skutki, którym zapobieżono, jak i błędy ujawnione po zapisie. Wśród 161 500 dokonanych niedozwolonych zapisów 83 000 wykryto w oknie audytu. Pozostałe 78 500 stanowi zachowany wynik negatywny. Wykres ma jako mianownik właśnie te dokonane zapisy.
 
 Porównanie wersji wymaga wspólnych wejść. TX-PAIRS sprawdził identyfikator i skrót wejścia dla czterech domen po 500 000 par. W dwóch milionach porównań nie znaleziono rozbieżności. Ten odczyt potwierdza warunek porównywalności, po czym można sprawdzać, które decyzje przeszły z wykrycia po zapisie do zatrzymania przed nim. Osobne zestawy zachowują obie strony porównania, milion w wersji 1.2.0 i kampanię 200 milionów.

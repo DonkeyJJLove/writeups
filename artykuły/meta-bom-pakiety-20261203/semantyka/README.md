@@ -2,6 +2,8 @@
 
 *Pakiet SEMANTYKA · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/SEMANTYKA/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Od poprawnie sformułowanej dyspozycji do faktycznego zapisu prowadzi kilka decyzji. Model semantyczny określa, które zmiany znaczenia naruszają kontrakt. Audyt protokołu porównuje klasyfikacje z odniesieniem. Dopiero prototyp rezerwacji dodaje zasób i możliwość odczytu po operacji. Te trzy zestawy odpowiadają na inne pytania i każdy zachowuje własną skalę.
 
 W protokole audit/summary.json opisuje 480 przypadków i zero rozbieżności w przyjętym audycie. Autor podał również górną granicę procentową dla rozbieżności. W prototypie rezerwacji wariant contract rozdziela 68 spraw na trzy grupy. Dwanaście poprawnych zostało dopuszczonych, 52 nieprawidłowe zatrzymane, a cztery pozbawione odniesienia wstrzymane. Wykres pokazuje liczby spraw w tych grupach. Dodatkowe pola źródła opisują obserwowalność skutku i czas odpowiedzi.

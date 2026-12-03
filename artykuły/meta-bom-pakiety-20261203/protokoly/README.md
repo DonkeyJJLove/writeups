@@ -2,6 +2,8 @@
 
 *Pakiet PROTOKOLY · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/PROTOKOLY/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Zachowane polecenie badawcze jest śladem intencji autora. Wyznacza, co należało zbadać, na jakich danych i w jakim momencie uznać wynik za rozstrzygający. Pozwala później ustalić, czy eksperyment zrealizował pierwotne pytanie albo czy przy wdrażaniu zmienił się jego zakres. W tym pakiecie znalazły się rodziny protokołów MSC, ochrony semantyki, SO-101 i transakcji oraz dwa dokumenty właścicielskie.
 
 Mapa pokazuje, do których badań prowadzi każda rodzina materiałów. Tekst protokołu SO-101 określa potrzebę sprawdzenia skutku fizycznego. Analiza nagrań osobno ustala chwilę alarmu, a źródła STOP opisują położenie po sterowaniu. Podobnie pierwotny plan kampanii transakcyjnej trzeba odczytywać z faktycznym czasem wykonania. Założony budżet dwóch miliardów pełnych operacji i potwierdzony rachunek komparatora są odmiennymi zapisami.

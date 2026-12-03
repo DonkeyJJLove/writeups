@@ -2,6 +2,8 @@
 
 *Pakiet ROBOT · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/ROBOT/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Alarm w analizie obrazu ma znacznik czasu. Polecenie zatrzymania ma chwilę wysłania, a koniec ruchu ma chwilę fizyczną. Mogą dzielić je kolejne klatki, opóźnienie sterownika i droga hamowania. Dlatego w tym pakiecie oddzielono pomiar na epizodzie SO-101, wydanie monitora zgody na chwyt, ocenę przed kontaktem i dokumentację publicznych prób STOP.
 
 W klasyfikacji dwunastu epizodów jednoznaczny alarm przed kontaktem stwierdzono w jednym przypadku. Sześć przypadków miało niepewną granicę kontaktu, dwa nie dały alarmu, w dwóch kontakt już trwał, a jeden dotyczył niewłaściwego podejścia. Dla zerowego budżetu dodatkowego opóźnienia liczba możliwych sukcesów mieściła się między jednym a siedmioma. Wykres zachowuje przypadki graniczne jako osobną kategorię.

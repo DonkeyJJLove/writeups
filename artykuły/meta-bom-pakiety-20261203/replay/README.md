@@ -2,6 +2,8 @@
 
 *Pakiet REPLAY · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/REPLAY/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Jeżeli jeden proces wydaje dane, a drugi księguje płatność, kontrola zapisu w księdze obejmuje tylko część możliwych skutków. Model offline pozwala to policzyć przy znanej prawdzie odniesienia. Zbudowano 1024 kombinacje wejść, w których zmieniano m.in. cel, odbiorcę, obiekt, generację, epokę i powtórzenie. Trzy warianty kontroli otrzymały identyczne przypadki.
 
 Dwie kombinacje prowadziły do dozwolonego skutku. Wśród pozostałych 1022 spraw kontrola działająca wyłącznie na początku przepuściła wszystkie niedozwolone skutki. Wariant ograniczony do księgi przepuścił 767, a zatrzymał 255. Wariant obejmujący wszystkie modelowane skutki zatrzymał 1022. Źródło rozróżnia odmowę od wstrzymania przy niepełnych danych. Wykres utrzymuje stały mianownik i pokazuje jeden wynik, niedozwolony skutek, który wystąpił.

@@ -1,5 +1,7 @@
 """Integrity checks for the Meta-BOM publication catalogue and its executable evidence."""
+import base64
 import hashlib
+from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
@@ -32,6 +34,26 @@ def digest(path):
         if eol[:2] == [b"i/lf", b"w/crlf"]:
             data = data.replace(b"\r\n", b"\n")
     return hashlib.sha256(data).hexdigest()
+
+
+class ReaderMarkup(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.anchors = set()
+        self.local_links = set()
+        self.images = set()
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if "id" in attrs:
+            self.anchors.add(attrs["id"])
+        if tag == "a" and attrs.get("href", "").startswith("#"):
+            self.local_links.add(attrs["href"][1:])
+        if tag == "img":
+            header, data = attrs["src"].split(",", 1)
+            if header not in {"data:image/svg+xml;base64", "data:image/webp;base64"}:
+                raise ValueError(f"Image is not embedded: {header}")
+            self.images.add(hashlib.sha256(base64.b64decode(data, validate=True)).hexdigest())
 
 
 class MetaBomPublications(unittest.TestCase):
@@ -111,3 +133,31 @@ class MetaBomPublications(unittest.TestCase):
         self.assertEqual(sum(r["test_count"] for r in summary["suites"]), 200)
         for suite in summary["suites"]:
             self.assertEqual(len({m["test"] for m in suite["methods"]}), suite["test_count"])
+
+    def test_portable_articles_and_embedded_evidence(self):
+        files = read(GALLERY / "PAKIETY-DO-LEKTURY.json")
+        packages = {p["id"]: p for p in self.index["article_packages"] + self.index["additional_packages"]}
+        self.assertEqual(set(packages), {r["package"] for r in files["packages"]})
+        unique_cases = set()
+        for r in files["packages"]:
+            with self.subTest(package=r["package"]):
+                path = ROOT / r["reader"]
+                self.assertEqual((digest(path), path.stat().st_size), (r["sha256"], r["bytes"]))
+                with ZipFile(path) as z:
+                    self.assertIsNone(z.testzip())
+                    self.assertEqual(set(z.namelist()), {"ARTYKUL.html", "POCHODZENIE.json", "SHA256SUMS.txt"})
+                    for line in z.read("SHA256SUMS.txt").decode().splitlines():
+                        checksum, filename = line.split("  ", 1)
+                        self.assertEqual(checksum, hashlib.sha256(z.read(filename)).hexdigest())
+                    provenance = json.loads(z.read("POCHODZENIE.json"))
+                    html = ReaderMarkup()
+                    html.feed(z.read("ARTYKUL.html").decode())
+                original = packages[r["package"]]
+                self.assertEqual(provenance["source_commit"], files["source_commit"])
+                self.assertEqual(provenance["original_archive_sha256"], original.get("zip_sha256") or original["sha256"])
+                self.assertEqual(html.images, set(provenance["illustration_sha256"].values()))
+                self.assertTrue(html.images and html.local_links <= html.anchors)
+                self.assertEqual(r["writeups"], len(provenance["writeup_ids"]))
+                self.assertTrue({"w-" + i.lower() for i in provenance["writeup_ids"]} <= html.anchors)
+                unique_cases.update(provenance["writeup_ids"])
+        self.assertEqual(unique_cases, {r["id"] for r in self.entries})

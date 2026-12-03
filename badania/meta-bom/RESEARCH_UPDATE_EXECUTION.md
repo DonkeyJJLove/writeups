@@ -4,6 +4,8 @@ Przeczytaj najpierw [raport całego wątku](RAPORT_DLA_PROMPTU_23.md) oraz [konc
 
 Ustal aktualne domyślne gałęzie i ich identyfikatory oraz ostatnie pokwitowanie publikacji. Odróżnij zmiany README od testowanych rewizji implementacji. Dla każdej nowej tezy zapisz jednostkę próby, warunki obserwacji, kontrprzykład, datę, wersję, publiczny lub prywatny zakres i relację z poprzednim doświadczeniem. Wyniki tej sesji są punktem odniesienia do kolejnej, z osobnymi identyfikatorami wykonań.
 
+[Wydania artykułów do lektury offline](../../artykuły/meta-bom-pakiety-20261203/PAKIETY-DO-LEKTURY.json) mają odrębne SHA-256 od pakietów danych. Plik ARTYKUL.html zawiera ryciny i opisy poszczególnych prób. W pliku POCHODZENIE.json zapisano źródłową rewizję oraz sumy dokumentów i obrazów.
+
 ## RESEARCH_ARCHIVE_TRANSFER_AND_PUBLICATION
 
 | Materiał | Źródło i cel | Sprawdzenie i uprawnienie |

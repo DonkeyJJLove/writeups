@@ -2,6 +2,8 @@
 
 *Badania Meta-BOM, 3 grudnia 2026. Od modelu MIR-CYC do dwóch zmian w kodzie M7.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../badania/meta-bom/walidacje/20261203-m7/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 [Ilustrowane artykuły pakietów źródłowych](../meta-bom-pakiety-20261203/) · [Proces badawczy i indeks osobnych prób](../../badania/meta-bom/).
 
 Właściciel zatwierdza przelew. Zanim księga dostanie polecenie zapisu, właściciel zmienia źródło, któremu ufa. Numer epoki pozostaje ten sam, a wykonawca wciąż ma dawną zgodę. Czy pieniądze mogą zmienić konto? W pierwszym doświadczeniu zgoda przeszła wstępną kontrolę, po czym zmieniliśmy źródło. Księga odmówiła zapisu. Na koncie operacyjnym nadal było 1000 jednostek, a na dwóch pozostałych po zero. W drugim doświadczeniu pierwszy wpis przelewu był już widoczny wewnątrz operacji, gdy zawiodła weryfikacja prowizji. Kiedy osobny czytnik otworzył dziennik, nie znalazł żadnego z obu wpisów. Do obu prób doprowadziło wcześniejsze doświadczenie, w którym trzy lustra jednomyślnie opisywały niewłaściwy stan.

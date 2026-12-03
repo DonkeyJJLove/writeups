@@ -2,6 +2,8 @@
 
 *Pakiet KATALOG · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/KATALOG/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Jak rozpoznać, czy licznik w katalogu dotyczy rzeczywiście tego uruchomienia, które opisuje artykuł? Zapis z sesji i karta widoczna po powrocie do interfejsu są innymi obserwacjami. W materiałach z MOON zachowano prywatny zbiór źródłowy, datowany checkpoint i dwie publiczne serie metryk. Pozwala to opisać zakres dowodu bez publikowania prywatnych danych sesji.
 
 W odczycie ARTEX Chrome zapisano cztery zakończone sprawy. Dwie zostały zatwierdzone, jedną zatrzymała kontrola semantyczna, a jedną kwarantanna. W odrębnym zestawieniu NEXCOL figuruje 30 uruchomień i 30 unikalnych identyfikatorów. Wykres dla ARTEX pokazuje rozkład czterech decyzji. Liczbę z NEXCOL czyta się oddzielnie, ponieważ identyfikator uruchomienia nie jest pojedynczą decyzją księgi.

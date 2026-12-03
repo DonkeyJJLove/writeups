@@ -2,6 +2,8 @@
 
 **[Ilustrowane artykuły dla każdego z dwunastu pakietów](../meta-bom-pakiety-20261203/)** · [Formalizacja badań i spis prób](../../badania/meta-bom/).
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Pakiet zbiorczy pozwala wybrać doświadczenie i odtworzyć pierwotne nazwy z obiektów zapisanych pod SHA-256. Zarejestrowano 153 pozycje źródłowe i 147 różnych skrótów. Przy weryfikacji trzeba odróżnić odzyskanie identycznych bajtów od ponownego wykonania programu. Poniższa ilustracja pokazuje status wszystkich 70 pozycji wydania w przyjętym zakresie. Późniejsze testy księgi i prowizji mają [własny artykuł i pokwitowania](../m7-od-luster-do-ksiegi/).
 
 ![Siedemdziesiąt zapisów archiwum. Odtworzone 24, częściowo odtworzone 3, ponownie przeliczony 1, zachowane bez wykonania 42.](wynik.svg)

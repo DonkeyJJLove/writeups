@@ -2,6 +2,8 @@
 
 *Pakiet CYKLOMETR · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/CYKLOMETR/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Odpowiedź „przydział wykonany” może odnosić się do zasobu, który zmienił się pomiędzy decyzją a zapisem. Cyklometr w tym programie bada zgodność relacji między żądaniem, właścicielem i skutkiem. Zestawienie obejmuje pierwotny protokół MSC, wiersze z doświadczeń na GPU i odrębną walidację, do której włączono nagrania robota. Każde źródło opisuje inny sposób obserwacji.
 
 W wybranym przebiegu na karcie RTX 5090 zapisano 72 przypadki i 288 wierszy dla czterech wariantów. Źródło przechowuje osobno liczniki skutków, dodatkowych odczytów, naruszeń uprawnienia lub limitu i nadpisań zajętego zasobu. Ostatnie dwa liczniki odpowiadają na różne pytania. Dlatego wykres pokazuje jedną kolumnę wyniku w czterech wariantach, z zachowaniem nazw użytych w zbiorze. W kolejnym doświadczeniu atomowym zapisano odrębne podsumowanie i plik poszczególnych prób.

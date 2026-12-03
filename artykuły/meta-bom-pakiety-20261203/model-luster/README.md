@@ -2,6 +2,8 @@
 
 *Pakiet MODEL-LUSTER · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/MODEL-LUSTER/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Trzy lustra mogą zgadzać się idealnie, nawet gdy wszystkie pamiętają stan sprzed zmiany. W tym doświadczeniu znamy faktyczny stan i osobno ustawiamy informację dostępną obserwatorom. Każde lustro może użyć jednej z sześciu permutacji oznaczeń. Dla dowolnego scenariusza daje to 216 trójek. Wszystkie można sprawdzić, więc mianownik błędnej zgody jest tutaj dokładny.
 
 W programie rozdzielono poprawność przeliczenia reprezentacji od prawdziwości odczytu. W sześciu scenariuszach wszystkie 1296 cykli się zamknęły. Głosowanie wydało 864 błędne zgody. Dodatkowy punkt odniesienia zatrzymał błędną zgodę, gdy pokazywał faktyczny stan, oraz wstrzymał wykonanie przy braku danych lub dawnej epoce. W jednym scenariuszu sam punkt odniesienia podał złą wartość i właściwą epokę. Wszystkie 216 ustawień doprowadziło wtedy do błędnej zgody bramki.

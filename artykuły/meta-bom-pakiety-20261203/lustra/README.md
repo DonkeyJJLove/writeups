@@ -2,6 +2,8 @@
 
 *Pakiet LUSTRA · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/LUSTRA/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Pierwsze pytanie tej serii można zadać bez odwołania do bezpieczeństwa komputerowego. Obserwator dostaje pięć kolejnych odpowiedzi urządzenia. Czy potrafi z nich wskazać mechanizm, który je wytworzył? W etapie I znamy wszystkie rozwiązania, więc można wyliczyć, gdzie odpowiedź jest rozstrzygalna. Spośród 1344 par operator–stan początkowy po pełnej obserwacji pozostały 764 klasy śladów. Dwie różne przyczyny mogą zostawić dokładnie takie samo świadectwo. To uzasadnia następne doświadczenie, w którym obserwator wybiera kolejny pomiar.
 
 Etapy I–IV dotyczą informacji potrzebnej do rozróżnienia stanów. W V–XI pytanie przenosi się na wspólne źródła błędu i zmienne zależności. W VIII kontrola celowo zrywa powiązanie sygnału z zasobem. W próbie na 30 000 spraw AUC spada w tej kontroli do 0,5. W IX wynik planowania można dodatkowo skontrolować pełnym przeszukaniem. W XI ten sam graf opisuje wspólne domeny awarii. Tylko 43 spośród 1024 grafów zachowują niepusty zbiór bezpiecznego sterowania w badanych wariantach.

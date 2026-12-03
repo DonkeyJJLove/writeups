@@ -2,6 +2,8 @@
 
 *Pakiet ILUSTRACJA · etap do 3 grudnia 2026 r.*
 
+**[Pobierz artykuł z rycinami i opisami prób do czytania offline](../../../badania/meta-bom/stages/20261203/threads/ILUSTRACJA/ARTYKUL.zip?raw=1)**. Po rozpakowaniu otwórz plik ARTYKUL.html.
+
 Sześć orbit i 48 luster to ilustracja pojęć użytych w serii badań. Pokazuje, jak jeden schemat można oglądać z wielu pozycji i grupować obserwacje według wybranych osi. Oryginał zachowano w formacie WebP, dlatego późniejszy czytelnik może porównać obraz z dokładnie tą wersją, która towarzyszyła badaniom. Podgląd poniżej jest zmniejszoną kopią oryginalnego kadru.
 
 Obraz pozwala postawić precyzyjne pytanie o niezależność. Dwa różne miejsca obserwacji mogą dzielić jedno źródło informacji. Sama liczba luster nie mówi, ile uzyskano niezależnych wiadomości o stanie. W MIR-CYC to pytanie otrzymuje odpowiedź dzięki jawnie zadanemu stanowi faktycznemu i pełnej enumeracji trójek reprezentacji. W badaniach orbit odpowiedzi zależą od wygenerowanych próbek, kosztu przygotowania i liczby różnych obiektów.

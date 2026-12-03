@@ -1,0 +1,131 @@
+{
+  "source_commit": "9db8db22df82dc3ab13353d5d20369fbc52f2049",
+  "packages": [
+    {
+      "package": "LUSTRA",
+      "reader": "badania/meta-bom/stages/20261203/threads/LUSTRA/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/lustra/README.md",
+      "bytes": 39088,
+      "sha256": "34bf703c50214ccaccc758a18a410731a8a696aae6c0b84d09fa764f44f3f105",
+      "writeups": 37,
+      "images": 39
+    },
+    {
+      "package": "MODEL-LUSTER",
+      "reader": "badania/meta-bom/stages/20261203/threads/MODEL-LUSTER/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/model-luster/README.md",
+      "bytes": 13985,
+      "sha256": "ecfa5b5ae3c2af6b8cb3c669e3f2d2ec3050f0433842c55e702f03ad624a2b3e",
+      "writeups": 7,
+      "images": 9
+    },
+    {
+      "package": "CYKLOMETR",
+      "reader": "badania/meta-bom/stages/20261203/threads/CYKLOMETR/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/cyklometr/README.md",
+      "bytes": 9690,
+      "sha256": "fe5fb93f492cbc9ed759047502e51cb0f39a3de6a9761703e86e0d1d89504e54",
+      "writeups": 3,
+      "images": 4
+    },
+    {
+      "package": "FINANSE",
+      "reader": "badania/meta-bom/stages/20261203/threads/FINANSE/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/finanse/README.md",
+      "bytes": 7297,
+      "sha256": "6285821b3c63d63d5c34d16e8a31b6bf3b5408e368b7c9a47cb112cc5a185f23",
+      "writeups": 1,
+      "images": 2
+    },
+    {
+      "package": "ILUSTRACJA",
+      "reader": "badania/meta-bom/stages/20261203/threads/ILUSTRACJA/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/ilustracja/README.md",
+      "bytes": 90777,
+      "sha256": "6768f5837d1c221b1c64e1ab7a18e98b40b2514fcfb1260f0b77581fa8f1e0d1",
+      "writeups": 1,
+      "images": 2
+    },
+    {
+      "package": "SEMANTYKA",
+      "reader": "badania/meta-bom/stages/20261203/threads/SEMANTYKA/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/semantyka/README.md",
+      "bytes": 9148,
+      "sha256": "cb49f9a1b35850a071d19ab43052ecc4e55284ed0302c696bd06a986e0ac7467",
+      "writeups": 3,
+      "images": 4
+    },
+    {
+      "package": "REPLAY",
+      "reader": "badania/meta-bom/stages/20261203/threads/REPLAY/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/replay/README.md",
+      "bytes": 9190,
+      "sha256": "d30fb79b9ec9841ed709244f7f23455a37bc901f124eba5304cd637d653646ec",
+      "writeups": 4,
+      "images": 5
+    },
+    {
+      "package": "TRANSAKCJE",
+      "reader": "badania/meta-bom/stages/20261203/threads/TRANSAKCJE/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/transakcje/README.md",
+      "bytes": 17920,
+      "sha256": "44b7857932e71054abbeb3173167f3d9b304515ef5f60aebe2b5cdba9edd1eab",
+      "writeups": 17,
+      "images": 18
+    },
+    {
+      "package": "ARTEX",
+      "reader": "badania/meta-bom/stages/20261203/threads/ARTEX/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/artex/README.md",
+      "bytes": 14101,
+      "sha256": "7e672d723d656a374b916a4df920e73bc06400b776543f30b9f4f70bdb77e4ed",
+      "writeups": 13,
+      "images": 14
+    },
+    {
+      "package": "ROBOT",
+      "reader": "badania/meta-bom/stages/20261203/threads/ROBOT/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/robot/README.md",
+      "bytes": 10442,
+      "sha256": "5e33bba52fa5f6682331ced3f2b418a7a9f313a698a969474f56495fc3a033f9",
+      "writeups": 4,
+      "images": 5
+    },
+    {
+      "package": "KATALOG",
+      "reader": "badania/meta-bom/stages/20261203/threads/KATALOG/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/katalog/README.md",
+      "bytes": 8280,
+      "sha256": "0a955ab1e5982f1291e1bbc4e768bd5041d3cb83d5eb89f29c6879fa80ff2f47",
+      "writeups": 2,
+      "images": 3
+    },
+    {
+      "package": "PROTOKOLY",
+      "reader": "badania/meta-bom/stages/20261203/threads/PROTOKOLY/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-pakiety-20261203/protokoly/README.md",
+      "bytes": 10739,
+      "sha256": "75ec1e415d8a8d5a46ce05024a99ddefb3011c0a065a22b32518a3db15dce279",
+      "writeups": 5,
+      "images": 6
+    },
+    {
+      "package": "MASTER-20261203",
+      "reader": "artykuły/meta-bom-archiwum-20261203/ARTYKUL.zip",
+      "article": "artykuły/meta-bom-archiwum-20261203/README.md",
+      "bytes": 77495,
+      "sha256": "658031d1ccee620ee344db78a64399a1bfd926ae8a120d8e544d05d7243e961c",
+      "writeups": 97,
+      "images": 98
+    },
+    {
+      "package": "PKG-M7-ANCHOR-20261203",
+      "reader": "badania/meta-bom/walidacje/20261203-m7/ARTYKUL.zip",
+      "article": "artykuły/m7-od-luster-do-ksiegi/README.md",
+      "bytes": 42013,
+      "sha256": "35b21550f8c878084f06d6aedc455cf6da9e54a0d6285e3191e614098cd0642d",
+      "writeups": 15,
+      "images": 20
+    }
+  ]
+}
