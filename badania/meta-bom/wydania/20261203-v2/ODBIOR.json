@@ -1,0 +1,1337 @@
+{
+  "schema": "meta-bom.release-readback/v2",
+  "recorded_utc": "2026-12-03T15:25:29.925991+00:00",
+  "stage": "20261203",
+  "release": {
+    "status": "DOWNLOAD_VERIFIED",
+    "tag": "meta-bom-20261203-v2",
+    "tag_commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+    "release_id": 467929905,
+    "url": "https://github.com/DonkeyJJLove/writeups/releases/tag/meta-bom-20261203-v2",
+    "published_at": "2026-12-03T15:15:28Z",
+    "published_assets": [
+      {
+        "name": "META_BOM_MASTER_RESEARCH_20261203_v2.zip",
+        "package_id": "MASTER-V2",
+        "size": 549524100,
+        "sha256": "d4ac426be9e6ac8552646d697617cdde543050ae2de73a55addc32e0cf0323c9",
+        "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_MASTER_RESEARCH_20261203_v2.zip",
+        "release_asset_id": 827730061
+      },
+      {
+        "name": "META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+        "package_id": "PORTAL-ODCZYTY",
+        "size": 781800,
+        "sha256": "30acbd8cdbcd9258e6ee82f790450d83df2b7db583ee412b039e844f3adf085d",
+        "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+        "release_asset_id": 827731163
+      },
+      {
+        "name": "META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+        "package_id": "REWALIDACJA",
+        "size": 197470,
+        "sha256": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+        "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+        "release_asset_id": 827731182
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "package_id": "SUMY-V2",
+        "size": 328,
+        "sha256": "33623921b74b393baf028b902d462c29a197edee62d7dd8c87e5a555ae12801e",
+        "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/SHA256SUMS.txt",
+        "release_asset_id": 827731218
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "host": "Linux / katalog odbioru v2",
+      "utc": "2026-12-03T15:17:33.902696+00:00",
+      "manifest_checked": true,
+      "assets": [
+        {
+          "package_id": "MASTER-V2",
+          "file": "META_BOM_MASTER_RESEARCH_20261203_v2.zip",
+          "source": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_MASTER_RESEARCH_20261203_v2.zip",
+          "destination": "Linux / katalog odbioru v2/META_BOM_MASTER_RESEARCH_20261203_v2.zip",
+          "started_utc": "2026-12-03T15:16:29.931112+00:00",
+          "bytes_before": 549524100,
+          "sha256_before": "d4ac426be9e6ac8552646d697617cdde543050ae2de73a55addc32e0cf0323c9",
+          "http": 200,
+          "bytes_after": 549524100,
+          "sha256_after": "d4ac426be9e6ac8552646d697617cdde543050ae2de73a55addc32e0cf0323c9",
+          "crc": "PASS",
+          "extracted": 28,
+          "nested_digests": 27,
+          "ended_utc": "2026-12-03T15:16:56.242408+00:00",
+          "status": "DOWNLOAD_VERIFIED"
+        },
+        {
+          "package_id": "PORTAL-ODCZYTY",
+          "file": "META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+          "source": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+          "destination": "Linux / katalog odbioru v2/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+          "started_utc": "2026-12-03T15:16:56.243419+00:00",
+          "bytes_before": 781800,
+          "sha256_before": "30acbd8cdbcd9258e6ee82f790450d83df2b7db583ee412b039e844f3adf085d",
+          "http": 200,
+          "bytes_after": 781800,
+          "sha256_after": "30acbd8cdbcd9258e6ee82f790450d83df2b7db583ee412b039e844f3adf085d",
+          "crc": "PASS",
+          "extracted": 39,
+          "nested_digests": 38,
+          "ended_utc": "2026-12-03T15:17:20.581766+00:00",
+          "status": "DOWNLOAD_VERIFIED"
+        },
+        {
+          "package_id": "REWALIDACJA",
+          "file": "META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+          "source": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+          "destination": "Linux / katalog odbioru v2/META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+          "started_utc": "2026-12-03T15:17:20.581809+00:00",
+          "bytes_before": 197470,
+          "sha256_before": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+          "http": 200,
+          "bytes_after": 197470,
+          "sha256_after": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+          "crc": "PASS",
+          "extracted": 186,
+          "nested_digests": 185,
+          "ended_utc": "2026-12-03T15:17:27.153211+00:00",
+          "status": "DOWNLOAD_VERIFIED"
+        },
+        {
+          "package_id": "SUMY-V2",
+          "file": "SHA256SUMS.txt",
+          "source": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/SHA256SUMS.txt",
+          "destination": "Linux / katalog odbioru v2/SHA256SUMS.txt",
+          "started_utc": "2026-12-03T15:17:27.153249+00:00",
+          "bytes_before": 328,
+          "sha256_before": "33623921b74b393baf028b902d462c29a197edee62d7dd8c87e5a555ae12801e",
+          "http": 200,
+          "bytes_after": 328,
+          "sha256_after": "33623921b74b393baf028b902d462c29a197edee62d7dd8c87e5a555ae12801e",
+          "ended_utc": "2026-12-03T15:17:33.901769+00:00",
+          "status": "DOWNLOAD_VERIFIED"
+        }
+      ]
+    },
+    {
+      "host": "Windows MOON / wydanie-v2",
+      "utc": "2026-12-03T15:17:17.631852+00:00",
+      "manifest_checked": true,
+      "assets": [
+        {
+          "package_id": "MASTER-V2",
+          "file": "META_BOM_MASTER_RESEARCH_20261203_v2.zip",
+          "source": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_MASTER_RESEARCH_20261203_v2.zip",
+          "destination": "Windows MOON / wydanie-v2/META_BOM_MASTER_RESEARCH_20261203_v2.zip",
+          "started_utc": "2026-12-03T15:16:48.920073+00:00",
+          "bytes_before": 549524100,
+          "sha256_before": "d4ac426be9e6ac8552646d697617cdde543050ae2de73a55addc32e0cf0323c9",
+          "http": 200,
+          "bytes_after": 549524100,
+          "sha256_after": "d4ac426be9e6ac8552646d697617cdde543050ae2de73a55addc32e0cf0323c9",
+          "crc": "PASS",
+          "extracted": 28,
+          "nested_digests": 27,
+          "ended_utc": "2026-12-03T15:17:13.557625+00:00",
+          "status": "DOWNLOAD_VERIFIED"
+        },
+        {
+          "package_id": "PORTAL-ODCZYTY",
+          "file": "META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+          "source": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+          "destination": "Windows MOON / wydanie-v2/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+          "started_utc": "2026-12-03T15:17:13.557625+00:00",
+          "bytes_before": 781800,
+          "sha256_before": "30acbd8cdbcd9258e6ee82f790450d83df2b7db583ee412b039e844f3adf085d",
+          "http": 200,
+          "bytes_after": 781800,
+          "sha256_after": "30acbd8cdbcd9258e6ee82f790450d83df2b7db583ee412b039e844f3adf085d",
+          "crc": "PASS",
+          "extracted": 39,
+          "nested_digests": 38,
+          "ended_utc": "2026-12-03T15:17:15.374361+00:00",
+          "status": "DOWNLOAD_VERIFIED"
+        },
+        {
+          "package_id": "REWALIDACJA",
+          "file": "META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+          "source": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+          "destination": "Windows MOON / wydanie-v2/META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+          "started_utc": "2026-12-03T15:17:15.374361+00:00",
+          "bytes_before": 197470,
+          "sha256_before": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+          "http": 200,
+          "bytes_after": 197470,
+          "sha256_after": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+          "crc": "PASS",
+          "extracted": 186,
+          "nested_digests": 185,
+          "ended_utc": "2026-12-03T15:17:16.862756+00:00",
+          "status": "DOWNLOAD_VERIFIED"
+        },
+        {
+          "package_id": "SUMY-V2",
+          "file": "SHA256SUMS.txt",
+          "source": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/SHA256SUMS.txt",
+          "destination": "Windows MOON / wydanie-v2/SHA256SUMS.txt",
+          "started_utc": "2026-12-03T15:17:16.862756+00:00",
+          "bytes_before": 328,
+          "sha256_before": "33623921b74b393baf028b902d462c29a197edee62d7dd8c87e5a555ae12801e",
+          "http": 200,
+          "bytes_after": 328,
+          "sha256_after": "33623921b74b393baf028b902d462c29a197edee62d7dd8c87e5a555ae12801e",
+          "ended_utc": "2026-12-03T15:17:17.627848+00:00",
+          "status": "DOWNLOAD_VERIFIED"
+        }
+      ]
+    }
+  ],
+  "portable_assembly": {
+    "utc": "2026-12-03T15:16:59.459088+00:00",
+    "master": "d4ac426be9e6ac8552646d697617cdde543050ae2de73a55addc32e0cf0323c9",
+    "size": 549524100,
+    "member_check": {
+      "crc": "PASS",
+      "physically_extracted": 28,
+      "bytes_extracted": 549520252,
+      "individual_sha256_verified": 27
+    },
+    "portable_assembly": "identical",
+    "cold_portal": "PASS",
+    "ui_options": 74,
+    "selected": [
+      "M7-ANCHOR",
+      "PORTAL-38",
+      "PORTAL-137",
+      "PORTAL-NAV4",
+      "MIR-I"
+    ],
+    "viewport": 390
+  },
+  "git_public_readback": {
+    "references": {
+      "writeups": {
+        "branch": "master",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "tree": "3bbc81b67b64e566d8224e9722bf555056c4aa3a",
+        "parent": "0c9a8023c550a7a6729a5779bc42499e048ae1f1",
+        "remote_checked_utc": "2026-12-03T15:21:15.334487+00:00"
+      },
+      "meta-bom-ai": {
+        "branch": "main",
+        "commit": "af3601c610786d5684c6eb81897559bdc9b76e3e",
+        "tree": "d3527b9621e9ab254c01e62df7c07b6f98fd6deb",
+        "parent": "96dee23177b23308aa72d152c57b7bbcfae872f1",
+        "remote_checked_utc": "2026-12-03T15:21:18.846228+00:00"
+      },
+      "meta-bom-ai-transactions": {
+        "branch": "main",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "tree": "1c0afb43bb7175deecf5bebade04e75800e1763b",
+        "parent": "148783ada725bef4f0802330ceeee9dd5cd54694",
+        "remote_checked_utc": "2026-12-03T15:21:21.999854+00:00"
+      }
+    },
+    "files": [
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/README.md",
+        "path": "README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 34203,
+        "sha256_before": "27ba393531322856dbe8e2ca64597fdd1aec3e5137c37c42664712e7ca4de690",
+        "sha256_after": "27ba393531322856dbe8e2ca64597fdd1aec3e5137c37c42664712e7ca4de690",
+        "utc": "2026-12-03T15:21:26.249390+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/artyku%C5%82y/README.md",
+        "path": "artykuły/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 8681,
+        "sha256_before": "b0c0220a4c2c233f79646c69e669b0a423ab60ff29574da5de32c2aad08d02c8",
+        "sha256_after": "b0c0220a4c2c233f79646c69e669b0a423ab60ff29574da5de32c2aad08d02c8",
+        "utc": "2026-12-03T15:21:26.244251+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/artyku%C5%82y/meta-bom-odczyty-portalu-20261203/README.md",
+        "path": "artykuły/meta-bom-odczyty-portalu-20261203/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 2378,
+        "sha256_before": "7452133f71f1166e595a6b879d260a98fd12317140400c713719a774a21de57b",
+        "sha256_after": "7452133f71f1166e595a6b879d260a98fd12317140400c713719a774a21de57b",
+        "utc": "2026-12-03T15:21:26.198979+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/artyku%C5%82y/meta-bom-odczyty-portalu-20261203/rozstrzygniecia.svg",
+        "path": "artykuły/meta-bom-odczyty-portalu-20261203/rozstrzygniecia.svg",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 23840,
+        "sha256_before": "2364a79ee579ea5a5fb4559f05bfe2eaaaab4983a8d6bcaea10cd2d1f8df0ca4",
+        "sha256_after": "2364a79ee579ea5a5fb4559f05bfe2eaaaab4983a8d6bcaea10cd2d1f8df0ca4",
+        "utc": "2026-12-03T15:21:26.240048+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/INDEKS_WRITEUPOW.md",
+        "path": "badania/meta-bom/INDEKS_WRITEUPOW.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 14461,
+        "sha256_before": "02a99b4403078a54884ac9f5e052271303697ea1701330cd5235d9e498dad8fc",
+        "sha256_after": "02a99b4403078a54884ac9f5e052271303697ea1701330cd5235d9e498dad8fc",
+        "utc": "2026-12-03T15:21:26.248781+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/README.md",
+        "path": "badania/meta-bom/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 11294,
+        "sha256_before": "c1c6efff2c0db8f09f6bebb478360b01b379888d286f94c593e3d7dd46125107",
+        "sha256_after": "c1c6efff2c0db8f09f6bebb478360b01b379888d286f94c593e3d7dd46125107",
+        "utc": "2026-12-03T15:21:29.131894+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/RESEARCH_INDEX.json",
+        "path": "badania/meta-bom/RESEARCH_INDEX.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 1349,
+        "sha256_before": "88a9b354c9ab3a3872f4b322ed598c991fdf942cc6159b4ed5472aad14077be9",
+        "sha256_after": "88a9b354c9ab3a3872f4b322ed598c991fdf942cc6159b4ed5472aad14077be9",
+        "utc": "2026-12-03T15:21:29.062560+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/RESEARCH_UPDATE_EXECUTION.md",
+        "path": "badania/meta-bom/RESEARCH_UPDATE_EXECUTION.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 4000,
+        "sha256_before": "1b9699184358ff04daff218a9e41c5a3248ec98a5df286b891b4379f212aa70a",
+        "sha256_after": "1b9699184358ff04daff218a9e41c5a3248ec98a5df286b891b4379f212aa70a",
+        "utc": "2026-12-03T15:21:29.069522+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/receipts/20261203-wznowienie/AUDYT.json",
+        "path": "badania/meta-bom/receipts/20261203-wznowienie/AUDYT.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 4496,
+        "sha256_before": "10125e318c6117ba424786aa9e192e6a231728b0995e9706c07878572511f662",
+        "sha256_after": "10125e318c6117ba424786aa9e192e6a231728b0995e9706c07878572511f662",
+        "utc": "2026-12-03T15:21:29.057151+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/receipts/20261203-wznowienie/README.md",
+        "path": "badania/meta-bom/receipts/20261203-wznowienie/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 1609,
+        "sha256_before": "31a3714168db5c346b29b9a88738b7c8d80df21e30bead8b7501172d84e2bed0",
+        "sha256_after": "31a3714168db5c346b29b9a88738b7c8d80df21e30bead8b7501172d84e2bed0",
+        "utc": "2026-12-03T15:21:29.106092+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/receipts/20261203-wznowienie/pakiety/META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+        "path": "badania/meta-bom/receipts/20261203-wznowienie/pakiety/META_BOM_RESEARCH_20261203_REWALIDACJA.zip",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 197470,
+        "sha256_before": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+        "sha256_after": "f3e26feeb40f4a05f3e1e87c7e617cb4bd1b5d18eac99fae3b9666e62567ef74",
+        "utc": "2026-12-03T15:21:32.597718+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/CLAIMS_INDEX.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/CLAIMS_INDEX.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 1706,
+        "sha256_before": "b3faff33713342e9dfb5e038fa2fba8a05a670bdfc4bdac606fd2aef7fc08e23",
+        "sha256_after": "b3faff33713342e9dfb5e038fa2fba8a05a670bdfc4bdac606fd2aef7fc08e23",
+        "utc": "2026-12-03T15:21:32.388298+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/EVIDENCE_INDEX.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/EVIDENCE_INDEX.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 1102,
+        "sha256_before": "aaf91e5f787044a3aba7c21fd5d40d450dae05329510f38d6321a151a350ddda",
+        "sha256_after": "aaf91e5f787044a3aba7c21fd5d40d450dae05329510f38d6321a151a350ddda",
+        "utc": "2026-12-03T15:21:32.443285+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/EXPERIMENTS_INDEX.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/EXPERIMENTS_INDEX.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 2552,
+        "sha256_before": "f88da6fad1197d64af91807df24a6d06fb78b1076ca2ac10a56d8e646977cf17",
+        "sha256_after": "f88da6fad1197d64af91807df24a6d06fb78b1076ca2ac10a56d8e646977cf17",
+        "utc": "2026-12-03T15:21:32.606267+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/ODCZYTY.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/ODCZYTY.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 1808,
+        "sha256_before": "d30161bc37ba64f4b7b14b4207725214d84fe2ea397f625b1ec6f5902739e283",
+        "sha256_after": "d30161bc37ba64f4b7b14b4207725214d84fe2ea397f625b1ec6f5902739e283",
+        "utc": "2026-12-03T15:21:32.403106+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/PAKIET.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/PAKIET.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 335,
+        "sha256_before": "de5498ebab1d50444766249246e2755e29df68339bdda3e9fa8af52efa19b5ac",
+        "sha256_after": "de5498ebab1d50444766249246e2755e29df68339bdda3e9fa8af52efa19b5ac",
+        "utc": "2026-12-03T15:21:41.420077+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/POBRANIE-ZRODEL.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/POBRANIE-ZRODEL.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 1809,
+        "sha256_before": "5f0ca7312877c6f6e5e8a67cd715a4c50268d534b1e95b8da603220e0da2296e",
+        "sha256_after": "5f0ca7312877c6f6e5e8a67cd715a4c50268d534b1e95b8da603220e0da2296e",
+        "utc": "2026-12-03T15:21:41.390879+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/README.md",
+        "path": "badania/meta-bom/walidacje/20261203-portal/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 708,
+        "sha256_before": "3ee577a4f899bcb67f63ef53aa504550464e98abea316ec5c3f479905df25be7",
+        "sha256_after": "3ee577a4f899bcb67f63ef53aa504550464e98abea316ec5c3f479905df25be7",
+        "utc": "2026-12-03T15:21:41.406046+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/REPRODUCTION.md",
+        "path": "badania/meta-bom/walidacje/20261203-portal/REPRODUCTION.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 752,
+        "sha256_before": "b9cc651994b9ffceb598c024a3a396f8dcd7bdc5b28d3327af6ff0668e4d13b2",
+        "sha256_after": "b9cc651994b9ffceb598c024a3a396f8dcd7bdc5b28d3327af6ff0668e4d13b2",
+        "utc": "2026-12-03T15:21:41.381518+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-137/README.md",
+        "path": "badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-137/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 1021,
+        "sha256_before": "5f237b26fbd3976ced181affe811fbd63f9dedcc60daba0f245cb26acafb7e2d",
+        "sha256_after": "5f237b26fbd3976ced181affe811fbd63f9dedcc60daba0f245cb26acafb7e2d",
+        "utc": "2026-12-03T15:21:41.448049+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-137/manifest.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-137/manifest.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 816,
+        "sha256_before": "2b44176163a436334992b633c8ffe4bf0218b3121adfa6cd2019f1991f3e3e35",
+        "sha256_after": "2b44176163a436334992b633c8ffe4bf0218b3121adfa6cd2019f1991f3e3e35",
+        "utc": "2026-12-03T15:21:45.707446+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-38/README.md",
+        "path": "badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-38/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 946,
+        "sha256_before": "3025445187d97b09f710cc16d43932a72530429972a26d1265f3c1140432ed35",
+        "sha256_after": "3025445187d97b09f710cc16d43932a72530429972a26d1265f3c1140432ed35",
+        "utc": "2026-12-03T15:21:45.658566+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-38/manifest.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-38/manifest.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 808,
+        "sha256_before": "41da6561a2e063502cdb0f97afa2c70b89708ec9bbb463b3e33c7365bf3efab9",
+        "sha256_after": "41da6561a2e063502cdb0f97afa2c70b89708ec9bbb463b3e33c7365bf3efab9",
+        "utc": "2026-12-03T15:21:45.685282+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-NAV4/README.md",
+        "path": "badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-NAV4/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 982,
+        "sha256_before": "88e4018b4ecb8234c94daa5b872c60510dbe1bb5b6eb5535ef8cf1b8eb354e64",
+        "sha256_after": "88e4018b4ecb8234c94daa5b872c60510dbe1bb5b6eb5535ef8cf1b8eb354e64",
+        "utc": "2026-12-03T15:21:45.710261+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-NAV4/manifest.json",
+        "path": "badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-NAV4/manifest.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 820,
+        "sha256_before": "4ce23c5b3966deab70f5de7ecaa428f524ae706e0e9debb66660b032334b9c9f",
+        "sha256_after": "4ce23c5b3966deab70f5de7ecaa428f524ae706e0e9debb66660b032334b9c9f",
+        "utc": "2026-12-03T15:21:45.665828+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/walidacje/20261203-portal/pakiety/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+        "path": "badania/meta-bom/walidacje/20261203-portal/pakiety/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 781800,
+        "sha256_before": "30acbd8cdbcd9258e6ee82f790450d83df2b7db583ee412b039e844f3adf085d",
+        "sha256_after": "30acbd8cdbcd9258e6ee82f790450d83df2b7db583ee412b039e844f3adf085d",
+        "utc": "2026-12-03T15:21:48.926405+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/ELEMENTY.json",
+        "path": "badania/meta-bom/wydania/20261203-v2/ELEMENTY.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 5691,
+        "sha256_before": "f2c6e0dec8712f34bfa40f4b3fa27f680b1f4edc109e68047417d6df5ab73e21",
+        "sha256_after": "f2c6e0dec8712f34bfa40f4b3fa27f680b1f4edc109e68047417d6df5ab73e21",
+        "utc": "2026-12-03T15:21:48.753418+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/MASTER.json",
+        "path": "badania/meta-bom/wydania/20261203-v2/MASTER.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 488,
+        "sha256_before": "cac66d9b2c8737547a9be731ab01cac712779d0d848c3e00e107d4caafe34f3a",
+        "sha256_after": "cac66d9b2c8737547a9be731ab01cac712779d0d848c3e00e107d4caafe34f3a",
+        "utc": "2026-12-03T15:21:48.788379+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/README.md",
+        "path": "badania/meta-bom/wydania/20261203-v2/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 2046,
+        "sha256_before": "db185ee9a2520a44f35228e5eb3fea995c35ff29a88edd9d5ae55bac1d372a92",
+        "sha256_after": "db185ee9a2520a44f35228e5eb3fea995c35ff29a88edd9d5ae55bac1d372a92",
+        "utc": "2026-12-03T15:21:48.746258+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/CLAIMS_INDEX.json",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/CLAIMS_INDEX.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 20922,
+        "sha256_before": "bd390900269d24d04973be25220c44a75a682b553e265efa15684e9bdc30a15f",
+        "sha256_after": "bd390900269d24d04973be25220c44a75a682b553e265efa15684e9bdc30a15f",
+        "utc": "2026-12-03T15:21:48.796240+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/EVIDENCE_INDEX.json",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/EVIDENCE_INDEX.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 34941,
+        "sha256_before": "832f5f91c4d4002e4d6c9175b17786e4c9ffb10b0ae122f70e7b6c75d7cef30e",
+        "sha256_after": "832f5f91c4d4002e4d6c9175b17786e4c9ffb10b0ae122f70e7b6c75d7cef30e",
+        "utc": "2026-12-03T15:21:51.844172+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/EXPERIMENTS_INDEX.json",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/EXPERIMENTS_INDEX.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 150748,
+        "sha256_before": "2b4d103054f7d69df77d8b16192c003260aacc5272c0a2e7ac7dc691d1c72b10",
+        "sha256_after": "2b4d103054f7d69df77d8b16192c003260aacc5272c0a2e7ac7dc691d1c72b10",
+        "utc": "2026-12-03T15:21:51.840217+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/EXTERNAL_ARCHIVES.json",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/EXTERNAL_ARCHIVES.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 23960,
+        "sha256_before": "72527a4ea569c781ed1b04d503fb26d610a459595319cf98a441c2ada37a1581",
+        "sha256_after": "72527a4ea569c781ed1b04d503fb26d610a459595319cf98a441c2ada37a1581",
+        "utc": "2026-12-03T15:21:51.820061+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/LICENSES.md",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/LICENSES.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 231,
+        "sha256_before": "7938896364e1570e7a7dd5e70c7762bc9ca4ec0cf131ea9acc3d4e408cedeb78",
+        "sha256_after": "7938896364e1570e7a7dd5e70c7762bc9ca4ec0cf131ea9acc3d4e408cedeb78",
+        "utc": "2026-12-03T15:21:51.768190+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/MANIFEST.json",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/MANIFEST.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 5912,
+        "sha256_before": "13f2e014cf4e387c2f073e097bf96044109e86328fdcbd74773eeee130475f12",
+        "sha256_after": "13f2e014cf4e387c2f073e097bf96044109e86328fdcbd74773eeee130475f12",
+        "utc": "2026-12-03T15:21:51.780333+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/MISSING_ARTIFACTS.json",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/MISSING_ARTIFACTS.json",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 14742,
+        "sha256_before": "aa967e5c74a7fee927b51d2e26daf860318ad7f96156efc407f0990091ce08fa",
+        "sha256_after": "aa967e5c74a7fee927b51d2e26daf860318ad7f96156efc407f0990091ce08fa",
+        "utc": "2026-12-03T15:21:55.512306+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/README.md",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/README.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 810,
+        "sha256_before": "275ae281152cfd2024e4324f5fdc984ba25fa1f8665a95b50cde05e3bd3b8f0c",
+        "sha256_after": "275ae281152cfd2024e4324f5fdc984ba25fa1f8665a95b50cde05e3bd3b8f0c",
+        "utc": "2026-12-03T15:21:55.478028+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/master/REPRODUCTION.md",
+        "path": "badania/meta-bom/wydania/20261203-v2/master/REPRODUCTION.md",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 502,
+        "sha256_before": "519019d5f32d55a8302391f9b546de1f3d575efd4c37b8fdafc58b4bea1f9a77",
+        "sha256_after": "519019d5f32d55a8302391f9b546de1f3d575efd4c37b8fdafc58b4bea1f9a77",
+        "utc": "2026-12-03T15:21:55.483357+00:00"
+      },
+      {
+        "repo": "writeups",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/daa4fece63d72d08eba2ecaa345bdbce7c2da456/badania/meta-bom/wydania/20261203-v2/zloz_master.py",
+        "path": "badania/meta-bom/wydania/20261203-v2/zloz_master.py",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "http": 200,
+        "size": 2534,
+        "sha256_before": "2d74edf8db4e5cf9cb86595133f6f30e04528f1763f9b8c20299c5d60ea67007",
+        "sha256_after": "2d74edf8db4e5cf9cb86595133f6f30e04528f1763f9b8c20299c5d60ea67007",
+        "utc": "2026-12-03T15:21:55.608245+00:00"
+      },
+      {
+        "repo": "meta-bom-ai",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai/af3601c610786d5684c6eb81897559bdc9b76e3e/README.md",
+        "path": "README.md",
+        "commit": "af3601c610786d5684c6eb81897559bdc9b76e3e",
+        "http": 200,
+        "size": 15446,
+        "sha256_before": "cf2fecc640064c89a0d76e07f86d713808b768c0697243260af5179bf59b0625",
+        "sha256_after": "cf2fecc640064c89a0d76e07f86d713808b768c0697243260af5179bf59b0625",
+        "utc": "2026-12-03T15:21:55.524452+00:00"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/f48eff48ab3748d943c5feb8277f81f42af9907b/README.md",
+        "path": "README.md",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "http": 200,
+        "size": 24607,
+        "sha256_before": "b033f511b6b9f10817fae035f69f9b63eac22a33e436820528d78cd529405fd9",
+        "sha256_after": "b033f511b6b9f10817fae035f69f9b63eac22a33e436820528d78cd529405fd9",
+        "utc": "2026-12-03T15:21:59.330148+00:00"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/f48eff48ab3748d943c5feb8277f81f42af9907b/portal/README.md",
+        "path": "portal/README.md",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "http": 200,
+        "size": 24373,
+        "sha256_before": "1c6c4939509f1306126e9157f86ff519e12c23d4605e53c73c640ab41b2a9cc0",
+        "sha256_after": "1c6c4939509f1306126e9157f86ff519e12c23d4605e53c73c640ab41b2a9cc0",
+        "utc": "2026-12-03T15:21:59.376729+00:00"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/f48eff48ab3748d943c5feb8277f81f42af9907b/portal/static/archiwum-badan.html",
+        "path": "portal/static/archiwum-badan.html",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "http": 200,
+        "size": 9330,
+        "sha256_before": "ff4f818a4d37789dc734ca32b38753584fab724ebe99ee84a5f58a92b78fc328",
+        "sha256_after": "ff4f818a4d37789dc734ca32b38753584fab724ebe99ee84a5f58a92b78fc328",
+        "utc": "2026-12-03T15:21:59.370371+00:00"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/f48eff48ab3748d943c5feb8277f81f42af9907b/portal/static/archiwum-badan.js",
+        "path": "portal/static/archiwum-badan.js",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "http": 200,
+        "size": 2025,
+        "sha256_before": "5442f7a032621d8475eb841e1bb76ca6d15d155bb58f4f3821d23ad407ebc8cf",
+        "sha256_after": "5442f7a032621d8475eb841e1bb76ca6d15d155bb58f4f3821d23ad407ebc8cf",
+        "utc": "2026-12-03T15:21:59.324300+00:00"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/f48eff48ab3748d943c5feb8277f81f42af9907b/portal/static/archiwum-badan.json",
+        "path": "portal/static/archiwum-badan.json",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "http": 200,
+        "size": 59742,
+        "sha256_before": "7b6433ae7b90153a31dda9dffc2b19e017feb2e8b79c8c5e5f6beffdc30dbb6b",
+        "sha256_after": "7b6433ae7b90153a31dda9dffc2b19e017feb2e8b79c8c5e5f6beffdc30dbb6b",
+        "utc": "2026-12-03T15:21:59.376905+00:00"
+      },
+      {
+        "repo": "meta-bom-ai-transactions",
+        "url": "https://raw.githubusercontent.com/DonkeyJJLove/meta-bom-ai-transactions/f48eff48ab3748d943c5feb8277f81f42af9907b/research/RESEARCH_MEMORY.md",
+        "path": "research/RESEARCH_MEMORY.md",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "http": 200,
+        "size": 37924,
+        "sha256_before": "ba060df2bf1ff246990f98a367fe87ddce0e85f0d05b875603d4a57881530614",
+        "sha256_after": "ba060df2bf1ff246990f98a367fe87ddce0e85f0d05b875603d4a57881530614",
+        "utc": "2026-12-03T15:22:18.325143+00:00"
+      }
+    ]
+  },
+  "railway": {
+    "origin": "https://preview-dcfc7772539816cf.up.railway.app",
+    "deployment": {
+      "started_utc": "2026-12-03T15:17:55.960657+00:00",
+      "ended_utc": "2026-12-03T15:17:59.309201+00:00",
+      "previous": "88ed6c5fc8f9be5d",
+      "active": "f48eff48ab3748d9",
+      "static_git_commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+      "previous_static_sha256": {
+        "archiwum-badan.html": "c82f3cd0f33380f413f62923dd065cdd58d89c4ddb027c1493e41ed980c93c11",
+        "archiwum-badan.js": "26f406f8d134d3e04366d707bd96edc3232f3548371a50261182f12e7a890432",
+        "archiwum-badan.json": "8a4ebae8303d6cdb30ecdc33cc5ea2fbeb9fe0650fa44e774511a977b22f75c0"
+      },
+      "sha256": {
+        "archiwum-badan.html": "ff4f818a4d37789dc734ca32b38753584fab724ebe99ee84a5f58a92b78fc328",
+        "archiwum-badan.js": "5442f7a032621d8475eb841e1bb76ca6d15d155bb58f4f3821d23ad407ebc8cf",
+        "archiwum-badan.json": "7b6433ae7b90153a31dda9dffc2b19e017feb2e8b79c8c5e5f6beffdc30dbb6b"
+      },
+      "local_http_sha256": {
+        "8079": {
+          "archiwum-badan.html": "ff4f818a4d37789dc734ca32b38753584fab724ebe99ee84a5f58a92b78fc328",
+          "archiwum-badan.js": "5442f7a032621d8475eb841e1bb76ca6d15d155bb58f4f3821d23ad407ebc8cf",
+          "archiwum-badan.json": "7b6433ae7b90153a31dda9dffc2b19e017feb2e8b79c8c5e5f6beffdc30dbb6b"
+        },
+        "8080": {
+          "archiwum-badan.html": "ff4f818a4d37789dc734ca32b38753584fab724ebe99ee84a5f58a92b78fc328",
+          "archiwum-badan.js": "5442f7a032621d8475eb841e1bb76ca6d15d155bb58f4f3821d23ad407ebc8cf",
+          "archiwum-badan.json": "7b6433ae7b90153a31dda9dffc2b19e017feb2e8b79c8c5e5f6beffdc30dbb6b"
+        }
+      },
+      "health_http_ports": [
+        8079,
+        8080
+      ],
+      "experiment_count": 74,
+      "additional_cards": [
+        "M7-ANCHOR",
+        "PORTAL-137",
+        "PORTAL-38",
+        "PORTAL-NAV4"
+      ],
+      "scope": "three archive static files",
+      "status": "DEPLOYMENT_VERIFIED"
+    },
+    "public_linux": {
+      "utc": "2026-12-03T15:24:29.486399+00:00",
+      "url": "https://preview-dcfc7772539816cf.up.railway.app/archiwum-badan.html?experiment=PORTAL-137",
+      "health": {
+        "ok": true
+      },
+      "source_commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+      "static": {
+        "archiwum-badan.html": {
+          "http": 200,
+          "bytes": 9330,
+          "sha256": "ff4f818a4d37789dc734ca32b38753584fab724ebe99ee84a5f58a92b78fc328",
+          "utc": "2026-12-03T15:23:42.420187+00:00"
+        },
+        "archiwum-badan.js": {
+          "http": 200,
+          "bytes": 2025,
+          "sha256": "5442f7a032621d8475eb841e1bb76ca6d15d155bb58f4f3821d23ad407ebc8cf",
+          "utc": "2026-12-03T15:23:46.988051+00:00"
+        },
+        "archiwum-badan.json": {
+          "http": 200,
+          "bytes": 59742,
+          "sha256": "7b6433ae7b90153a31dda9dffc2b19e017feb2e8b79c8c5e5f6beffdc30dbb6b",
+          "utc": "2026-12-03T15:23:50.469841+00:00"
+        }
+      },
+      "viewport": [
+        390,
+        844
+      ],
+      "verified_cards": [
+        "ART-CHROME",
+        "ART-RECEIPTS",
+        "ART-REPEAT",
+        "M7-1142",
+        "CYC-GPU",
+        "CYC-MSC",
+        "CYC-VALID",
+        "FIN-MUT",
+        "FIG-48",
+        "MSB-MOON",
+        "MSB-R1",
+        "MIR-I",
+        "MIR-II",
+        "MIR-III",
+        "MIR-IV",
+        "MIR-IX",
+        "MIR-V",
+        "MIR-VI",
+        "MIR-VII",
+        "MIR-VIII",
+        "MIR-X",
+        "MIR-XI",
+        "MIR-XII",
+        "MIR-XIII",
+        "MIR-XIV",
+        "MIR-XIX",
+        "MIR-XV",
+        "MIR-XVI",
+        "MIR-XVII",
+        "MIR-XVIII",
+        "MIR-XX",
+        "MIR-XXI",
+        "MIR-XXI-R",
+        "MIR-XXII",
+        "MIR-XXIII",
+        "MIR-XXIV",
+        "ORB-BENCH",
+        "ORB-BIGINT",
+        "ORB-HYBRID",
+        "ORB-MC",
+        "ORB-V10",
+        "ORB-V11",
+        "ORB-V2",
+        "ORB-V4",
+        "ORB-V5",
+        "ORB-V8",
+        "ORB-V9",
+        "MIR-CYC",
+        "LIC-OWNER",
+        "PROT-MSC",
+        "PROT-SEM",
+        "PROT-SO101",
+        "PROT-TX",
+        "REL-OFFLINE",
+        "SO-MONITOR",
+        "SO-OBS",
+        "SO-PRECONTACT",
+        "SO-PUBLIC",
+        "SEM-MODELE",
+        "SEM-PROTO",
+        "SEM-RES",
+        "M7-MOON",
+        "TX-1M",
+        "TX-1M-120",
+        "TX-200M",
+        "TX-2M-AFTER",
+        "TX-2M-BEFORE",
+        "TX-HISTORY",
+        "TX-PAIRS",
+        "TX-STAGING",
+        "M7-ANCHOR",
+        "PORTAL-38",
+        "PORTAL-137",
+        "PORTAL-NAV4"
+      ],
+      "verified_per_card": [
+        "identifier",
+        "evidence status",
+        "package address",
+        "SHA-256",
+        "selection in URL",
+        "no horizontal overflow"
+      ],
+      "direct_detail": "PORTAL-137",
+      "interactive_models": {
+        "ART-CHROME": "/#observatory",
+        "ART-REPEAT": "/#observatory",
+        "M7-1142": "/#observatory",
+        "MIR-CYC": "/relacje.html",
+        "REL-OFFLINE": "/relacje.html",
+        "M7-MOON": "/#observatory",
+        "TX-1M": "/#observatory",
+        "TX-2M-AFTER": "/#observatory"
+      },
+      "new_card_links": [
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/nawigacja-20261129.zip",
+          "final_url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/nawigacja-20261129.zip",
+          "http": 200,
+          "bytes": 174058
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/raporty-20261129.zip",
+          "final_url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/raporty-20261129.zip",
+          "http": 200,
+          "bytes": 175096
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/raporty-katalog-v2.zip",
+          "final_url": "https://github.com/DonkeyJJLove/meta-bom-ai-transactions/blob/148783ada725bef4f0802330ceeee9dd5cd54694/portal/walidacja-incydenty/raporty-katalog-v2.zip",
+          "http": 200,
+          "bytes": 173823
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/walidacje/20261203-m7/WYNIKI.json",
+          "final_url": "https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/walidacje/20261203-m7/WYNIKI.json",
+          "http": 200,
+          "bytes": 219030
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/walidacje/20261203-portal/ODCZYTY.json",
+          "final_url": "https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/walidacje/20261203-portal/ODCZYTY.json",
+          "http": 200,
+          "bytes": 225476
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_RESEARCH_20261203_PORTAL-ODCZYTY.zip",
+          "covered_by": "full asset transfer"
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/m7-od-luster-do-ksiegi",
+          "final_url": "https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/m7-od-luster-do-ksiegi",
+          "http": 200,
+          "bytes": 234041
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/meta-bom-odczyty-portalu-20261203",
+          "final_url": "https://github.com/DonkeyJJLove/writeups/tree/master/artyku%C5%82y/meta-bom-odczyty-portalu-20261203",
+          "http": 200,
+          "bytes": 185385
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-137/manifest.json",
+          "final_url": "https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-137/manifest.json",
+          "http": 200,
+          "bytes": 211423
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-38/manifest.json",
+          "final_url": "https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-38/manifest.json",
+          "http": 200,
+          "bytes": 211375
+        },
+        {
+          "url": "https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-NAV4/manifest.json",
+          "final_url": "https://github.com/DonkeyJJLove/writeups/blob/master/badania/meta-bom/walidacje/20261203-portal/eksperymenty/PORTAL-NAV4/manifest.json",
+          "http": 200,
+          "bytes": 211461
+        },
+        {
+          "url": "https://preview-dcfc7772539816cf.up.railway.app/#observatory",
+          "final_url": "https://preview-dcfc7772539816cf.up.railway.app/#observatory",
+          "http": 200,
+          "bytes": 10854
+        },
+        {
+          "url": "https://preview-dcfc7772539816cf.up.railway.app/relacje.html",
+          "final_url": "https://preview-dcfc7772539816cf.up.railway.app/relacje.html",
+          "http": 200,
+          "bytes": 3261
+        },
+        {
+          "url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/9d835111c76dd13e16c84989c9034286dcc6ed74/badania/meta-bom/walidacje/20261203-m7/pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip",
+          "final_url": "https://raw.githubusercontent.com/DonkeyJJLove/writeups/9d835111c76dd13e16c84989c9034286dcc6ed74/badania/meta-bom/walidacje/20261203-m7/pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip",
+          "http": 200,
+          "bytes": 94298
+        }
+      ],
+      "master_url": "https://github.com/DonkeyJJLove/writeups/releases/download/meta-bom-20261203-v2/META_BOM_MASTER_RESEARCH_20261203_v2.zip"
+    },
+    "public_windows": {
+      "archiwum-badan.html": {
+        "sha256": "ff4f818a4d37789dc734ca32b38753584fab724ebe99ee84a5f58a92b78fc328",
+        "bytes": 9330,
+        "http": 200,
+        "utc": "2026-12-03T15:23:44.898621+00:00"
+      },
+      "archiwum-badan.js": {
+        "sha256": "5442f7a032621d8475eb841e1bb76ca6d15d155bb58f4f3821d23ad407ebc8cf",
+        "bytes": 2025,
+        "http": 200,
+        "utc": "2026-12-03T15:23:45.133001+00:00"
+      },
+      "archiwum-badan.json": {
+        "sha256": "7b6433ae7b90153a31dda9dffc2b19e017feb2e8b79c8c5e5f6beffdc30dbb6b",
+        "bytes": 59742,
+        "http": 200,
+        "utc": "2026-12-03T15:23:45.504999+00:00"
+      }
+    }
+  },
+  "software_tests": {
+    "linux": [
+      {
+        "suite": "ksiega",
+        "repository": "meta-bom-ai",
+        "commit": "af3601c610786d5684c6eb81897559bdc9b76e3e",
+        "command": [
+          "python",
+          "-m",
+          "unittest",
+          "-v",
+          "test_ledger"
+        ],
+        "cwd": "meta-bom-ai/przyklady/ksiega-m7",
+        "started_utc": "2026-12-03T15:20:50.993261+00:00",
+        "ended_utc": "2026-12-03T15:20:51.461091+00:00",
+        "expected": 20,
+        "observed": 20,
+        "status": "PASS",
+        "exit": 0,
+        "log": "ksiega.log",
+        "log_sha256": "6c916eb9a978d7bc3a0b4962945d2a79617b0eaafcb8749bb44893a43d66e179",
+        "python": "3.12.16",
+        "cryptography": "50.0.0",
+        "sqlite": "3.53.1"
+      },
+      {
+        "suite": "transakcje",
+        "repository": "meta-bom-ai-transactions",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "command": [
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-v",
+          "-s",
+          "transakcje",
+          "-t",
+          "."
+        ],
+        "cwd": "meta-bom-ai-transactions",
+        "started_utc": "2026-12-03T15:20:50.993842+00:00",
+        "ended_utc": "2026-12-03T15:21:11.151494+00:00",
+        "expected": 139,
+        "observed": 139,
+        "status": "PASS",
+        "exit": 0,
+        "log": "transakcje.log",
+        "log_sha256": "d7a5c54f4c7dcdb23bf17bd75a5fad9fb12535e6344acae6474bef59959863bd",
+        "python": "3.12.16",
+        "cryptography": "50.0.0",
+        "sqlite": "3.53.1"
+      },
+      {
+        "suite": "portal",
+        "repository": "meta-bom-ai-transactions",
+        "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+        "command": [
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-v",
+          "-s",
+          "portal",
+          "-t",
+          "."
+        ],
+        "cwd": "meta-bom-ai-transactions",
+        "started_utc": "2026-12-03T15:20:50.994341+00:00",
+        "ended_utc": "2026-12-03T15:21:01.130858+00:00",
+        "expected": 41,
+        "observed": 41,
+        "status": "PASS",
+        "exit": 0,
+        "log": "portal.log",
+        "log_sha256": "e41457a3c82189c130133e49fa76a72818f4a9ebc6721eb32ad360e025e3c545",
+        "python": "3.12.16",
+        "cryptography": "50.0.0",
+        "sqlite": "3.53.1"
+      },
+      {
+        "suite": "katalog",
+        "repository": "writeups",
+        "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+        "command": [
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-v",
+          "-s",
+          "tests"
+        ],
+        "cwd": "writeups",
+        "started_utc": "2026-12-03T15:20:50.994727+00:00",
+        "ended_utc": "2026-12-03T15:20:52.458547+00:00",
+        "expected": 9,
+        "observed": 9,
+        "status": "PASS",
+        "exit": 0,
+        "log": "katalog.log",
+        "log_sha256": "7463f6cddfad5e55d1e96749152566a58d5e4c701d429dbfa54079f9e245d648",
+        "python": "3.12.16",
+        "cryptography": "50.0.0",
+        "sqlite": "3.53.1"
+      }
+    ],
+    "windows": {
+      "host": "Windows MOON",
+      "python": "3.12.10",
+      "cryptography": "50.0.0",
+      "sqlite": "3.49.1",
+      "suites": [
+        {
+          "suite": "ksiega",
+          "repo": "meta-bom-ai",
+          "commit": "af3601c610786d5684c6eb81897559bdc9b76e3e",
+          "tree": "d3527b9621e9ab254c01e62df7c07b6f98fd6deb",
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "-v",
+            "test_ledger"
+          ],
+          "expected": 20,
+          "observed": 20,
+          "start_utc": "2026-12-03T15:23:53.684922+00:00",
+          "end_utc": "2026-12-03T15:23:54.209984+00:00",
+          "exit": 0,
+          "status": "PASS",
+          "log_sha256": "48e01b58fef9714db16c9cd3dd1d4a134e921e0aba25f5d5c20635e5430d06df"
+        },
+        {
+          "suite": "transakcje",
+          "repo": "meta-bom-ai-transactions",
+          "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+          "tree": "1c0afb43bb7175deecf5bebade04e75800e1763b",
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-v",
+            "-s",
+            "transakcje",
+            "-t",
+            "."
+          ],
+          "expected": 139,
+          "observed": 139,
+          "start_utc": "2026-12-03T15:23:53.684922+00:00",
+          "end_utc": "2026-12-03T15:24:17.626799+00:00",
+          "exit": 0,
+          "status": "PASS",
+          "log_sha256": "626be6b469cc23c8121cef84ae496d683dc9497d325f4d08d81f8335865990e6"
+        },
+        {
+          "suite": "portal",
+          "repo": "meta-bom-ai-transactions",
+          "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+          "tree": "1c0afb43bb7175deecf5bebade04e75800e1763b",
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-v",
+            "-s",
+            "portal",
+            "-t",
+            "."
+          ],
+          "expected": 41,
+          "observed": 41,
+          "start_utc": "2026-12-03T15:23:53.684922+00:00",
+          "end_utc": "2026-12-03T15:24:09.309151+00:00",
+          "exit": 0,
+          "status": "PASS",
+          "log_sha256": "9974c3d4cc4a4f336b86b91a6d59f2641eda1d78e7577c754699ea483595e15e"
+        },
+        {
+          "suite": "katalog",
+          "repo": "writeups",
+          "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+          "tree": "3bbc81b67b64e566d8224e9722bf555056c4aa3a",
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-v",
+            "-s",
+            "tests"
+          ],
+          "expected": 9,
+          "observed": 9,
+          "start_utc": "2026-12-03T15:23:53.685929+00:00",
+          "end_utc": "2026-12-03T15:23:56.361818+00:00",
+          "exit": 0,
+          "status": "PASS",
+          "log_sha256": "b361a69267ce1fc1f19e77ff6608ac0e3b1c52b0dba142cf3d8c4d7478e95234"
+        }
+      ]
+    },
+    "methods_per_platform": 209,
+    "windows_first_attempt": {
+      "suites": [
+        {
+          "suite": "ksiega",
+          "repo": "meta-bom-ai",
+          "commit": "af3601c610786d5684c6eb81897559bdc9b76e3e",
+          "tree": "d3527b9621e9ab254c01e62df7c07b6f98fd6deb",
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "-v",
+            "test_ledger"
+          ],
+          "expected": 20,
+          "observed": 20,
+          "start_utc": "2026-12-03T15:20:17.433309+00:00",
+          "end_utc": "2026-12-03T15:20:18.482260+00:00",
+          "exit": 0,
+          "status": "PASS",
+          "log_sha256": "3221a0c940a912fea68573fa6dcd0c1f061a7f9fbd6792b2d8b24d91df611836"
+        },
+        {
+          "suite": "transakcje",
+          "repo": "meta-bom-ai-transactions",
+          "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+          "tree": "1c0afb43bb7175deecf5bebade04e75800e1763b",
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-v",
+            "-s",
+            "transakcje",
+            "-t",
+            "."
+          ],
+          "expected": 139,
+          "observed": 87,
+          "start_utc": "2026-12-03T15:20:17.433309+00:00",
+          "end_utc": "2026-12-03T15:20:37.514022+00:00",
+          "exit": 1,
+          "status": "FAIL",
+          "log_sha256": "9bb9b209fb702722bf2da055d2cc34a794aa8e99474e0418f67069a4a06fcc25"
+        },
+        {
+          "suite": "portal",
+          "repo": "meta-bom-ai-transactions",
+          "commit": "f48eff48ab3748d943c5feb8277f81f42af9907b",
+          "tree": "1c0afb43bb7175deecf5bebade04e75800e1763b",
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-v",
+            "-s",
+            "portal",
+            "-t",
+            "."
+          ],
+          "expected": 41,
+          "observed": 10,
+          "start_utc": "2026-12-03T15:20:17.433309+00:00",
+          "end_utc": "2026-12-03T15:20:18.469240+00:00",
+          "exit": 1,
+          "status": "FAIL",
+          "log_sha256": "3db5384ca75d6ce4b29f1190e68df73676e90f1bf30327ba4295a4b76ee55419"
+        },
+        {
+          "suite": "katalog",
+          "repo": "writeups",
+          "commit": "daa4fece63d72d08eba2ecaa345bdbce7c2da456",
+          "tree": "3bbc81b67b64e566d8224e9722bf555056c4aa3a",
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-v",
+            "-s",
+            "tests"
+          ],
+          "expected": 9,
+          "observed": 9,
+          "start_utc": "2026-12-03T15:20:17.433309+00:00",
+          "end_utc": "2026-12-03T15:20:21.789936+00:00",
+          "exit": 0,
+          "status": "PASS",
+          "log_sha256": "b97d41a0f423c28bac4c9dcd3073d265c8fd2768297d3e1617d376c3e2936f6b"
+        }
+      ],
+      "reason": "W izolowanym interpreterze z samą biblioteką cryptography brakowało zależności portalu, w tym fastapi i httpx. Dwa z czterech zestawów miały błędy importu.",
+      "recovery": "Instalacja pięciu wersji zadeklarowanych w transakcje/requirements.txt z rewizji f48eff48ab3748d943c5feb8277f81f42af9907b w osobnym katalogu i ponowne wykonanie wszystkich czterech zestawów."
+    }
+  },
+  "scope": {
+    "original_audit": "../../receipts/20261203-wznowienie/AUDYT.json",
+    "three_new_collections": "../../walidacje/20261203-portal/ODCZYTY.json",
+    "missing_and_restricted": "master/MISSING_ARTIFACTS.json",
+    "frozen_checksums": "MASTER.json",
+    "evidence_boundary": "Kontrole transferu obejmują wydane bajty. Odtwarzalność ma odrębne wyniki dla każdej procedury. Potwierdzenia portalu dotyczą podpisanych, zachowanych spraw laboratoryjnych."
+  }
+}

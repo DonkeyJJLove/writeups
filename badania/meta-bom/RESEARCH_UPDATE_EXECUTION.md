@@ -1,6 +1,6 @@
 # Wznowienie badania z promptem #23
 
-Zacznij od [koncepcji i formalizacji procesu](README.md). Następnie odczytaj [indeks publikacji](PUBLIKACJE.json), [indeks etapów](RESEARCH_INDEX.json) i [spis braków w oryginalnym wydaniu](stages/20261203/MISSING_ARTIFACTS.json). Ostatnią synchronizację repozytoriów i wyniki testów na obu systemach znajdziesz w [pokwitowaniu odbioru](receipts/20261203-katalog/ODBIOR-WYDAN-OFFLINE.json).
+Zacznij od [koncepcji i formalizacji procesu](README.md). Następnie odczytaj [indeks publikacji](PUBLIKACJE.json), [indeks etapów](RESEARCH_INDEX.json) i [spis braków w oryginalnym wydaniu](stages/20261203/MISSING_ARTIFACTS.json). Wyniki v2 z dwóch systemów i odczyty trzech repozytoriów zawiera [pokwitowanie wydania](wydania/20261203-v2/ODBIOR.json). Wcześniejsza galeria ma [oddzielne pokwitowanie](receipts/20261203-katalog/ODBIOR-WYDAN-OFFLINE.json).
 
 Ustal aktualne domyślne gałęzie i ich identyfikatory oraz ostatnie pokwitowanie publikacji. Odróżnij zmiany README od testowanych rewizji implementacji. Dla każdej nowej tezy zapisz jednostkę próby, warunki obserwacji, kontrprzykład, datę, wersję, publiczny lub prywatny zakres i relację z poprzednim doświadczeniem. Wyniki tej sesji są punktem odniesienia do kolejnej, z osobnymi identyfikatorami wykonań.
 
@@ -8,7 +8,7 @@ Ustal aktualne domyślne gałęzie i ich identyfikatory oraz ostatnie pokwitowan
 
 ## RESEARCH_ARCHIVE_TRANSFER_AND_PUBLICATION
 
-[Wydanie v2](wydania/20261203-v2/) dodaje trzy oryginalne kontenery i bieżące pokwitowanie. Przy kolejnym wznowieniu sprawdź [master v2](wydania/20261203-v2/MASTER.json), [trzy źródła](walidacje/20261203-portal/POBRANIE-ZRODEL.json) i [wyniki reprodukcji](receipts/20261203-wznowienie/AUDYT.json). Ostatnie potwierdzone wydanie portalu wskazuje [rejestr odbioru v2](wydania/20261203-v2/).
+[Wydanie v2](wydania/20261203-v2/) dodaje trzy oryginalne kontenery i bieżące pokwitowanie. Przy kolejnym wznowieniu sprawdź [master v2](wydania/20261203-v2/MASTER.json), [trzy źródła](walidacje/20261203-portal/POBRANIE-ZRODEL.json) i [wyniki reprodukcji](receipts/20261203-wznowienie/AUDYT.json). Ostatnie potwierdzone wydanie portalu wskazuje [rejestr odbioru v2](wydania/20261203-v2/ODBIOR.json).
 
 | Materiał | Źródło i cel | Sprawdzenie i uprawnienie |
 |---|---|---|
@@ -17,7 +17,7 @@ Ustal aktualne domyślne gałęzie i ich identyfikatory oraz ostatnie pokwitowan
 | Nowe dowody publiczne | Stanowisko pomiarowe → nowy wersjonowany zestaw w archiwum autora | Zachowaj źródło, godziny, oba SHA-256 i odbiór po ponownym pobraniu. Uwzględnij negatywne wyniki. |
 | Materiały z ograniczeniami | Źródło właściciela na MOON → jego prywatny magazyn | Użyj [publicznego pokwitowania zakresu](receipts/20261203-v1/PRIVATE_PRESERVATION.json). Publiczny katalog może wskazać status i pochodzenie zgodnie z uprawnieniami. |
 | Dwie implementacje oraz korpus writeups | Nowy mechanizm → właściwe repozytorium kodu, indywidualny writeup → katalog i artykuł pakietu | Zweryfikuj gałąź, pełny commit i drzewo, wykonanie testów w repozytorium właściciela i odsyłacze w README wszystkich trzech repozytoriów. |
-| Portal Railway | [Istniejąca sekcja archiwum](https://preview-dcfc7772539816cf.up.railway.app/archiwum-badan.html) → widok publicznego wydania | Oddziel odczyt działającej strony od dowodu wdrożenia nowej wersji. Ostatnie potwierdzone wdrożenie ma [własne pokwitowanie](receipts/20261203-v1/RAILWAY_PUBLIC.json). |
+| Portal Railway | [Istniejąca sekcja archiwum](https://preview-dcfc7772539816cf.up.railway.app/archiwum-badan.html) → widok publicznego wydania | Oddziel odczyt działającej strony od dowodu wdrożenia nowej wersji. [Pokwitowanie v2](wydania/20261203-v2/ODBIOR.json) obejmuje trzy pliki statyczne, sumy z dwóch stanowisk i kontrolę 74 kart. [Pokwitowanie v1](receipts/20261203-v1/RAILWAY_PUBLIC.json) opisuje poprzednią wersję. |
 
 Weryfikuj pełne zbiory pomiarów według ich własnych mianowników. Odtworzenie pojedynczego modelu, ponowne zliczenie wierszy i kontrola tożsamości ZIP mają w tym programie odrębne wyniki. Brak danych, niedostępne źródło i świadome wyłączenie publikacji opisz zgodnie z ich rzeczywistym stanem.
 
