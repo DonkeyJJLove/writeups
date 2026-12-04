@@ -2,7 +2,7 @@
 
 4 grudnia 2026 r. W badanym prototypie Meta-SBOM wiąże dyspozycję, jej przekształcenia i aktualne świadectwa z konkretnym zapisem u właściciela zasobu. Cyklometr śledzi pochodzenie relacji. Drugi model przewiduje, który rachunek lub przedmiot zmieni stan. Dodatkowy warunek pochodzenia ma znaczenie wtedy, gdy mandat obejmuje również pierwotnego adresata. Wyniki, kod i trzy zakresy integracji mają poniżej osobne odnośniki.
 
-[Artykuł o dwóch przelewach](../../../../artykuły/mir23-znaczenie-przed-zapisem/) · [Dane, protokoły, dowód i audytor (ZIP)](MIR23_dowody.zip?raw=1)
+[Artykuł o dwóch przelewach](../../../../artykuły/mir23-znaczenie-przed-zapisem/) · [Dane, protokoły, dowód i audytor (ZIP)](MIR23_dowody.zip?raw=1) · [Prompt do powtórzenia badania](PROMPT.md)
 
 ## Co ujawniła para przelewów
 
@@ -26,7 +26,7 @@ Z3 zwrócił UNSAT dla dziesięciu zaprzeczeń zobowiązań modelu i SAT dla trz
 
 | Implementacja i dokładna rewizja | Co jest sprawdzane | Kontrola integracji |
 | --- | --- | --- |
-| [meta-bom-ai · ce5b7c4](https://github.com/DonkeyJJLove/meta-bom-ai/tree/ce5b7c400918bca2e7fbeb1928fed712220749cf/przyklady/mir23) | Księga badawcza porównuje pierwotną relację z przewidzianym skutkiem. Natywna M7 jest wykonywana na tych samych wejściach. | Odtworzono 13 zamrożonych wyników MIR-23, niezależne przeliczenie surowych danych i 20 testów księgi M7. |
+| [meta-bom-ai · 9eff86d](https://github.com/DonkeyJJLove/meta-bom-ai/tree/9eff86d9d58040ecd61cd852c216e5746c839e82/przyklady/mir23) | Księga badawcza porównuje pierwotną relację z przewidzianym skutkiem. Natywna M7 jest wykonywana na tych samych wejściach. | Na Linuksie i Windowsie odtworzono te same 13 zamrożonych wyników MIR-23. Na obu platformach zgodził się osobny audyt surowych danych i przeszło 20 testów księgi M7. |
 | [meta-bom-ai-transactions · 34cf7e0](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/tree/34cf7e0c56965d82e9177f4350de88c5880f5eee/transakcje) | Właściciel organizacji może włączyć wymaganie osobnego potwierdzenia pierwotnego odbiorcy kwoty. Księga wiąże je z żądaniem i epoką. Kwota oraz prowizja podlegają własnym sprawdzeniom. | 47 testów na Windowsie. Wśród nich cztery nowe regresje obejmują API, wyścig wykonawców, migrację i odczyt sald. Sprawdzono zgodność generowanych specyfikacji OpenAPI. |
 | [0n · 9d0119a](https://github.com/DonkeyJJLove/0n/blob/9d0119ab4647a2adfd2064462f33dfd51065b124/docs/podrecznik/META-SBOM.md) | Chroniona publikacja pliku sprawdza aktualny zapis misji, kandydata, kontekst, epokę, katalog, plan i termin. Konsument zajmuje mandat w fazie FINISHING. | 21 testów na Windowsie. Zatwierdzony plan bez źródła, plan po upływie terminu i próba wykonania przed wznowieniem misji pozostawiły pliki bez nowego zapisu. Prawidłowe wznowienie zmieniło dwa pliki i dało dwa uzgodnione pokwitowania. |
 

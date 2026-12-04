@@ -12,4 +12,4 @@ Ten sam eksperyment miał inne konsekwencje w obu aplikacjach. W transakcjach po
 
 ## Materiały
 
-[Raport techniczny i dane](../../badania/meta-bom/walidacje/20261204-mir23/) · [Kod odtworzenia](https://github.com/DonkeyJJLove/meta-bom-ai/tree/ce5b7c400918bca2e7fbeb1928fed712220749cf/przyklady/mir23) · [Interfejs transakcji](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/tree/34cf7e0c56965d82e9177f4350de88c5880f5eee/transakcje) · [Granica publikacji pliku w Studio](https://github.com/DonkeyJJLove/0n/blob/9d0119ab4647a2adfd2064462f33dfd51065b124/docs/podrecznik/META-SBOM.md).
+[Raport techniczny i dane](../../badania/meta-bom/walidacje/20261204-mir23/) · [Kod odtworzenia](https://github.com/DonkeyJJLove/meta-bom-ai/tree/9eff86d9d58040ecd61cd852c216e5746c839e82/przyklady/mir23) · [Interfejs transakcji](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/tree/34cf7e0c56965d82e9177f4350de88c5880f5eee/transakcje) · [Granica publikacji pliku w Studio](https://github.com/DonkeyJJLove/0n/blob/9d0119ab4647a2adfd2064462f33dfd51065b124/docs/podrecznik/META-SBOM.md).
