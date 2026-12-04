@@ -1,5 +1,7 @@
 # Meta-BOM. Od obserwacji do zweryfikowanego skutku
 
+[MIR-23/1.1 · Wyniki, dane i trzy implementacje](walidacje/20261204-mir23/) · [Artykuł o dwóch przelewach po 23 zł](../../artykuły/mir23-znaczenie-przed-zapisem/).
+
 [Wydanie v2 z pełnym ZIP-em](wydania/20261203-v2/) · [Trzy odnalezione zbiory portalu](walidacje/20261203-portal/) · [Ponowna weryfikacja 27 procedur](receipts/20261203-wznowienie/).
 
 **[Ilustrowane artykuły wszystkich 12 pakietów](../../artykuły/meta-bom-pakiety-20261203/)** · **[Spis 112 osobnych opisów](INDEKS_WRITEUPOW.md)** · **[Od trzech zgodnych luster do jednego zapisu w księdze](../../artykuły/m7-od-luster-do-ksiegi/)**.

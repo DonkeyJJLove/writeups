@@ -1,5 +1,7 @@
 # Spis osobnych writeupów
 
+[MIR-23/1.1 · Poświadczenie pierwotnego odbiorcy przed zapisem](walidacje/20261204-mir23/) · [Artykuł](../../artykuły/mir23-znaczenie-przed-zapisem/). Eksperyment z 4 grudnia 2026 r. rozszerza księgę M7 o badanie relacji i skutku.
+
 [Koncepcja i formalizacja](README.md) · [Ilustrowane artykuły wszystkich pakietów](../../artykuły/meta-bom-pakiety-20261203/README.md) · [Indeks maszynowy](PUBLIKACJE.json).
 
 Rejestr obejmuje 62 doświadczenia lub kampanie i osiem materiałów pomocniczych z wydania v1, późniejsze badanie M7 oraz 41 rozpisanych prób składowych. Permutacje, trajektorie i wiersze kampanii zachowują własne mianowniki.
