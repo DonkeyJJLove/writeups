@@ -1,0 +1,15 @@
+# Dwa przelewy po 23 zł. Tylko jeden zachowuje znaczenie dyspozycji
+
+Na ekranie obie dyspozycje wyglądają tak samo. Z konta A ma zniknąć 23 zł, na konto B ma wpłynąć 23 zł. Także po zaksięgowaniu salda będą identyczne. Właściciel postawił jednak jeszcze jeden warunek. Pieniądze mają trafić do tego, komu zamierzał je przekazać w chwili wydania dyspozycji. W jednym z dwóch zachowanych przebiegów wspólna nazwa oznaczała wtedy B. W drugim oznaczała C.
+
+To rozróżnienie określa zadanie cyklometru semantycznego. Cyklometr odtwarza relację przechodzącą przez adaptery, a model skutku wyznacza rzeczywiste obciążenie i uznanie rachunku. Gdy do poprawnie poprowadzonego przelewu doszedł grosz opłaty, rozbieżność wskazał model skutku. Gdy kwota i końcowy zapis wyglądały poprawnie, a pierwotną dyspozycję wystawiono dla C, rozbieżność wskazał cyklometr. W dwóch historiach ze wspólnym aliasem oba modele wyczerpały informację dostępną przed księgowaniem. Brakowało konkretnego faktu z przeszłości. Wykonawca wstrzymał obie sprawy. Po dostarczeniu wiarygodnego świadectwa rozróżnił zgodny i sprzeczny przelew.
+
+W badaniu MIR-23 wykonano po 384 przypadki przelewu i rezerwacji. W każdej domenie selektywna reguła sięgnęła po pierwotne wskazanie osiem razy. Reguła z tym samym świadectwem, sprawdzająca je z góry, potrzebowała 128 odczytów. W obu wariantach doszło do 28 zapisów. Cztery sprawy czekały na świadectwo, w tym dwie rzeczywiście poprawne. Druga rodzina, zamrożona po pierwszym badaniu, dała sześć odczytów zamiast 72 w 144 przypadkach. Wynik uczy, w którym miejscu procesu warto zapłacić za dodatkową informację. Liczby pochodzą z zaplanowanych rodzin prób.
+
+Najciekawsze porównanie przyniosła prosta reguła właściciela. Gdy miała dostęp do tych samych danych, uzyskała te same decyzje co współpracująca para modeli. Wykonawca może więc powierzyć decyzję małej, sprawdzalnej regule. Modele nadal pomagają odpowiedzieć na inne pytanie. Czy znaczenie zmieniło się u producenta, w mapowaniu portu, w jednostce czy dopiero w operacji wykonywanej na zasobie? Taka diagnoza daje zespołowi konkretny punkt naprawy.
+
+Ten sam eksperyment miał inne konsekwencje w obu aplikacjach. W transakcjach potwierdzenie odbiorcy dotyczy konkretnego żądania i jego generacji. W Studio operator może zatwierdzić dwa pliki, podczas gdy misja wciąż czeka na wznowienie. Dopiero aktualny rekord wykonującej się misji pozwolił opublikować oba pliki i odczytać dwa pokwitowania. Tak rozumiemy tutaj granicę komponentu mozaiki. Element przekazuje propozycję, a właściciel miejsca, w którym naprawdę zmienia się stan, ocenia jej aktualne znaczenie.
+
+## Materiały
+
+[Raport techniczny i dane](../../badania/meta-bom/walidacje/20261204-mir23/) · [Kod odtworzenia](https://github.com/DonkeyJJLove/meta-bom-ai/tree/9eff86d9d58040ecd61cd852c216e5746c839e82/przyklady/mir23) · [Interfejs transakcji](https://github.com/DonkeyJJLove/meta-bom-ai-transactions/tree/34cf7e0c56965d82e9177f4350de88c5880f5eee/transakcje) · [Granica publikacji pliku w Studio](https://github.com/DonkeyJJLove/0n/blob/9d0119ab4647a2adfd2064462f33dfd51065b124/docs/podrecznik/META-SBOM.md).

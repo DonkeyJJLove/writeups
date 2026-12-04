@@ -1,5 +1,7 @@
 # Artykuły — indeks publikacyjny
 
+[Dwa przelewy po 23 zł. Tylko jeden zachowuje znaczenie dyspozycji](./mir23-znaczenie-przed-zapisem/) · [Wyniki MIR-23 i dowody](../badania/meta-bom/walidacje/20261204-mir23/).
+
 [← Główny katalog](../README.md)
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
