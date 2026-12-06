@@ -1,5 +1,7 @@
 # Meta-BOM. Od obserwacji do zweryfikowanego skutku
 
+**[Artykuł naukowy · Selektywna obserwacja w ewoluujących procesach](../../artykuły/rekurencyjna-certyfikacja-zbednosci-obserwacji/)** — MIR-XXVII, MIR-23 i dwie pełne serie GNFS v4; 24 różne moduły, 72 zweryfikowane wykonania, wtórna analiza 100 000 losowań bootstrapowych, dane CSV, kod i manifest pochodzenia (6 grudnia 2026 r.).
+
 [MIR-23/1.1 · Wyniki, dane i trzy implementacje](walidacje/20261204-mir23/) · [Artykuł o dwóch przelewach po 23 zł](../../artykuły/mir23-znaczenie-przed-zapisem/).
 
 [Wydanie v2 z pełnym ZIP-em](wydania/20261203-v2/) · [Trzy odnalezione zbiory portalu](walidacje/20261203-portal/) · [Ponowna weryfikacja 27 procedur](receipts/20261203-wznowienie/).
