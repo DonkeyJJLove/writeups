@@ -1,0 +1,165 @@
+{
+  "scope": "Read-only export of audited aggregate records; not raw solver evidence or independent rerun of GNFS. No moduli, factors, seeds of input generator, or private paths included.",
+  "read_date": "2026-12-06",
+  "source": "Mirror Lab Studio 0.4.0, own MOON Ubuntu/WSL laboratory",
+  "distinct_moduli": 24,
+  "distinct_input_generator_seeds": 2,
+  "csv_sha256": "72a8c3da73eca1bf4341da5dc333e339545ede123f16220e2afe3413f23ae4fe",
+  "analysis_sha256": "f0bcb951fc19bbbdae1e12efd82c56848ab00b4fcaf550281ee6276ddca2f137",
+  "series": [
+    {
+      "series": 1,
+      "job_id": "job-0fb75b7b161aad8f",
+      "started_utc": "2026-12-05T23:30:18.093+00:00",
+      "finished_utc": "2026-12-05T23:45:56.236+00:00",
+      "sha256": {
+        "summary.json": "6fd33c85dddbeb3f7875ef3b2f0c97ed8d466bf6693e8bcc661319781a282467",
+        "paired_comparisons.csv": "18546b617fba5bc4b43f59d97d30a50fa2f0a331de3027d6352edfd7be27e868",
+        "execution_config.json": "d3568515486ace91064f123648de8a70808f0a5f7a085e4e0c2ef9e6a41bfaec",
+        "FROZEN.json": "85e94be61ec07c85a4d16f11f639f15d941b9507daf63c4923fedb8f0fb93eed",
+        "FROZEN_CHECK.json": "40ad6973a202c6076b3517e18f50d26fe759faaa189cd13bf92743b6abfc7ec1"
+      },
+      "source_freeze": {
+        "passed": true,
+        "source_count": 57
+      },
+      "verified_runs": 36,
+      "protocol_valid_runs": 36,
+      "complete_cases": 12,
+      "actual_las_attempts": 702,
+      "limits": {
+        "max_cycles": 1024,
+        "max_keys": 12,
+        "max_study_seconds": 1200
+      },
+      "audit_failures": [],
+      "attribution": {
+        "v2_candidate_count": 14,
+        "v2_accepted_candidates": 3,
+        "v2_raw_proposals_clipped_by_minimum": 1,
+        "v2_accepted_same_threshold_as_minimum": 1,
+        "v2_rejected_but_minimum_guard_accepts_same_prefix": 11,
+        "verified_min_step_probe_ready": 12,
+        "verified_min_step_probe_needs_more": 22,
+        "scope": "Verified finite measurements. Constant-step probes do not count as forecast validations; same-prefix diagnostics do not establish alternate trajectories."
+      },
+      "prediction_counterexamples": 0,
+      "scale_mutations": 0,
+      "original_statistics": [
+        {
+          "candidate": "recursive_v2",
+          "reference": "min_step",
+          "geometric_mean_cost_ratio": 0.9899744077750243,
+          "confidence_interval_95": [
+            0.9813448958426916,
+            0.9998473827202988
+          ],
+          "faster_pairs": 10,
+          "confirmatory_eligible": false,
+          "primary_success_claim": false
+        },
+        {
+          "candidate": "min_step",
+          "reference": "regime_fixed",
+          "geometric_mean_cost_ratio": 0.993906950180935,
+          "confidence_interval_95": [
+            0.9753979383172735,
+            1.010842378035581
+          ],
+          "faster_pairs": 5,
+          "confirmatory_eligible": false,
+          "primary_success_claim": false
+        },
+        {
+          "candidate": "recursive_v2",
+          "reference": "regime_fixed",
+          "geometric_mean_cost_ratio": 0.9839424443888518,
+          "confidence_interval_95": [
+            0.9640503685882149,
+            1.0015776844014153
+          ],
+          "faster_pairs": 7,
+          "confirmatory_eligible": false,
+          "primary_success_claim": false
+        }
+      ]
+    },
+    {
+      "series": 2,
+      "job_id": "job-c344f84b1ff8d704",
+      "started_utc": "2026-12-06T00:09:17.564+00:00",
+      "finished_utc": "2026-12-06T00:25:12.535+00:00",
+      "sha256": {
+        "summary.json": "ad1a196a06d11622c8ae70fdcb2e1470249ad97c2581afa5058bf11d1d891e19",
+        "paired_comparisons.csv": "88cddb73a35a5049804a5e1959c1e7928623846065a3d440816652fd210ec5ef",
+        "execution_config.json": "886178650495717e4b615a23005d5619a7124a9c760e80b7540da7df7b764eb8",
+        "FROZEN.json": "e5fa905bdd5cf0a3e9582b25c09753d60b5f9ca71966e6e79b9b6298cef9ec5e",
+        "FROZEN_CHECK.json": "40ad6973a202c6076b3517e18f50d26fe759faaa189cd13bf92743b6abfc7ec1"
+      },
+      "source_freeze": {
+        "passed": true,
+        "source_count": 57
+      },
+      "verified_runs": 36,
+      "protocol_valid_runs": 36,
+      "complete_cases": 12,
+      "actual_las_attempts": 682,
+      "limits": {
+        "max_cycles": 1024,
+        "max_keys": 12,
+        "max_study_seconds": 1200
+      },
+      "audit_failures": [],
+      "attribution": {
+        "v2_candidate_count": 17,
+        "v2_accepted_candidates": 6,
+        "v2_raw_proposals_clipped_by_minimum": 3,
+        "v2_accepted_same_threshold_as_minimum": 3,
+        "v2_rejected_but_minimum_guard_accepts_same_prefix": 11,
+        "verified_min_step_probe_ready": 12,
+        "verified_min_step_probe_needs_more": 19,
+        "scope": "Verified finite measurements. Constant-step probes do not count as forecast validations; same-prefix diagnostics do not establish alternate trajectories."
+      },
+      "prediction_counterexamples": 0,
+      "scale_mutations": 0,
+      "original_statistics": [
+        {
+          "candidate": "recursive_v2",
+          "reference": "min_step",
+          "geometric_mean_cost_ratio": 0.995641913003871,
+          "confidence_interval_95": [
+            0.9844158974763054,
+            1.007648558484523
+          ],
+          "faster_pairs": 7,
+          "confirmatory_eligible": false,
+          "primary_success_claim": false
+        },
+        {
+          "candidate": "min_step",
+          "reference": "regime_fixed",
+          "geometric_mean_cost_ratio": 0.9799147494281394,
+          "confidence_interval_95": [
+            0.9651062341663896,
+            0.9928983892853587
+          ],
+          "faster_pairs": 8,
+          "confirmatory_eligible": false,
+          "primary_success_claim": false
+        },
+        {
+          "candidate": "recursive_v2",
+          "reference": "regime_fixed",
+          "geometric_mean_cost_ratio": 0.9756441957013416,
+          "confidence_interval_95": [
+            0.9567564310705647,
+            0.9942995632843897
+          ],
+          "faster_pairs": 8,
+          "confirmatory_eligible": false,
+          "primary_success_claim": false
+        }
+      ]
+    }
+  ]
+}
