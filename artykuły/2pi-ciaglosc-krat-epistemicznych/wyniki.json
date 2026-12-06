@@ -1,0 +1,29 @@
+{
+  "partition_counts": [
+    {
+      "n": 1,
+      "partitions": 1
+    },
+    {
+      "n": 2,
+      "partitions": 2
+    },
+    {
+      "n": 3,
+      "partitions": 5
+    },
+    {
+      "n": 4,
+      "partitions": 15
+    },
+    {
+      "n": 5,
+      "partitions": 52
+    }
+  ],
+  "transport_cases": 360,
+  "decision_sufficiency_preserved_with_transport": 360,
+  "initially_sufficient_pairs": 96,
+  "initially_sufficient_but_fail_if_decision_not_transported": 48,
+  "fixed_partitions": 120
+}
