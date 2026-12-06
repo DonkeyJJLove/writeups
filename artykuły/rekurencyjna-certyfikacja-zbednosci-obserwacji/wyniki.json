@@ -1,0 +1,89 @@
+{
+  "scope": "retrospective exploratory reanalysis; conditional on audited complete pairs",
+  "seed": 20261206,
+  "bootstrap_replicates": 100000,
+  "distinct_case_labels": 24,
+  "runs": 72,
+  "pairs": [
+    {
+      "candidate": "recursive_v2",
+      "reference": "min_step",
+      "pairs": 24,
+      "geometric_saving": 0.007195883780692913,
+      "bootstrap_percentile_95": [
+        -0.0004311965253094904,
+        0.014416969292600801
+      ],
+      "wins": 17,
+      "losses": 7,
+      "ties": 0,
+      "sign_test_two_sided": 0.06391465663909912,
+      "schedule_diff": 22,
+      "matrix_equal": 0,
+      "by_series": {
+        "1": 0.010025592224975677,
+        "2": 0.004358086996129051
+      }
+    },
+    {
+      "candidate": "min_step",
+      "reference": "regime_fixed",
+      "pairs": 24,
+      "geometric_saving": 0.013113947792635416,
+      "bootstrap_percentile_95": [
+        0.0021435151021596487,
+        0.024776283561046584
+      ],
+      "wins": 13,
+      "losses": 11,
+      "ties": 0,
+      "sign_test_two_sided": 0.8388197422027588,
+      "schedule_diff": 24,
+      "matrix_equal": 0,
+      "by_series": {
+        "1": 0.0060930498190649995,
+        "2": 0.020085250571860613
+      }
+    },
+    {
+      "candidate": "recursive_v2",
+      "reference": "regime_fixed",
+      "pairs": 24,
+      "geometric_saving": 0.020215465129106325,
+      "bootstrap_percentile_95": [
+        0.007063282342361358,
+        0.033678686399352044
+      ],
+      "wins": 15,
+      "losses": 9,
+      "ties": 0,
+      "sign_test_two_sided": 0.30745625495910645,
+      "schedule_diff": 9,
+      "matrix_equal": 0,
+      "by_series": {
+        "1": 0.01605755561114819,
+        "2": 0.024355804298658357
+      }
+    }
+  ],
+  "policy_totals": {
+    "regime_fixed": {
+      "runs": 24,
+      "seconds": 685.9231312277261,
+      "batches": 472,
+      "checkpoints": 91
+    },
+    "min_step": {
+      "runs": 24,
+      "seconds": 677.0194981612731,
+      "batches": 454,
+      "checkpoints": 125
+    },
+    "recursive_v2": {
+      "runs": 24,
+      "seconds": 672.4169403614942,
+      "batches": 458,
+      "checkpoints": 91
+    }
+  }
+}
