@@ -6,6 +6,11 @@
 
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
+
+## Metaprzestrzeń probabilistyczna logiki relewantnej procesów
+
+[Artykuł i siedem grafów SVG](./metaprzestrzen-probabilistyczna-logiki-relewantnej/README.md). Formalizacja latentnego modelowania, selektywnej obserwacji, aktualnego świadectwa i niezależnej autoryzacji Meta-SBOM; analiza granic rozróżnialności, kosztu rozstrzygnięcia oraz kontekst LG Energy Solution. Model badawczo-koncepcyjny, wtórne odniesienie do wcześniejszych badań; bez nowej walidacji empirycznej i bez rekonstrukcji forensic.
+
 ## Dwanaście pakietów badań Meta-BOM
 
 [Ilustrowane artykuły i odsyłacze do każdego ZIP](./meta-bom-pakiety-20261203/) · [Koncepcja procesu i każde doświadczenie](../badania/meta-bom/).
@@ -92,4 +97,4 @@ Powyższe materiały należy czytać łącznie: raport opisuje problem badawczy,
 
 **Zasada nawigacji:** `README.md → artykuły/README.md → publikacja → badanie źródłowe / artefakt`.
 
-**Ostatnia aktualizacja indeksu:** 02.12.2026.
+**Ostatnia aktualizacja indeksu:** 07.12.2026.
