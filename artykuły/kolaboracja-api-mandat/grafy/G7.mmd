@@ -1,0 +1,18 @@
+flowchart TD
+  n0["Kontekst"]
+  n1["Estymacja zmian"]
+  n2["Wybór świadectwa"]
+  n3["Odczyt przy zasobie"]
+  n4["Sprzeczność"]
+  n5["Brak danych"]
+  n6["Kolejne pole"]
+  n7["Decyzja bramki"]
+  n0 --> n1
+  n1 --> n2
+  n2 --> n3
+  n3 --> n4
+  n3 --> n5
+  n3 --> n6
+  n6 --> n2
+  n4 --> n7
+  n5 --> n7

@@ -7,6 +7,10 @@
 Katalog `artykuły/` grupuje dłuższe teksty publikacyjne i syntetyczne wyprowadzone z badań repozytorium. Opisy poniżej są **nawigacyjne**; status dowodowy należy czytać wewnątrz poszczególnych dokumentów.
 
 
+## Dwa API i aktualność mandatu
+
+[Gdy podpis pozostaje poprawny, a mandat już się zmienił](./kolaboracja-api-mandat/) · pięć polityk, 384 klasy referencyjne, 900 historii losowych, kod i pomiary kosztu.
+
 ## Metaprzestrzeń probabilistyczna logiki relewantnej procesów
 
 [Artykuł i siedem grafów SVG](./metaprzestrzen-probabilistyczna-logiki-relewantnej/README.md). Formalizacja latentnego modelowania, selektywnej obserwacji, aktualnego świadectwa i niezależnej autoryzacji Meta-SBOM; analiza granic rozróżnialności, kosztu rozstrzygnięcia oraz kontekst LG Energy Solution. Model badawczo-koncepcyjny, wtórne odniesienie do wcześniejszych badań; bez nowej walidacji empirycznej i bez rekonstrukcji forensic.

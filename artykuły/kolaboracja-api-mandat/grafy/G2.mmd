@@ -1,0 +1,13 @@
+flowchart TD
+  n0["Wydano świadectwo"]
+  n1["H₁ · ta sama generacja"]
+  n2["H₂ · nowa generacja"]
+  n3["B · poprawny podpis"]
+  n4["Audyt H₁ · zgodność"]
+  n5["Audyt H₂ · naruszenie"]
+  n0 --> n1
+  n0 --> n2
+  n1 --> n3
+  n2 --> n3
+  n3 --> n4
+  n3 --> n5

@@ -1,0 +1,17 @@
+flowchart TD
+  n0["Częstość zmian"]
+  n1["Kontekst i wersja"]
+  n2["Opóźnienie"]
+  n3["Porządek zdarzeń"]
+  n4["Generacja mandatu"]
+  n5["Tożsamość obiektu"]
+  n6["Warunki kontraktu"]
+  n7["Zgodność skutku"]
+  n0 --> n3
+  n2 --> n3
+  n1 --> n6
+  n3 --> n4
+  n3 --> n5
+  n4 --> n7
+  n5 --> n7
+  n6 --> n7
