@@ -1,6 +1,6 @@
 # Artykuły — indeks publikacyjny
 
-**10 grudnia 2026 — [Amplifikacja kosztu rewalidacji](./amplifikacja-rewalidacji-2026-12-10/README.md)**. PoC obliczeniowy; DDoS niezweryfikowany.
+**10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](../badania/2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.
 
 [Dwa przelewy po 23 zł. Tylko jeden zachowuje znaczenie dyspozycji](./mir23-znaczenie-przed-zapisem/) · [Wyniki MIR-23 i dowody](../badania/meta-bom/walidacje/20261204-mir23/).
 

@@ -1,0 +1,3307 @@
+{
+  "schema_version": 1,
+  "source_files_relative_to_publication": {
+    "poc/results/measurements.csv": {
+      "sha256": "66d1f4ed289cf540f03f8198fa1ce973002cd5bb9d7011eba67394971f130794"
+    },
+    "poc/results/counters.csv": {
+      "sha256": "c1650014ea9c9a85b9d8c52003ab93326a8e9158ced50a18dbeb67fe9d9f9a28"
+    }
+  },
+  "filters": {
+    "counts": {
+      "phase": "measured",
+      "event": "SHARED_REVOKE",
+      "Q": 0,
+      "method": "EAGER_INDEXED",
+      "scope": "update"
+    },
+    "update_time": {
+      "phase": "measured",
+      "event": "SHARED_REVOKE",
+      "Q": 0,
+      "method": "EAGER_INDEXED"
+    },
+    "horizon_time": {
+      "phase": "measured",
+      "event": "SHARED_REVOKE",
+      "K": 16384,
+      "Q": [
+        64,
+        65536
+      ],
+      "method": [
+        "EAGER_INDEXED",
+        "DIRECT_FACTORED",
+        "VERSION_LAZY"
+      ]
+    }
+  },
+  "aggregation": {
+    "n_per_group": 51,
+    "seeds": [
+      1729,
+      2718,
+      31415
+    ],
+    "measured_trials_per_seed": 17,
+    "outlier_removal": false,
+    "quartiles": "linear interpolation at (n-1)*p; descriptive IQR, not confidence interval",
+    "timer_overhead_subtracted": false
+  },
+  "counts": [
+    {
+      "K": 64,
+      "n": 51,
+      "U": 1,
+      "R": 48,
+      "L": 32,
+      "R_over_U": 48,
+      "R_over_L": 1.5
+    },
+    {
+      "K": 1024,
+      "n": 51,
+      "U": 1,
+      "R": 768,
+      "L": 512,
+      "R_over_U": 768,
+      "R_over_L": 1.5
+    },
+    {
+      "K": 16384,
+      "n": 51,
+      "U": 1,
+      "R": 12288,
+      "L": 8192,
+      "R_over_U": 12288,
+      "R_over_L": 1.5
+    }
+  ],
+  "update_time": [
+    {
+      "K": 64,
+      "cpu": {
+        "n": 51,
+        "field": "update_cpu_ns",
+        "unit": "ns",
+        "median": 641,
+        "p25_linear": 360.5,
+        "p75_linear": 821.0,
+        "minimum": 270,
+        "maximum": 1171,
+        "observations": [
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 0,
+            "value_ns": 610
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 1,
+            "value_ns": 741
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 2,
+            "value_ns": 661
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 3,
+            "value_ns": 270
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 4,
+            "value_ns": 1171
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 5,
+            "value_ns": 911
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 6,
+            "value_ns": 611
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 7,
+            "value_ns": 841
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 8,
+            "value_ns": 571
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 9,
+            "value_ns": 271
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 10,
+            "value_ns": 610
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 11,
+            "value_ns": 1011
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 12,
+            "value_ns": 721
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 13,
+            "value_ns": 271
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 14,
+            "value_ns": 741
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 15,
+            "value_ns": 291
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 16,
+            "value_ns": 641
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 0,
+            "value_ns": 771
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 1,
+            "value_ns": 280
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 2,
+            "value_ns": 1032
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 3,
+            "value_ns": 871
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 4,
+            "value_ns": 831
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 5,
+            "value_ns": 310
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 6,
+            "value_ns": 861
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 7,
+            "value_ns": 411
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 8,
+            "value_ns": 1071
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 9,
+            "value_ns": 661
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 10,
+            "value_ns": 701
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 11,
+            "value_ns": 281
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 12,
+            "value_ns": 581
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 13,
+            "value_ns": 551
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 14,
+            "value_ns": 861
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 15,
+            "value_ns": 281
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 16,
+            "value_ns": 731
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 0,
+            "value_ns": 861
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 1,
+            "value_ns": 281
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 2,
+            "value_ns": 681
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 3,
+            "value_ns": 270
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 4,
+            "value_ns": 601
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 5,
+            "value_ns": 640
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 6,
+            "value_ns": 621
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 7,
+            "value_ns": 270
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 8,
+            "value_ns": 621
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 9,
+            "value_ns": 811
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 10,
+            "value_ns": 651
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 11,
+            "value_ns": 611
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 12,
+            "value_ns": 271
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 13,
+            "value_ns": 951
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 14,
+            "value_ns": 280
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 15,
+            "value_ns": 1031
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 16,
+            "value_ns": 701
+          }
+        ]
+      },
+      "wall": {
+        "n": 51,
+        "field": "update_wall_ns",
+        "unit": "ns",
+        "median": 481,
+        "p25_linear": 190.5,
+        "p75_linear": 666.0,
+        "minimum": 110,
+        "maximum": 1001,
+        "observations": [
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 0,
+            "value_ns": 451
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 1,
+            "value_ns": 581
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 2,
+            "value_ns": 501
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 3,
+            "value_ns": 130
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 4,
+            "value_ns": 1001
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 5,
+            "value_ns": 711
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 6,
+            "value_ns": 461
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 7,
+            "value_ns": 681
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 8,
+            "value_ns": 421
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 9,
+            "value_ns": 120
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 10,
+            "value_ns": 451
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 11,
+            "value_ns": 791
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 12,
+            "value_ns": 561
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 13,
+            "value_ns": 130
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 14,
+            "value_ns": 581
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 15,
+            "value_ns": 120
+          },
+          {
+            "dataset_id": "k64_s1729",
+            "trial": 16,
+            "value_ns": 481
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 0,
+            "value_ns": 611
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 1,
+            "value_ns": 130
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 2,
+            "value_ns": 821
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 3,
+            "value_ns": 701
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 4,
+            "value_ns": 671
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 5,
+            "value_ns": 130
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 6,
+            "value_ns": 701
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 7,
+            "value_ns": 251
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 8,
+            "value_ns": 911
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 9,
+            "value_ns": 501
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 10,
+            "value_ns": 550
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 11,
+            "value_ns": 120
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 12,
+            "value_ns": 430
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 13,
+            "value_ns": 390
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 14,
+            "value_ns": 701
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 15,
+            "value_ns": 120
+          },
+          {
+            "dataset_id": "k64_s2718",
+            "trial": 16,
+            "value_ns": 571
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 0,
+            "value_ns": 701
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 1,
+            "value_ns": 120
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 2,
+            "value_ns": 541
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 3,
+            "value_ns": 120
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 4,
+            "value_ns": 450
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 5,
+            "value_ns": 481
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 6,
+            "value_ns": 461
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 7,
+            "value_ns": 121
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 8,
+            "value_ns": 451
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 9,
+            "value_ns": 661
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 10,
+            "value_ns": 470
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 11,
+            "value_ns": 450
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 12,
+            "value_ns": 110
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 13,
+            "value_ns": 711
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 14,
+            "value_ns": 120
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 15,
+            "value_ns": 772
+          },
+          {
+            "dataset_id": "k64_s31415",
+            "trial": 16,
+            "value_ns": 541
+          }
+        ]
+      }
+    },
+    {
+      "K": 1024,
+      "cpu": {
+        "n": 51,
+        "field": "update_cpu_ns",
+        "unit": "ns",
+        "median": 4636,
+        "p25_linear": 3240.0,
+        "p75_linear": 4922.5,
+        "minimum": 1592,
+        "maximum": 36234,
+        "observations": [
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 0,
+            "value_ns": 4968
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 1,
+            "value_ns": 1713
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 2,
+            "value_ns": 4356
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 3,
+            "value_ns": 5238
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 4,
+            "value_ns": 1692
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 5,
+            "value_ns": 4636
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 6,
+            "value_ns": 4758
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 7,
+            "value_ns": 1663
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 8,
+            "value_ns": 4977
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 9,
+            "value_ns": 2043
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 10,
+            "value_ns": 4306
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 11,
+            "value_ns": 4927
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 12,
+            "value_ns": 1793
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 13,
+            "value_ns": 4637
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 14,
+            "value_ns": 4446
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 15,
+            "value_ns": 4707
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 16,
+            "value_ns": 2253
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 0,
+            "value_ns": 5248
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 1,
+            "value_ns": 4918
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 2,
+            "value_ns": 4357
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 3,
+            "value_ns": 4416
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 4,
+            "value_ns": 4516
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 5,
+            "value_ns": 4366
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 6,
+            "value_ns": 1763
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 7,
+            "value_ns": 4637
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 8,
+            "value_ns": 1592
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 9,
+            "value_ns": 5258
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 10,
+            "value_ns": 5508
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 11,
+            "value_ns": 5118
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 12,
+            "value_ns": 4497
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 13,
+            "value_ns": 4998
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 14,
+            "value_ns": 1823
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 15,
+            "value_ns": 4737
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 16,
+            "value_ns": 4857
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 0,
+            "value_ns": 4757
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 1,
+            "value_ns": 5058
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 2,
+            "value_ns": 4577
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 3,
+            "value_ns": 1612
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 4,
+            "value_ns": 4597
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 5,
+            "value_ns": 4998
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 6,
+            "value_ns": 1723
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 7,
+            "value_ns": 4227
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 8,
+            "value_ns": 4547
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 9,
+            "value_ns": 4838
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 10,
+            "value_ns": 8303
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 11,
+            "value_ns": 1863
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 12,
+            "value_ns": 4907
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 13,
+            "value_ns": 4656
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 14,
+            "value_ns": 2083
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 15,
+            "value_ns": 4877
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 16,
+            "value_ns": 36234
+          }
+        ]
+      },
+      "wall": {
+        "n": 51,
+        "field": "update_wall_ns",
+        "unit": "ns",
+        "median": 4466,
+        "p25_linear": 3075.0,
+        "p75_linear": 4742.0,
+        "minimum": 1422,
+        "maximum": 35853,
+        "observations": [
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 0,
+            "value_ns": 4798
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 1,
+            "value_ns": 1552
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 2,
+            "value_ns": 4186
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 3,
+            "value_ns": 5067
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 4,
+            "value_ns": 1522
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 5,
+            "value_ns": 4476
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 6,
+            "value_ns": 4587
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 7,
+            "value_ns": 1492
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 8,
+            "value_ns": 4807
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 9,
+            "value_ns": 1873
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 10,
+            "value_ns": 4126
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 11,
+            "value_ns": 4747
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 12,
+            "value_ns": 1622
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 13,
+            "value_ns": 4467
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 14,
+            "value_ns": 4276
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 15,
+            "value_ns": 4547
+          },
+          {
+            "dataset_id": "k1024_s1729",
+            "trial": 16,
+            "value_ns": 2093
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 0,
+            "value_ns": 5078
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 1,
+            "value_ns": 4757
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 2,
+            "value_ns": 4186
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 3,
+            "value_ns": 4246
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 4,
+            "value_ns": 4357
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 5,
+            "value_ns": 4207
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 6,
+            "value_ns": 1592
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 7,
+            "value_ns": 4466
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 8,
+            "value_ns": 1422
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 9,
+            "value_ns": 5087
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 10,
+            "value_ns": 5338
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 11,
+            "value_ns": 4917
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 12,
+            "value_ns": 4316
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 13,
+            "value_ns": 4697
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 14,
+            "value_ns": 1653
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 15,
+            "value_ns": 4567
+          },
+          {
+            "dataset_id": "k1024_s2718",
+            "trial": 16,
+            "value_ns": 4647
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 0,
+            "value_ns": 4577
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 1,
+            "value_ns": 4857
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 2,
+            "value_ns": 4406
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 3,
+            "value_ns": 1443
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 4,
+            "value_ns": 4417
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 5,
+            "value_ns": 4827
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 6,
+            "value_ns": 1542
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 7,
+            "value_ns": 4057
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 8,
+            "value_ns": 4366
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 9,
+            "value_ns": 4657
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 10,
+            "value_ns": 7602
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 11,
+            "value_ns": 1673
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 12,
+            "value_ns": 4737
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 13,
+            "value_ns": 4486
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 14,
+            "value_ns": 1873
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 15,
+            "value_ns": 4597
+          },
+          {
+            "dataset_id": "k1024_s31415",
+            "trial": 16,
+            "value_ns": 35853
+          }
+        ]
+      }
+    },
+    {
+      "K": 16384,
+      "cpu": {
+        "n": 51,
+        "field": "update_cpu_ns",
+        "unit": "ns",
+        "median": 43414,
+        "p25_linear": 41757.0,
+        "p75_linear": 45652.5,
+        "minimum": 26650,
+        "maximum": 62452,
+        "observations": [
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 0,
+            "value_ns": 45908
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 1,
+            "value_ns": 45487
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 2,
+            "value_ns": 43184
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 3,
+            "value_ns": 46388
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 4,
+            "value_ns": 29343
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 5,
+            "value_ns": 52507
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 6,
+            "value_ns": 26810
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 7,
+            "value_ns": 51095
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 8,
+            "value_ns": 43324
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 9,
+            "value_ns": 43785
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 10,
+            "value_ns": 26660
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 11,
+            "value_ns": 47270
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 12,
+            "value_ns": 26870
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 13,
+            "value_ns": 43274
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 14,
+            "value_ns": 45938
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 15,
+            "value_ns": 41782
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 16,
+            "value_ns": 44626
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 0,
+            "value_ns": 45928
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 1,
+            "value_ns": 45197
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 2,
+            "value_ns": 43745
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 3,
+            "value_ns": 26859
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 4,
+            "value_ns": 45227
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 5,
+            "value_ns": 26950
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 6,
+            "value_ns": 43414
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 7,
+            "value_ns": 42493
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 8,
+            "value_ns": 46068
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 9,
+            "value_ns": 28061
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 10,
+            "value_ns": 43334
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 11,
+            "value_ns": 44866
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 12,
+            "value_ns": 27080
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 13,
+            "value_ns": 43384
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 14,
+            "value_ns": 44976
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 15,
+            "value_ns": 46760
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 16,
+            "value_ns": 42342
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 0,
+            "value_ns": 46889
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 1,
+            "value_ns": 27911
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 2,
+            "value_ns": 44957
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 3,
+            "value_ns": 43965
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 4,
+            "value_ns": 26650
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 5,
+            "value_ns": 44286
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 6,
+            "value_ns": 57345
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 7,
+            "value_ns": 41732
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 8,
+            "value_ns": 62452
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 9,
+            "value_ns": 42243
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 10,
+            "value_ns": 43715
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 11,
+            "value_ns": 26900
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 12,
+            "value_ns": 45818
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 13,
+            "value_ns": 42012
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 14,
+            "value_ns": 27871
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 15,
+            "value_ns": 41932
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 16,
+            "value_ns": 41792
+          }
+        ]
+      },
+      "wall": {
+        "n": 51,
+        "field": "update_wall_ns",
+        "unit": "ns",
+        "median": 43184,
+        "p25_linear": 41537.0,
+        "p75_linear": 45457.5,
+        "minimum": 26439,
+        "maximum": 62233,
+        "observations": [
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 0,
+            "value_ns": 45698
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 1,
+            "value_ns": 45287
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 2,
+            "value_ns": 42953
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 3,
+            "value_ns": 46168
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 4,
+            "value_ns": 29134
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 5,
+            "value_ns": 52268
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 6,
+            "value_ns": 26609
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 7,
+            "value_ns": 50865
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 8,
+            "value_ns": 43084
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 9,
+            "value_ns": 43545
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 10,
+            "value_ns": 26439
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 11,
+            "value_ns": 47009
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 12,
+            "value_ns": 26669
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 13,
+            "value_ns": 43054
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 14,
+            "value_ns": 45718
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 15,
+            "value_ns": 41562
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 16,
+            "value_ns": 44416
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 0,
+            "value_ns": 45708
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 1,
+            "value_ns": 44967
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 2,
+            "value_ns": 43504
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 3,
+            "value_ns": 26639
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 4,
+            "value_ns": 45017
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 5,
+            "value_ns": 26730
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 6,
+            "value_ns": 43184
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 7,
+            "value_ns": 42272
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 8,
+            "value_ns": 45848
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 9,
+            "value_ns": 27841
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 10,
+            "value_ns": 43114
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 11,
+            "value_ns": 44656
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 12,
+            "value_ns": 26870
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 13,
+            "value_ns": 43164
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 14,
+            "value_ns": 44726
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 15,
+            "value_ns": 46509
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 16,
+            "value_ns": 42112
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 0,
+            "value_ns": 46669
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 1,
+            "value_ns": 27691
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 2,
+            "value_ns": 44747
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 3,
+            "value_ns": 43735
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 4,
+            "value_ns": 26449
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 5,
+            "value_ns": 43946
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 6,
+            "value_ns": 57114
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 7,
+            "value_ns": 41522
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 8,
+            "value_ns": 62233
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 9,
+            "value_ns": 42013
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 10,
+            "value_ns": 43495
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 11,
+            "value_ns": 26690
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 12,
+            "value_ns": 45628
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 13,
+            "value_ns": 41802
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 14,
+            "value_ns": 27651
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 15,
+            "value_ns": 41712
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 16,
+            "value_ns": 41552
+          }
+        ]
+      }
+    }
+  ],
+  "horizon_cpu_time": {
+    "64": {
+      "EAGER_INDEXED": {
+        "n": 51,
+        "field": "horizon_cpu_ns",
+        "unit": "ns",
+        "median": 42964,
+        "p25_linear": 41347.0,
+        "p75_linear": 44696.5,
+        "minimum": 26970,
+        "maximum": 64565,
+        "observations": [
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 0,
+            "value_ns": 44176
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 1,
+            "value_ns": 64565
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 2,
+            "value_ns": 44076
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 3,
+            "value_ns": 47630
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 4,
+            "value_ns": 43644
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 5,
+            "value_ns": 27431
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 6,
+            "value_ns": 48562
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 7,
+            "value_ns": 42943
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 8,
+            "value_ns": 29224
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 9,
+            "value_ns": 43144
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 10,
+            "value_ns": 42994
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 11,
+            "value_ns": 44867
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 12,
+            "value_ns": 46309
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 13,
+            "value_ns": 27841
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 14,
+            "value_ns": 48731
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 15,
+            "value_ns": 30684
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 16,
+            "value_ns": 48553
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 0,
+            "value_ns": 60309
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 1,
+            "value_ns": 27481
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 2,
+            "value_ns": 41782
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 3,
+            "value_ns": 44235
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 4,
+            "value_ns": 27420
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 5,
+            "value_ns": 49103
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 6,
+            "value_ns": 42033
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 7,
+            "value_ns": 27290
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 8,
+            "value_ns": 43956
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 9,
+            "value_ns": 42122
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 10,
+            "value_ns": 44526
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 11,
+            "value_ns": 26970
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 12,
+            "value_ns": 44225
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 13,
+            "value_ns": 42604
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 14,
+            "value_ns": 63995
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 15,
+            "value_ns": 42071
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 16,
+            "value_ns": 41182
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 0,
+            "value_ns": 43504
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 1,
+            "value_ns": 41892
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 2,
+            "value_ns": 44465
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 3,
+            "value_ns": 43194
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 4,
+            "value_ns": 41512
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 5,
+            "value_ns": 41641
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 6,
+            "value_ns": 42964
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 7,
+            "value_ns": 27310
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 8,
+            "value_ns": 45127
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 9,
+            "value_ns": 42664
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 10,
+            "value_ns": 27301
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 11,
+            "value_ns": 46218
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 12,
+            "value_ns": 42173
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 13,
+            "value_ns": 28031
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 14,
+            "value_ns": 42594
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 15,
+            "value_ns": 48522
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 16,
+            "value_ns": 27291
+          }
+        ]
+      },
+      "DIRECT_FACTORED": {
+        "n": 51,
+        "field": "horizon_cpu_ns",
+        "unit": "ns",
+        "median": 581,
+        "p25_linear": 520.5,
+        "p75_linear": 626.0,
+        "minimum": 461,
+        "maximum": 851,
+        "observations": [
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 0,
+            "value_ns": 671
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 1,
+            "value_ns": 740
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 2,
+            "value_ns": 751
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 3,
+            "value_ns": 642
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 4,
+            "value_ns": 541
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 5,
+            "value_ns": 580
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 6,
+            "value_ns": 771
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 7,
+            "value_ns": 521
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 8,
+            "value_ns": 711
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 9,
+            "value_ns": 551
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 10,
+            "value_ns": 591
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 11,
+            "value_ns": 471
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 12,
+            "value_ns": 531
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 13,
+            "value_ns": 581
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 14,
+            "value_ns": 541
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 15,
+            "value_ns": 511
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 16,
+            "value_ns": 671
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 0,
+            "value_ns": 631
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 1,
+            "value_ns": 641
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 2,
+            "value_ns": 531
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 3,
+            "value_ns": 461
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 4,
+            "value_ns": 600
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 5,
+            "value_ns": 581
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 6,
+            "value_ns": 491
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 7,
+            "value_ns": 501
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 8,
+            "value_ns": 591
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 9,
+            "value_ns": 570
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 10,
+            "value_ns": 461
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 11,
+            "value_ns": 551
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 12,
+            "value_ns": 520
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 13,
+            "value_ns": 470
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 14,
+            "value_ns": 541
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 15,
+            "value_ns": 591
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 16,
+            "value_ns": 610
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 0,
+            "value_ns": 621
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 1,
+            "value_ns": 791
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 2,
+            "value_ns": 611
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 3,
+            "value_ns": 511
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 4,
+            "value_ns": 851
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 5,
+            "value_ns": 621
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 6,
+            "value_ns": 711
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 7,
+            "value_ns": 621
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 8,
+            "value_ns": 601
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 9,
+            "value_ns": 521
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 10,
+            "value_ns": 662
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 11,
+            "value_ns": 491
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 12,
+            "value_ns": 501
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 13,
+            "value_ns": 610
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 14,
+            "value_ns": 510
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 15,
+            "value_ns": 551
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 16,
+            "value_ns": 501
+          }
+        ]
+      },
+      "VERSION_LAZY": {
+        "n": 51,
+        "field": "horizon_cpu_ns",
+        "unit": "ns",
+        "median": 1403,
+        "p25_linear": 1282.0,
+        "p75_linear": 1527.5,
+        "minimum": 1062,
+        "maximum": 2114,
+        "observations": [
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 0,
+            "value_ns": 1622
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 1,
+            "value_ns": 1182
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 2,
+            "value_ns": 1343
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 3,
+            "value_ns": 1623
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 4,
+            "value_ns": 1282
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 5,
+            "value_ns": 1352
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 6,
+            "value_ns": 1232
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 7,
+            "value_ns": 1263
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 8,
+            "value_ns": 1313
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 9,
+            "value_ns": 1222
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 10,
+            "value_ns": 1281
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 11,
+            "value_ns": 1552
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 12,
+            "value_ns": 1632
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 13,
+            "value_ns": 1903
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 14,
+            "value_ns": 1331
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 15,
+            "value_ns": 1672
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 16,
+            "value_ns": 1381
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 0,
+            "value_ns": 1403
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 1,
+            "value_ns": 1412
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 2,
+            "value_ns": 1313
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 3,
+            "value_ns": 1502
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 4,
+            "value_ns": 1372
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 5,
+            "value_ns": 1261
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 6,
+            "value_ns": 1292
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 7,
+            "value_ns": 1321
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 8,
+            "value_ns": 1501
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 9,
+            "value_ns": 1422
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 10,
+            "value_ns": 1422
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 11,
+            "value_ns": 1533
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 12,
+            "value_ns": 1252
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 13,
+            "value_ns": 1441
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 14,
+            "value_ns": 1162
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 15,
+            "value_ns": 1422
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 16,
+            "value_ns": 2114
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 0,
+            "value_ns": 1683
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 1,
+            "value_ns": 1262
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 2,
+            "value_ns": 1062
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 3,
+            "value_ns": 1372
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 4,
+            "value_ns": 1683
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 5,
+            "value_ns": 1341
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 6,
+            "value_ns": 1242
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 7,
+            "value_ns": 1403
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 8,
+            "value_ns": 1411
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 9,
+            "value_ns": 1282
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 10,
+            "value_ns": 1463
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 11,
+            "value_ns": 1251
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 12,
+            "value_ns": 1512
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 13,
+            "value_ns": 2063
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 14,
+            "value_ns": 1752
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 15,
+            "value_ns": 1522
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 16,
+            "value_ns": 1712
+          }
+        ]
+      }
+    },
+    "65536": {
+      "EAGER_INDEXED": {
+        "n": 51,
+        "field": "horizon_cpu_ns",
+        "unit": "ns",
+        "median": 442916,
+        "p25_linear": 427578.5,
+        "p75_linear": 459661.0,
+        "minimum": 397839,
+        "maximum": 566979,
+        "observations": [
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 0,
+            "value_ns": 530085
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 1,
+            "value_ns": 484987
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 2,
+            "value_ns": 434965
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 3,
+            "value_ns": 413722
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 4,
+            "value_ns": 423526
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 5,
+            "value_ns": 434193
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 6,
+            "value_ns": 443916
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 7,
+            "value_ns": 529353
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 8,
+            "value_ns": 464077
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 9,
+            "value_ns": 456286
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 10,
+            "value_ns": 459611
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 11,
+            "value_ns": 427193
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 12,
+            "value_ns": 440473
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 13,
+            "value_ns": 457847
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 14,
+            "value_ns": 476395
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 15,
+            "value_ns": 556603
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 16,
+            "value_ns": 423526
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 0,
+            "value_ns": 448163
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 1,
+            "value_ns": 434383
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 2,
+            "value_ns": 418870
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 3,
+            "value_ns": 480162
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 4,
+            "value_ns": 433953
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 5,
+            "value_ns": 414013
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 6,
+            "value_ns": 427964
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 7,
+            "value_ns": 448664
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 8,
+            "value_ns": 435184
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 9,
+            "value_ns": 433141
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 10,
+            "value_ns": 443247
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 11,
+            "value_ns": 424207
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 12,
+            "value_ns": 397839
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 13,
+            "value_ns": 436055
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 14,
+            "value_ns": 442916
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 15,
+            "value_ns": 466010
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 16,
+            "value_ns": 417327
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 0,
+            "value_ns": 453952
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 1,
+            "value_ns": 566979
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 2,
+            "value_ns": 420993
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 3,
+            "value_ns": 421524
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 4,
+            "value_ns": 457297
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 5,
+            "value_ns": 423155
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 6,
+            "value_ns": 488683
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 7,
+            "value_ns": 459711
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 8,
+            "value_ns": 411449
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 9,
+            "value_ns": 472340
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 10,
+            "value_ns": 448754
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 11,
+            "value_ns": 445690
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 12,
+            "value_ns": 441394
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 13,
+            "value_ns": 458869
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 14,
+            "value_ns": 438708
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 15,
+            "value_ns": 438359
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 16,
+            "value_ns": 496955
+          }
+        ]
+      },
+      "DIRECT_FACTORED": {
+        "n": 51,
+        "field": "horizon_cpu_ns",
+        "unit": "ns",
+        "median": 617564,
+        "p25_linear": 591861.0,
+        "p75_linear": 633743.5,
+        "minimum": 571136,
+        "maximum": 1079689,
+        "observations": [
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 0,
+            "value_ns": 752374
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 1,
+            "value_ns": 584576
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 2,
+            "value_ns": 651013
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 3,
+            "value_ns": 645435
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 4,
+            "value_ns": 685746
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 5,
+            "value_ns": 740677
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 6,
+            "value_ns": 652896
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 7,
+            "value_ns": 577305
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 8,
+            "value_ns": 591535
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 9,
+            "value_ns": 604925
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 10,
+            "value_ns": 592187
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 11,
+            "value_ns": 633868
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 12,
+            "value_ns": 722059
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 13,
+            "value_ns": 581542
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 14,
+            "value_ns": 633619
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 15,
+            "value_ns": 626567
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 16,
+            "value_ns": 685965
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 0,
+            "value_ns": 578376
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 1,
+            "value_ns": 644394
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 2,
+            "value_ns": 736330
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 3,
+            "value_ns": 630573
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 4,
+            "value_ns": 609532
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 5,
+            "value_ns": 1079689
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 6,
+            "value_ns": 619016
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 7,
+            "value_ns": 605727
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 8,
+            "value_ns": 578586
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 9,
+            "value_ns": 595542
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 10,
+            "value_ns": 579368
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 11,
+            "value_ns": 630413
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 12,
+            "value_ns": 609403
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 13,
+            "value_ns": 617564
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 14,
+            "value_ns": 616302
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 15,
+            "value_ns": 585858
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 16,
+            "value_ns": 631584
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 0,
+            "value_ns": 618024
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 1,
+            "value_ns": 598216
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 2,
+            "value_ns": 619698
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 3,
+            "value_ns": 611065
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 4,
+            "value_ns": 629742
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 5,
+            "value_ns": 571136
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 6,
+            "value_ns": 604064
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 7,
+            "value_ns": 628069
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 8,
+            "value_ns": 630383
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 9,
+            "value_ns": 590114
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 10,
+            "value_ns": 602682
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 11,
+            "value_ns": 619077
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 12,
+            "value_ns": 585177
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 13,
+            "value_ns": 578266
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 14,
+            "value_ns": 591085
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 15,
+            "value_ns": 637444
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 16,
+            "value_ns": 601911
+          }
+        ]
+      },
+      "VERSION_LAZY": {
+        "n": 51,
+        "field": "horizon_cpu_ns",
+        "unit": "ns",
+        "median": 1668059,
+        "p25_linear": 1625051.0,
+        "p75_linear": 1768433.0,
+        "minimum": 1556924,
+        "maximum": 2772665,
+        "observations": [
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 0,
+            "value_ns": 1927403
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 1,
+            "value_ns": 1832624
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 2,
+            "value_ns": 1713838
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 3,
+            "value_ns": 1645025
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 4,
+            "value_ns": 1745113
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 5,
+            "value_ns": 1887935
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 6,
+            "value_ns": 1923788
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 7,
+            "value_ns": 1853974
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 8,
+            "value_ns": 1596022
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 9,
+            "value_ns": 1651255
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 10,
+            "value_ns": 1629823
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 11,
+            "value_ns": 1623614
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 12,
+            "value_ns": 1641941
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 13,
+            "value_ns": 1631154
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 14,
+            "value_ns": 1665847
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 15,
+            "value_ns": 1691334
+          },
+          {
+            "dataset_id": "k16384_s1729",
+            "trial": 16,
+            "value_ns": 1759305
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 0,
+            "value_ns": 1616634
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 1,
+            "value_ns": 1671734
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 2,
+            "value_ns": 1671224
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 3,
+            "value_ns": 1736941
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 4,
+            "value_ns": 1711413
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 5,
+            "value_ns": 1651966
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 6,
+            "value_ns": 1682801
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 7,
+            "value_ns": 1763250
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 8,
+            "value_ns": 1668059
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 9,
+            "value_ns": 1597636
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 10,
+            "value_ns": 1773616
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 11,
+            "value_ns": 1660218
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 12,
+            "value_ns": 1639016
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 13,
+            "value_ns": 1588022
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 14,
+            "value_ns": 1597835
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 15,
+            "value_ns": 1597925
+          },
+          {
+            "dataset_id": "k16384_s2718",
+            "trial": 16,
+            "value_ns": 1585987
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 0,
+            "value_ns": 1626488
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 1,
+            "value_ns": 1794237
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 2,
+            "value_ns": 1794416
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 3,
+            "value_ns": 1621990
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 4,
+            "value_ns": 1594240
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 5,
+            "value_ns": 1872062
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 6,
+            "value_ns": 1591786
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 7,
+            "value_ns": 1844340
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 8,
+            "value_ns": 1693507
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 9,
+            "value_ns": 1627419
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 10,
+            "value_ns": 1556924
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 11,
+            "value_ns": 1723902
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 12,
+            "value_ns": 1940873
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 13,
+            "value_ns": 1575543
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 14,
+            "value_ns": 2772665
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 15,
+            "value_ns": 1626538
+          },
+          {
+            "dataset_id": "k16384_s31415",
+            "trial": 16,
+            "value_ns": 1828397
+          }
+        ]
+      }
+    }
+  },
+  "interpretation_limits": [
+    "No service availability, queue, attack traffic, DoS, or DDoS was measured.",
+    "Repeated trials are nested in three seeds on one reported environment.",
+    "R/U is an operation count ratio, not a CPU ratio."
+  ]
+}

@@ -1,6 +1,6 @@
 # Badania — katalog badawczy i drzewo nawigacji
 
-**10 grudnia 2026 — [Amplifikacja kosztu rewalidacji](../artykuły/amplifikacja-rewalidacji-2026-12-10/README.md)**. PoC obliczeniowy; DDoS niezweryfikowany.
+**10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](./2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.
 
 [← Główny katalog](../README.md)
 

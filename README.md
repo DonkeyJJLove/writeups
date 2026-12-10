@@ -1,6 +1,6 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
-**10 grudnia 2026 — [Amplifikacja kosztu rewalidacji](./artykuły/amplifikacja-rewalidacji-2026-12-10/README.md)**. PoC obliczeniowy; DDoS niezweryfikowany.
+**10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](./badania/2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.
 
 **MIR-23/1.1 · 4 grudnia 2026** · [Dwa przelewy po 23 zł](./artykuły/mir23-znaczenie-przed-zapisem/) · [Próby, ZIP i trzy wersje implementacji](./badania/meta-bom/walidacje/20261204-mir23/).
 

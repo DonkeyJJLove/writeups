@@ -1,0 +1,32 @@
+{
+  "schema_version":1,
+  "suite":"main",
+  "N":65536,
+  "ks":[64,1024,16384],
+  "seeds":[1729,2718,31415],
+  "warmup_trials":3,
+  "measured_trials":17,
+  "query_counts":[0,64,65536],
+  "methods":["EAGER_INDEXED","DIRECT_FACTORED","VERSION_LAZY"],
+  "events":["SHARED_REVOKE","LOCAL_DENY","UNUSED_REVOKE","NOOP"],
+  "address_limit_bytes":268435456,
+  "wall_limit_seconds":180,
+  "selected_dataset_indices":[0,1,2,3,4,5,6,7,8],
+  "datasets":[
+    {"id":"k64_s1729","N":65536,"K":64,"seed":1729,"path":"datasets/k64_s1729"},
+    {"id":"k64_s2718","N":65536,"K":64,"seed":2718,"path":"datasets/k64_s2718"},
+    {"id":"k64_s31415","N":65536,"K":64,"seed":31415,"path":"datasets/k64_s31415"},
+    {"id":"k1024_s1729","N":65536,"K":1024,"seed":1729,"path":"datasets/k1024_s1729"},
+    {"id":"k1024_s2718","N":65536,"K":1024,"seed":2718,"path":"datasets/k1024_s2718"},
+    {"id":"k1024_s31415","N":65536,"K":1024,"seed":31415,"path":"datasets/k1024_s31415"},
+    {"id":"k16384_s1729","N":65536,"K":16384,"seed":1729,"path":"datasets/k16384_s1729"},
+    {"id":"k16384_s2718","N":65536,"K":16384,"seed":2718,"path":"datasets/k16384_s2718"},
+    {"id":"k16384_s31415","N":65536,"K":16384,"seed":31415,"path":"datasets/k16384_s31415"}
+  ],
+  "clock_wrapper_order":"cpu_start,wall_start,body,wall_end,cpu_end",
+  "counter_pass":"separate reset+event+same query trace for every timing row",
+  "query_export":"first fully checked Q=N pass per event and method, by document id",
+  "K_event_definition":"ACLs containing the changed membership group;0 for local/noop",
+  "build_standard":"C++20",
+  "compiler":"14.2.0"
+}

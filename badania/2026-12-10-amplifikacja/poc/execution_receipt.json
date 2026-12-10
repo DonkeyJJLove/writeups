@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/workspace/scratch/edbf1dda401f/amplification_poc_2026-12-10/poc",
+    "--suite",
+    "main",
+    "--out",
+    "/workspace/scratch/edbf1dda401f/amplification_poc_2026-12-10/results"
+  ],
+  "exit_code": 0,
+  "elapsed_wall_seconds": 6.432371147999902,
+  "child_user_cpu_seconds": 5.942032,
+  "child_system_cpu_seconds": 0.436726,
+  "child_max_rss_kib": 22816,
+  "completed_at_utc": "2026-12-10T07:12:05.450757+00:00"
+}

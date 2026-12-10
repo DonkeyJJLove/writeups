@@ -1,0 +1,53 @@
+{
+  "schema": "research-publication-rebuild-v1",
+  "publication_date": "2026-12-10",
+  "timezone": "Europe/Warsaw",
+  "repository": "DonkeyJJLove/writeups",
+  "base_commit": "113e948005d5a79969562e62e1409cecce923d6b",
+  "base_tree": "3e9e2280191f1f34259b5ae5f085e76fa8aed0f7",
+  "canonical_directory": "badania/2026-12-10-amplifikacja",
+  "source": {
+    "archive_name": "POC_amplifikacji_2026-12-10.zip",
+    "sha256": "6432514da29ba534b77193db912bd65a7af0462145c6720319779cf19fdc1024",
+    "bytes": 92571748,
+    "files": 385,
+    "manifest_entries": 384
+  },
+  "intent": "Replace the previously fragmented publication with one complete logical research chain, with graphs, proofs and precisely qualified threats.",
+  "authority": "User explicitly requested publication, removal of scattered copies, and rebuilding as one directory.",
+  "removed_obsolete_publication_paths": [
+    "artykuły/amplifikacja-rewalidacji-2026-12-10/README.md",
+    "badania/2026-12-10-amplifikacja/Artykul_POC_amplifikacji_2026-12-10.md",
+    "badania/2026-12-10-amplifikacja/Raport_POC_amplifikacji_2026-12-10.md",
+    "badania/2026-12-10-amplifikacja/WYNIKI_KLUCZOWE.json"
+  ],
+  "new_structure": {
+    "README.md": "Current canonical article and evidence chain",
+    "poc/": "All original package files, byte-exact, including historical narrative and raw data",
+    "grafy/": "Four data-bound figures in PNG/SVG, rendering script and exact observations",
+    "dowody/": "Current source integrity check, independent replay and counterfactual witness",
+    "verify_publication.py": "One command to recheck original source, links, independent replay and witness"
+  },
+  "invariants": [
+    "Keep original frozen experimental data and scripts unchanged",
+    "One canonical current article for this research",
+    "Keep observed, derived, conditional and unmeasured claims separate",
+    "Do not change unrelated repository content or LION federation semantics"
+  ],
+  "observations": {
+    "source_integrity": "PASS: 384/384 manifest entries",
+    "independent_replay": "PASS: 36 event states, 7077888 method decisions and 7077888 returned digests",
+    "counterfactual_analysis": "PASS: 26217 history-only false allows across 36 cases; zero mismatches in actual methods",
+    "scientific_review": "Two wording issues corrected: identify EAGER for local-deny update cost; remove unmodeled signature reference",
+    "publication_verifier": "PASS: original source integrity, local links, full independent replay and counterfactual witness reproduction"
+  },
+  "scientific_status": {
+    "work_amplification": "OBSERVED_AND_DERIVED_FOR_THIS_MODEL",
+    "history_only_authorization_error": "CONDITIONAL_PROOF_WITH_EXPORTED_DATA_WITNESSES",
+    "availability_loss": "NOT_MEASURED",
+    "dos": "NOT_DEMONSTRATED",
+    "ddos": "NOT_DEMONSTRATED"
+  },
+  "rollback": "Revert the single publication commit using ordinary Git history; do not rewrite history.",
+  "source_integrity_note": "Hashes bind bytes. They are not independent laboratory attestations."
+}

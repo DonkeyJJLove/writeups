@@ -1,0 +1,37 @@
+{
+  "frozen_before_main": true,
+  "recorded_at_utc": "2026-12-10T07:11:59.017176+00:00",
+  "compiler_flags": [
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "files": {
+    "PROTOKOL.md": {
+      "sha256": "873a773578488bb6054aa5d2c63b8501e20dc07517ff6b5c67a9703adfb966b2",
+      "bytes": 9375
+    },
+    "poc.cpp": {
+      "sha256": "59812d339c0eaedb5c919c371449ed57dad612c06476127da11f483aa995ff1e",
+      "bytes": 42221
+    },
+    "poc": {
+      "sha256": "d410864c079e1249e16f70a35b1b826bfc08afa43f307c034ff93471505d9ff4",
+      "bytes": 126728
+    },
+    "validate.py": {
+      "sha256": "184f4fbd8c412bbd086ef7a6ef5d688aca475def4b7a0db1d2dd2f121203ec7c",
+      "bytes": 27732
+    },
+    "analyze.py": {
+      "sha256": "a4b360e74f360d5e162bdcb4e52cd7339c73d1d66fd63ea44dc5f09e74f55d74",
+      "bytes": 7457
+    },
+    "run_poc.py": {
+      "sha256": "0251ad6774da5ac27b6510cfbe9f81338bf6c877f51136685f476b10ff49f094",
+      "bytes": 1809
+    }
+  }
+}

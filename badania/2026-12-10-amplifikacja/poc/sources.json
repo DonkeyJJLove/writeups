@@ -1,0 +1,31 @@
+{
+  "access_date": "2026-12-10",
+  "sources": [
+    {
+      "id": "L1",
+      "title": "Zanzibar: Google’s Consistent, Global Authorization System",
+      "authors": "Ruoming Pang et al.",
+      "year": 2019,
+      "url": "https://www.usenix.org/system/files/atc19-pang.pdf",
+      "relevant_section": "3.2.4",
+      "claim_used": "A single relation update can produce many derived index events; serving system includes measures limiting impact."
+    },
+    {
+      "id": "L2",
+      "title": "Handling Overload",
+      "author": "Alejandro Forero Cuervo",
+      "url": "https://sre.google/sre-book/handling-overload/",
+      "relevant_section": "The Pitfalls of Queries per Second",
+      "claim_used": "Request count alone does not determine resource cost; resource-based measurement is useful."
+    },
+    {
+      "id": "L3",
+      "title": "Self-adjusting Computation",
+      "author": "Umut A. Acar",
+      "year": 2005,
+      "url": "https://csd.cs.cmu.edu/academics/doctoral/degrees-conferred/umut-a-acar",
+      "relevant_section": "Official institutional abstract",
+      "claim_used": "Dependency tracking and change propagation with correctness guarantees are established research topics."
+    }
+  ]
+}
