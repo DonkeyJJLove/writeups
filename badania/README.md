@@ -1,5 +1,7 @@
 # Badania — katalog badawczy i drzewo nawigacji
 
+**10 grudnia 2026 — [Amplifikacja kosztu rewalidacji](../artykuły/amplifikacja-rewalidacji-2026-12-10/README.md)**. PoC obliczeniowy; DDoS niezweryfikowany.
+
 [← Główny katalog](../README.md)
 
 `badania/` jest głównym archiwum **living research** repozytorium. Zawiera raporty PDF, wyniki eksperymentów, pakiety reprodukcyjne, kod oraz wyspecjalizowane poddrzewa. Ten README jest **indeksem nawigacyjnym**: krótkie opisy wynikają z tytułów i roli plików w repo; status dowodowy znajduje się w samych badaniach.
