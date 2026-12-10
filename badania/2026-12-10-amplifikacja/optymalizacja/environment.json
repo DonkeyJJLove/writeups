@@ -1,0 +1,17 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "cpu_models": [
+    "AMD EPYC 9V74 80-Core Processor"
+  ],
+  "cpu_count": 9,
+  "affinity_count": 9,
+  "compiler_flags": [
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ]
+}

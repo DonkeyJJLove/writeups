@@ -1,0 +1,110 @@
+{
+  "schema": "byte-budget-pre-run-v1",
+  "recorded_at_utc": "2026-12-10T09:16:28.854739+00:00",
+  "proof": {
+    "file": "PROTOKOL_I_DOWOD.md",
+    "sha256": "0e0ca4906f0a2f28c0d694d66b94cef4278938b1d5da2f623d54efbae081378b"
+  },
+  "benchmark": {
+    "file": "byte_benchmark.cpp",
+    "sha256": "286eaf487b90fd51406c7b2435092234881d3da9887bc18f49d3b389ef3adcab"
+  },
+  "original_engine": {
+    "file": "../poc/poc.cpp",
+    "sha256": "59812d339c0eaedb5c919c371449ed57dad612c06476127da11f483aa995ff1e"
+  },
+  "runner_sha256": "c87b34b70a24a3b40a2ad8d1fb46161ff398de0d6535038d6869f626bd209964",
+  "binary_sha256": "ef33c92e8d2f299a8f232f860123bb415ba0eaaac4c24e5df20489d220000091",
+  "compiler_flags": [
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "source_files": {
+    "datasets/k64_s1729/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "b6f6f4e928f2e7a2ccb73a75a05b44e6c940c4a8e688190c9a5dd6556270e79c"
+    },
+    "datasets/k64_s1729/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "2f2d21235a25d2786d828badbb78233db670b012f5dc768cc4d0b2f536148918"
+    },
+    "datasets/k64_s2718/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "c620b9144b9cfb48caa5b601ba9fdb81d763bc14d61e3d55d631a9f4f9bae732"
+    },
+    "datasets/k64_s2718/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "1dfdeebe3a27fa8a8c3eb1b07c1f96900a8e7dfd547a96cf5c5ab992f75c1f60"
+    },
+    "datasets/k64_s31415/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "968e28eeffa3ced6fb09ce63cb2404d6ab1dfddbdc9752bd0299dbc58173224d"
+    },
+    "datasets/k64_s31415/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "d26d5d48bffe226998acbe46b2cbcf760c782f0bf73f762bba9284fd64f50ee0"
+    },
+    "datasets/k1024_s1729/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "632c0d6fbc988d32cb5fe8625163bd06d8ec9c27ce2635aabab9f27f83543066"
+    },
+    "datasets/k1024_s1729/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "2f2d21235a25d2786d828badbb78233db670b012f5dc768cc4d0b2f536148918"
+    },
+    "datasets/k1024_s2718/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "3d691fbc7e857046a97eef10bc14710ae1e518f18ff38da9198ea4b722aed310"
+    },
+    "datasets/k1024_s2718/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "1dfdeebe3a27fa8a8c3eb1b07c1f96900a8e7dfd547a96cf5c5ab992f75c1f60"
+    },
+    "datasets/k1024_s31415/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "92a39fcb522525e7041c34fec40b1ed5da3573ed143bd4a27c53acfca1df6fa1"
+    },
+    "datasets/k1024_s31415/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "d26d5d48bffe226998acbe46b2cbcf760c782f0bf73f762bba9284fd64f50ee0"
+    },
+    "datasets/k16384_s1729/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "30c9375800c5e3fadad624f11390153100f8cf20399129f30587264ba3dc7f61"
+    },
+    "datasets/k16384_s1729/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "2f2d21235a25d2786d828badbb78233db670b012f5dc768cc4d0b2f536148918"
+    },
+    "datasets/k16384_s2718/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "21a743cd43b7c2ef29d6193f9516ac0b9f22733b55e0e1cbfe059e27af6e332c"
+    },
+    "datasets/k16384_s2718/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "1dfdeebe3a27fa8a8c3eb1b07c1f96900a8e7dfd547a96cf5c5ab992f75c1f60"
+    },
+    "datasets/k16384_s31415/docs.bin": {
+      "bytes": 4390912,
+      "sha256": "a4ab51622a3510b58dc2df0904305617c5a3125f999706f7a9ecf09d995f2331"
+    },
+    "datasets/k16384_s31415/queries_qN.u32le": {
+      "bytes": 262144,
+      "sha256": "d26d5d48bffe226998acbe46b2cbcf760c782f0bf73f762bba9284fd64f50ee0"
+    }
+  },
+  "bounds": {
+    "bytes_per_trace": 100000,
+    "records_per_trace": 12500,
+    "datasets": 9,
+    "profiles": 3,
+    "methods": 4,
+    "warmups": 3,
+    "measured": 17
+  },
+  "network": false,
+  "adaptive_input_selection": false
+}

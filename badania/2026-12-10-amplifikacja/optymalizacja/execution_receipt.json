@@ -1,0 +1,11 @@
+{
+  "schema": "byte-budget-execution-v1",
+  "completed_at_utc": "2026-12-10T09:16:32.531816+00:00",
+  "returncode": 0,
+  "timeout": false,
+  "elapsed_wall_seconds": 3.676447309,
+  "child_user_cpu_seconds": 3.559006,
+  "child_system_cpu_seconds": 0.09191100000000008,
+  "pre_run_receipt_sha256": "de640d766a295e948fb891d24214bc18f11fe8d92e14a0d39ca4a6aae2dc0bf6",
+  "status_file": "results/status.json"
+}

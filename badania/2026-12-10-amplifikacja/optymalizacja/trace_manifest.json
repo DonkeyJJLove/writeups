@@ -1,0 +1,142 @@
+{
+  "schema": "fixed-byte-traces-v1",
+  "count": 27,
+  "bytes_each": 100000,
+  "traces": [
+    {
+      "path": "traces/k1024_s1729/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "d07b58d678c3572ea004633aae6d0992921abdd46ac2802cc7f1442f96dbc81a"
+    },
+    {
+      "path": "traces/k1024_s1729/READ.bin",
+      "bytes": 100000,
+      "sha256": "2dd8f43b44852a93626690062093ac30fe3a1a5e882b84985f11faf5e90de986"
+    },
+    {
+      "path": "traces/k1024_s1729/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    },
+    {
+      "path": "traces/k1024_s2718/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "f0db393f2ea4ef77f2526c82ca695c1b73ba735a6a406263ffc001c0625fbe7f"
+    },
+    {
+      "path": "traces/k1024_s2718/READ.bin",
+      "bytes": 100000,
+      "sha256": "4518c8c038cb31fa1e34d456f7c71aa3805551b89e0c37753f27c16a41046a5f"
+    },
+    {
+      "path": "traces/k1024_s2718/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    },
+    {
+      "path": "traces/k1024_s31415/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "adc13c8c5c39fcb36ee72ec3975e022af4ce43648f0a0680e75b209ae3cb2d92"
+    },
+    {
+      "path": "traces/k1024_s31415/READ.bin",
+      "bytes": 100000,
+      "sha256": "4e09ca91adbd553979b2c891cafb7aa3e2f0f9729bffcbf6148e81f20772d634"
+    },
+    {
+      "path": "traces/k1024_s31415/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    },
+    {
+      "path": "traces/k16384_s1729/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "d07b58d678c3572ea004633aae6d0992921abdd46ac2802cc7f1442f96dbc81a"
+    },
+    {
+      "path": "traces/k16384_s1729/READ.bin",
+      "bytes": 100000,
+      "sha256": "2dd8f43b44852a93626690062093ac30fe3a1a5e882b84985f11faf5e90de986"
+    },
+    {
+      "path": "traces/k16384_s1729/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    },
+    {
+      "path": "traces/k16384_s2718/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "f0db393f2ea4ef77f2526c82ca695c1b73ba735a6a406263ffc001c0625fbe7f"
+    },
+    {
+      "path": "traces/k16384_s2718/READ.bin",
+      "bytes": 100000,
+      "sha256": "4518c8c038cb31fa1e34d456f7c71aa3805551b89e0c37753f27c16a41046a5f"
+    },
+    {
+      "path": "traces/k16384_s2718/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    },
+    {
+      "path": "traces/k16384_s31415/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "adc13c8c5c39fcb36ee72ec3975e022af4ce43648f0a0680e75b209ae3cb2d92"
+    },
+    {
+      "path": "traces/k16384_s31415/READ.bin",
+      "bytes": 100000,
+      "sha256": "4e09ca91adbd553979b2c891cafb7aa3e2f0f9729bffcbf6148e81f20772d634"
+    },
+    {
+      "path": "traces/k16384_s31415/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    },
+    {
+      "path": "traces/k64_s1729/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "d07b58d678c3572ea004633aae6d0992921abdd46ac2802cc7f1442f96dbc81a"
+    },
+    {
+      "path": "traces/k64_s1729/READ.bin",
+      "bytes": 100000,
+      "sha256": "2dd8f43b44852a93626690062093ac30fe3a1a5e882b84985f11faf5e90de986"
+    },
+    {
+      "path": "traces/k64_s1729/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    },
+    {
+      "path": "traces/k64_s2718/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "f0db393f2ea4ef77f2526c82ca695c1b73ba735a6a406263ffc001c0625fbe7f"
+    },
+    {
+      "path": "traces/k64_s2718/READ.bin",
+      "bytes": 100000,
+      "sha256": "4518c8c038cb31fa1e34d456f7c71aa3805551b89e0c37753f27c16a41046a5f"
+    },
+    {
+      "path": "traces/k64_s2718/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    },
+    {
+      "path": "traces/k64_s31415/CHANGE.bin",
+      "bytes": 100000,
+      "sha256": "adc13c8c5c39fcb36ee72ec3975e022af4ce43648f0a0680e75b209ae3cb2d92"
+    },
+    {
+      "path": "traces/k64_s31415/READ.bin",
+      "bytes": 100000,
+      "sha256": "4e09ca91adbd553979b2c891cafb7aa3e2f0f9729bffcbf6148e81f20772d634"
+    },
+    {
+      "path": "traces/k64_s31415/REPEAT_REVOKE.bin",
+      "bytes": 100000,
+      "sha256": "9c2fa4aee48ebed3f4b01c16789a61551da3b0f64dbc015b23386b8edcc11823"
+    }
+  ]
+}

@@ -4,9 +4,11 @@
 
 Jedno cofnięcie członkostwa w grupie zmieniło podstawę dostępu do tysięcy dokumentów. W wykonanej implementacji z materializowanymi decyzjami spowodowało to **12 288 ponownych ocen i 8192 zmian wyniku**, przy niezmienionych dokumentach i jednej zmianie faktu źródłowego. Ten katalog zawiera cały PoC: model, implementacje, wejścia, rzeczywiste pomiary, niezależną walidację, przewód dowodowy, grafy oraz analizę zagrożeń. Każdy etap prowadzi do sprawdzalnych plików. [E1–E5]
 
+Dalszy krok badania porównuje rzeczywiste wejścia po **100 kB**. Dowód równoważności pozwolił wprowadzić reprezentację bitmapową; w największym przypadku obniżyła ona CPU profilu „jedna zmiana i odczyty” z **166,887 µs do 78,696 µs**. W rachunku obejmującym budowę reprezentacji i pojedynczą partię najniższy koszt uzyskała metoda bezpośrednia. Szczegóły, surowe wyniki i ograniczenia są częścią tego samego ciągu badawczego. [E10–E14]
+
 Praca wykazuje mechanizm o dwóch istotnych konsekwencjach dla bezpieczeństwa. Utrzymywanie gotowych decyzji może przenieść koszt jednej operacji na wiele zależności. Z kolei użycie dawnej zgody bez potwierdzenia aktualności może dopuścić operację, która po zmianie nie jest już dozwolona. Pierwszą konsekwencję zmierzono podczas wykonania C++. Drugą wykazano formalnie i odtworzono jako kontrfaktyczną analizę zapisanych stanów. Wszystkie trzy właściwe implementacje zwracały poprawne odpowiedzi. **Utrata dostępności, DoS oraz DDoS nie były wynikiem tego doświadczenia.** [E2–E6]
 
-To jest jeden ciąg badawczy. Bieżącym punktem wejścia jest ten artykuł. Katalog `poc/` zachowuje wszystkie 385 plików pierwotnego pakietu, łącznie z historycznym raportem i krótszym artykułem, w niezmienionej postaci. `dowody/` zawiera ponowną walidację i nowy świadek kontrfaktyczny. `grafy/` zawiera figury, ich dane oraz kod odtworzenia. Materiał źródłowy zachowuje swój pierwotny protokół; nowe grafy i analiza aktualności są jawnie dodaną warstwą publikacji. [E7]
+To jest jeden ciąg badawczy. Bieżącym punktem wejścia jest ten artykuł. Katalog `poc/` zachowuje wszystkie 385 plików pierwotnego pakietu, łącznie z historycznym raportem i krótszym artykułem, w niezmienionej postaci. `dowody/` zawiera ponowną walidację i nowy świadek kontrfaktyczny. `grafy/` zawiera figury pierwszego eksperymentu, ich dane oraz kod odtworzenia. `optymalizacja/` zawiera dalszy dowód, pomiar równych wejść po 100 kB, czwartą implementację, nowe wyniki i niezależną walidację. Materiał źródłowy zachowuje swój pierwotny protokół; nowe grafy i analiza aktualności są jawnie dodaną warstwą publikacji. [E7]
 
 ## 1. Problem: poprawna operacja o skutkach większych niż jej zapis
 
@@ -94,7 +96,60 @@ Przy `Q=65 536` mediany wyniosły odpowiednio 0,442916 ms, 0,617564 ms i 1,668
 
 **Rysunek 4.** Dwa panele mają różne jednostki i skale: mikrosekundy dla 64 odczytów i milisekundy dla pełnego odczytu. Pokazano te same trzy metody przy `K=16 384`, po 51 obserwacji na profil i metodę. Odwrócenie kolejności kosztów jest obserwacją tego eksperymentu, nie uniwersalnym rankingiem architektur. [E4, E8]
 
-## 10. Nowy świadek: kiedy historyczna zgoda staje się błędną zgodą
+## 10. Po 100 kB: najpierw dowód, potem pomiar i optymalizacja
+
+Poprzedni eksperyment mierzył koszt pojedynczego zdarzenia i zadanej liczby odczytów, ale nie porównywał równych buforów wejściowych. W jego danych identyfikatory zapytań mają znany rozmiar, natomiast operacja zmiany była wywołaniem funkcji bez zdefiniowanego kodowania wejścia. Przeliczenie dawnych czasów na kilobajty byłoby więc modelem rachunkowym, nie pomiarem takiej partii. Uzupełnienie wprowadza rzeczywiste, zapisane bufory i dekoduje je podczas mierzonego wykonania. [E3, E10–E11]
+
+Każde wejście ma dokładnie **100 000 bajtów, czyli 100 kB**, oraz 12 500 ośmiobajtowych rekordów. Wszystkie korzystają z identycznego formatu: kod operacji, trzy zerowe bajty zarezerwowane i argument uint32 little-endian. Jest to kodowanie lokalnego modelu. Nie zawiera HTTP, TLS ani pomiaru aplikacji `test.php`. Współdzielony stan 65 536 dokumentów istnieje przed obsługą bufora i jest rozliczany oddzielnie. [E10–E11]
+
+Profil READ zawiera 12 500 odczytów według początku wcześniej zapisanej permutacji identyfikatorów. Profil CHANGE zastępuje pierwszy odczyt jednym cofnięciem członkostwa w grupie 0 i zachowuje pozostałe 12 499 identyfikatorów w tej samej kolejności. Profil REPEAT_REVOKE zawiera 12 500 identycznych cofnięć tego członkostwa. Żaden profil nie przywraca członkostwa ani nie resetuje stanu wewnątrz bufora. To trzy ustalone treści o równych bajtach i liczbie rekordów, lecz różnych operacjach oraz wynikach. [E10–E11]
+
+### Idempotencja daje przewidywanie przed uruchomieniem
+
+Usunięcie grupy 0 ma postać `f(M)=M & ~1`. Zachodzi `f(f(M))=f(M)`: pierwsza operacja zmienia stan, a następne zastają grupę już usuniętą. Oryginalny silnik rozpoznaje brak różnicy masek i kończy aktualizację. Dla całego REPEAT_REVOKE przewidywanie wynosi zatem `ΣU=1`, `ΣR_update=3K/4` i `ΣW=K/2` w EAGER_INDEXED. Koszt dekodowania i sprawdzania kolejnych poleceń pozostaje, ale nie wykonuje się ponownie pracy zależnej od K. [E10]
+
+Przy `K=16 384` całe 100 kB takich powtórek powinno więc uruchomić 12 288 ocen, nie `12 500×12 288`. Rzeczywiste liczniki potwierdziły dokładnie jeden zmieniony fakt, 12 288 ocen i 8192 zmian decyzji. Pomnożenie wyniku poprzednich niezależnych prób po resecie przez liczbę poleceń w ciągłym wejściu dałoby fałszywy rachunek. [E11–E12]
+
+### Optymalizacja, której poprawność można wyprowadzić bit po bicie
+
+Nowa metoda BITSET_EAGER przechowuje bitmapę dokumentów dla każdej z ośmiu grup oraz bitmapy bezpośrednich zgód i zakazów. Aktualne decyzje wyznacza formuła `A=(P ∨ ⋁_{g∈M}G_g) ∧ ¬D`. Każdy bit d spełnia dokładnie pierwotną regułę autoryzacji dokumentu d. OR, AND i NOT działają niezależnie na bitach, więc jedno słowo 64-bitowe pozwala obliczyć decyzje 64 dokumentów. Jest to zmiana reprezentacji zachowująca semantykę. [E10]
+
+Przy `N=65 536` pełny wektor zajmuje 1024 słowa. Po rzeczywistej zmianie członkostwa metoda przelicza te 1024 pozycje, wykonuje 2048 operacji OR bitmap pozostałych aktywnych grup i stosuje lokalne zakazy. Dla największego K nadal zmienia dokładnie 8192 bitów decyzji. Liczniki słów, zapisanych słów i zmienionych bitów są oddzielne od ocen skalarnych. Nie przypisujemy bitmapie zerowego kosztu tylko dlatego, że nie wywołuje funkcji oceniającej pojedynczy dokument. [E10–E12]
+
+Protokół i dowód utrwalono przed pomiarem. Zapis poprzedzający uruchomienie wiąże ich SHA-256 z kodem, binarką, flagami kompilacji oraz 18 źródłowymi plikami danych. Następnie wykonano jeden pełny przebieg, bez dobierania danych do uzyskanego czasu. Oryginalne trzy implementacje są dołączone bez zmiany ich źródła. [E14]
+
+### Rzeczywisty czas całych buforów
+
+Dla `K=16 384` mediana CPU profilu READ wyniosła **90,464 µs** w EAGER_INDEXED, **133,798 µs** w DIRECT_FACTORED, **325,962 µs** w VERSION_LAZY i **72,698 µs** w BITSET_EAGER. Dla CHANGE było to odpowiednio **166,887 µs**, **140,749 µs**, **345,381 µs** oraz **78,696 µs**. Dla REPEAT_REVOKE otrzymano **84,035 µs**, **13,901 µs**, **13,921 µs** i **15,302 µs**. Każda liczba jest medianą 51 obserwacji właściwych, po 17 z każdego z trzech ziaren. Wszystkie czasy dotyczą zdekodowania i obsługi całych 100 000 bajtów. [E11, E13]
+
+Przy identycznym profilu CHANGE i tych samych wejściach bitmapowa rewalidacja zużyła **52,84% mniej CPU** niż pierwotny indeks. Iloraz median wynosi 2,12. Mediany dla poszczególnych ziaren również wskazują ten kierunek: EAGER_INDEXED uzyskał 180,237, 166,887 i 159,987 µs, a BITSET_EAGER 81,451, 78,246 i 77,915 µs. Odpowiedzi każdej metody pozostają zgodne. To zaobserwowana poprawa konkretnej reprezentacji w tej siatce. [E12–E13]
+
+![Czas CPU obsługi równych buforów po 100 kB, dla trzech treści i czterech implementacji](optymalizacja/analiza/01_cpu_100kb.png)
+
+**Rysunek 5.** Pełne obserwacje CPU, mediany i opisowy IQR. Każda partia ma 100 000 bajtów, ale profile różnią się znaczeniem operacji. Dane obejmują cały ustalony zakres K; wykres nie ekstrapoluje obciążenia sieciowego ani dostępności. [E13]
+
+Zegar ścienny potwierdza podobną skalę w tym wykonaniu. Dla CHANGE mediany wall wyniosły 166,607 µs w EAGER_INDEXED i 78,466 µs w BITSET_EAGER. Pełne wyniki wall dla wszystkich metod, profili i K mają osobny wykres oraz surowe CSV. Zapisano również 512 pustych wrapperów: mediana CPU wyniosła 170 ns, a wall 20 ns. Nie odrzucano skrajnych próbek kalibracyjnych ani nie odejmowano ich automatycznie od czasu. [E11, E13]
+
+Iloraz median CHANGE/READ wynosi w EAGER_INDEXED około **1,845**, a w BITSET_EAGER około **1,083**. Te wartości opisują całe profile przy równych bajtach. Nie są czystą miarą kosztu aktualizacji: CHANGE ma jeden odczyt mniej, a po cofnięciu część późniejszych dokumentów jest prawidłowo zabroniona, więc nie odczytuje się ich payloadu. Dlatego publikujemy także liczby zgód, odmów i słów odczytu. Współczynnik 12 288 ocen na zmieniony fakt nie stał się współczynnikiem 12 288 kosztu CPU na te same kilobajty. [E11–E13]
+
+### Koszt przygotowania zmienia wybór dla pojedynczej partii
+
+Oszczędność w obsłudze bufora nie usuwa budowy reprezentacji. Dla największego K mediana trzech jednorazowych obserwacji konstrukcji wyniosła 1603,384 µs CPU dla EAGER_INDEXED, 2,454 µs dla DIRECT_FACTORED, 2781,107 µs dla VERSION_LAZY i 1170,062 µs dla BITSET_EAGER. Estymowane własne pojemności wyniosły odpowiednio 1 048 992, 65 952, 11 076 000 i 98 320 bajtów. Zawierają odpowiednie migawki potrzebne do odtwarzania prób; nie są pomiarem minimalnej pamięci produkcyjnej ani całego RSS. [E11, E13]
+
+Dla rachunku „budowa reprezentacji + jedna partia CHANGE” najpierw dodano w obrębie każdego ziarna zmierzony czas konstrukcji do mediany 17 czasów partii, a dopiero potem policzono medianę trzech takich sum. Wyniki to **1763,371 µs** dla EAGER_INDEXED, **146,597 µs** dla DIRECT_FACTORED, **3121,751 µs** dla VERSION_LAZY i **1248,308 µs** dla BITSET_EAGER. W tym rachunku wygrywa bezpośrednie obliczanie z faktów. Bitmapa przyspiesza obsługę przygotowanej reprezentacji, ale nie jest automatycznie najlepsza dla jednorazowego użycia. [E13]
+
+Są to sumy oddzielnych pomiarów, nie jeden ciągły pomiar zimnego startu. Wspólne odtworzenie i sprawdzenie danych ma dodatkowy zapis w `data_preparation.csv`; każdy oryginalny plik dokumentów zajmuje 4 390 912 bajtów. Nie uznajemy tego stanu za bezkosztowy skutek 100 kB wejścia. Nie wyprowadzamy też liczby opłacalnych kolejnych partii przez traktowanie eksperymentalnych resetów jako bezpłatnej rzeczywistej sekwencji zmian. [E10–E11, E13]
+
+### Zakres niezależnego sprawdzenia
+
+Nowy pomiar ma 2160 wierszy: 1836 właściwych i 324 rozgrzewające. Niezależny program Python odtworzył formułę z oryginalnych faktów, sprawdził wszystkie 27 buforów po 100 000 bajtów i porównał **899 964 wyeksportowane pary bool–digest**. Sprawdził komplet liczników, audytów, konstrukcji i kalibracji. Wynik wynosi **PASS**. Jest to niezależna weryfikacja rzeczywistych eksportów pierwszych prób właściwych oraz kompletności całej siatki, nie deklaracja ponownego wykonania każdej próby czasowej przez Python. [E12]
+
+Audyt C++ raportuje 17 999 280 porównań odpowiedzi w przebiegach czasowych i tyle samo w licznikowych, a także 141 557 760 sprawdzeń pełnego stanu w każdym rodzaju przebiegu. Pełny audyt stanu odbywa się po zatrzymaniu zegara; jego dodatkowa rewalidacja odroczonych certyfikatów nie trafia do kosztu profilu. Cały proces pomiarowy zakończył się prawidłowo. [E11–E12, E14]
+
+Ten etap odpowiada na postawione pytanie w granicach modelu: równe bajty mogą mieć różny koszt, ale sam rozmiar wejścia nie określa tego kosztu, powtarzanie idempotentnej operacji nie powiela jej pierwszego skutku, a poprawna optymalizacja istotnie zmienia wynik. Nie zmierzono utraty dostępności ani rzeczywistego kosztu żądań HTTP. Wyniku dla tych trzech ustalonych wejść nie przenosimy na dowolną treść określaną jako „atak semantyczny”. [E10–E14]
+
+
+## 11. Nowy świadek: kiedy historyczna zgoda staje się błędną zgodą
 
 Uzupełnienie publikacji obejmuje niezależną, statyczną analizę kontrfaktyczną. Program `analyze_stale.py` czyta zapisane fakty dokumentów i sam odtwarza decyzje przed oraz po każdym zdarzeniu. Następnie sprawdza pytanie: **co zwróciłby konsument, który po zmianie bezwarunkowo korzystałby z dawnego wektora decyzji?** Nie uruchamia podatnej usługi, nie wykonuje nieuprawnionych operacji i nie zmienia oryginalnego pomiaru. [E6]
 
@@ -106,7 +161,7 @@ Analiza objęła 36 stanów po zdarzeniach. W największych przypadkach znalazł
 
 W zapisanych ścieżkach 64 odczytów dla `K=16 384` historyczna decyzja byłaby błędnie zezwalająca odpowiednio dla 8, 14 i 15 odczytów. Wszystkie rzeczywiste wyniki trzech badanych metod ponownie porównano z bieżącą formułą: nie stwierdzono żadnej błędnej zgody ani błędnej odmowy. Świadek pokazuje zatem konkretny warunek naruszenia autoryzacji oraz skuteczność zachowanego inwariantu aktualności w badanym zakresie. Nie przedstawia hipotetycznego naruszenia jako zaobserwowanego incydentu. [E6]
 
-## 11. Dowiedzione zagrożenia i ich warunki
+## 12. Dowiedzione zagrożenia i ich warunki
 
 **Pierwsze ustalenie dotyczy koncentracji skutku.** Jeden współdzielony fakt wpływa na tysiące decyzji. Dowód T1 i rzeczywiste wektory pokazują dokładny zasięg zmiany. Zagrożenie dla poprawności pojawia się wtedy, gdy komponent korzystający z tych decyzji traktuje brak zmiany dokumentu jako dowód aktualności jego uprawnień. Dla dokumentu 0 oraz pozostałych elementów pierwszej klasy byłoby to rozumowanie fałszywe. [E2, E6]
 
@@ -120,7 +175,7 @@ Z tego wynika precyzyjne ograniczenie polityki zasobów: limit liczby zmian nie 
 
 Dowód nie ustanawia konieczności wyboru między kosztowną natychmiastową rewalidacją a błędnymi zgodami. Poprawne alternatywy działają w dostarczonym kodzie. Przedmiotem zagrożenia jest konkretny związek reprezentacji, zależności i sposobu użycia wyniku, a nie sama obecność cache lub grup w systemie. [E2–E6]
 
-## 12. Gdzie kończy się dowód dotyczący dostępności
+## 13. Gdzie kończy się dowód dotyczący dostępności
 
 Zwiększona liczba operacji i dodatni czas CPU są dowodem zużycia zasobów. Niedostępność jest innym obserwowalnym skutkiem. W badaniu nie określono SLO, nie mierzono kolejek oczekujących żądań ani odrzuconych poprawnych operacji, nie uruchomiono rozproszonej usługi i nie wykazano utraty dostępności. Wszystkie zaplanowane poprawnie dozwolone operacje zostały wykonane. Dlatego nie ma podstaw, aby prezentować te wyniki jako wykonany DoS lub DDoS. [E1, E4–E5]
 
@@ -128,7 +183,7 @@ Mechanizm można powiązać z zagrożeniem dostępności wyłącznie warunkowo: 
 
 Tak wyznaczona granica wzmacnia użyteczność PoC. Wiadomo, który element zagrożenia istnieje i ma pomiar: rozchodzenie się skutku oraz konkretna wykonana praca. Wiadomo również, który element wymaga dalszych danych: przejście od tej pracy do naruszenia celu dostępności w określonym systemie. Nie przypisujemy temu pakietowi dowodu, którego nie zawiera.
 
-## 13. Obrona wynika z miejsca, w którym powstaje skutek
+## 14. Obrona wynika z miejsca, w którym powstaje skutek
 
 Wykonane alternatywy pokazują dwie sprawdzone w tym modelu metody ograniczenia kosztu aktualizacji: obliczanie z aktualnych faktów oraz sprawdzanie wersji przed użyciem odroczonego wyniku. Obie zachowały komplet poprawnych zgód i odmów. Wybór między nimi a materializacją wymaga uwzględnienia późniejszych odczytów, kosztu inicjalizacji i pamięci, a nie wyłącznie szybkości przyjęcia zmiany. [E2–E5]
 
@@ -136,7 +191,7 @@ Z dowodu T4 wynika wymagany inwariant konsumenta: wynik wolno wykorzystać tylko
 
 Rozliczanie pracy zależnej, izolacja kosztów oraz budżety zasobów są wnioskami projektowymi, a nie dodatkowymi zmierzonymi mechanizmami tego programu. Ich celem byłoby kontrolowanie kosztu tam, gdzie rzeczywiście powstaje. Sposób rozliczenia powinien odróżniać zmianę źródła, odwiedzone zależności, ponowne oceny, zmienione decyzje i późniejsze odczyty. Takie rozróżnienie jest już obecne w licznikach PoC. [E3–E4, L2]
 
-## 14. Przewód dowodowy: od faktów do wniosku
+## 15. Przewód dowodowy: od faktów do wniosku
 
 ```mermaid
 flowchart TD
@@ -161,9 +216,9 @@ Wiersze audytu C++ dokumentują porównania każdej odpowiedzi w próbach czasow
 
 Oryginalne archiwum ma SHA-256 `6432514da29ba534b77193db912bd65a7af0462145c6720319779cf19fdc1024`. Po rozpakowaniu sprawdzono wszystkie 384 wpisy jego manifestu; nie znaleziono rozbieżności. W `poc/` znajduje się również sam manifest, co daje 385 plików. Hash identyfikuje konkretną zawartość. Nie jest podpisem niezależnego laboratorium ani samodzielnym dowodem wykonania pomiaru. [E7]
 
-## 15. Odtworzenie całego łańcucha
+## 16. Odtworzenie całego łańcucha
 
-Do sprawdzenia opublikowanego materiału wystarczy Python 3.10 lub nowszy. Z katalogu tej publikacji wykonaj poniższe polecenie. Katalog wynikowy musi być nowy. Skrypt sprawdza integralność pakietu, uruchamia niezależny replay, odtwarza świadek dawnych zgód i porównuje jego wynik z opublikowaną analizą. Nie zmienia danych pomiarowych.
+Do sprawdzenia opublikowanego materiału wystarczy Python 3.10 lub nowszy. Z katalogu tej publikacji wykonaj poniższe polecenie. Katalog wynikowy musi być nowy. Skrypt sprawdza integralność pakietu, uruchamia niezależny replay, odtwarza świadek dawnych zgód i porównuje jego wynik z opublikowaną analizą. Następnie sprawdza wersje dowodu i kodu rozszerzenia 100 kB, odtwarza jego odpowiedzi, weryfikuje liczniki i przelicza agregaty czasu wraz z kosztem przygotowania. Nie zmienia danych pomiarowych ani nie powtarza prób czasowych.
 
 ```bash
 python3 verify_publication.py --out ../weryfikacja_amplifikacji
@@ -175,6 +230,16 @@ Do nowego wykonania ustalonego eksperymentu potrzebny jest Linux oraz g++ obsłu
 python3 poc/run_poc.py --out ../nowy_pomiar_amplifikacji
 ```
 
+Rozszerzenie z równymi wejściami po 100 000 bajtów ma osobny, stały przebieg w tym samym katalogu badania. Korzysta z oryginalnych danych w `poc/results`, kompiluje cztery implementacje i zapisuje nowe pomiary. Po jego wykonaniu poniższe polecenia sprawdzą odpowiedzi niezależnym walidatorem i odtworzą agregaty bez dodatkowych bibliotek. Raport walidatora musi znajdować się poza katalogami wejściowymi. [E10–E14]
+
+```bash
+python3 optymalizacja/run_byte_benchmark.py --out ../nowy_pomiar_100kB
+python3 optymalizacja/validate_bytes.py --source poc/results --results ../nowy_pomiar_100kB/results --report ../walidacja_100kB.json
+python3 optymalizacja/analyze_bytes.py --results ../nowy_pomiar_100kB/results --out ../analiza_100kB --no-figures
+```
+
+Do odtworzenia również dwóch nowych wykresów należy zainstalować wersję Matplotlib podaną w `optymalizacja/requirements.txt` i pominąć opcję `--no-figures`. Dowód jest weryfikowany niezależnie od biblioteki wizualizacji. [E10, E12–E13]
+
 Program ma stałe wielkości `N`, `K`, `Q` i liczbę prób. Ustawia limit przestrzeni adresowej 256 MiB oraz kontrolę czasu na granicach skończonych prób. Nie zawiera sieciowego generatora ruchu. Opis tych ograniczeń, układu binarnych wejść i każdego licznika znajduje się w instrukcji silnika. [E3]
 
 Figury odtwarza osobny skrypt. Wymaga biblioteki podanej w `grafy/requirements.txt`; dokładne filtry, wartości obserwacji i SHA-256 źródłowych CSV zapisano w `grafy/dane_wykresow.json`. Poniższe polecenie zapisze świeże figury w nowym katalogu wskazanym parametrem.
@@ -183,7 +248,7 @@ Figury odtwarza osobny skrypt. Wymaga biblioteki podanej w `grafy/requirements.t
 python3 grafy/figures.py --out ../odtworzone_grafy
 ```
 
-## 16. Znaczenie wyniku w świetle literatury
+## 17. Znaczenie wyniku w świetle literatury
 
 Propagacja zmian w indeksach autoryzacji ma odpowiedniki w opublikowanych systemach. Autorzy Zanzibaru opisują w sekcji 3.2.4, że pojedyncza zmiana relacji może powodować dziesiątki tysięcy zdarzeń indeksu Leopard. Opisują też organizację przetwarzania ograniczającą wpływ na zapytania. To literatura potwierdzająca znaczenie problemu projektowego; nasz PoC nie bada implementacji Zanzibaru i nie dowodzi jego podatności. [L1]
 
@@ -210,6 +275,16 @@ Wkładem tego pakietu jest zamknięty łańcuch od semantyki jednego faktu do rz
 [E8] [Dane wszystkich figur i ich filtry](grafy/dane_wykresow.json), [kod odtworzenia figur](grafy/figures.py), [zależności](grafy/requirements.txt) oraz wersje wektorowe: [mechanizm](grafy/01_mechanizm.svg), [liczniki](grafy/02_liczniki.svg), [czas aktualizacji](grafy/03_czas_aktualizacji.svg), [cały horyzont](grafy/04_horyzont.svg).
 
 [E9] [Środowisko pierwotnego pomiaru](poc/environment.json), [potwierdzenie zakończenia wykonania](poc/execution_receipt.json), [status silnika](poc/results/status.json) i [oryginalny pełny raport](poc/Raport_POC_amplifikacji_2026-12-10.md).
+
+[E10] [Protokół i dowód dla równych wejść po 100 kB](optymalizacja/PROTOKOL_I_DOWOD.md), [zapis utrwalenia dowodu](optymalizacja/proof_receipt.json), [kod nowej implementacji](optymalizacja/byte_benchmark.cpp) i [instrukcja silnika](optymalizacja/ENGINE.md).
+
+[E11] [Nowe surowe pomiary](optymalizacja/results/measurements.csv), [liczniki](optymalizacja/results/counters.csv), [audyt](optymalizacja/results/audit.csv), [konstrukcja reprezentacji](optymalizacja/results/construction.csv), [przygotowanie danych](optymalizacja/results/data_preparation.csv), [kalibracja](optymalizacja/results/clock_calibration.csv) oraz [manifest wejść i ich hashy](optymalizacja/trace_manifest.json).
+
+[E12] [Niezależny walidator nowych danych](optymalizacja/validate_bytes.py) i [zakończony raport PASS](optymalizacja/independent_validation.json).
+
+[E13] [Agregaty, pełne obserwacje i rachunek przygotowania](optymalizacja/analiza/summary.json), [kod analizy](optymalizacja/analyze_bytes.py), [zestawienie CSV](optymalizacja/analiza/horizon_summary.csv), [wektorowy wykres CPU](optymalizacja/analiza/01_cpu_100kb.svg) oraz [wykres czasu ściennego](optymalizacja/analiza/02_wall_100kb.png).
+
+[E14] [Zapis wersji przed uruchomieniem](optymalizacja/pre_run_receipt.json), [środowisko](optymalizacja/environment.json), [zapis zakończonego wykonania](optymalizacja/execution_receipt.json) i [skrypt odtworzenia całej nowej próby](optymalizacja/run_byte_benchmark.py).
 
 [L1] Ruoming Pang i współautorzy, „Zanzibar: Google’s Consistent, Global Authorization System”, USENIX ATC 2019, sekcja 3.2.4. [Publikacja źródłowa](https://www.usenix.org/system/files/atc19-pang.pdf). Sprawdzono 10.12.2026.
 

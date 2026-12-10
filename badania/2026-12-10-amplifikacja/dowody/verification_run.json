@@ -1,7 +1,7 @@
 {
-  "schema": "publication-verification-v1",
+  "schema": "publication-verification-v2",
   "status": "PASS",
-  "started_at_utc": "2026-12-10T08:46:50.809130+00:00",
+  "started_at_utc": "2026-12-10T09:25:06.024459+00:00",
   "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
   "checks": {
     "source_integrity": {
@@ -11,7 +11,7 @@
     },
     "local_links": {
       "status": "PASS",
-      "local_links_checked": 48
+      "local_links_checked": 77
     },
     "independent_replay": {
       "status": "PASS",
@@ -66,11 +66,49 @@
         "actual_method_false_allow": 0,
         "actual_method_false_deny": 0
       }
+    },
+    "equal_byte_provenance": {
+      "status": "PASS",
+      "pre_run_files_checked": 22,
+      "input_budget_bytes": 100000,
+      "receipt_order": "proof <= pre-run < completion",
+      "timestamp_limit": "Recorded local timestamps, not an external timestamp authority."
+    },
+    "equal_byte_replay": {
+      "status": "PASS",
+      "totals": {
+        "independent_full_reference_decisions_computed": 1179648,
+        "actual_exported_answer_pairs_compared": 899964,
+        "actual_exported_boolean_decisions_compared": 899964,
+        "actual_exported_digests_compared": 899964,
+        "answer_files": 108,
+        "trace_files": 27,
+        "trace_bytes_checked": 2700000,
+        "trace_records_checked": 337500,
+        "datasets": 9,
+        "warmup_rows": 324,
+        "measured_rows": 1836,
+        "measurements_rows": 2160,
+        "counters_rows": 2160,
+        "reported_timed_query_checked": 17999280,
+        "reported_counted_query_checked": 17999280,
+        "reported_timed_full_state_checked": 141557760,
+        "reported_counted_full_state_checked": 141557760,
+        "audit_rows": 2160,
+        "construction_rows": 36,
+        "data_preparation_rows": 9,
+        "clock_calibration_rows": 512
+      }
+    },
+    "equal_byte_aggregates": {
+      "status": "PASS",
+      "timing_groups": 36,
+      "figure_rendering": "not repeated; exact underlying observations verified"
     }
   },
   "limitations": [
     "Revalidates existing data; does not repeat timed C++ trials.",
     "Does not establish availability loss, DoS or DDoS."
   ],
-  "finished_at_utc": "2026-12-10T08:46:59.621914+00:00"
+  "finished_at_utc": "2026-12-10T09:25:17.154268+00:00"
 }
