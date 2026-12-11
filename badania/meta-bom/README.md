@@ -29,6 +29,10 @@ Badania zaczynają się od pytania, co można ustalić ze śladu obserwacji. Ko�
 
 **Pakiet uzupełniający M7.** [Artykuł o generacji mandatu i atomowości](../../artykuły/m7-od-luster-do-ksiegi/) · [ZIP z kodem, pokwitowaniami i logami](walidacje/20261203-m7/pakiety/META_BOM_RESEARCH_20261203_M7-ANCHOR.zip) · [SHA-256 i odtworzenie](walidacje/20261203-m7/ODTWORZENIE-PAKIETU.json).
 
+## Badanie DO-T na danych pomiarowych
+
+W DO-T obserwator sprawdza własne odniesienie, wskazuje podejrzany czujnik PS1 lub PS2 i osobno ocenia przeciek. W ślepym przydziale UCI uzyskał 0/140 fałszywych alarmów ciśnienia. Transfer między topologiami niezależnej sieci wodnej dał 6/16. Publikacja obejmuje cykle 9–16, trzy fizyczne źródła danych, kod, klucze i odtworzenie od surowych pomiarów. [Repozytorium i instrukcja reprodukcji](https://github.com/DonkeyJJLove/do-t-semantic-cyclometer)
+
 ## Jak powstaje twierdzenie
 
 W pierwszym kroku zapisujemy pytanie, wersję systemu, jednostkę próby oraz to, co mogłoby obalić hipotezę. W drugim ustalamy, jakie stany reprezentują identyczny ślad. Jeżeli różnią się skutkiem dopuszczalnym dla właściciela, potrzebny jest rozróżniający pomiar albo wstrzymanie wykonania. Trzeci krok umieszcza pomiar przy konkretnym zasobie. Ostatni krok polega na sprawdzeniu tego, co po operacji można odczytać z innego połączenia, dziennika, urządzenia lub zapisu czasowego. Niezależność czytnika od wykonawcy i niezależność źródła prawdy to dwa osobne założenia.
