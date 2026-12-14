@@ -14,6 +14,12 @@ Ten katalog jest wspólnym źródłem metody dla repozytoriów zajmujących się
 
 Studia przypadków obejmują skończony model i laboratorium AI Observability Cyclometer, HDFS, BGL, Hadoop, prefiksy SSH, warianty C16/C16B/C16C, dodatkowe okna obserwacji oraz transfer do Texas i Żyliny. Pomyślne wyniki i porażki mają ten sam wymóg pochodzenia. Projekt dwunastu ramion pojedynku operacyjnego pozostaje oznaczony jako **DESIGN_NOT_EXECUTED**, a profil 128 partycji jako przykład konstrukcyjny.
 
+## Etapy wykonawcze
+
+[**14 grudnia 2026 — DO-T Arena: od metastruktury logów do sprawdzalnej obrony**](etapy/2026-12-14-defense-arena/README.md) opisuje nowe, działające środowisko dokumentowe na MOON. Sześć ramion po 22 zadania pozwala porównać obserwację z egzekwowaniem kontraktu; wariant indeksowany i prewencyjny uzyskały ten sam materialny wynik ochrony. Zakłócenia pochodzą z zamkniętego emulatora, a eksperyment ARTEX ma status **NOT_EXECUTED**. Osobny replay daje negatywny wynik kosztowy trwałej pamięci. W rzeczywistym ślepym pilocie Bielik wykrył 2 z 8 widocznych sprzeczności w 24 oknach, więc ten etap nie ustanawia skuteczności samodzielnej obrony przez model. Artykuł wiąże liczby z przypiętymi źródłami Areny i zawiera [zwięzły artefakt danych](etapy/2026-12-14-defense-arena/data/summary.json).
+
+[**Następny protokół: koszt metastruktury i adaptacji**](etapy/2026-12-14-defense-arena/NEXT_PROTOCOL.md) definiuje przyszłą falsyfikację i pozostaje **NOT_EXECUTED**. Ten etap nie przepisuje dwudziestu rozdziałów książki, nie zmienia historycznego katalogu dowodów ani nie obniża progów metody. Aktualizacja dotyczy lokalnej publikacji writeups; globalne projekcje architektury LION nie są przez nią aktualizowane.
+
 ## Zwięzłe kontrakty i formularze
 
 [**METODOLOGIA.md — kontrakt metody**](METODOLOGIA.md) prowadzi od pytań operacyjnych i par nierozróżnialnych przebiegów, przez instrumentację, relacje wykonania i schematy z deltami, do aktywnego wyboru obserwacji oraz kontrolowanego rozwoju pamięci. Zawiera opis M0–M6, przykład procesu wsadowego i bibliografię pierwotnych źródeł. Rozwinięcie tych zasad stanowi książka.

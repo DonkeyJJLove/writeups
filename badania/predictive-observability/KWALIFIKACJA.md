@@ -4,6 +4,8 @@
 
 Dokument określa sposób sprawdzania metody opisanej w `METODOLOGIA.md` i przygotowanej do zastosowania w `WARSZTAT.md`. Nie zawiera nowych pomiarów ani potwierdzenia bieżącego stanu implementacji. Wynik kwalifikacji dotyczy wskazanej wersji rozwiązania, domeny, instrumentacji i kontraktu zadań. Publikacja dokumentu nie nadaje uprawnień wykonawczych ani nie zastępuje warunków wydania poszczególnych produktów.
 
+Nowy [etap wykonawczy DO-T Arena z 14 grudnia 2026 r.](etapy/2026-12-14-defense-arena/README.md) zachowuje wyniki skończonych prób oraz ich ograniczenia, a [kolejny protokół falsyfikacji kosztu i adaptacji](etapy/2026-12-14-defense-arena/NEXT_PROTOCOL.md) ma status `NOT_EXECUTED`. Jest to odsyłacz do zastosowania metody, bez zmiany poniższych wymagań, progów i statusu kwalifikacji wyników historycznych.
+
 ## 1. Przedmiot kwalifikacji i kontrakt domeny
 
 Przed rozpoczęciem doświadczenia należy zarejestrować klasę procesów, obiekty i relacje, dostępne źródła, granice zaufania oraz pytania, które obserwator ma rozstrzygać. Każde pytanie otrzymuje termin, wymaganą jakość, koszt błędu i regułę postępowania przy braku danych. Rozróżnienie stanów, odtworzenie zakresu wpływu, dobór kolejnego pomiaru, przewidywanie potrzebnej obserwacji i wyznaczenie zakresu ponownego przeliczenia są odrębnymi zadaniami. Ocena całego układu obejmuje też ukończenie poprawnych procesów i skutki zastosowanej odpowiedzi.

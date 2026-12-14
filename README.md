@@ -1,5 +1,7 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
+**14 grudnia 2026 — [DO-T Arena: od metastruktury logów do sprawdzalnej obrony](./badania/predictive-observability/etapy/2026-12-14-defense-arena/README.md).** Działające laboratorium na MOON, rzeczywiste procesy i metawarstwy M0–M6. Zakłócenia generuje zamknięty emulator; eksperyment ARTEX ma status **NOT_EXECUTED**. Nowy etap opisuje kontrolę materialnego skutku, remis z mocnym wariantem indeksowanym i negatywny wynik kosztowy trwałej pamięci. Ślepy pilot Bielika wykrył 2 z 8 widocznych sprzeczności; nie wykazano sukcesu modelu w tym zadaniu. [Następny protokół falsyfikacji](./badania/predictive-observability/etapy/2026-12-14-defense-arena/NEXT_PROTOCOL.md) ma status **NOT_EXECUTED**. Dotychczasowa książka i jej wyniki pozostają odrębnymi materiałami.
+
 **14 grudnia 2026 — [Obserwowalność predykcyjna: książka metodologiczna](./badania/predictive-observability/ksiazka/README.md).** Dwadzieścia rozdziałów o budowie, pomiarze i kwalifikacji metastruktur obronnych dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Studia przypadków z przypiętych źródeł, kontrprzykłady, ćwiczenia z rozwiązaniami, słownik i katalog dowodów. [Czytaj całość w jednym pliku](./badania/predictive-observability/KSIAZKA.md).
 
 **10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](./badania/2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.
