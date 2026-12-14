@@ -1,6 +1,6 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
-**14 grudnia 2026 — [Inżynieria predykcyjnej obserwowalności: wspólna metodologia](./badania/predictive-observability/).** Metoda projektowania śladu informacyjnego, metastruktury i badań przewagi operacyjnej dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Pakiet zawiera pełną metodologię, warsztat i protokół kwalifikacji.
+**14 grudnia 2026 — [Obserwowalność predykcyjna: książka metodologiczna](./badania/predictive-observability/ksiazka/README.md).** Dwadzieścia rozdziałów o budowie, pomiarze i kwalifikacji metastruktur obronnych dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Studia przypadków z przypiętych źródeł, kontrprzykłady, ćwiczenia z rozwiązaniami, słownik i katalog dowodów. [Czytaj całość w jednym pliku](./badania/predictive-observability/KSIAZKA.md).
 
 **10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](./badania/2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.
 
@@ -109,9 +109,11 @@ Osobną ścieżkę tworzą [eksperyment kontekstowy AISEC / ASCII_MC_9D](./AISec
 
 Scaffolding semantyczny i formalne zabezpieczenia pełnią tu różne funkcje: pierwszy wpływa na generowanie propozycji, drugie rozstrzygają dopuszczalność skutku. Repozytorium dokumentuje obie warstwy, lecz nie utożsamia skuteczniejszego kontekstu z kompletnym systemem egzekwowania polityki.
 
-### Predykcyjna obserwowalność: wspólna metodologia
+### Obserwowalność predykcyjna: książka i wspólna metoda
 
-[Pakiet metodologiczny](./badania/predictive-observability/README.md) określa wspólny sposób analizy i rozwoju projektów AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n, służącego do modelowania metaprzestrzeni. Punktem wyjścia są rozstrzygnięcia operacyjne i brakujące fakty; kolejne etapy obejmują instrumentację, jawne zależności wykonawcze, wspólne wzorce z różnicami wystąpień, dobór obserwacji i ocenę całkowitego kosztu. [Metodologia](./badania/predictive-observability/METODOLOGIA.md), [warsztat](./badania/predictive-observability/WARSZTAT.md) oraz [protokół kwalifikacji](./badania/predictive-observability/KWALIFIKACJA.md) tworzą jedno źródło zasad badawczych. Stan implementacji i wyniki pozostają przypisane do konkretnych wersji oraz materiałów dowodowych poszczególnych repozytoriów. Publikacja metody nie nadaje jej uprawnień wykonawczych ani nie poświadcza przewagi systemu.
+[Książka w 20 rozdziałach](./badania/predictive-observability/ksiazka/README.md) rozwija wspólny sposób analizy i budowy projektów AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n, służącego do modelowania metaprzestrzeni. Prowadzi od pytania operacyjnego, rozróżnialności i instrumentacji przez reprezentację, pomijanie, adaptację i koszt do dwunastu ramion pojedynku, statystyki, rewalidacji oraz pełnego warsztatu. Cztery rozbudowane rozdziały analizują publiczne wyniki i ich granice. [Katalog dowodów](./badania/predictive-observability/evidence/README.md) wiąże przypadki z konkretnymi rewizjami i rozróżnia raport, przeliczenie danych, odtworzony test oraz projekt przyszłego eksperymentu.
+
+[Metodologia](./badania/predictive-observability/METODOLOGIA.md), [dziewięć kart warsztatu](./badania/predictive-observability/WARSZTAT.md) oraz [kontrakt kwalifikacji](./badania/predictive-observability/KWALIFIKACJA.md) pozostają zwięzłym źródłem zasad. Stan implementacji i wyniki są przypisane do swoich materiałów dowodowych. Książka zachowuje odrębność zachowania decyzji, jakości względem etykiet, oszczędności i przewagi całego układu.
 
 ### Teoria luster i cyklometr
 

@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "book_id": "predictive-observability",
+  "title": "Obserwowalność predykcyjna. Budowa, pomiar i kwalifikacja metastruktur obronnych",
+  "edition": "1.0",
+  "edition_date": "2026-12-14",
+  "method_contract_version": "1.0",
+  "scope": "Publication consistency only; no scientific or operational qualification",
+  "chapter_count": 20,
+  "evidence_entry_count": 23,
+  "chapter_word_count_whitespace": 43123,
+  "continuous_word_count_whitespace": 47081,
+  "canonical_reading_sources": [
+    "ksiazka/README.md",
+    "ksiazka/01-pytanie-operacyjne-i-granica-obserwowalnosci.md",
+    "ksiazka/02-obiekty-relacje-zdarzenia-i-pochodzenie.md",
+    "ksiazka/03-nierozroznialne-przebiegi-i-falsyfikacja.md",
+    "ksiazka/04-niezmienniki-relacji-i-cyklometr.md",
+    "ksiazka/05-instrumentacja-czas-i-przyczynowosc.md",
+    "ksiazka/06-modelowanie-metaprzestrzeni-w-0n.md",
+    "ksiazka/07-bezpieczne-pomijanie.md",
+    "ksiazka/08-adaptacyjny-obserwator.md",
+    "ksiazka/09-metamapowanie-i-kontrfakty.md",
+    "ksiazka/10-ekonomia-obserwacji.md",
+    "ksiazka/11-dryf-i-rewalidacja.md",
+    "ksiazka/12-projektowanie-eksperymentow.md",
+    "ksiazka/13-ai-observability-cyclometer.md",
+    "ksiazka/14-obserwatorium-logow.md",
+    "ksiazka/15-cyklometr-sensorowy.md",
+    "ksiazka/16-porownanie-i-granice-dowodow.md",
+    "ksiazka/17-kwalifikacja-i-pojedynek-operacyjny.md",
+    "ksiazka/18-statystyka-i-granice-pewnosci.md",
+    "ksiazka/19-eksploatacja-i-rewalidacja.md",
+    "ksiazka/20-pelny-warsztat-projektowy.md",
+    "ksiazka/SLOWNIK.md",
+    "evidence/README.md"
+  ],
+  "files": [
+    {
+      "path": "KWALIFIKACJA.md",
+      "sha256": "1808cbd67192f4de68b637f1440e4c47c0b585e13d00cf5c5336c1c22a825b9d",
+      "bytes": 16932
+    },
+    {
+      "path": "METODOLOGIA.md",
+      "sha256": "dd6afacc86c9203bc60922a348b33a7e639d0e095fcf8d8fad2de7171daa7522",
+      "bytes": 28049
+    },
+    {
+      "path": "README.md",
+      "sha256": "e010c69e3ac46f3ad47565b8609d17c95ade045c5ff6d5d4e09919f51467dced",
+      "bytes": 7279
+    },
+    {
+      "path": "WARSZTAT.md",
+      "sha256": "7a4e55099327cf1456508f15012a37cac667c9521d9567299a8c07e84ea30045",
+      "bytes": 17929
+    },
+    {
+      "path": "evidence/0n-temporal/receipt.json",
+      "sha256": "a9ad4787a4ae6d1761c1d5dd89a7278a5f1d754a1f13c0bc3ca7978812e8efbd",
+      "bytes": 3877
+    },
+    {
+      "path": "evidence/0n-temporal/source-manifest.json",
+      "sha256": "848c86f06d414ba08c95967855dddd1a1a8aea548fd417bd0d91d5bc745c3977",
+      "bytes": 1174
+    },
+    {
+      "path": "evidence/0n-temporal/stderr.txt",
+      "sha256": "5d7b0641585ca83f96a28a3c79e8321a218092353af4c91e0353099c6d73c618",
+      "bytes": 4243
+    },
+    {
+      "path": "evidence/0n-temporal/stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "evidence/README.md",
+      "sha256": "a6ca75dbc366f745c2a0705c69211552bea323565e3b9171d569364145dfc9e6",
+      "bytes": 9329
+    },
+    {
+      "path": "evidence/aoc-historical-ci.json",
+      "sha256": "c65b5504aa2c750df32db9dc1f5b0174d9f749baaf008bfd10be1ac75674b11d",
+      "bytes": 21706
+    },
+    {
+      "path": "evidence/catalog.json",
+      "sha256": "f9368b22253b3f585558dceb32a41b66a710208fd75d1c07d12a849dd916ac78",
+      "bytes": 33275
+    },
+    {
+      "path": "evidence/verification.json",
+      "sha256": "c0e40b35da3d4ffe27bdc66bfc2ff26f4580342f4f47a58da6488f603acb1d6f",
+      "bytes": 27449
+    },
+    {
+      "path": "ksiazka/01-pytanie-operacyjne-i-granica-obserwowalnosci.md",
+      "sha256": "1b0558b20398cce113bf47e984be79128e6c127ca6b61a8bf476da59a442eb65",
+      "bytes": 17150
+    },
+    {
+      "path": "ksiazka/02-obiekty-relacje-zdarzenia-i-pochodzenie.md",
+      "sha256": "a5a776def62213e21233982ef239bc312e107945f41ba3a595f4a9f6c50cf2a7",
+      "bytes": 17543
+    },
+    {
+      "path": "ksiazka/03-nierozroznialne-przebiegi-i-falsyfikacja.md",
+      "sha256": "296b3eaacef0304b745c5d2e34f83c2c12d54439846859f8af18af553f584d5a",
+      "bytes": 16776
+    },
+    {
+      "path": "ksiazka/04-niezmienniki-relacji-i-cyklometr.md",
+      "sha256": "e5e9732fd239596e085ce7de0d6d6f12b19bd3c7d45387116d961bfbeeefea3f",
+      "bytes": 17534
+    },
+    {
+      "path": "ksiazka/05-instrumentacja-czas-i-przyczynowosc.md",
+      "sha256": "8535fcb797c1b525ac8a40e2d9d72781af23cccc3a6df6fd791ad59d5ea27731",
+      "bytes": 16610
+    },
+    {
+      "path": "ksiazka/06-modelowanie-metaprzestrzeni-w-0n.md",
+      "sha256": "5911a6a3673543910256ca3ec25680ff518243393c7134a1212946f21ed9c6c1",
+      "bytes": 17311
+    },
+    {
+      "path": "ksiazka/07-bezpieczne-pomijanie.md",
+      "sha256": "a22b9f427bc7dc4d48587610fa4ca2b7f92be52d7b334a6012d81a9b5cb74a7f",
+      "bytes": 17878
+    },
+    {
+      "path": "ksiazka/08-adaptacyjny-obserwator.md",
+      "sha256": "c4a2078744747e103fc9af53fcbc871d9eee01be501614e7cddd19ad8633eea6",
+      "bytes": 19186
+    },
+    {
+      "path": "ksiazka/09-metamapowanie-i-kontrfakty.md",
+      "sha256": "7da2feeedbac24f2321f85dd841b8c3c744dca8b17273ebc5d5df08b3f2ee98f",
+      "bytes": 17932
+    },
+    {
+      "path": "ksiazka/10-ekonomia-obserwacji.md",
+      "sha256": "c9f23a219890b2a92f1b5261da39c37c426612f1f4430ef350fb255178eddb29",
+      "bytes": 18503
+    },
+    {
+      "path": "ksiazka/11-dryf-i-rewalidacja.md",
+      "sha256": "d6642eea45923bf446785af60b081a4a9b5e3322e458366e21570e753a8d9481",
+      "bytes": 17850
+    },
+    {
+      "path": "ksiazka/12-projektowanie-eksperymentow.md",
+      "sha256": "e6d37718669aba1178d7a64d2cf1ddafd888034bd3c021c445b6196fa15352ab",
+      "bytes": 18357
+    },
+    {
+      "path": "ksiazka/13-ai-observability-cyclometer.md",
+      "sha256": "3a66ad37fda98b2dcf4dc4dd36001b4ba1aa848f5dd28c1790ce021fae79a125",
+      "bytes": 24260
+    },
+    {
+      "path": "ksiazka/14-obserwatorium-logow.md",
+      "sha256": "360c7dde15544071f4eedc90ff3a57d390ee5b34bb2487500df87a9f4a690958",
+      "bytes": 23455
+    },
+    {
+      "path": "ksiazka/15-cyklometr-sensorowy.md",
+      "sha256": "a5cac0f119b4b7e57e416d628cd99d5c6e5137ae745f68e54e65ef9e56460d9b",
+      "bytes": 23822
+    },
+    {
+      "path": "ksiazka/16-porownanie-i-granice-dowodow.md",
+      "sha256": "1bccf7318e0d14bacd52366a9db3d2473392ca7a9303034f818762d9c2effcd3",
+      "bytes": 25932
+    },
+    {
+      "path": "ksiazka/17-kwalifikacja-i-pojedynek-operacyjny.md",
+      "sha256": "88679f4516a547f3c105e9f94e0fcbd3cc9e62c122048323cc0d41703d02fa49",
+      "bytes": 16096
+    },
+    {
+      "path": "ksiazka/18-statystyka-i-granice-pewnosci.md",
+      "sha256": "e172077da5b28717b5cc8b8c15c1883838f356de97e1c704986d13aba85eeacb",
+      "bytes": 16958
+    },
+    {
+      "path": "ksiazka/19-eksploatacja-i-rewalidacja.md",
+      "sha256": "7c37528c25fd04185f172f06b047db4cfcbe1ba2a089ec928fce78c904c3075d",
+      "bytes": 17844
+    },
+    {
+      "path": "ksiazka/20-pelny-warsztat-projektowy.md",
+      "sha256": "0d26a2d49b1814772db40ddbd018a1ecc307dfb76badecca5f1423e43ec6ea4d",
+      "bytes": 21490
+    },
+    {
+      "path": "ksiazka/README.md",
+      "sha256": "ed9aa1da6cf00ca254bff829ed49b62fe510dd194a10dacfe087b83a1f45b39b",
+      "bytes": 10877
+    },
+    {
+      "path": "ksiazka/SLOWNIK.md",
+      "sha256": "3f2e8d651ab25941bfd812282678a2cbf17edd0c56b39091fe0de04988a1864f",
+      "bytes": 12157
+    },
+    {
+      "path": "tools/build_book.py",
+      "sha256": "9734b17b8b7e511392e284a69a3b0b836b1203431d180debd1bf37e8267934fb",
+      "bytes": 8513
+    },
+    {
+      "path": "tools/verify_public_evidence.py",
+      "sha256": "5d47d2edd1c7eadac3809d5ab1d0f79945966f9d440e8f2dc0cabf64211811d1",
+      "bytes": 28641
+    }
+  ],
+  "continuous_book": {
+    "path": "KSIAZKA.md",
+    "sha256": "fcfa6f83b016265d49c0309db002e1dc5eb252b2e4b2c0690928f8a61ba62234",
+    "bytes": 432278
+  }
+}

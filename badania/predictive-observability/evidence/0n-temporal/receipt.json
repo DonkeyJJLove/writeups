@@ -1,0 +1,116 @@
+{
+  "case_id": "E-0N-01",
+  "status": "PASS",
+  "source": {
+    "repo": "DonkeyJJLove/0n",
+    "source_commit": "09e12648928c26bdfd46d57862b8f630b7c89d5d",
+    "source_tree": "125eeb9bc9f43f6a789186cc86f5e892976d5f79",
+    "files": [
+      {
+        "path": "specs/timing.schema.json",
+        "git_blob_sha": "155890b8797c720b23eca7e235d3562561c1cc28",
+        "size": 2914
+      },
+      {
+        "path": "src/lion_studio/__init__.py",
+        "git_blob_sha": "dfb3e178047f8cefee44ac6d44595eb43d0c46b9",
+        "size": 78
+      },
+      {
+        "path": "src/lion_studio/importers.py",
+        "git_blob_sha": "73b6d26d2ca2602ea6f6de7b2113f9b8437b6e9e",
+        "size": 42639
+      },
+      {
+        "path": "src/lion_studio/model.py",
+        "git_blob_sha": "4db2cf87c13b79e1d74c84d53ab5faa6b3e829d7",
+        "size": 43868
+      },
+      {
+        "path": "src/lion_studio/temporal.py",
+        "git_blob_sha": "14c8e58faa4e291923bd6a5d00606fa5823b77a5",
+        "size": 18697
+      },
+      {
+        "path": "src/lion_studio/topology.py",
+        "git_blob_sha": "4d7ca0cb5638c53c310c5ecd150bd220d173e75a",
+        "size": 11844
+      },
+      {
+        "path": "tests/test_studio_temporal.py",
+        "git_blob_sha": "d607a0bd95f1da6b39c12d422c9ef64a202a9866",
+        "size": 16874
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "specs/timing.schema.json",
+      "git_blob_sha": "155890b8797c720b23eca7e235d3562561c1cc28",
+      "size": 2914,
+      "sha256": "d50227591396e2c603c6b20bcac4357c4feb130d760174e500d30690d6d482c8"
+    },
+    {
+      "path": "src/lion_studio/__init__.py",
+      "git_blob_sha": "dfb3e178047f8cefee44ac6d44595eb43d0c46b9",
+      "size": 78,
+      "sha256": "0dd8265a7ed6b92c1d51db213b176d1f6fdf61c0ac916a4e00a9f62c46246df9"
+    },
+    {
+      "path": "src/lion_studio/importers.py",
+      "git_blob_sha": "73b6d26d2ca2602ea6f6de7b2113f9b8437b6e9e",
+      "size": 42639,
+      "sha256": "0ecd05abfc5e651a467545d9022dd74e9cc1c2953557d51ebb64f494621be532"
+    },
+    {
+      "path": "src/lion_studio/model.py",
+      "git_blob_sha": "4db2cf87c13b79e1d74c84d53ab5faa6b3e829d7",
+      "size": 43868,
+      "sha256": "c995612493a0b6b96d82191d91ee1bd5c7c53505eab0836322deb0d4f35b377e"
+    },
+    {
+      "path": "src/lion_studio/temporal.py",
+      "git_blob_sha": "14c8e58faa4e291923bd6a5d00606fa5823b77a5",
+      "size": 18697,
+      "sha256": "858a4cfcb7d06715709b456a740b7d7d7eff36e880335b647f804c78a5dc41b9"
+    },
+    {
+      "path": "src/lion_studio/topology.py",
+      "git_blob_sha": "4d7ca0cb5638c53c310c5ecd150bd220d173e75a",
+      "size": 11844,
+      "sha256": "f085ba5ca5859f4a940183a93de9e9bc076d27f3970b7c117d20b7e5f9cb2e47"
+    },
+    {
+      "path": "tests/test_studio_temporal.py",
+      "git_blob_sha": "d607a0bd95f1da6b39c12d422c9ef64a202a9866",
+      "size": 16874,
+      "sha256": "6f194d327db82c7079c24bb02ac35e755fad2ef3287f4daa2cd19c0d520f72c7"
+    }
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_studio_temporal.py",
+    "-v"
+  ],
+  "cwd": "isolated exact-source subset",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "PYTHONPATH": "src",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "started_at_utc": "2026-12-14T09:11:10.661625+00:00",
+  "finished_at_utc": "2026-12-14T09:11:11.121854+00:00",
+  "exit_code": 0,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "5d7b0641585ca83f96a28a3c79e8321a218092353af4c91e0353099c6d73c618",
+  "source_files_unchanged": true,
+  "scope": "Pure existing temporal model unit tests; no project tasks, services, brokers, models, physical clocks or deployment executed."
+}

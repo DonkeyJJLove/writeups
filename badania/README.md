@@ -6,9 +6,9 @@
 
 `badania/` jest głównym archiwum **living research** repozytorium. Zawiera raporty PDF, wyniki eksperymentów, pakiety reprodukcyjne, kod oraz wyspecjalizowane poddrzewa. Ten README jest **indeksem nawigacyjnym**: krótkie opisy wynikają z tytułów i roli plików w repo; status dowodowy znajduje się w samych badaniach.
 
-## Predykcyjna obserwowalność — metodologia wspólna
+## Obserwowalność predykcyjna — książka metodologiczna
 
-[Inżynieria predykcyjnej obserwowalności](./predictive-observability/README.md) jest wspólną podstawą metodologiczną projektów AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Pakiet prowadzi od zdefiniowania rozstrzygnięcia i zaprojektowania potrzebnych obserwacji do budowy metastruktury, oceny kosztu oraz porównania skuteczności całego układu. [Pełna metodologia](./predictive-observability/METODOLOGIA.md) określa proces analizy; [warsztat](./predictive-observability/WARSZTAT.md) dostarcza szablonów i konkretnego profilu; [kwalifikacja](./predictive-observability/KWALIFIKACJA.md) określa warunki pomiaru przewagi. Status pakietu jest metodologiczny: wyniki i gotowość poszczególnych implementacji wymagają osobnych, wersjonowanych dowodów.
+[Obserwowalność predykcyjna. Budowa, pomiar i kwalifikacja metastruktur obronnych](./predictive-observability/ksiazka/README.md) to książka w 20 rozdziałach, wspólna dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Obejmuje teorię rozróżnialności, instrumentację, modelowanie metaprzestrzeni, selekcję, adaptację, pełny rachunek kosztu, studia przypadków, statystykę i praktyczny warsztat. [Całość w jednym pliku](./predictive-observability/KSIAZKA.md), [słownik](./predictive-observability/ksiazka/SLOWNIK.md) oraz [katalog dowodów](./predictive-observability/evidence/README.md) ułatwiają pracę z materiałem. [Kontrakt metody](./predictive-observability/METODOLOGIA.md), [karty warsztatu](./predictive-observability/WARSZTAT.md) i [kwalifikacja](./predictive-observability/KWALIFIKACJA.md) pozostają zwięzłymi dokumentami normatywnymi. Wyniki i gotowość implementacji zachowują własne, wersjonowane zakresy dowodowe.
 
 ## Meta-BOM i geometria luster
 
