@@ -1,14 +1,22 @@
-# Predykcyjna obserwowalność — wspólna metodyka
+# Obserwowalność predykcyjna — książka i wspólna metodyka
 
 **Jak konstruować ślad informacyjny, dzięki któremu ograniczony obserwator wcześniej rozstrzyga właściwe pytania o proces.**
 
-Autor koncepcji i projektów: **Sebastian Wieremiejczyk / DonkeyJJLove**. Identyfikator metody: **predictive-observability**. Wersja: **1.0**, 14 grudnia 2026 r. Status: **specyfikacja do implementacji i kwalifikacji**.
+Autor koncepcji i projektów: **Sebastian Wieremiejczyk / DonkeyJJLove**. Identyfikator metody: **predictive-observability**. Kontrakt metody: **1.0**. Książka: **wydanie 1.0**, 14 grudnia 2026 r.
 
-Ten katalog jest wspólnym źródłem metody dla repozytoriów zajmujących się logami, pomiarami, relacjami i modelowaniem metaprzestrzeni. Definiuje sposób projektowania obserwacji, metastruktury i badań porównawczych. Kod, dane, wyniki i dopuszczenia konkretnych implementacji pozostają w repozytoriach, w których rzeczywiście je uzyskano.
+Ten katalog jest wspólnym źródłem metody dla repozytoriów zajmujących się logami, pomiarami, relacjami i modelowaniem metaprzestrzeni. Zawiera pełną książkę prowadzącą od pytań operacyjnych i konstrukcji obserwatora do analizy potwierdzonych wyników, kwalifikacji oraz praktycznego projektu. Kod, dane i dopuszczenia konkretnych implementacji pozostają przy swoich źródłach; lokalny katalog dowodów przypina ich rewizje i zakresy.
 
-## Dokumenty
+## Książka
 
-[**METODOLOGIA.md — pełna metoda**](METODOLOGIA.md) prowadzi od pytań operacyjnych i par nierozróżnialnych przebiegów, przez instrumentację, relacje wykonania i schematy z deltami, do aktywnego wyboru obserwacji oraz kontrolowanego rozwoju pamięci. Zawiera opis M0–M6, przykład procesu wsadowego i bibliografię pierwotnych źródeł.
+[**Obserwowalność predykcyjna. Budowa, pomiar i kwalifikacja metastruktur obronnych — spis treści**](ksiazka/README.md) obejmuje **20 rozdziałów** w czterech częściach: problem i instrumentacja; selekcja, adaptacja i koszt; studia przypadków; kwalifikacja i praktyka. Każdy rozdział rozwija konkretny problem, przykłady, kontrprzykłady i ćwiczenia z rozwiązaniami.
+
+[**Cała książka w jednym pliku**](KSIAZKA.md) jest wersją do czytania ciągłego, składaną z tych samych rozdziałów. [Słownik operacyjny](ksiazka/SLOWNIK.md) porządkuje pojęcia. [Przewodnik po dowodach](evidence/README.md) opisuje 23 identyfikatory źródeł i przypadków, poziomy weryfikacji, odtwarzanie rachunku oraz nowe wykonanie 24 testów czystego modelu temporalnego 0n.
+
+Studia przypadków obejmują skończony model i laboratorium AI Observability Cyclometer, HDFS, BGL, Hadoop, prefiksy SSH, warianty C16/C16B/C16C, dodatkowe okna obserwacji oraz transfer do Texas i Żyliny. Pomyślne wyniki i porażki mają ten sam wymóg pochodzenia. Projekt dwunastu ramion pojedynku operacyjnego pozostaje oznaczony jako **DESIGN_NOT_EXECUTED**, a profil 128 partycji jako przykład konstrukcyjny.
+
+## Zwięzłe kontrakty i formularze
+
+[**METODOLOGIA.md — kontrakt metody**](METODOLOGIA.md) prowadzi od pytań operacyjnych i par nierozróżnialnych przebiegów, przez instrumentację, relacje wykonania i schematy z deltami, do aktywnego wyboru obserwacji oraz kontrolowanego rozwoju pamięci. Zawiera opis M0–M6, przykład procesu wsadowego i bibliografię pierwotnych źródeł. Rozwinięcie tych zasad stanowi książka.
 
 [**WARSZTAT.md — zastosowanie w konkretnym środowisku**](WARSZTAT.md) zawiera karty procesu, pytania, brakującego faktu, instrumentacji, metastruktury, pominięcia i kandydata. Wypełniony profil raportu ze 128 partycji jest przykładem projektowym, a nie deklaracją wykonanego doświadczenia.
 
@@ -43,7 +51,7 @@ Produkt może mieć ostrzejsze lub dodatkowe warunki wydania. Ta metodyka ich ni
 
 ## Zakres publikacji
 
-Pakiet publikuje metodę i szablony. Nie ogłasza nowych testów, pełnego pojedynku modeli ani nieograniczonej przewagi słabszego analizatora. Dowód zachowania zadeklarowanej decyzji, oszczędność kosztu i poprawa operacyjna są oddzielnymi twierdzeniami.
+Pakiet publikuje książkę, kontrakty, szablony i materiał weryfikacyjny. Podczas redakcji przeliczono dziewięć grup kontroli publicznych danych i odtworzono 24 istniejące testy czystego modelu temporalnego 0n. Katalog oddziela te czynności od historycznych eksperymentów domenowych i planów przyszłych badań. Dowód zachowania decyzji, poprawność wobec etykiety, oszczędność kosztu i przewaga operacyjna pozostają oddzielnymi twierdzeniami.
 
 W korpusie LION jest to lokalny eksport badawczy writeups. Dokumentacja nie nadaje uprawnień wykonawczych i nie zastępuje globalnego właściciela architektury wskazanego w [kontrakcie repozytorium](../../cyber-lion.repository.json). Obowiązują zasady i licencja repozytorium nadrzędnego.
 
