@@ -72,7 +72,8 @@
       "publication",
       "semantic_cloud_research",
       "semantic_control_research",
-      "hcl_evidence"
+      "hcl_evidence",
+      "predictive_observability_methodology"
     ],
     "semantic_imports": [
       "architecture",
@@ -130,6 +131,26 @@
       },
       {
         "path": "tools/research_index.py",
+        "class": "CONTRACT",
+        "currentness": "LOCAL_OWNER"
+      },
+      {
+        "path": "badania/predictive-observability/README.md",
+        "class": "RESEARCH_ARCHITECTURE",
+        "currentness": "LOCAL_OWNER"
+      },
+      {
+        "path": "badania/predictive-observability/METODOLOGIA.md",
+        "class": "RESEARCH_ARCHITECTURE",
+        "currentness": "LOCAL_OWNER"
+      },
+      {
+        "path": "badania/predictive-observability/WARSZTAT.md",
+        "class": "CONTRACT",
+        "currentness": "LOCAL_OWNER"
+      },
+      {
+        "path": "badania/predictive-observability/KWALIFIKACJA.md",
         "class": "CONTRACT",
         "currentness": "LOCAL_OWNER"
       }

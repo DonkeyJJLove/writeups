@@ -1,5 +1,7 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
+**14 grudnia 2026 — [Inżynieria predykcyjnej obserwowalności: wspólna metodologia](./badania/predictive-observability/).** Metoda projektowania śladu informacyjnego, metastruktury i badań przewagi operacyjnej dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Pakiet zawiera pełną metodologię, warsztat i protokół kwalifikacji.
+
 **10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](./badania/2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.
 
 **MIR-23/1.1 · 4 grudnia 2026** · [Dwa przelewy po 23 zł](./artykuły/mir23-znaczenie-przed-zapisem/) · [Próby, ZIP i trzy wersje implementacji](./badania/meta-bom/walidacje/20261204-mir23/).
@@ -18,6 +20,7 @@ W federacji **LION** `writeups` pełni role `ResearchCorpus`, `EvidenceSource` i
 
 | Cel | Punkt wejścia | Co znajduje się dalej |
 |---|---|---|
+| Projektować obserwowalność i mierzyć przewagę ograniczonego obserwatora AI | [Wspólna metodologia predykcyjnej obserwowalności](./badania/predictive-observability/README.md) | [Pełna metoda](./badania/predictive-observability/METODOLOGIA.md) · [Warsztat](./badania/predictive-observability/WARSZTAT.md) · [Kwalifikacja](./badania/predictive-observability/KWALIFIKACJA.md) |
 | Prześledzić wyniki Meta-BOM, modele luster I–XXIV i próby odtworzenia | [Archiwum etapu](./badania/meta-bom/stages/20261203/) | [Writeup](./artykuły/meta-bom-archiwum-20261203/) · [Pakiety i sumy](./badania/meta-bom/stages/20261203/packages/PACKAGES_INDEX.json) |
 | Zobaczyć, jak wynik modelu luster zmienił księgowanie płatności i prowizji | [Od trzech zgodnych luster do jednego zapisu w księdze](./artykuły/m7-od-luster-do-ksiegi/) | [Próby porównawcze oraz pełne testy na Linuksie i Windows](./badania/meta-bom/walidacje/20261203-m7/) |
 | Zrozumieć synchronizację percepcji agentów i niezmienniki relacji | [Teoria luster i cyklometr semantyczny](./artykuły/teoria-luster-cyklometr/README.md) | Dowód niezmienniczości typów cyklicznych, siedem grafów, model 1296 przypadków, M7 i niezależna weryfikacja skutku |
@@ -105,6 +108,10 @@ Osobną ścieżkę tworzą [eksperyment kontekstowy AISEC / ASCII_MC_9D](./AISec
 [Deterministyczna obserwowalność warstwy wykonawczej](./deterministyczna_obserwowalnosc_warstwy_wykonawczej_ai.md) opisuje kontrolowany szkielet działania; [enterprise AI governance proxy](./artykuły/enterprise-ai-governance-proxy.md) — mediację w organizacji; [LLM Trust Boundary Collapse](./artykuły/llm-trust-boundary-collapse-publication.md) — problem zacierania granic zaufania. [SBOM jako Sigillum Relationis](./sbom-as-sigillum-relationis_systemic-risk-control.md) przenosi uwagę na zależności i pochodzenie, a [raport konwergencji architektur](./global_architecture_convergence_baseline_report.md) porównuje wzorce, odróżniając podobieństwo od dowodu wpływu przyczynowego.
 
 Scaffolding semantyczny i formalne zabezpieczenia pełnią tu różne funkcje: pierwszy wpływa na generowanie propozycji, drugie rozstrzygają dopuszczalność skutku. Repozytorium dokumentuje obie warstwy, lecz nie utożsamia skuteczniejszego kontekstu z kompletnym systemem egzekwowania polityki.
+
+### Predykcyjna obserwowalność: wspólna metodologia
+
+[Pakiet metodologiczny](./badania/predictive-observability/README.md) określa wspólny sposób analizy i rozwoju projektów AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n, służącego do modelowania metaprzestrzeni. Punktem wyjścia są rozstrzygnięcia operacyjne i brakujące fakty; kolejne etapy obejmują instrumentację, jawne zależności wykonawcze, wspólne wzorce z różnicami wystąpień, dobór obserwacji i ocenę całkowitego kosztu. [Metodologia](./badania/predictive-observability/METODOLOGIA.md), [warsztat](./badania/predictive-observability/WARSZTAT.md) oraz [protokół kwalifikacji](./badania/predictive-observability/KWALIFIKACJA.md) tworzą jedno źródło zasad badawczych. Stan implementacji i wyniki pozostają przypisane do konkretnych wersji oraz materiałów dowodowych poszczególnych repozytoriów. Publikacja metody nie nadaje jej uprawnień wykonawczych ani nie poświadcza przewagi systemu.
 
 ### Teoria luster i cyklometr
 

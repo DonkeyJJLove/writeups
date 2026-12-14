@@ -6,6 +6,10 @@
 
 `badania/` jest głównym archiwum **living research** repozytorium. Zawiera raporty PDF, wyniki eksperymentów, pakiety reprodukcyjne, kod oraz wyspecjalizowane poddrzewa. Ten README jest **indeksem nawigacyjnym**: krótkie opisy wynikają z tytułów i roli plików w repo; status dowodowy znajduje się w samych badaniach.
 
+## Predykcyjna obserwowalność — metodologia wspólna
+
+[Inżynieria predykcyjnej obserwowalności](./predictive-observability/README.md) jest wspólną podstawą metodologiczną projektów AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Pakiet prowadzi od zdefiniowania rozstrzygnięcia i zaprojektowania potrzebnych obserwacji do budowy metastruktury, oceny kosztu oraz porównania skuteczności całego układu. [Pełna metodologia](./predictive-observability/METODOLOGIA.md) określa proces analizy; [warsztat](./predictive-observability/WARSZTAT.md) dostarcza szablonów i konkretnego profilu; [kwalifikacja](./predictive-observability/KWALIFIKACJA.md) określa warunki pomiaru przewagi. Status pakietu jest metodologiczny: wyniki i gotowość poszczególnych implementacji wymagają osobnych, wersjonowanych dowodów.
+
 ## Meta-BOM i geometria luster
 
 [Katalog doświadczeń do 3 grudnia 2026](./meta-bom/stages/20261203/) · [Writeup](../artykuły/meta-bom-archiwum-20261203/).
