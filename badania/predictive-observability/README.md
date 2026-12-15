@@ -14,6 +14,10 @@ Ten katalog jest wspólnym źródłem metody dla repozytoriów zajmujących się
 
 Studia przypadków obejmują skończony model i laboratorium AI Observability Cyclometer, HDFS, BGL, Hadoop, prefiksy SSH, warianty C16/C16B/C16C, dodatkowe okna obserwacji oraz transfer do Texas i Żyliny. Pomyślne wyniki i porażki mają ten sam wymóg pochodzenia. Projekt dwunastu ramion pojedynku operacyjnego pozostaje oznaczony jako **DESIGN_NOT_EXECUTED**, a profil 128 partycji jako przykład konstrukcyjny.
 
+## Ilustrowane rozwinięcie architektury
+
+[**Metamarkerowanie obserwacyjne — architektura obserwowalności stanów ukrytych**](METAMARKERY-OBSERWACYJNE.md) przedstawia metawarstwy M0–M6, cyklometr trzech soczewek, predykcyjną certyfikację zbędności, adaptacyjną rozdzielczość i rekurencyjną rewalidację. Sześć diagramów SVG pokazuje konstrukcję metody; przykłady i wykres redukcji są wyraźnie oznaczone jako projektowe lub hipotetyczne, a nie wyniki testów MOON.
+
 ## Zwięzłe kontrakty i formularze
 
 [**METODOLOGIA.md — kontrakt metody**](METODOLOGIA.md) prowadzi od pytań operacyjnych i par nierozróżnialnych przebiegów, przez instrumentację, relacje wykonania i schematy z deltami, do aktywnego wyboru obserwacji oraz kontrolowanego rozwoju pamięci. Zawiera opis M0–M6, przykład procesu wsadowego i bibliografię pierwotnych źródeł. Rozwinięcie tych zasad stanowi książka.
