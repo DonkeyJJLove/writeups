@@ -82,6 +82,8 @@ Powtarzane rodziny scenariuszy korzystały ze wspólnej pamięci. Wyniki obcią�
 
 ## Następny etap: wykazać korzyść po doliczeniu jej ceny
 
+[Cyklometr V3.2. Kiedy można ponownie użyć pomiaru?](CYKLOMETR_V3_2.md) uzupełnia ten etap o metodę porównania lokalnych obserwatorów. Rozdział wyjaśnia, jak odtworzyć podstawę decyzji po każdym zdarzeniu i jak doliczyć koszt zachowania dowodów.
+
 Obecny rezultat pozwala badać, gdzie powstaje koszt i kiedy dodatkowa struktura zmienia decyzję. Kolejny eksperyment powinien porównać reprezentację z pamięcią z równie informacyjną reprezentacją bez historii, przy identycznej polityce zatwierdzania. Adaptację trzeba ocenić na osobno zamrożonym zbiorze, z kosztem uczenia i odtworzenia checkpointu. Wspólny start pamięci, kolejność ramion i dopuszczalny budżet muszą być ustalone przed zobaczeniem wyników. Proponuje to [NEXT_PROTOCOL.md](NEXT_PROTOCOL.md), oznaczony jako **NOT_EXECUTED**.
 
 Dotychczasowe wymagania FPR ≤ 3%, FNR ≤ 10%, czułość ≥ 90%, BER ≤ 10% oraz pełne rozliczenie zaplanowanych przypadków pozostają bez zmian. Zero błędów w ośmiu poprawnych i czternastu niedopuszczalnych przypadkach nie kwalifikuje tych granic dla populacji. Bezpieczne pominięcie informacji wymaga własnego audytu i kryterium zmiany decyzji, a źródłowy koder w tej serii niczego nie pomijał. Nie dopisujemy też nieuzyskanej kalibracji prawdopodobieństw. [2][3]
