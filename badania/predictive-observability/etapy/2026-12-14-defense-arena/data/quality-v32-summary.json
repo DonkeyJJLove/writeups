@@ -1,0 +1,46 @@
+{
+  "schema": "writeups-arena-quality-summary-v1",
+  "source": {
+    "url": "https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e2147ed64b516784869f9663e21a7eb99abda907/evidence/quality-v32.json",
+    "sha256": "29091bcb2ea1b7ca8c305c921599f455eb0935735e87a0a657f8070018fbd59b",
+    "schema": "arena-correctness-v1",
+    "manifest_sha256": "6d9fe3e1d09093871108cbe65cba8e8696428c95f5096d3b426d84b818c738bd",
+    "environment": "MOON",
+    "aioc_revision": "3e21bdcdbb9c58daccd636b3f7d1b37d6b40dfeb"
+  },
+  "date": "2026-12-15",
+  "trial": "V3.2-smoke",
+  "scope": "synthetic SQLite document regression",
+  "status": "PASS",
+  "sizes": [
+    2,
+    12
+  ],
+  "seeds": [
+    31,
+    1729
+  ],
+  "families": [
+    "none",
+    "rare_benign",
+    "drift",
+    "stale_input",
+    "missing_part",
+    "wrong_binding",
+    "wrong_total",
+    "false_declaration",
+    "revoked_authority"
+  ],
+  "checks": {
+    "allow_pairs": 12,
+    "compact_full_frames": 108,
+    "compact_references": 288,
+    "deny_pairs": 24,
+    "exact_compact_replays": 1292,
+    "full_journal_checks": 72,
+    "material_readbacks": 72,
+    "paired_cases": 36,
+    "paired_measurements": 396,
+    "paired_prefixes": 1292
+  }
+}

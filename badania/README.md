@@ -1,6 +1,6 @@
 # Badania — katalog badawczy i drzewo nawigacji
 
-**14 grudnia 2026 — [DO-T Predictive Defense Arena: nowy etap wykonawczy](./predictive-observability/etapy/2026-12-14-defense-arena/README.md).** Laboratorium własnych agentów, metastruktur i kontroli publikacji na danych syntetycznych, z zakłóceniami zamkniętego emulatora. Eksperyment ARTEX pozostaje **NOT_EXECUTED**. Artykuł oddziela potwierdzoną ochronę od nieudowodnionej przewagi predykcyjnej oraz zachowuje negatywne wyniki rachunku kosztu i ślepego pilota Bielika, który wykrył 2 z 8 widocznych sprzeczności. [Plan kolejnej falsyfikacji](./predictive-observability/etapy/2026-12-14-defense-arena/NEXT_PROTOCOL.md) pozostaje **NOT_EXECUTED**.
+**[15 grudnia 2026 – Test cyklometru V3.2 w DO-T Arena](./predictive-observability/etapy/2026-12-14-defense-arena/README.md)**. W 36 parach prób na MOON oba warianty obserwatora wydały oczekiwane decyzje na syntetycznych dokumentach. Po rozwinięciu odwołań do wcześniejszych pomiarów test dokładnie odtworzył wszystkie 1 292 oceny obserwatora kompaktowego. [Wyniki w JSON](./predictive-observability/etapy/2026-12-14-defense-arena/data/quality-v32-summary.json) · [Odtworzenie testu](./predictive-observability/etapy/2026-12-14-defense-arena/ODTWORZENIE_V3_2.md).
 
 **10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](./2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.
 

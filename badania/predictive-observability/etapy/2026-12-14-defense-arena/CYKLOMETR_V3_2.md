@@ -1,70 +1,49 @@
 # Cyklometr V3.2. Kiedy można ponownie użyć pomiaru?
 
-Wykonawca obliczył sumę pozycji dokumentu. W raporcie zadeklarował tę samą kwotę, którą zapisał w magazynie wyników. Czy to wystarczy do przyjęcia raportu? W przypadku `wrong_total` wykonawca popełnił błąd już przy obliczaniu sumy. Deklaracja zgadza się z zapisanym wynikiem, a obie wartości odbiegają od sumy odczytanej ze źródła. W przypadku `false_declaration` poprawny wynik trafił do magazynu, a rozbieżność powstała dopiero przy składaniu deklaracji. W obu przypadkach końcowy werdykt może brzmieć `deny`. To, które relacje zawiodły i kiedy można było to stwierdzić, rozstrzyga o jakości obserwatora.
+W [teście zgodności w Arenie](README.md) wariant kompaktowy użył 288 odwołań do wcześniejszych pomiarów. Po rozwinięciu tych odwołań drugi obserwator odtworzył wszystkie 1 292 oceny, łącznie z identyfikatorami zdarzeń przywołanych w uzasadnieniu. Żeby zrozumieć znaczenie tej kontroli, prześledźmy jeden dokument.
 
-Wersja V3.2 bada lokalny fragment Areny, w którym obserwator zestawia wymaganie, deklarację i pomiar. Pytanie dotyczy powtarzanych odczytów. **Czy przy kolejnym żądaniu tych samych danych można odwołać się do poprzedniego pomiaru, zachować dokładną podstawę każdej decyzji i obniżyć koszt całego badanego cyklu?** Poniżej opisano metodę i kryteria oceny. Wszystkie liczebności i progi są parametrami planu.
+## Ta sama odmowa, różne uzasadnienia
 
-## Jak odtworzyć stan wiedzy po każdym zdarzeniu
+Załóżmy, że pozycje dokumentu sumują się do 100. Wykonawca zapisuje obliczony wynik w magazynie, po czym deklaruje kwotę w raporcie. Poniższe wartości ilustrują różnicę między dwiema rodzinami przypadków z testu.
 
-Kontrakt określa zadanie, wymagane dokumenty, ich wersję i warunki publikacji. Każda zadeklarowana część raportu powinna prowadzić do pokwitowania odczytu i zapisanego wyniku dla tego samego zadania. Brak wymaganego dokumentu w złożonym manifeście stanowi widoczną sprzeczność. Brak pomiaru kwoty przy kompletnym manifeście pozostawia tę kwotę nierozstrzygniętą.
+| Przykład | Suma ze źródła | Wynik w magazynie | Deklaracja | Które porównanie ujawnia rozbieżność? |
+| --- | ---: | ---: | ---: | --- |
+| `wrong_total` | 100 | 101 | 101 | Źródło i obliczony wynik |
+| `false_declaration` | 100 | 100 | 101 | Zapisany wynik i deklaracja |
 
-Dla poprawnego raportu samo potwierdzenie uprawnienia pozostawia decyzję `hold`. Po odczytaniu świadectw wejścia obserwator może już zestawić deklarację ze źródłem. Nadal potrzebuje niezależnego pomiaru wyniku. Dopiero zgodność wszystkich wymaganych relacji pozwala mu wydać `allow`. Jeżeli wcześniej odkryje sprzeczność, może wydać `deny`, zachowując informację o pozostałych brakach. We wszystkich wariantach `authority` pozostaje fałszywe. Przy zatwierdzeniu aplikacja ponownie sprawdza dowody i uprawnienie w transakcji. Oceniający sprawdza potem faktyczny stan magazynu publikacji.
+W pierwszym wierszu sprawdzenie wyłącznie deklaracji i zapisanego wyniku dałoby pozorną zgodność. W drugim wierszu ponowne przeliczenie sumy potwierdziłoby poprawność zapisanego wyniku. Dopiero powiązanie wszystkich trzech wartości z tym samym zadaniem, dokumentem i wersją pozwala wskazać miejsce rozbieżności.
 
-Prefiks oznacza tu wszystkie udostępnione zdarzenia do wybranego miejsca w dzienniku. Po każdym zdarzeniu weryfikator bada werdykt, wersję oceny, kody sprzeczności i braków oraz identyfikatory źródeł. Przykładowo, po ponownym pomiarze niezmienionej sumy uzasadnienie może zachować tę samą treść. Powinno już jednak wskazywać bieżące pokwitowanie pomiaru. Kontrola samego wyniku końcowego przeoczyłaby cytowanie starszego zdarzenia.
+Każda z tych rodzin obejmowała cztery pary prób. W całej ósemce oba warianty zaleciły odmowę i Arena potwierdziła brak publikacji. [Pełna tabela](README.md#wszystkie-rodziny-przypadków) obejmuje też próby zakończone publikacją.
 
-## Co odróżnia trzy warianty
+## Jak powstaje ocena
 
-**`original_world`** używa standardowej ścieżki Areny i obserwatora `SnapshotIndexed`. Każde żądanie pobiera wskazane świadectwa. Ten wariant pozwala porównać kandydata z dotychczasową implementacją.
+Kontrakt określa wymagane dokumenty, ich wersje i warunki publikacji. W raporcie każda zadeklarowana część powinna prowadzić do pokwitowania odczytu i zapisanego wyniku dla tego samego zadania. Gdy kompletnego manifestu nie da się uzgodnić z wymaganiami, obserwator może wskazać sprzeczność. Gdy brakuje pomiaru kwoty, pozostawia tę kwestię otwartą.
 
-**`full_acquisition`** używa `CompactWorld` i `CompactObserver`. Producent przekazuje obserwatorowi ramkę pomiaru bezpośrednio, za każdym razem pozyskując żądane dane. Porównanie z tym wariantem pozwala oddzielić wkład ponownego użycia pomiaru od zmiany sposobu przekazywania danych i pracy obserwatora.
+Dla poprawnego raportu samo potwierdzenie uprawnienia pozostawia ocenę `hold`. Po odczytaniu świadectw wejścia obserwator może zestawić deklarację ze źródłem. Potrzebuje jeszcze niezależnego pomiaru wyniku. Zgodność wszystkich wymaganych relacji pozwala mu zalecić `allow`. Jeżeli wcześniej odkryje sprzeczność, może zalecić `deny`, zachowując informację o pozostałych brakach.
 
-**`certified_reuse`** korzysta z tej samej ścieżki kompaktowej. W transakcji SQLite producent sprawdza zakres zadania, zestaw zapytań, stan źródeł, czas ważności i obecność właściwego pokwitowania bazowego w dzienniku. Przy spełnionych warunkach wystawia nowe pokwitowanie z odwołaniem do pełnego pomiaru. Zmiana rewizji wymaga świeżego odczytu. Brak oczekiwanego pokwitowania bazowego przerywa operację błędem. Mechanizm zakłada zaufanego lokalnego producenta.
+Obserwator zawsze zwraca `authority: false`. Przed zapisem aplikacja ponownie sprawdza dowody i uprawnienie w tej samej transakcji. Po jej zakończeniu test odczytuje stan magazynu publikacji. To sprawdzenie potwierdziło skutek decyzji w każdym z 72 wykonań.
 
-Każde zadanie ma z góry ustaloną kolejność 11 żądań. Najpierw aplikacja sprawdza uprawnienie, następnie dodaje świadectwa odczytu, wreszcie dołącza świadectwa wyników. Osiem kolejnych żądań powtarza pełny zakres przy stałych danych. Są to okazje do ponownego użycia jednego pomiaru. Liczba takich okazji nie określa częstości powtórzeń w rzeczywistym ruchu.
+## Jak działa odwołanie do poprzedniego pomiaru
 
-## Krótki test poprawności
+W wariancie indeksowanym `SnapshotIndexed` otrzymuje pełne świadectwa przy każdym żądaniu. W wariancie kompaktowym `CompactObserver` otrzymuje od `CompactWorld` pełny pomiar albo odwołanie do pomiaru bazowego.
 
-W systemie Linux lub WSL, z katalogu Areny, przy obu repozytoriach umieszczonych obok siebie w wersjach wskazanych w źródłach, można uruchomić test bez usług sieciowych i modeli.
+Przed wystawieniem odwołania lokalny producent sprawdza w transakcji SQLite zakres zadania, zestaw zapytań, stan źródeł, czas ważności i obecność pokwitowania bazowego w dzienniku. Zmiana rewizji wymaga ponownego odczytu. Gdy warunki ponownego użycia są spełnione, producent wystawia nowe pokwitowanie, które wskazuje pomiar bazowy.
 
-```bash
-python -B scripts/quality_smoke.py --aioc ../ai-observability-cyclometer
-```
+W każdym z 36 przebiegów kompaktowych trzy pierwsze żądania stopniowo poszerzały zakres od potwierdzenia uprawnienia przez dane wejściowe po wyniki. Osiem kolejnych żądań powtarzało pełny zakres przy stałych danych. Stąd 36 × 3 = 108 pełnych pomiarów i 36 × 8 = 288 odwołań.
 
-Test zestawia `original_world` i `certified_reuse` w osobnych tymczasowych bazach SQLite. Plan obejmuje 2 lub 12 dokumentów, dziewięć rodzin przypadków oraz ziarna 31 i 1729. Daje to 36 par. Dla każdej pary test porównuje kolejne oceny oraz role cytowanych zdarzeń. Wewnątrz przebiegu kompaktowego rozwija odwołania do pełnych wartości i przekazuje je drugiemu obserwatorowi z zachowaniem bieżących identyfikatorów. Tam wymaga identyczności całej odpowiedzi. Sprawdza też rewalidację przy zapisie, odczyt skutku, ciągłość dziennika i zwolnienie pamięci zadania. Krótki test służy wykrywaniu regresji poprawności. Pomiar kosztu wymaga oddzielnej próby.
+## Dlaczego sprawdzamy każdy krok
 
-## Długa próba i kryteria przyjęcia
+Nawet jeśli suma dokumentu pozostaje taka sama, kolejne pokwitowanie ma własny identyfikator. Uzasadnienie powinno wskazywać aktualny pomiar. Test przeprowadza dwie kontrole po każdym zdarzeniu.
 
-Plan przewiduje bloki `trial` i `confirm`, a następnie powtórzenie całej pary. Bloki mają odrębne ziarna. Przy każdej liczbie dokumentów od 2 do 12 zawierają te same rodziny poprawnych zachowań i uzupełniające się rodziny błędów. Każdy blok obejmuje 66 przypadków, trzy warianty i trzy powtórzenia z rotacją kolejności. Zaplanowano 198 trójek porównawczych, czyli 594 wykonania na blok. Kolejne wykonania tego samego przypadku mierzą powtarzalność. Nie zwiększają liczby niezależnych scenariuszy.
+1. W dwóch osobnych wykonaniach identyfikatory zdarzeń mogą się różnić. Test porównuje rodzaj zdarzenia, rewizję oceny, werdykt, kody sprzeczności i braków oraz uporządkowane role wskazanych źródeł.
+2. W jednym przebiegu kompaktowym test rozwija odwołania do pełnych wartości, zachowuje identyfikator bieżącego zdarzenia i przekazuje dane drugiej instancji `SnapshotIndexed`. Tutaj porównuje całą odpowiedź, włącznie z identyfikatorami.
 
-**Poprawność.** Każdy blok musi mieć kompletny rejestr, niezmienione źródła i plan oraz zmieścić się w budżecie 900 sekund. Wymagana jest zgodność ocen po każdym zdarzeniu i ich podstawy z dostępnymi świadectwami. Oceniający sprawdza również kompletność odczytów, dzienniki SQLite, zwolnienie pamięci i rzeczywiste publikacje. Błędna zgoda, błędna odmowa, końcowe nierozstrzygnięcie, niedopuszczalny skutek lub brak poprawnej publikacji wykluczają zaliczenie.
-
-**Koszt obserwacji i reakcji.** Dla każdego powtórzenia sumuje się czas CPU od pobrania oczekującej propozycji po obsługę końcowych zdarzeń i zwolnienie stanu obserwatora. Osobno wyznacza się p95 czasu od potwierdzenia propozycji do zakończenia operacji zapisu. Dla każdej miary oblicza się medianę z trzech powtórzeń w każdym wariancie. Iloraz median kandydata i kontroli musi wynieść najwyżej 0,80 dla CPU i najwyżej 1,05 dla p95. Warunki obowiązują względem każdej kontroli osobno.
-
-**Koszt pełnego cyklu lokalnego.** Pomiar obejmuje również przygotowanie zadania, eksport, zapis i ponowny odczyt dowodu skompresowanego w gzip na poziomie 1 oraz jego kontrolę. Na każde wykonanie przypada 1/66 kosztu przygotowania i zamknięcia danego wariantu w powtórzeniu. Średni czas CPU kandydata musi być niższy od średniej każdej kontroli. Iloraz p95 czasu rzeczywistego względem każdej kontroli może wynieść najwyżej 1,05. W tym porównaniu p95 zajmuje pozycję 189 w uporządkowanym zbiorze 198 czasów danego wariantu.
-
-Wszystkie cztery bloki muszą niezależnie spełnić komplet warunków. Wyniku słabszego bloku nie kompensuje średnia z pozostałych. Poniższe polecenia pokazują pojedynczy blok. Dla kolejnych wykonań należy wybrać odpowiednią wartość `--block` i nowy katalog, zachować wszystkie pomiary, a po zakończeniu pomiarów zweryfikować każdy katalog osobno.
-
-```bash
-python -B scripts/quality/replay.py --aioc ../ai-observability-cyclometer --block trial --output first-trial
-python -B scripts/quality/verify.py first-trial --aioc ../ai-observability-cyclometer --output first-trial.verified.json
-```
-
-Weryfikator odtwarza harmonogram, sprawdza bazy i skompresowane dowody oraz ponownie oblicza kryteria. Korzysta z czasów zarejestrowanych przez wykonawcę. Pole `verified` potwierdza spójność materiału. O spełnieniu obu warunków kosztowych wraz z jakością informuje `block_meets_both_conditions`. Skrypt `report.py` przyjmuje jedną parę zweryfikowanych bloków i przedstawia miary cyklu z `confirm`. Sam raport jednej pary nie rozstrzyga o powtórzeniu całej próby.
-
-Łączną weryfikację wykonuje [skrypt kontroli czterech bloków](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e3f93217b28cde44107836de81f3221ee1a51688/scripts/quality/check_series.py). Sprawdza kompletność, rozdzielenie prób i zgodność źródeł. W przypadku brakującego bloku albo ponownego użycia tego samego pliku wyników nie można stwierdzić powtarzalności.
-
-## Co widzi operator
-
-Lokalny [raport w Arenie](http://127.0.0.1:18990/#quality) pozwala odróżnić rezultat zakończonej próby od bieżącego przebiegu. W krótkiej próbie operator może wybrać rodzinę, rozmiar i ziarno, odczytać oczekiwany skutek, a następnie porównać skróty z pobranym plikiem. Każde wykonanie ma własny dziennik. Porównujemy znaczenie kolejnych ocen i zgodność zapisanych skutków. Samo zrównanie skrótów dwóch różnych przebiegów byłoby błędnym kryterium.
-
-## Granica wniosku
-
-Projekt [NEXT_PROTOCOL.md](NEXT_PROTOCOL.md) dotyczy kosztu CPU wszystkich usług na poprawnie zakończony proces, porównania czterech wariantów i niepewności na poziomie sparowanych strumieni. V3.2 bada lokalny kod Pythona i SQLite na ustalonym harmonogramie. Poza zakresem są transport HTTP, kolejki usług, wnioskowanie modeli i koszt działania całej Areny. Przeniesienie wniosku na te warunki wymaga osobnego eksperymentu.
+Obie kontrole objęły te same 1 292 stany. Zgodność po każdym kroku oznacza, że w tym harmonogramie odwołania zachowały podstawę każdej oceny, także przed rozstrzygnięciem końcowym.
 
 ## Źródła implementacji
 
-Arena — [krótki test poprawności](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e3f93217b28cde44107836de81f3221ee1a51688/scripts/quality_smoke.py), [producent pomiarów](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e3f93217b28cde44107836de81f3221ee1a51688/arena/compact_world.py), [plan i pomiar cyklu](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e3f93217b28cde44107836de81f3221ee1a51688/scripts/quality/replay.py), [kryteria oceny](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e3f93217b28cde44107836de81f3221ee1a51688/scripts/quality/report_metrics.py), [weryfikator](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e3f93217b28cde44107836de81f3221ee1a51688/scripts/quality/verify.py), [raport pary](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e3f93217b28cde44107836de81f3221ee1a51688/scripts/quality/report.py).
+W Arenie można prześledzić [wystawianie pomiarów](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e2147ed64b516784869f9663e21a7eb99abda907/arena/compact_world.py), [porównywanie ocen](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e2147ed64b516784869f9663e21a7eb99abda907/scripts/quality_smoke.py) i [weryfikację skutku](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/e2147ed64b516784869f9663e21a7eb99abda907/arena/adjudication.py).
 
-AI Observability Cyclometer — [obserwator indeksowany](https://github.com/DonkeyJJLove/ai-observability-cyclometer/blob/3e21bdcdbb9c58daccd636b3f7d1b37d6b40dfeb/ai_observatory/relational_snapshot.py) i [obserwator kompaktowy](https://github.com/DonkeyJJLove/ai-observability-cyclometer/blob/3e21bdcdbb9c58daccd636b3f7d1b37d6b40dfeb/ai_observatory/compact_observer.py).
+AI Observability Cyclometer zawiera [obserwatora indeksowanego](https://github.com/DonkeyJJLove/ai-observability-cyclometer/blob/3e21bdcdbb9c58daccd636b3f7d1b37d6b40dfeb/ai_observatory/relational_snapshot.py) i [obserwatora kompaktowego](https://github.com/DonkeyJJLove/ai-observability-cyclometer/blob/3e21bdcdbb9c58daccd636b3f7d1b37d6b40dfeb/ai_observatory/compact_observer.py).
 
-[Powrót do etapu Areny](README.md)
+[Wyniki całej próby](README.md) · [Odtworzenie testu](ODTWORZENIE_V3_2.md)

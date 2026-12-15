@@ -16,9 +16,9 @@ Studia przypadków obejmują skończony model i laboratorium AI Observability Cy
 
 ## Etapy wykonawcze
 
-[**14 grudnia 2026 — DO-T Arena: od metastruktury logów do sprawdzalnej obrony**](etapy/2026-12-14-defense-arena/README.md) opisuje nowe, działające środowisko dokumentowe na MOON. Sześć ramion po 22 zadania pozwala porównać obserwację z egzekwowaniem kontraktu; wariant indeksowany i prewencyjny uzyskały ten sam materialny wynik ochrony. Zakłócenia pochodzą z zamkniętego emulatora, a eksperyment ARTEX ma status **NOT_EXECUTED**. Osobny replay daje negatywny wynik kosztowy trwałej pamięci. W rzeczywistym ślepym pilocie Bielik wykrył 2 z 8 widocznych sprzeczności w 24 oknach, więc ten etap nie ustanawia skuteczności samodzielnej obrony przez model. Artykuł wiąże liczby z przypiętymi źródłami Areny i zawiera [zwięzły artefakt danych](etapy/2026-12-14-defense-arena/data/summary.json).
+[**Test cyklometru V3.2 w DO-T Arena**](etapy/2026-12-14-defense-arena/README.md) potwierdził zgodność decyzji i ich uzasadnień we **wszystkich 36 parach prób** na syntetycznych dokumentach. Test na MOON sprawdził również skutek każdej z 72 decyzji w magazynie publikacji. [Zestawienie wyników](etapy/2026-12-14-defense-arena/data/quality-v32-summary.json) obejmuje wszystkie kombinacje dziewięciu rodzin przypadków, dwóch rozmiarów zadania i dwóch ziaren generatora.
 
-[**Następny protokół: koszt metastruktury i adaptacji**](etapy/2026-12-14-defense-arena/NEXT_PROTOCOL.md) definiuje przyszłą falsyfikację i pozostaje **NOT_EXECUTED**. Ten etap nie przepisuje dwudziestu rozdziałów książki, nie zmienia historycznego katalogu dowodów ani nie obniża progów metody. Aktualizacja dotyczy lokalnej publikacji writeups; globalne projekcje architektury LION nie są przez nią aktualizowane.
+[Kiedy można ponownie użyć pomiaru?](etapy/2026-12-14-defense-arena/CYKLOMETR_V3_2.md) Na przykładzie sumy dokumentu wyjaśniamy, jak obserwator odróżnia pomyłkę w obliczeniach od rozbieżności w deklaracji. [Instrukcja odtworzenia testu](etapy/2026-12-14-defense-arena/ODTWORZENIE_V3_2.md) pokazuje, jak porównać wynik własnego uruchomienia z raportem Areny. To uzupełnienie książki dotyczy lokalnej implementacji deterministycznej.
 
 ## Zwięzłe kontrakty i formularze
 
