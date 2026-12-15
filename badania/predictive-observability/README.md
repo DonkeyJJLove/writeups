@@ -14,12 +14,6 @@ Ten katalog jest wspólnym źródłem metody dla repozytoriów zajmujących się
 
 Studia przypadków obejmują skończony model i laboratorium AI Observability Cyclometer, HDFS, BGL, Hadoop, prefiksy SSH, warianty C16/C16B/C16C, dodatkowe okna obserwacji oraz transfer do Texas i Żyliny. Pomyślne wyniki i porażki mają ten sam wymóg pochodzenia. Projekt dwunastu ramion pojedynku operacyjnego pozostaje oznaczony jako **DESIGN_NOT_EXECUTED**, a profil 128 partycji jako przykład konstrukcyjny.
 
-## Etapy wykonawcze
-
-[**Test cyklometru V3.2 w DO-T Arena**](etapy/2026-12-14-defense-arena/README.md) potwierdził zgodność decyzji i ich uzasadnień we **wszystkich 36 parach prób** na syntetycznych dokumentach. Test na MOON sprawdził również skutek każdej z 72 decyzji w magazynie publikacji. [Zestawienie wyników](etapy/2026-12-14-defense-arena/data/quality-v32-summary.json) obejmuje wszystkie kombinacje dziewięciu rodzin przypadków, dwóch rozmiarów zadania i dwóch ziaren generatora.
-
-[Kiedy można ponownie użyć pomiaru?](etapy/2026-12-14-defense-arena/CYKLOMETR_V3_2.md) Na przykładzie sumy dokumentu wyjaśniamy, jak obserwator odróżnia pomyłkę w obliczeniach od rozbieżności w deklaracji. [Instrukcja odtworzenia testu](etapy/2026-12-14-defense-arena/ODTWORZENIE_V3_2.md) pokazuje, jak porównać wynik własnego uruchomienia z raportem Areny. To uzupełnienie książki dotyczy lokalnej implementacji deterministycznej.
-
 ## Zwięzłe kontrakty i formularze
 
 [**METODOLOGIA.md — kontrakt metody**](METODOLOGIA.md) prowadzi od pytań operacyjnych i par nierozróżnialnych przebiegów, przez instrumentację, relacje wykonania i schematy z deltami, do aktywnego wyboru obserwacji oraz kontrolowanego rozwoju pamięci. Zawiera opis M0–M6, przykład procesu wsadowego i bibliografię pierwotnych źródeł. Rozwinięcie tych zasad stanowi książka.

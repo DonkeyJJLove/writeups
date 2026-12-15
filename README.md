@@ -1,7 +1,5 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
-**[15 grudnia 2026 – DO-T Arena i cyklometr V3.2](./badania/predictive-observability/etapy/2026-12-14-defense-arena/README.md)**. W teście zgodności na MOON obie wersje obserwatora prawidłowo rozstrzygnęły **36 z 36 przypadków** na syntetycznych dokumentach. Arena dopuściła publikację w 12 przypadkach, a w 24 jej odmówiła. [Jak odtworzyć test](./badania/predictive-observability/etapy/2026-12-14-defense-arena/ODTWORZENIE_V3_2.md).
-
 **14 grudnia 2026 — [Obserwowalność predykcyjna: książka metodologiczna](./badania/predictive-observability/ksiazka/README.md).** Dwadzieścia rozdziałów o budowie, pomiarze i kwalifikacji metastruktur obronnych dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Studia przypadków z przypiętych źródeł, kontrprzykłady, ćwiczenia z rozwiązaniami, słownik i katalog dowodów. [Czytaj całość w jednym pliku](./badania/predictive-observability/KSIAZKA.md).
 
 **10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](./badania/2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.

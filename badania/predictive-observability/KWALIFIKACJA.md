@@ -4,8 +4,6 @@
 
 Dokument określa sposób sprawdzania metody opisanej w `METODOLOGIA.md` i przygotowanej do zastosowania w `WARSZTAT.md`. Nie zawiera nowych pomiarów ani potwierdzenia bieżącego stanu implementacji. Wynik kwalifikacji dotyczy wskazanej wersji rozwiązania, domeny, instrumentacji i kontraktu zadań. Publikacja dokumentu nie nadaje uprawnień wykonawczych ani nie zastępuje warunków wydania poszczególnych produktów.
 
-[Test zgodności cyklometru V3.2 w DO-T Arena](etapy/2026-12-14-defense-arena/README.md) ilustruje oba sprawdzenia opisane w punkcie 2. Dla każdej pary test porównuje oceny obserwatorów, a następnie weryfikuje zapis w magazynie publikacji względem oczekiwanego wyniku scenariusza. [Instrukcja odtworzenia](etapy/2026-12-14-defense-arena/ODTWORZENIE_V3_2.md) określa zakres tej próby. Poniższe wymagania i progi kwalifikacji pozostają bez zmian.
-
 ## 1. Przedmiot kwalifikacji i kontrakt domeny
 
 Przed rozpoczęciem doświadczenia należy zarejestrować klasę procesów, obiekty i relacje, dostępne źródła, granice zaufania oraz pytania, które obserwator ma rozstrzygać. Każde pytanie otrzymuje termin, wymaganą jakość, koszt błędu i regułę postępowania przy braku danych. Rozróżnienie stanów, odtworzenie zakresu wpływu, dobór kolejnego pomiaru, przewidywanie potrzebnej obserwacji i wyznaczenie zakresu ponownego przeliczenia są odrębnymi zadaniami. Ocena całego układu obejmuje też ukończenie poprawnych procesów i skutki zastosowanej odpowiedzi.
