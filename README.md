@@ -1,5 +1,7 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
+**16 grudnia 2026 — [Dlaczego jest alert, skoro oba modele pokazują „bez wskazań”?](./badania/predictive-observability/MOON-LOS-16.0.3-DEV.md)** W przykładzie z MOON ŁOŚ 16.0.3 DEV zmiana licznika ze 120 na 119 usuwa jedną z dwóch podstaw alertu. Jak odtworzyć wynik, sprawdzić pokrycie i oddzielić późniejsze ustalenia od pierwotnej oceny.
+
 **14 grudnia 2026 — [Obserwowalność predykcyjna: książka metodologiczna](./badania/predictive-observability/ksiazka/README.md).** Dwadzieścia rozdziałów o budowie, pomiarze i kwalifikacji metastruktur obronnych dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Studia przypadków z przypiętych źródeł, kontrprzykłady, ćwiczenia z rozwiązaniami, słownik i katalog dowodów. [Czytaj całość w jednym pliku](./badania/predictive-observability/KSIAZKA.md).
 
 **10 grudnia 2026 — [Jedna zmiana, tysiące skutków. PoC mechanizmu amplifikacji rewalidacji](./badania/2026-12-10-amplifikacja/)**. Jeden katalog: artykuł, grafy, dowody, kod, dane i analiza zagrożeń.

@@ -42,14 +42,24 @@
       "bytes": 16932
     },
     {
+      "path": "METAMARKERY-OBSERWACYJNE.md",
+      "sha256": "1fd9a6d350a743e01364a8896d773724196ba63c7c11459f839dd9220596043d",
+      "bytes": 20257
+    },
+    {
       "path": "METODOLOGIA.md",
       "sha256": "dd6afacc86c9203bc60922a348b33a7e639d0e095fcf8d8fad2de7171daa7522",
       "bytes": 28049
     },
     {
+      "path": "MOON-LOS-16.0.3-DEV.md",
+      "sha256": "24b81dc5a1e5dd5e2a32a2862fa470abec1f81c7a37d877c4ba393f12b330f44",
+      "bytes": 5805
+    },
+    {
       "path": "README.md",
-      "sha256": "e010c69e3ac46f3ad47565b8609d17c95ade045c5ff6d5d4e09919f51467dced",
-      "bytes": 7279
+      "sha256": "c6fb1b989f099a451b7ad654da5158c2738ef2dc409986f39e53198ad475823c",
+      "bytes": 8107
     },
     {
       "path": "WARSZTAT.md",
@@ -205,6 +215,36 @@
       "path": "ksiazka/SLOWNIK.md",
       "sha256": "3f2e8d651ab25941bfd812282678a2cbf17edd0c56b39091fe0de04988a1864f",
       "bytes": 12157
+    },
+    {
+      "path": "metamarkery/01-stan-ukryty.svg",
+      "sha256": "b0c33c771c3b58034d1442ea1c63fe9c79516cda2763380dae53afbea3fde32d",
+      "bytes": 5297
+    },
+    {
+      "path": "metamarkery/02-metawarstwy.svg",
+      "sha256": "064a819c3b12175414414945ea154c1bf191142861a06b04aac4cb828578a254",
+      "bytes": 7017
+    },
+    {
+      "path": "metamarkery/03-cyklometr.svg",
+      "sha256": "cc897f28ef59151a5a23ea8cc4ad1e5260c577b838a54569e56d90d0fdd0fccc",
+      "bytes": 3699
+    },
+    {
+      "path": "metamarkery/04-adaptacja.svg",
+      "sha256": "4d25705a7416a088a82c36320c3bd0597d4141d7a9db9d4cabf40d3ecd2e41bd",
+      "bytes": 16322
+    },
+    {
+      "path": "metamarkery/05-redukcja.svg",
+      "sha256": "194ba31965be554cf91127c04d827488609efe0c8ed0e212aaa51f20dd3e58ec",
+      "bytes": 4168
+    },
+    {
+      "path": "metamarkery/06-petla-rewalidacji.svg",
+      "sha256": "fbe58547ffe7d78f4d4ebde6c16a0e087d1674682630470b0f0d01199b2aab5c",
+      "bytes": 4610
     },
     {
       "path": "tools/build_book.py",

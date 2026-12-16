@@ -18,6 +18,10 @@ Studia przypadków obejmują skończony model i laboratorium AI Observability Cy
 
 [**Metamarkerowanie obserwacyjne — architektura obserwowalności stanów ukrytych**](METAMARKERY-OBSERWACYJNE.md) przedstawia metawarstwy M0–M6, cyklometr trzech soczewek, predykcyjną certyfikację zbędności, adaptacyjną rozdzielczość i rekurencyjną rewalidację. Sześć diagramów SVG pokazuje konstrukcję metody; przykłady i wykres redukcji są wyraźnie oznaczone jako projektowe lub hipotetyczne, a nie wyniki testów MOON.
 
+## Studium przypadku po wydaniu książki
+
+[MOON ŁOŚ 16.0.3 DEV — dlaczego jest alert mimo braku wskazań obu modeli?](./MOON-LOS-16.0.3-DEV.md) Prześledź zmianę jednego pomiaru, dwie niezależnie oceniane reguły i późniejszy powrót dostępu do kanału. Ćwiczenie uzupełnia książkę bez zmiany jej wydania i katalogu dowodów.
+
 ## Zwięzłe kontrakty i formularze
 
 [**METODOLOGIA.md — kontrakt metody**](METODOLOGIA.md) prowadzi od pytań operacyjnych i par nierozróżnialnych przebiegów, przez instrumentację, relacje wykonania i schematy z deltami, do aktywnego wyboru obserwacji oraz kontrolowanego rozwoju pamięci. Zawiera opis M0–M6, przykład procesu wsadowego i bibliografię pierwotnych źródeł. Rozwinięcie tych zasad stanowi książka.
