@@ -9,6 +9,10 @@ ziarna, modele, tor OpenTelemetry z równoważnym analitykiem oraz statystykę i
 progi z protokołu 0.2. Manifest kwalifikacyjny bez co najmniej 400 jednostek
 końcowych albo z etykietą końcową w wejściu jest odrzucany.
 
+Manifest 1.2 additionally pins a separate audit report for how independent
+sessions/scenarios were defined and separated across splits. The gate checks
+the digest shape; an independent review verifies the report's content.
+
 Manifest 1.1 binds a SHA-256 digest of the validation-selection summary and
 requires a blinded independent-adjudicator attestation digest. The gate checks
 these fields' structure and consistency; an external audit must verify the

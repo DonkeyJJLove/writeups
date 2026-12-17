@@ -76,6 +76,12 @@ class R21ManifestTests(unittest.TestCase):
         errors = self.errors(value)
         self.assertTrue(any("validation_selection.summary_sha256" in error for error in errors))
 
+    def test_independence_audit_digest_is_required(self):
+        value = copy.deepcopy(self.manifest)
+        del value["independence_audit"]["report_sha256"]
+        errors = self.errors(value)
+        self.assertTrue(any("independence_audit.report_sha256" in error for error in errors))
+
     def test_preregistered_thresholds_cannot_drift(self):
         value = copy.deepcopy(self.manifest)
         value["statistics"]["minimum_effect_pp"] = 5

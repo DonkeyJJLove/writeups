@@ -118,7 +118,7 @@ def _validate_code_ref(ref: Any, path: str, errors: list[str]) -> None:
 def validate_manifest(data: Any, *, allow_synthetic: bool = False) -> list[str]:
     errors: list[str] = []
     root = _mapping(data, "$", errors)
-    _exact(_required(root, "schema_version", "$", errors), "1.1",
+    _exact(_required(root, "schema_version", "$", errors), "1.2",
            "$.schema_version", errors)
     _exact(_required(root, "protocol_version", "$", errors), "0.2",
            "$.protocol_version", errors)
@@ -211,6 +211,10 @@ def validate_manifest(data: Any, *, allow_synthetic: bool = False) -> list[str]:
 
     _exact(_required(root, "independent_unit", "$", errors),
            "session_or_scenario", "$.independent_unit", errors)
+    independence_audit = _mapping(_required(root, "independence_audit", "$", errors),
+                                "$.independence_audit", errors)
+    _hex(_required(independence_audit, "report_sha256", "$.independence_audit", errors),
+         HEX64, "$.independence_audit.report_sha256", errors)
     order = _list(_required(root, "execution_order", "$", errors),
                   "$.execution_order", errors)
     if len(order) != len(ids) or set(order) != set(ids):
