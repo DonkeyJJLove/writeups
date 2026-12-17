@@ -131,11 +131,14 @@ def build() -> tuple[str, dict, list[str]]:
             generated_targets = {BASE / "KSIAZKA.md", BASE / "publication-manifest.json"}
             if path and not resolved.exists() and resolved not in generated_targets:
                 errors.append(f"Broken local link in {source.relative_to(BASE)}: {target}")
-    owned = sorted(p for p in BASE.rglob("*")
-                   if p.is_file()
-                   and p.name not in {"KSIAZKA.md", "publication-manifest.json"}
-                   and "__pycache__" not in p.parts
-                   and p.suffix != ".pyc")
+    owned = sorted(
+        (p for p in BASE.rglob("*")
+         if p.is_file()
+         and p.name not in {"KSIAZKA.md", "publication-manifest.json"}
+         and "__pycache__" not in p.parts
+         and p.suffix != ".pyc"),
+        key=lambda p: p.relative_to(BASE).as_posix(),
+    )
     manifest = {
         "schema_version": 1,
         "book_id": "predictive-observability",
