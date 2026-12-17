@@ -63,6 +63,8 @@ Zmiana definicji pytania, kontraktu pominięcia albo reguły kwalifikacji wymaga
 
 Produkt może mieć ostrzejsze lub dodatkowe warunki wydania. Ta metodyka ich nie zastępuje. Domenowy protokół pojedynku AI, jego dwanaście ramion i zamrożone wymagania pozostają w swoim repozytorium; wspólny dokument dostarcza kontekstu i zasad porównania.
 
+[**R21 — wyniki rozwojowe 17.12.2026**](R21-development-2026-12-17.md): faktoryzacja obliczeń na rzeczywistych logach HDFS i przy odtwarzaniu próby Łosia. Nie jest kwalifikacją pełnego R21.
+
 ## Zakres publikacji
 
 Pakiet publikuje książkę, kontrakty, szablony i materiał weryfikacyjny. Podczas redakcji przeliczono dziewięć grup kontroli publicznych danych i odtworzono 24 istniejące testy czystego modelu temporalnego 0n. Katalog oddziela te czynności od historycznych eksperymentów domenowych i planów przyszłych badań. Dowód zachowania decyzji, poprawność wobec etykiety, oszczędność kosztu i przewaga operacyjna pozostają oddzielnymi twierdzeniami.
