@@ -164,6 +164,7 @@ def validate_manifest(data: Any, *, allow_synthetic: bool = False) -> list[str]:
 
     units = _list(_required(root, "units", "$", errors), "$.units", errors)
     ids: list[str] = []
+    input_hashes: dict[str, str] = {}
     split_counts = {"development": 0, "validation": 0, "final": 0}
     for index, unit in enumerate(units):
         path = f"$.units[{index}]"
@@ -178,8 +179,17 @@ def validate_manifest(data: Any, *, allow_synthetic: bool = False) -> list[str]:
             errors.append(f"{path}.split: invalid split")
         else:
             split_counts[split] += 1
-        _hex(_required(unit, "input_sha256", path, errors), HEX64,
-             f"{path}.input_sha256", errors)
+        input_sha256 = _required(unit, "input_sha256", path, errors)
+        _hex(input_sha256, HEX64, f"{path}.input_sha256", errors)
+        if isinstance(input_sha256, str) and HEX64.fullmatch(input_sha256):
+            previous_unit = input_hashes.get(input_sha256)
+            if previous_unit is not None:
+                errors.append(
+                    f"{path}.input_sha256: repeated across independent units; "
+                    f"first seen at {previous_unit}"
+                )
+            else:
+                input_hashes[input_sha256] = path
         if split == "final":
             leaked = _label_paths(unit, path)
             if leaked:

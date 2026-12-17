@@ -44,6 +44,12 @@ class R21ManifestTests(unittest.TestCase):
         self.assertTrue(any("opentelemetry.digest" in error for error in errors))
         self.assertTrue(any("duplicate independent unit" in error for error in errors))
 
+    def test_duplicate_input_digest_across_units_is_rejected(self):
+        value = copy.deepcopy(self.manifest)
+        value["units"][2]["input_sha256"] = value["units"][0]["input_sha256"]
+        errors = self.errors(value)
+        self.assertTrue(any("repeated across independent units" in error for error in errors))
+
     def test_final_label_leakage_is_rejected(self):
         value = copy.deepcopy(self.manifest)
         value["units"][2]["ground_truth"] = "ALLOW"
