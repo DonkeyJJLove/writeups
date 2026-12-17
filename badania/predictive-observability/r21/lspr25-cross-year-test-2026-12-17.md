@@ -3,6 +3,8 @@
 **Data przeglądu: 17 grudnia 2026 r.**  
 **Status: analiza źródeł i projekt; nie wykonano eksperymentu na plikach LSPR25.**
 
+> **Aktualizacja R21-D1:** niezależnie od przeglądu LSPR25, opublikowany pokwit R21-D1 ma niezgodność skrótu runnera. Wynik D1 pozostaje historycznym, niezweryfikowanym zapisem i nie jest używany tu jako dowód przewagi. Zobacz [erratum i kryterium naprawy](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/main/docs/R21-D1-ERRATUM.md).
+
 ## Nowe ustalenie
 
 Rekord LSPR24 wskazuje LSPR25 jako trzecią odsłonę serii Locked Shields Partners Run. LSPR25 to właściwszy następny kandydat do sprawdzenia odporności na zmianę warunków między latami niż kolejny losowy podział rekordów z LSPR24. Publiczny rekord Zenodo opisuje ponad 30 mln przepływów, etykiety benign/malicious, ponad 80 cech CICFlowMeter oraz etykietowanie oparte na metadanych ról ćwiczenia i identyfikatorach infrastruktury Red Team. Ten sam rekord informuje jednak, że pliki są ograniczone, mimo publicznej widoczności metadanych. W tym przeglądzie nie uzyskano dostępu do plików i nie pobrano ani nie przetworzono danych.
