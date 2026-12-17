@@ -267,14 +267,19 @@
       "bytes": 4190
     },
     {
+      "path": "tests/test_build_book.py",
+      "sha256": "6251ede804136e6ecb5c257abf2383959bcd0365ef9356f834493e7edfdacaeb",
+      "bytes": 1198
+    },
+    {
       "path": "tests/test_r21_manifest.py",
       "sha256": "d2401ce99b97413143f50999b7b7b7c9877161583f632bbca91fe4c19c0d1f15",
       "bytes": 2453
     },
     {
       "path": "tools/build_book.py",
-      "sha256": "e189c7f3b8e94bd0fd10177ec1afef7361f610a076c3e6e8784e61d13260161a",
-      "bytes": 8560
+      "sha256": "43a9ddcbea821652421c857705daf51f945d0361c0308c16d8d6e4400d139906",
+      "bytes": 8892
     },
     {
       "path": "tools/validate_r21_manifest.py",

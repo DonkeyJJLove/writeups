@@ -25,6 +25,16 @@ def digest(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def canonical_bytes(path: Path) -> bytes:
+    """Return repository-stable bytes for UTF-8 text across Git checkouts."""
+    data = path.read_bytes()
+    try:
+        text = data.decode("utf-8")
+    except UnicodeDecodeError:
+        return data
+    return text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
+
+
 def section_anchor(path: str) -> str | None:
     chapter = re.fullmatch(r"ksiazka/(\d{2})-[^/]+\.md", path)
     if chapter:
@@ -154,7 +164,7 @@ def build() -> tuple[str, dict, list[str]]:
         "canonical_reading_sources": [p.relative_to(BASE).as_posix() for p in sources],
         "files": [
             {"path": p.relative_to(BASE).as_posix(),
-             "sha256": digest(p.read_bytes()), "bytes": p.stat().st_size}
+             "sha256": digest(canonical_bytes(p)), "bytes": len(canonical_bytes(p))}
             for p in owned
         ],
         "continuous_book": {
