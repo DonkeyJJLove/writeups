@@ -221,3 +221,12 @@ Praktycznym wynikiem pracy jest wersjonowany profil obserwacji, katalog nierozr�
 Źródła techniczne sprawdzono 14 grudnia 2026 r. Wspierają wskazane elementy projektu; nie są dowodem skuteczności całej proponowanej metody.
 
 [Warsztat i szablony](WARSZTAT.md) · [Kwalifikacja](KWALIFIKACJA.md) · [Mapa zastosowań i wersjonowanie](README.md).
+
+
+## Semantyka pracy czytelna dla człowieka
+
+Metastruktura obserwacji powinna być emitowana w trakcie działania algorytmu i wiązać stan, niezmiennik, odczytane dowody, luki, nierozstrzygnięte hipotezy, uzasadnienie następnej obserwacji, niepewność oraz potwierdzony skutek. To hipoteza projektowa do zweryfikowania z operatorem; R20 nie mierzył zrozumiałości ani obciążenia poznawczego. Przewidywane pominięcie nie jest dowodem nieobecności sygnału: warunki ważności muszą być jawne, a zmiana warunków ma unieważniać certyfikat.
+
+Trzy lustra mogą roboczo zestawiać model i niezmienniki, faktyczne obserwacje z pozostałymi hipotezami oraz skutek z jego potwierdzeniem i sprzężeniem zwrotnym. Ich granice wymagają badań. Oceny raportuj w trzech osiach: koszt i opóźnienie obliczeń; poprawność, pokrycie i kalibracja; oraz zrozumienie, rozpoznanie niepewności i możliwość działania przez człowieka. Osi trzeciej nie zalicza się na podstawie benchmarku CPU.
+
+Dla aktualnego wyniku i jego ograniczeń zobacz [R20](./R20-wyniki-i-koncepcja-kontroli-czlowieka.md).
