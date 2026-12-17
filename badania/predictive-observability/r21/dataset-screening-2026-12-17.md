@@ -16,6 +16,10 @@ Próba końcowa R21 wymaga minimum 400 niezależnych jednostek, rozdzielonych be
 
 **Cyber Defense Benchmark — publiczny sample** zawiera jeden wieloetapowy campaign. Może służyć do sprawdzenia adaptera i odtworzenia pojedynczego scenariusza, ale nie do strojenia szerokiej generalizacji ani do kwalifikacji statystycznej R21.
 
+**LSPR24 (Locked Shields Partners Run 2024)** jest obecnie najlepszym znalezionym publicznym materiałem do rozwojowego testu na wieloźródłowych logach z udokumentowanym ruchem Red Team. Publikacja opisuje 31,6 godziny przechwycenia, 20 mln przepływów, logi hostów i 372 adresy powiązane z Red Team; rekord Zenodo udostępnia m.in. plik z narracjami, log Suricata oraz Parquet z przepływami. To jednak jeden Partners’ Run w jednym wspólnym środowisku. Liczba adresów, przepływów lub zdarzeń nie jest liczbą niezależnych sesji. Zbiór nadaje się do rozwoju i testu przeniesienia na nieznany przebieg, lecz nie kwalifikuje końcowej próby R21 z minimum 400 niezależnymi jednostkami.
+
+**NCSA SOC — badanie USENIX Security 2024** przedstawia realne alerty sieciowe oraz ground truth 227 udanych ataków z 20 lat, ale tylko 11 ataków przypada na okres pokrywający się ze zbiorem 115 mln alertów z lat 2018–2022. To ważne źródło do projektowania jednostki i interpretacji etykiet, lecz opublikowany opis nie dostarcza 400 sparowanych, niezależnych przypadków do kwalifikacji R21.
+
 **LANL, OpTC i zbiory oparte na dniach lub zdarzeniach** mają użyteczne dane telemetryczne, ale sama liczba rekordów i długość przechwycenia nie zapewniają niezależnych sesji/scenariuszy. Przed wykorzystaniem trzeba najpierw ustalić granice kampanii, sesji i wspólnych źródeł oraz zbudować audyt ich rozdziału. Nie wolno zamieniać tysięcy skorelowanych okien w tysiące niezależnych obserwacji.
 
 ## Wniosek operacyjny
@@ -30,5 +34,8 @@ Nie znaleziono w tym przeglądzie gotowego, publicznego holdoutu spełniającego
 - AIT Log Data Set v2.1: https://zenodo.org/records/19483937
 - CAM-LDS: https://zenodo.org/records/18390561
 - Cyber Defense Benchmark public sample: https://huggingface.co/datasets/simbian/cyber-defense-benchmark
+- LSPR24 record: https://zenodo.org/records/14900873
+- LSPR24 paper (CyCon 2025): https://www.ccdcoe.org/uploads/2025/05/CyCon_2025_The-Proceedings-of-the-17th-International-Conference-on-Cyber-Conflict.pdf
+- NCSA SOC alert measurement (USENIX Security 2024): https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin
 - LANL cyber data: https://csr.lanl.gov/data/cyber1/
 - OpTC data release: https://github.com/FiveDirections/OpTC-data
