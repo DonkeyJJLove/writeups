@@ -3,7 +3,7 @@
 **Data przeglądu: 17 grudnia 2026 r.**  
 **Status: analiza źródeł i projekt; nie wykonano eksperymentu na plikach LSPR25.**
 
-> **Aktualizacja R21-D1:** niezależnie od przeglądu LSPR25, opublikowany pokwit R21-D1 ma niezgodność skrótu runnera. Wynik D1 pozostaje historycznym, niezweryfikowanym zapisem i nie jest używany tu jako dowód przewagi. Zobacz [erratum i kryterium naprawy](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/main/docs/R21-D1-ERRATUM.md).
+> **Aktualizacja R21-D1:** niezależnie od przeglądu LSPR25, opublikowane pokwitowanie R21-D1 ma niezgodność skrótu runnera. Wynik D1 pozostaje historycznym, niezweryfikowanym zapisem i nie jest używany tu jako dowód przewagi. Zobacz [erratum i kryterium naprawy](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/main/docs/R21-D1-ERRATUM.md).
 
 ## Nowe ustalenie
 
