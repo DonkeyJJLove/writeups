@@ -115,3 +115,10 @@ Wspólna metoda jest zakwalifikowana w danym zastosowaniu dopiero wtedy, gdy mat
 [Punkt wejścia do wspólnej metody](README.md). [Metodologia](METODOLOGIA.md). [Warsztat budowy i analizy](WARSZTAT.md).
 
 [Domenowy protokół pojedynku operacyjnego AI — PR #2, gałąź badawcza](https://github.com/DonkeyJJLove/ai-observability-cyclometer/blob/research/adaptive-hidden-state-lab/docs/OPERACYJNY_POJEDYNEK.md). [Domenowe zasady ewolucji metastruktury](https://github.com/DonkeyJJLove/ai-observability-cyclometer/blob/research/adaptive-hidden-state-lab/docs/EWOLUCJA_METASTRUKTURY.md). Te odnośniki wskazują gałąź rozwojową; wykonana kampania musi przypiąć wykorzystaną rewizję dokumentów.
+
+
+## Kwalifikacja R20 — 17 grudnia 2026
+
+R20F zaliczył wąską bramkę oszczędności CPU: 16/16 sparowanych ziaren w każdej z dwóch syntetycznych domen przekroczyło 25% redukcji; agregat wyniósł 46,87%. Silny planista i R20 wydały te same decyzje i odczytały te same ślady. Jakość decyzji nie wzrosła względem silnej referencji, a 2 159 546 z 3,2 mln przypadków pozostało nierozstrzygniętych. Jest to kwalifikacja efektywności planowania warunkowa względem generatora i środowiska pomiarowego, a nie kwalifikacja systemu obrony.
+
+W osobnym teście integracyjnym przez OpenTelemetry Collector Contrib v0.167.0 analiza planowania oszczędziła 30,65% CPU, ale cały przebieg 3,15% CPU i 2,97% czasu ściennego. Ten rezultat nie wykazuje przewagi całego toru telemetrycznego. Wyniki, warunki wnioskowania oraz zakres dalszej prerejestracji zawiera [raport R20](./R20-wyniki-i-koncepcja-kontroli-czlowieka.md).
