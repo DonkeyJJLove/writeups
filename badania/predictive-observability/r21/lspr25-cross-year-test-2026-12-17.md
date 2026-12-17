@@ -33,3 +33,8 @@ LSPR25 dodajemy do listy „warunkowy kandydat na test przeniesienia”, z bloka
 - Dijk et al., **Locked Shields Partners Run 24 (LSPR24)**, rekord Zenodo 10.5281/zenodo.14900873: https://zenodo.org/records/14900873
 - Dijk et al., **Sequence Construction as a Primary Design Factor in Flow-Based Intrusion Detection: A Cross-Year Evaluation on the Locked Shields Datasets**, SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6597680
 - Dijk et al., **LSPR23: A novel IDS dataset from the largest live-fire cybersecurity exercise**, Journal of Information Security and Applications 85 (2024): https://doi.org/10.1016/j.jisa.2024.103847
+
+
+## Wdrożenie metodologiczne
+
+Na podstawie tej obserwacji przygotowano projekt zmiany protokołu R21 do v0.3 przed otwarciem holdoutu. Wymaga on jednego, haszowanego schematu wejściowego i konstrukcji sekwencji wspólnego dla czterech ramion, jawnych reguł granic, kolejności czasowej i klastrowania zależności oraz dowodu rozłączności splitów. Walidator odrzuca brak tych pinów i różny hash grupowania w którymkolwiek ramieniu. Dokument jest oznaczony jako projekt zmiany; R21 v0.2 i wcześniejsze wyniki pozostają bez zmian. [Proponowany aneks R21 v0.3](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/main/docs/R21-GROUPING-AMENDMENT-v0.3.md) · [walidator](https://github.com/DonkeyJJLove/do-t-predictive-defense-arena/blob/main/scripts/r21_manifest_validator.py).
