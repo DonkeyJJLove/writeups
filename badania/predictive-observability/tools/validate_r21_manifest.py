@@ -49,6 +49,21 @@ FINAL_LABEL_KEYS = {
 }
 
 
+def _label_paths(value: Any, path: str) -> list[str]:
+    """Return every nested field that can reveal a final answer."""
+    found: list[str] = []
+    if isinstance(value, dict):
+        for key, child in value.items():
+            child_path = f"{path}.{key}"
+            if isinstance(key, str) and key.lower() in FINAL_LABEL_KEYS:
+                found.append(child_path)
+            found.extend(_label_paths(child, child_path))
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            found.extend(_label_paths(child, f"{path}[{index}]"))
+    return found
+
+
 def _mapping(value: Any, path: str, errors: list[str]) -> dict[str, Any]:
     if not isinstance(value, dict):
         errors.append(f"{path}: expected object")
@@ -166,9 +181,9 @@ def validate_manifest(data: Any, *, allow_synthetic: bool = False) -> list[str]:
         _hex(_required(unit, "input_sha256", path, errors), HEX64,
              f"{path}.input_sha256", errors)
         if split == "final":
-            leaked = FINAL_LABEL_KEYS.intersection(unit)
+            leaked = _label_paths(unit, path)
             if leaked:
-                errors.append(f"{path}: final unit leaks labels {sorted(leaked)}")
+                errors.append(f"{path}: final unit leaks labels at {leaked}")
     if len(ids) != len(set(ids)):
         errors.append("$.units: duplicate independent unit ID")
     if split_counts["development"] == 0 or split_counts["validation"] == 0:

@@ -49,6 +49,12 @@ class R21ManifestTests(unittest.TestCase):
         value["units"][2]["ground_truth"] = "ALLOW"
         self.assertTrue(any("leaks labels" in error for error in self.errors(value)))
 
+    def test_nested_final_label_leakage_is_rejected(self):
+        value = copy.deepcopy(self.manifest)
+        value["units"][2]["metadata"] = {"Oracle_Label": "ALLOW"}
+        errors = self.errors(value)
+        self.assertTrue(any("Oracle_Label" in error for error in errors))
+
     def test_preregistered_thresholds_cannot_drift(self):
         value = copy.deepcopy(self.manifest)
         value["statistics"]["minimum_effect_pp"] = 5
