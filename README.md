@@ -1,5 +1,7 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
+**17 grudnia 2026 — [R20: wynik kwalifikacji i kierunek obserwowalności kontrolowanej przez człowieka](./badania/predictive-observability/R20-wyniki-i-koncepcja-kontroli-czlowieka.md).** 46,87% mniej CPU w sparowanym teście względem silnego planisty, przy identycznych decyzjach i śladach; brak dowodu przewagi jakościowej całego systemu.
+
 **16 grudnia 2026 — [Dlaczego jest alert, skoro oba modele pokazują „bez wskazań”?](./badania/predictive-observability/MOON-LOS-16.0.3-DEV.md)** W przykładzie z MOON ŁOŚ 16.0.3 DEV zmiana licznika ze 120 na 119 usuwa jedną z dwóch podstaw alertu. Jak odtworzyć wynik, sprawdzić pokrycie i oddzielić późniejsze ustalenia od pierwotnej oceny.
 
 **14 grudnia 2026 — [Obserwowalność predykcyjna: książka metodologiczna](./badania/predictive-observability/ksiazka/README.md).** Dwadzieścia rozdziałów o budowie, pomiarze i kwalifikacji metastruktur obronnych dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Studia przypadków z przypiętych źródeł, kontrprzykłady, ćwiczenia z rozwiązaniami, słownik i katalog dowodów. [Czytaj całość w jednym pliku](./badania/predictive-observability/KSIAZKA.md).

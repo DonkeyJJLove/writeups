@@ -6,6 +6,10 @@ Autor koncepcji i projektów: **Sebastian Wieremiejczyk / DonkeyJJLove**. Identy
 
 Ten katalog jest wspólnym źródłem metody dla repozytoriów zajmujących się logami, pomiarami, relacjami i modelowaniem metaprzestrzeni. Zawiera pełną książkę prowadzącą od pytań operacyjnych i konstrukcji obserwatora do analizy potwierdzonych wyników, kwalifikacji oraz praktycznego projektu. Kod, dane i dopuszczenia konkretnych implementacji pozostają przy swoich źródłach; lokalny katalog dowodów przypina ich rewizje i zakresy.
 
+## Najnowsza kwalifikacja i kontrola człowieka
+
+[R20 — wynik kwalifikacji i kierunek obserwowalności kontrolowanej przez człowieka](./R20-wyniki-i-koncepcja-kontroli-czlowieka.md) opisuje 46,87% oszczędności CPU przy identycznych śladach i decyzjach wobec silnego planisty. Wynik nie dowodzi lepszej jakości wykrywania, przewagi nad pełnym torem OpenTelemetry ani wykrywania ukrytej AI w Windows. Dokument rozwija też roboczą hipotezę semantyki zrozumiałej dla operatora oraz rozdziela koszt obliczeń, jakość epistemiczną i kontrolę człowieka.
+
 ## Książka
 
 [**Obserwowalność predykcyjna. Budowa, pomiar i kwalifikacja metastruktur obronnych — spis treści**](ksiazka/README.md) obejmuje **20 rozdziałów** w czterech częściach: problem i instrumentacja; selekcja, adaptacja i koszt; studia przypadków; kwalifikacja i praktyka. Każdy rozdział rozwija konkretny problem, przykłady, kontrprzykłady i ćwiczenia z rozwiązaniami.

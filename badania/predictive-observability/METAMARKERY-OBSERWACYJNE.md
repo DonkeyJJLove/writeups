@@ -168,3 +168,10 @@ Wspólny kontrakt: [METODOLOGIA.md](METODOLOGIA.md). Proces kwalifikacji i poró
 Powiązane projekty: [AI Observability Cyclometer](https://github.com/DonkeyJJLove/ai-observability-cyclometer), [DO-T Log Observatory](https://github.com/DonkeyJJLove/do-t-log-observatory), [DO-T Semantic Cyclometer](https://github.com/DonkeyJJLove/do-t-semantic-cyclometer), [0n](https://github.com/DonkeyJJLove/0n).
 
 Wszystkie sześć rysunków to autorskie ilustracje koncepcyjne przygotowane do tej publikacji, nie zrzuty z testów ani wykresy rzeczywistych pomiarów.
+
+
+## Sygnał pracy algorytmu jako interfejs kontroli
+
+W systemie, który działa nieprzerwanie i zmienia się wraz z warunkami, log ma być czytelnym śladem decyzji: jaki stan i niezmiennik badano, które dowody uzyskano, co pozostało nieznane, dlaczego wybrano następną obserwację, co mogłoby unieważnić wniosek i jaki skutek zweryfikowano. OpenTelemetry pozostaje ważnym źródłem instrumentacji i nie jest tu celem wyścigu przepustowości. Dodatkowa warstwa semantyczna ma poprawiać możliwość zrozumienia i korekty przez człowieka.
+
+Jako hipotezę należy mierzyć osobno efektywność zasobową, poprawność epistemiczną oraz zdolność operatora do rozumienia niepewności i kontroli działania. Żadna z tych osi nie zastępuje pozostałych. Trzy lustra cyklometru — model, obserwowane relacje i potwierdzony skutek — są roboczym mapowaniem wymagającym walidacji. [Wyniki R20 i granice dowodu](./R20-wyniki-i-koncepcja-kontroli-czlowieka.md).
