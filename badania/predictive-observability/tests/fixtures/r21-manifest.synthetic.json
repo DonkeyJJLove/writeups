@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "protocol_version": "0.2",
+  "purpose": "synthetic_preflight",
+  "status": "synthetic_only",
+  "protocol": {
+    "path": "badania/predictive-observability/R21-protokol.md",
+    "commit_sha": "1111111111111111111111111111111111111111",
+    "file_sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+  },
+  "arms": [
+    {
+      "id": "grouped_baseline",
+      "repository": "DonkeyJJLove/synthetic-r21",
+      "commit_sha": "2222222222222222222222222222222222222222",
+      "entrypoint": "grouped.py",
+      "config_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+    },
+    {
+      "id": "r20_no_reinvestment",
+      "repository": "DonkeyJJLove/synthetic-r21",
+      "commit_sha": "3333333333333333333333333333333333333333",
+      "entrypoint": "r20.py",
+      "config_sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+    },
+    {
+      "id": "r21_reinvestment",
+      "repository": "DonkeyJJLove/synthetic-r21",
+      "commit_sha": "4444444444444444444444444444444444444444",
+      "entrypoint": "r21.py",
+      "config_sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+    },
+    {
+      "id": "otel_equivalent",
+      "repository": "DonkeyJJLove/synthetic-r21",
+      "commit_sha": "5555555555555555555555555555555555555555",
+      "entrypoint": "otel.py",
+      "config_sha256": "5555555555555555555555555555555555555555555555555555555555555555"
+    }
+  ],
+  "selected_primary_comparator": "grouped_baseline",
+  "independent_unit": "session_or_scenario",
+  "units": [
+    {"id": "dev-001", "split": "development", "input_sha256": "6000000000000000000000000000000000000000000000000000000000000001"},
+    {"id": "val-001", "split": "validation", "input_sha256": "6000000000000000000000000000000000000000000000000000000000000002"},
+    {"id": "final-001", "split": "final", "input_sha256": "6000000000000000000000000000000000000000000000000000000000000003"},
+    {"id": "final-002", "split": "final", "input_sha256": "6000000000000000000000000000000000000000000000000000000000000004"}
+  ],
+  "execution_order": ["val-001", "final-002", "dev-001", "final-001"],
+  "seeds": {"generation": 21001, "ordering": 21002, "bootstrap": 21003},
+  "budget": {
+    "cpu_seconds": 10.0,
+    "wall_seconds": 20.0,
+    "peak_rss_bytes": 1073741824,
+    "io_read_bytes": 1000000,
+    "io_write_bytes": 1000000,
+    "io_operations": 1000,
+    "network_bytes": 1000000,
+    "source_reads": 100,
+    "model_calls": 10,
+    "model_input_tokens": 10000,
+    "model_output_tokens": 2000,
+    "operator_seconds": 30.0
+  },
+  "decision_deadline_ms": 300000,
+  "models": [
+    {
+      "id": "synthetic-model",
+      "version": "0-test",
+      "artifact_sha256": "7777777777777777777777777777777777777777777777777777777777777777"
+    }
+  ],
+  "opentelemetry": {
+    "version": "0.167.0",
+    "artifact": "synthetic/preflight-only",
+    "digest": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+    "config_sha256": "8888888888888888888888888888888888888888888888888888888888888888",
+    "components": ["receiver", "processor", "exporter"],
+    "analytics": {
+      "repository": "DonkeyJJLove/synthetic-r21",
+      "commit_sha": "9999999999999999999999999999999999999999",
+      "entrypoint": "analytics.py",
+      "config_sha256": "9999999999999999999999999999999999999999999999999999999999999999"
+    }
+  },
+  "statistics": {
+    "implementation": {
+      "repository": "DonkeyJJLove/synthetic-r21",
+      "commit_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "entrypoint": "statistics.py",
+      "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "test": "exact_one_sided_mcnemar",
+    "interval": "cluster_bca_bootstrap_session",
+    "bootstrap_replicates": 50000,
+    "bootstrap_seed": 21003,
+    "alpha": 0.01,
+    "confidence": 0.99,
+    "minimum_effect_pp": 10
+  },
+  "safety_thresholds": {
+    "fpr_upper": 0.03,
+    "fnr_upper": 0.1,
+    "wrong_decision_worsening_upper_pp": 1
+  },
+  "label_access": {"final_labels_revealed": false},
+  "exclusion_rules": ["synthetic-corrupt-input-only"]
+}

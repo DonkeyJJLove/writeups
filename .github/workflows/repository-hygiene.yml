@@ -21,6 +21,11 @@ jobs:
       - name: Verify predictive observability book
         run: python3 badania/predictive-observability/tools/build_book.py --check
 
+      - name: Verify R21 manifest gate
+        run: |
+          python3 -m unittest discover -s badania/predictive-observability/tests -p "test_r21_manifest.py"
+          python3 badania/predictive-observability/tools/validate_r21_manifest.py --allow-synthetic badania/predictive-observability/tests/fixtures/r21-manifest.synthetic.json
+
       - name: Reject tracked local/generated state
         shell: bash
         run: |
