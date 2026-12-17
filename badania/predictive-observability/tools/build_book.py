@@ -146,7 +146,7 @@ def build() -> tuple[str, dict, list[str]]:
         "scope": "Publication consistency only; no scientific or operational qualification",
         "chapter_count": len(chapters),
         "evidence_entry_count": len(entries),
-        "chapter_word_count_whitespace": sum(len(p.read_text().split()) for p in chapters),
+        "chapter_word_count_whitespace": sum(len(p.read_text(encoding="utf-8").split()) for p in chapters),
         "continuous_word_count_whitespace": len(combined.split()),
         "canonical_reading_sources": [p.relative_to(BASE).as_posix() for p in sources],
         "files": [
