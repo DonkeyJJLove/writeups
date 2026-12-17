@@ -258,13 +258,13 @@
     },
     {
       "path": "r21/README.md",
-      "sha256": "302e2ae246a042631d809803490e63fd9185a23e2a653d2ad65bfe64a0c12f05",
-      "bytes": 1238
+      "sha256": "38e2f8cefa67f077c0f3fe2431446614b50a82c902b0a8a5826b3c8277ad2fe1",
+      "bytes": 1538
     },
     {
       "path": "tests/fixtures/r21-manifest.synthetic.json",
-      "sha256": "b62a4cb3c3c5574bbb68c642f165fa8cab5db177459ab946dcfc4bfa63454471",
-      "bytes": 4190
+      "sha256": "7d92d66975e6945df5ad366af2d894aded5a33f39bb13f80274e44dcaad7b9ef",
+      "bytes": 4711
     },
     {
       "path": "tests/test_build_book.py",
@@ -273,8 +273,8 @@
     },
     {
       "path": "tests/test_r21_manifest.py",
-      "sha256": "e4979de0a9c89b0b89fc297e25f73d08bb16e1c985c035e4b20f744dd64d64b2",
-      "bytes": 3057
+      "sha256": "84c7771cbc780c486914e1a449c0b0358f0f3a2a4e7e6ac5c550fbb9b166638c",
+      "bytes": 3913
     },
     {
       "path": "tools/build_book.py",
@@ -283,8 +283,8 @@
     },
     {
       "path": "tools/validate_r21_manifest.py",
-      "sha256": "e18c243fe711745a73ee5d5ee946961161358785f8a187ebd448f7186dccc941",
-      "bytes": 14091
+      "sha256": "1ef1b3f0b48d32fc96e671fe131e347c9dae5a0256ed2761d9fb629704be2037",
+      "bytes": 15189
     },
     {
       "path": "tools/verify_public_evidence.py",

@@ -118,7 +118,7 @@ def _validate_code_ref(ref: Any, path: str, errors: list[str]) -> None:
 def validate_manifest(data: Any, *, allow_synthetic: bool = False) -> list[str]:
     errors: list[str] = []
     root = _mapping(data, "$", errors)
-    _exact(_required(root, "schema_version", "$", errors), "1.0",
+    _exact(_required(root, "schema_version", "$", errors), "1.1",
            "$.schema_version", errors)
     _exact(_required(root, "protocol_version", "$", errors), "0.2",
            "$.protocol_version", errors)
@@ -161,6 +161,12 @@ def validate_manifest(data: Any, *, allow_synthetic: bool = False) -> list[str]:
     comparator = _required(root, "selected_primary_comparator", "$", errors)
     if comparator not in {"grouped_baseline", "otel_equivalent"}:
         errors.append("$.selected_primary_comparator: invalid comparator")
+    selection = _mapping(_required(root, "validation_selection", "$", errors),
+                        "$.validation_selection", errors)
+    _hex(_required(selection, "summary_sha256", "$.validation_selection", errors),
+         HEX64, "$.validation_selection.summary_sha256", errors)
+    _exact(_required(selection, "selected_comparator", "$.validation_selection", errors),
+           comparator, "$.validation_selection.selected_comparator", errors)
 
     units = _list(_required(root, "units", "$", errors), "$.units", errors)
     ids: list[str] = []
@@ -293,6 +299,14 @@ def validate_manifest(data: Any, *, allow_synthetic: bool = False) -> list[str]:
                       "$.label_access", errors)
     _exact(_required(access, "final_labels_revealed", "$.label_access", errors),
            False, "$.label_access.final_labels_revealed", errors)
+    adjudicator = _mapping(_required(access, "adjudicator", "$.label_access", errors),
+                           "$.label_access.adjudicator", errors)
+    _exact(_required(adjudicator, "independent", "$.label_access.adjudicator", errors),
+           True, "$.label_access.adjudicator.independent", errors)
+    _exact(_required(adjudicator, "blind_to_arm_outputs", "$.label_access.adjudicator", errors),
+           True, "$.label_access.adjudicator.blind_to_arm_outputs", errors)
+    _hex(_required(adjudicator, "attestation_sha256", "$.label_access.adjudicator", errors),
+         HEX64, "$.label_access.adjudicator.attestation_sha256", errors)
     _list(_required(root, "exclusion_rules", "$", errors),
           "$.exclusion_rules", errors)
     return errors

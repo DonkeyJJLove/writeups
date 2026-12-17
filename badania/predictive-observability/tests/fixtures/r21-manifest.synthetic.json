@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "protocol_version": "0.2",
   "purpose": "synthetic_preflight",
   "status": "synthetic_only",
@@ -41,16 +41,41 @@
   "selected_primary_comparator": "grouped_baseline",
   "independent_unit": "session_or_scenario",
   "units": [
-    {"id": "dev-001", "split": "development", "input_sha256": "6000000000000000000000000000000000000000000000000000000000000001"},
-    {"id": "val-001", "split": "validation", "input_sha256": "6000000000000000000000000000000000000000000000000000000000000002"},
-    {"id": "final-001", "split": "final", "input_sha256": "6000000000000000000000000000000000000000000000000000000000000003"},
-    {"id": "final-002", "split": "final", "input_sha256": "6000000000000000000000000000000000000000000000000000000000000004"}
+    {
+      "id": "dev-001",
+      "split": "development",
+      "input_sha256": "6000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "id": "val-001",
+      "split": "validation",
+      "input_sha256": "6000000000000000000000000000000000000000000000000000000000000002"
+    },
+    {
+      "id": "final-001",
+      "split": "final",
+      "input_sha256": "6000000000000000000000000000000000000000000000000000000000000003"
+    },
+    {
+      "id": "final-002",
+      "split": "final",
+      "input_sha256": "6000000000000000000000000000000000000000000000000000000000000004"
+    }
   ],
-  "execution_order": ["val-001", "final-002", "dev-001", "final-001"],
-  "seeds": {"generation": 21001, "ordering": 21002, "bootstrap": 21003},
+  "execution_order": [
+    "val-001",
+    "final-002",
+    "dev-001",
+    "final-001"
+  ],
+  "seeds": {
+    "generation": 21001,
+    "ordering": 21002,
+    "bootstrap": 21003
+  },
   "budget": {
-    "cpu_seconds": 10.0,
-    "wall_seconds": 20.0,
+    "cpu_seconds": 10,
+    "wall_seconds": 20,
     "peak_rss_bytes": 1073741824,
     "io_read_bytes": 1000000,
     "io_write_bytes": 1000000,
@@ -60,7 +85,7 @@
     "model_calls": 10,
     "model_input_tokens": 10000,
     "model_output_tokens": 2000,
-    "operator_seconds": 30.0
+    "operator_seconds": 30
   },
   "decision_deadline_ms": 300000,
   "models": [
@@ -75,7 +100,11 @@
     "artifact": "synthetic/preflight-only",
     "digest": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
     "config_sha256": "8888888888888888888888888888888888888888888888888888888888888888",
-    "components": ["receiver", "processor", "exporter"],
+    "components": [
+      "receiver",
+      "processor",
+      "exporter"
+    ],
     "analytics": {
       "repository": "DonkeyJJLove/synthetic-r21",
       "commit_sha": "9999999999999999999999999999999999999999",
@@ -103,6 +132,19 @@
     "fnr_upper": 0.1,
     "wrong_decision_worsening_upper_pp": 1
   },
-  "label_access": {"final_labels_revealed": false},
-  "exclusion_rules": ["synthetic-corrupt-input-only"]
+  "label_access": {
+    "final_labels_revealed": false,
+    "adjudicator": {
+      "independent": true,
+      "blind_to_arm_outputs": true,
+      "attestation_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  },
+  "exclusion_rules": [
+    "synthetic-corrupt-input-only"
+  ],
+  "validation_selection": {
+    "summary_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "selected_comparator": "grouped_baseline"
+  }
 }

@@ -61,6 +61,21 @@ class R21ManifestTests(unittest.TestCase):
         errors = self.errors(value)
         self.assertTrue(any("Oracle_Label" in error for error in errors))
 
+    def test_independent_blind_adjudicator_attestation_is_required(self):
+        value = copy.deepcopy(self.manifest)
+        value["label_access"]["adjudicator"]["independent"] = False
+        errors = self.errors(value)
+        self.assertTrue(any("label_access.adjudicator.independent" in error for error in errors))
+
+    def test_primary_comparator_requires_pinned_validation_selection(self):
+        value = copy.deepcopy(self.manifest)
+        value["validation_selection"]["selected_comparator"] = "otel_equivalent"
+        errors = self.errors(value)
+        self.assertTrue(any("validation_selection.selected_comparator" in error for error in errors))
+        del value["validation_selection"]["summary_sha256"]
+        errors = self.errors(value)
+        self.assertTrue(any("validation_selection.summary_sha256" in error for error in errors))
+
     def test_preregistered_thresholds_cannot_drift(self):
         value = copy.deepcopy(self.manifest)
         value["statistics"]["minimum_effect_pp"] = 5

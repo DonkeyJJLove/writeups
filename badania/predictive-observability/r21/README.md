@@ -9,6 +9,11 @@ ziarna, modele, tor OpenTelemetry z równoważnym analitykiem oraz statystykę i
 progi z protokołu 0.2. Manifest kwalifikacyjny bez co najmniej 400 jednostek
 końcowych albo z etykietą końcową w wejściu jest odrzucany.
 
+Manifest 1.1 binds a SHA-256 digest of the validation-selection summary and
+requires a blinded independent-adjudicator attestation digest. The gate checks
+these fields' structure and consistency; an external audit must verify the
+referenced summary and attestation contents before the study starts.
+
 Plik `tests/fixtures/r21-manifest.synthetic.json` służy wyłącznie do testu
 mechanizmu. Wymaga jawnej opcji `--allow-synthetic`; bez niej nie przechodzi
 bramki. Jego identyfikatory, sumy i limity nie mogą zostać użyte jako manifest
