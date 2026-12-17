@@ -37,6 +37,46 @@
   ],
   "files": [
     {
+      "path": "KWALIFIKACJA.md",
+      "sha256": "04ad4f9b392f2422943b5d4dc0aec9b830fcd0018919bfe2d77bbe18cc926017",
+      "bytes": 17862
+    },
+    {
+      "path": "METAMARKERY-OBSERWACYJNE.md",
+      "sha256": "4e585bcff0d2266a63c703e672be99276b7ed1e5761f892897d60698413096d7",
+      "bytes": 21230
+    },
+    {
+      "path": "METODOLOGIA.md",
+      "sha256": "4440f7850c8b03429658c4355cddff0abd52fecd166027811ee87447b35c8ec4",
+      "bytes": 29150
+    },
+    {
+      "path": "MOON-LOS-16.0.3-DEV.md",
+      "sha256": "24b81dc5a1e5dd5e2a32a2862fa470abec1f81c7a37d877c4ba393f12b330f44",
+      "bytes": 5805
+    },
+    {
+      "path": "R20-wyniki-i-koncepcja-kontroli-czlowieka.md",
+      "sha256": "a75fb20fe2b917a4fb2f6f11240969a410b2996a5d979fb126fa445dd2d87202",
+      "bytes": 7172
+    },
+    {
+      "path": "R21-protokol.md",
+      "sha256": "30132dd70004070f1dc391b75b73a209b0225514a73b53554637018f27f1ef3b",
+      "bytes": 14235
+    },
+    {
+      "path": "README.md",
+      "sha256": "dfd605cdeca8130ca3a2db43bdb86882c627e16739eea639f9edd807acb5ec47",
+      "bytes": 8939
+    },
+    {
+      "path": "WARSZTAT.md",
+      "sha256": "7a4e55099327cf1456508f15012a37cac667c9521d9567299a8c07e84ea30045",
+      "bytes": 17929
+    },
+    {
       "path": "evidence/0n-temporal/receipt.json",
       "sha256": "a9ad4787a4ae6d1761c1d5dd89a7278a5f1d754a1f13c0bc3ca7978812e8efbd",
       "bytes": 3877
@@ -57,6 +97,11 @@
       "bytes": 0
     },
     {
+      "path": "evidence/README.md",
+      "sha256": "a6ca75dbc366f745c2a0705c69211552bea323565e3b9171d569364145dfc9e6",
+      "bytes": 9329
+    },
+    {
       "path": "evidence/aoc-historical-ci.json",
       "sha256": "c65b5504aa2c750df32db9dc1f5b0174d9f749baaf008bfd10be1ac75674b11d",
       "bytes": 21706
@@ -65,11 +110,6 @@
       "path": "evidence/catalog.json",
       "sha256": "f9368b22253b3f585558dceb32a41b66a710208fd75d1c07d12a849dd916ac78",
       "bytes": 33275
-    },
-    {
-      "path": "evidence/README.md",
-      "sha256": "a6ca75dbc366f745c2a0705c69211552bea323565e3b9171d569364145dfc9e6",
-      "bytes": 9329
     },
     {
       "path": "evidence/verification.json",
@@ -187,16 +227,6 @@
       "bytes": 12157
     },
     {
-      "path": "KWALIFIKACJA.md",
-      "sha256": "04ad4f9b392f2422943b5d4dc0aec9b830fcd0018919bfe2d77bbe18cc926017",
-      "bytes": 17862
-    },
-    {
-      "path": "METAMARKERY-OBSERWACYJNE.md",
-      "sha256": "4e585bcff0d2266a63c703e672be99276b7ed1e5761f892897d60698413096d7",
-      "bytes": 21230
-    },
-    {
       "path": "metamarkery/01-stan-ukryty.svg",
       "sha256": "b0c33c771c3b58034d1442ea1c63fe9c79516cda2763380dae53afbea3fde32d",
       "bytes": 5297
@@ -227,39 +257,14 @@
       "bytes": 4610
     },
     {
-      "path": "METODOLOGIA.md",
-      "sha256": "4440f7850c8b03429658c4355cddff0abd52fecd166027811ee87447b35c8ec4",
-      "bytes": 29150
-    },
-    {
-      "path": "MOON-LOS-16.0.3-DEV.md",
-      "sha256": "24b81dc5a1e5dd5e2a32a2862fa470abec1f81c7a37d877c4ba393f12b330f44",
-      "bytes": 5805
-    },
-    {
-      "path": "R20-wyniki-i-koncepcja-kontroli-czlowieka.md",
-      "sha256": "a75fb20fe2b917a4fb2f6f11240969a410b2996a5d979fb126fa445dd2d87202",
-      "bytes": 7172
-    },
-    {
-      "path": "R21-protokol.md",
-      "sha256": "30132dd70004070f1dc391b75b73a209b0225514a73b53554637018f27f1ef3b",
-      "bytes": 14235
-    },
-    {
-      "path": "r21/dataset-screening-2026-12-17.md",
-      "sha256": "e6d0ad3d68be6525535d20ba0c575e21da017929fb505daccf80ec7e43dd41c5",
-      "bytes": 4411
-    },
-    {
       "path": "r21/README.md",
       "sha256": "9fa1fa75c5fbdb3b453382b27caba277a356f27c26e41126a0b9e8c47a5cdecf",
       "bytes": 1762
     },
     {
-      "path": "README.md",
-      "sha256": "dfd605cdeca8130ca3a2db43bdb86882c627e16739eea639f9edd807acb5ec47",
-      "bytes": 8939
+      "path": "r21/dataset-screening-2026-12-17.md",
+      "sha256": "e6d0ad3d68be6525535d20ba0c575e21da017929fb505daccf80ec7e43dd41c5",
+      "bytes": 4411
     },
     {
       "path": "tests/fixtures/r21-manifest.synthetic.json",
@@ -290,11 +295,6 @@
       "path": "tools/verify_public_evidence.py",
       "sha256": "5d47d2edd1c7eadac3809d5ab1d0f79945966f9d440e8f2dc0cabf64211811d1",
       "bytes": 28641
-    },
-    {
-      "path": "WARSZTAT.md",
-      "sha256": "7a4e55099327cf1456508f15012a37cac667c9521d9567299a8c07e84ea30045",
-      "bytes": 17929
     }
   ],
   "continuous_book": {
