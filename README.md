@@ -1,5 +1,7 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
+**19 grudnia 2026 — [Bezstratna faktoryzacja procesu poznawczego — S2-G](./badania/predictive-observability/S2G-bezstratna-faktoryzacja-procesu-poznawczego.md).** 54,44% mediany sparowanej oszczędności CPU klasyfikatora, zero rozbieżności w 1136 wywołaniach; mechanizm, wizualizacje, zastosowania i granice dowodu.
+
 **17 grudnia 2026 — [R20: wynik kwalifikacji i kierunek obserwowalności kontrolowanej przez człowieka](./badania/predictive-observability/R20-wyniki-i-koncepcja-kontroli-czlowieka.md).** 46,87% mniej CPU w sparowanym teście względem silnego planisty, przy identycznych decyzjach i śladach; brak dowodu przewagi jakościowej całego systemu.
 
 **16 grudnia 2026 — [Dlaczego jest alert, skoro oba modele pokazują „bez wskazań”?](./badania/predictive-observability/MOON-LOS-16.0.3-DEV.md)** W przykładzie z MOON ŁOŚ 16.0.3 DEV zmiana licznika ze 120 na 119 usuwa jedną z dwóch podstaw alertu. Jak odtworzyć wynik, sprawdzić pokrycie i oddzielić późniejsze ustalenia od pierwotnej oceny.
