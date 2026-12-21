@@ -1,5 +1,7 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
+**21 grudnia 2026 — [MOON ŁOŚ 16.0.10 DEV. Szybsza rekonstrukcja K2](./badania/predictive-observability/MOON-LOS-16.0.10-DEV.md)**. W 10 000 syntetycznych ramek na MOON czas obliczeń z walidacją i potwierdzeniem spadł o 28,90%. Wszystkie rankingi i potwierdzenia były zgodne z wcześniejszą wersją.
+
 **19 grudnia 2026 — [Bezstratna faktoryzacja procesu poznawczego — S2-G](./badania/predictive-observability/S2G-bezstratna-faktoryzacja-procesu-poznawczego.md).** 54,44% mediany sparowanej oszczędności CPU klasyfikatora, zero rozbieżności w 1136 wywołaniach; mechanizm, wizualizacje, zastosowania i granice dowodu.
 
 **17 grudnia 2026 — [R20: wynik kwalifikacji i kierunek obserwowalności kontrolowanej przez człowieka](./badania/predictive-observability/R20-wyniki-i-koncepcja-kontroli-czlowieka.md).** 46,87% mniej CPU w sparowanym teście względem silnego planisty, przy identycznych decyzjach i śladach; brak dowodu przewagi jakościowej całego systemu.
