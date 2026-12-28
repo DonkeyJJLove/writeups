@@ -1,5 +1,7 @@
 # Obserwowalność predykcyjna — książka i wspólna metodyka
 
+**28 grudnia 2026 — [MOON ŁOŚ 16.0.13 DEV: synteza dowodowa K5C](./MOON-LOS-16.0.13-DEV-K5C.md)**. Przykład syntetyczny rozdziela lokalną tożsamość, kandydatów i L2 po bramce. Walidacja funkcjonalna, nie kwalifikacja R21.
+
 **21 grudnia 2026 — [MOON ŁOŚ 16.0.10 DEV. Szybsza rekonstrukcja K2](./MOON-LOS-16.0.10-DEV.md)**. W 10 000 syntetycznych ramek na MOON czas obliczeń z walidacją i potwierdzeniem spadł o 28,90%. Wszystkie rankingi i potwierdzenia były zgodne z wcześniejszą wersją.
 
 **Jak konstruować ślad informacyjny, dzięki któremu ograniczony obserwator wcześniej rozstrzyga właściwe pytania o proces.**
