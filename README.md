@@ -1,5 +1,7 @@
 # Writeups — badania, semantyka i bezpieczeństwo systemów agentowych
 
+**28 grudnia 2026 — [MOON ŁOŚ 16.0.13 DEV. Synteza dowodowa K5C](./badania/predictive-observability/MOON-LOS-16.0.13-DEV-K5C.md)**. Rozdziela fakty, lokalne potwierdzenia, kandydatów i globalne HOLD; 737 wykrytych testów Windows, 720 PASS, 17 SKIP, CI 4/4. Funkcjonalny checkpoint DEV, nie kwalifikacja R21.
+
 **21 grudnia 2026 — [MOON ŁOŚ 16.0.10 DEV. Szybsza rekonstrukcja K2](./badania/predictive-observability/MOON-LOS-16.0.10-DEV.md)**. W 10 000 syntetycznych ramek na MOON czas obliczeń z walidacją i potwierdzeniem spadł o 28,90%. Wszystkie rankingi i potwierdzenia były zgodne z wcześniejszą wersją.
 
 **19 grudnia 2026 — [Bezstratna faktoryzacja procesu poznawczego — S2-G](./badania/predictive-observability/S2G-bezstratna-faktoryzacja-procesu-poznawczego.md).** 54,44% mediany sparowanej oszczędności CPU klasyfikatora, zero rozbieżności w 1136 wywołaniach; mechanizm, wizualizacje, zastosowania i granice dowodu.

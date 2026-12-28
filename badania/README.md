@@ -8,6 +8,8 @@
 
 ## Obserwowalność predykcyjna — książka metodologiczna
 
+**28.12.2026 — [MOON ŁOŚ 16.0.13 DEV / K5C](./predictive-observability/MOON-LOS-16.0.13-DEV-K5C.md).** Synteza rekonstrukcji operatorskiej: przykład syntetyczny, granice dowodu i walidacja funkcji; bez kwalifikacji R21.
+
 [Obserwowalność predykcyjna. Budowa, pomiar i kwalifikacja metastruktur obronnych](./predictive-observability/ksiazka/README.md) to książka w 20 rozdziałach, wspólna dla AI Observability Cyclometer, DO-T Log Observatory, DO-T Semantic Cyclometer oraz 0n. Obejmuje teorię rozróżnialności, instrumentację, modelowanie metaprzestrzeni, selekcję, adaptację, pełny rachunek kosztu, studia przypadków, statystykę i praktyczny warsztat. [Całość w jednym pliku](./predictive-observability/KSIAZKA.md), [słownik](./predictive-observability/ksiazka/SLOWNIK.md) oraz [katalog dowodów](./predictive-observability/evidence/README.md) ułatwiają pracę z materiałem. [Kontrakt metody](./predictive-observability/METODOLOGIA.md), [karty warsztatu](./predictive-observability/WARSZTAT.md) i [kwalifikacja](./predictive-observability/KWALIFIKACJA.md) pozostają zwięzłymi dokumentami normatywnymi. Wyniki i gotowość implementacji zachowują własne, wersjonowane zakresy dowodowe.
 
 ## Meta-BOM i geometria luster
